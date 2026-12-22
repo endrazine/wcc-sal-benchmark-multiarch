@@ -12,7 +12,7 @@ authors:
   - family-names: Brossard
     given-names: Jonathan
     affiliation: "CNAM / CEDRIC; MOABI Solutions"
-    orcid: "https://orcid.org/0009-0004-8031-1438
+    orcid: "https://orcid.org/0009-0004-8031-1438"
 license: CC-BY-4.0
 repository-code: "https://github.com/endrazine/wcc-sal-benchmark-multiarch"
 keywords:
@@ -24,4 +24,4 @@ keywords:
   - multi-architecture
 version: "1.0.0"
 date-released: "2026-12-22"
-
+doi: "10.5281/zenodo.25539976"   # Zenodo concept DOI (all versions)

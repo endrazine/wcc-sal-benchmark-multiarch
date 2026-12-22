@@ -1,5 +1,7 @@
 # WCC Multi-Architecture SAL Benchmark
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25539976.svg)](https://doi.org/10.5281/zenodo.25539976)
+
 Cross-platform reproduction of the [Witchcraft Compiler Collection](https://github.com/endrazine/wcc)
 `wsh testfunc()` **SAL (Source Annotation Language) discovery** experiment:
 the fault-injection oracle infers each libc function's pointer-access
