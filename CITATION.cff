@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, please cite it as below."
+title: "WCC Multi-Architecture SAL Benchmark"
+abstract: >-
+  Cross-platform reproduction of the Witchcraft Compiler Collection (wsh) SAL
+  (Source Annotation Language) discovery experiment. A fault-injection oracle
+  infers each libc function's pointer-access annotations across 24 GCC Compile
+  Farm machines spanning Linux (glibc, musl), Oracle Solaris and the BSDs over
+  x86-64, i686, ARM64, PPC, RISC-V, MIPS, s390x, SPARC64 and LoongArch.
+type: software
+authors:
+  - family-names: Brossard
+    given-names: Jonathan
+    affiliation: "CNAM / CEDRIC; MOABI Solutions"
+    orcid: "https://orcid.org/0009-0004-8031-1438
+license: CC-BY-4.0
+repository-code: "https://github.com/endrazine/wcc-sal-benchmark-multiarch"
+keywords:
+  - Source Annotation Language
+  - SAL
+  - fault injection
+  - libc
+  - binary analysis
+  - multi-architecture
+version: "1.0.0"
+date-released: "2026-12-22"
+

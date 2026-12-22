@@ -1,0 +1,24 @@
+{
+  "upload_type": "software",
+  "title": "WCC Multi-Architecture SAL Benchmark",
+  "description": "Cross-platform reproduction of the Witchcraft Compiler Collection (wsh) SAL (Source Annotation Language) discovery experiment: a fault-injection oracle infers each libc function's pointer-access annotations (_In_/_Out_/_Inout_) by poisoning arguments, calling the reflected function, catching the resulting SIGSEGV/SIGBUS and classifying the access. Validated on 24 GCC Compile Farm machines spanning Linux (glibc, musl), Oracle Solaris (SysV libc) and the BSDs (FreeBSD, OpenBSD, NetBSD) across x86-64, i686, ARM64, PPC (LE/BE/32), RISC-V, MIPS, s390x, SPARC64 and LoongArch; recall 88-100%, precision 96-100%, mode-accuracy 96-100%. Includes the portable harness, aggregator, golden set, per-machine results and install logs.",
+  "creators": [
+    {
+      "name": "Brossard, Jonathan",
+      "affiliation": "CNAM / CEDRIC; MOABI Solutions"
+    }
+  ],
+  "keywords": [
+    "Source Annotation Language",
+    "SAL",
+    "fault injection",
+    "libc",
+    "binary analysis",
+    "reverse engineering",
+    "Witchcraft Compiler Collection",
+    "multi-architecture",
+    "reproducibility benchmark"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open"
+}
