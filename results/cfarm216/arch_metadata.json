@@ -1,0 +1,16 @@
+{
+  "os": "SunOS",
+  "architecture": "sun4v",
+  "page_size": "8192",
+  "board": "cfarm216",
+  "kernel": "5.11",
+  "cpu_isa": "unknown",
+  "libc_type": "solaris",
+  "libc_path": "/lib/64/libc.so.1",
+  "libc_version": "SunOS libc (libc.so.1)",
+  "seed": 1234,
+  "iterations": 80,
+  "perfunc_cap_s": 112,
+  "wsh_timeout_s": 10,
+  "timestamp": "2026-12-21T13:58:50Z"
+}

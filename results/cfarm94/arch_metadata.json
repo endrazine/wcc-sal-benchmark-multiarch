@@ -1,0 +1,16 @@
+{
+  "os": "Linux",
+  "architecture": "riscv64",
+  "board": "cfarm94",
+  "kernel": "7.3.9-0-lts",
+  "cpu_isa": "rv64imafdc_zicntr_zicsr_zifencei_zihpm_zaamo_zalrsc_zca_zcd_zba_zbb",
+  "libc_type": "musl",
+  "libc_path": "/lib/ld-musl-riscv64.so.1",
+  "libc_version": "Version 1.2.6",
+  "seed": 1234,
+  "iterations": 80,
+  "perfunc_cap_s": 112,
+  "wsh_timeout_s": 10,
+  "timestamp": "2026-12-19T06:17:57Z",
+  "page_size": "4096"
+}

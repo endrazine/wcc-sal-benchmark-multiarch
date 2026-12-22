@@ -1,0 +1,16 @@
+{
+  "os": "Linux",
+  "architecture": "aarch64",
+  "board": "cfarm30",
+  "kernel": "7.3.0-15-generic",
+  "cpu_isa": "fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 sm3 sm4 asimddp sha512 sve asimdfhm dit uscat ilrcpc flagm sb paca pacg dcpodp sve2 sveaes svepmull svebitperm svesha3 svesm4 flagm2 frint svei8mm svebf16 i8mm bf16 dgh bti mte ecv afp mte3 wfxt",
+  "libc_type": "glibc",
+  "libc_path": "/lib/aarch64-linux-gnu/libc.so.6",
+  "libc_version": "ldd (Ubuntu GLIBC 2.44-1ubuntu2.2) 2.44",
+  "seed": 1234,
+  "iterations": 80,
+  "perfunc_cap_s": 112,
+  "wsh_timeout_s": 10,
+  "timestamp": "2026-12-19T15:10:20Z",
+  "page_size": "4096"
+}

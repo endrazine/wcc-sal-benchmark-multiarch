@@ -1,0 +1,367 @@
+[!] /proc/20292/maps: no Linux-format maps (No such file or directory); map() unavailable, SAL unaffected
+
+[1;32m[SIGSEGV]	Read	42424242  pc=ffffffff72dde59c[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	61001c00  pc=ffffffff72dde678[1;34m  (invalid permissions for mapped object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;33m[SIGSEGV]	Write	67000000  pc=ffffffff72dde660[1;34m  (invalid permissions for mapped object)
+[0m
+[1;33m[SIGSEGV]	Write	7fff  pc=ffffffff72dde71c[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	200  pc=ffffffff72dde740[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	42424242  pc=ffffffff72dde59c[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	42424242  pc=ffffffff72dde59c[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	1000  pc=ffffffff72dde660[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	ffffffffffff7fff  pc=ffffffff72dde57c[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	ffffffff80000000  pc=ffffffff72dde740[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	ffffffffffff8000  pc=ffffffff72dde648[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	68002000  pc=ffffffff72dde648[1;34m  (address not mapped to object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x4242424242424002 pc 0x1005424f0 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x4242424242424002 pc 0x1005424f0 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;32m[SIGSEGV]	Read	1  pc=ffffffff72dde57c[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	ffffffffffff7fff  pc=ffffffff72dde57c[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	42424242  pc=ffffffff72dde59c[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	61001c00  pc=ffffffff72dde660[1;34m  (invalid permissions for mapped object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;33m[SIGSEGV]	Write	67000000  pc=ffffffff72dde660[1;34m  (invalid permissions for mapped object)
+[0mERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	ffffffff80000000  pc=ffffffff72dde648[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	42424242  pc=ffffffff72dde59c[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	68002000  pc=ffffffff72dde648[1;34m  (address not mapped to object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x4242424242424002 pc 0x1005424f0 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x4242424242424002 pc 0x1005424f0 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	20  pc=ffffffff72dde660[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	7fff  pc=ffffffff72dde57c[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	ffffffffffffff80  pc=ffffffff72dde700[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	7f  pc=ffffffff72dde678[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	42424242  pc=ffffffff72dde59c[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	42424242  pc=ffffffff72dde59c[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	42424242  pc=ffffffff72dde59c[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	ffffffffffffffff  pc=ffffffff72dde57c[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	10000  pc=ffffffff72dde660[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	80  pc=ffffffff72dde740[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	42424242  pc=ffffffff72dde59c[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+ERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	42424242  pc=ffffffff72dde59c[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	42424242  pc=ffffffff72dde59c[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+ERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	61001c00  pc=ffffffff72dde660[1;34m  (invalid permissions for mapped object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	3e8  pc=ffffffff72dde648[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	6e001f9c  pc=ffffffff72dde678[1;34m  (invalid permissions for mapped object)
+[0mERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;33m[SIGSEGV]	Write	41414141  pc=ffffffff72dde678[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	7f  pc=ffffffff72dde57c[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	67000000  pc=ffffffff72dde660[1;34m  (invalid permissions for mapped object)
+[0mERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	100  pc=ffffffff72dde648[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	42424242  pc=ffffffff72dde59c[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+ERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	ff  pc=ffffffff72dde57c[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	61001c00  pc=ffffffff72dde660[1;34m  (invalid permissions for mapped object)
+[0mERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+ERROR: Invalid argument (22)
+
+[1;33m[SIGSEGV]	Write	ffffffffffffff80  pc=ffffffff72dde660[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	7fffffff  pc=ffffffff72dde57c[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+ERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	42424242  pc=ffffffff72dde59c[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	42424242  pc=ffffffff72dde59c[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	42424242  pc=ffffffff72dde59c[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	10000  pc=ffffffff72dde678[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+ERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	61001c00  pc=ffffffff72dde660[1;34m  (invalid permissions for mapped object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	1  pc=ffffffff72dde57c[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	ffffffffffff7fff  pc=ffffffff72dde678[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	41414141  pc=ffffffff72dde75c[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	40  pc=ffffffff72dde648[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	7f  pc=ffffffff72dde57c[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	41414141  pc=ffffffff72dde75c[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	64  pc=ffffffff72dde5cc[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	fffffffffa0000fa  pc=ffffffff72dde59c[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	67000000  pc=ffffffff72dde678[1;34m  (invalid permissions for mapped object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	10  pc=ffffffff72dde648[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	42424242  pc=ffffffff72dde59c[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	42424242  pc=ffffffff72dde59c[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	67000000  pc=ffffffff72dde660[1;34m  (invalid permissions for mapped object)
+[0mERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	ffffffffffff8000  pc=ffffffff72dde648[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	42424242  pc=ffffffff72dde59c[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	5ffff05  pc=ffffffff72dde57c[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;33m[SIGSEGV]	Write	64  pc=ffffffff72dde7cc[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	42424242  pc=ffffffff72dde59c[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	400  pc=ffffffff72dde740[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	200  pc=ffffffff72dde678[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	400  pc=ffffffff72dde648[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	ffffffffffffff7f  pc=ffffffff72dde678[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	1  pc=ffffffff72dde57c[1;34m  (address not mapped to object)
+[0m

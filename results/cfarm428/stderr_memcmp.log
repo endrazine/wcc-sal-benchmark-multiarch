@@ -1,0 +1,213 @@
+ERROR: Permission denied (13)
+
+[1;32m[SIGSEGV]	Read	0x42424242  pc=0xf9c6ddc962e4[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+
+[1;32m[SIGSEGV]	Read	0x7ff8  pc=0xf9c6ddc962f0[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+ERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+
+[1;32m[SIGSEGV]	Read	0x200  pc=0xf9c6ddc962e4[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x20  pc=0xf9c6ddc96310[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x42424242  pc=0xf9c6ddc96314[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+ERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+
+[1;32m[SIGSEGV]	Read	0x1000  pc=0xf9c6ddc96310[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x100  pc=0xf9c6ddc96310[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0xffffffff80000000  pc=0xf9c6ddc962e4[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x1  pc=0xf9c6ddc96314[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0xffffffffffff7fff  pc=0xf9c6ddc96314[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x42424242  pc=0xf9c6ddc962e4[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+
+[1;32m[SIGSEGV]	Read	0xffffffff80000000  pc=0xf9c6ddc96314[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x42424242  pc=0xf9c6ddc962e4[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+ERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+
+[1;32m[SIGSEGV]	Read	0x20  pc=0xf9c6ddc96310[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0xffffffffffffff80  pc=0xf9c6ddc962e4[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x78  pc=0xf9c6ddc962f0[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x20  pc=0xf9c6ddc96310[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x42424242  pc=0xf9c6ddc96314[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+
+[1;32m[SIGSEGV]	Read	0x10000  pc=0xf9c6ddc96310[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+
+[1;32m[SIGSEGV]	Read	0x8000  pc=0xf9c6ddc96310[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+ERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+
+[1;32m[SIGSEGV]	Read	0x10000  pc=0xf9c6ddc96310[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+
+[1;32m[SIGSEGV]	Read	0x80  pc=0xf9c6ddc962e4[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0xffffffffffffff80  pc=0xf9c6ddc96310[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x42424242  pc=0xf9c6ddc962e4[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+ERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+
+[1;32m[SIGSEGV]	Read	0x42424242  pc=0xf9c6ddc962e4[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+
+[1;32m[SIGSEGV]	Read	0x1000  pc=0xf9c6ddc96310[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x41414140  pc=0xf9c6ddc962f0[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+
+[1;32m[SIGSEGV]	Read	0x7f  pc=0xf9c6ddc96314[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x42424242  pc=0xf9c6ddc96314[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+
+[1;32m[SIGSEGV]	Read	0xff  pc=0xf9c6ddc962e4[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0xffffffffffffff80  pc=0xf9c6ddc96310[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x0  pc=0xf9c6ddc96310[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0x42424242  pc=0xf9c6ddc962e4[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+
+[1;32m[SIGSEGV]	Read	0x42424242  pc=0xf9c6ddc962e4[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+
+[1;32m[SIGSEGV]	Read	0xffffffffffff8000  pc=0xf9c6ddc96310[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x10000  pc=0xf9c6ddc96310[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+ERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+
+[1;32m[SIGSEGV]	Read	0x1000  pc=0xf9c6ddc96310[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0xffffffffffff7ff8  pc=0xf9c6ddc962f0[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x41414140  pc=0xf9c6ddc962f0[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+
+[1;32m[SIGSEGV]	Read	0x40  pc=0xf9c6ddc96314[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x0  pc=0xf9c6ddc96310[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0x41414140  pc=0xf9c6ddc962f0[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+ERROR: Bad address (14)
+
+[1;32m[SIGSEGV]	Read	0x64  pc=0xf9c6ddc96314[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x42424242  pc=0xf9c6ddc96314[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+
+[1;32m[SIGSEGV]	Read	0x42424242  pc=0xf9c6ddc96374[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+
+[1;32m[SIGSEGV]	Read	0xffffffffffff8000  pc=0xf9c6ddc96314[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x42424242  pc=0xf9c6ddc96374[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+
+[1;32m[SIGSEGV]	Read	0x5ffff05  pc=0xf9c6ddc962e4[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+
+[1;32m[SIGSEGV]	Read	0x60  pc=0xf9c6ddc962f0[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x42424242  pc=0xf9c6ddc962e4[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+
+[1;32m[SIGSEGV]	Read	0x400  pc=0xf9c6ddc962e4[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x200  pc=0xf9c6ddc96310[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x400  pc=0xf9c6ddc96314[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0xffffffffffffff78  pc=0xf9c6ddc962f0[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x1  pc=0xf9c6ddc96314[1;34m  (address not mapped to object)
+[0m

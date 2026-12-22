@@ -1,0 +1,10 @@
+== wsh: /home/endrazine/wcc-env/wsh
+== libc: /lib/libc.so.8
+== SAL benchmark: 32 functions, seed=1234, iter=80, per-call=10s, cap=112s/fn, budget=1h
+==  [+] atof
+==  [+] atoi
+==  [+] atol
+==  [+] bcmp
+==  [+] index
+==  [+] rindex
+Killed

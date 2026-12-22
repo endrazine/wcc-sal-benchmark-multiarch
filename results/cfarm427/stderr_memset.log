@@ -1,0 +1,476 @@
+[!] /proc/17758/maps: no Linux-format maps (No such file or directory); map() unavailable, SAL unaffected
+
+[1;33m[SIGSEGV]	Write	0x41414141  pc=0x83378160[1;34m  (invalid permissions for mapped object)
+[0m
+[1;32m[SIGSEGV]	Read	0x41414141  pc=0x74b1a8[1;34m  (invalid permissions for mapped object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x41414151 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x41414151 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x61000c00  pc=0x83378160[1;34m  (invalid permissions for mapped object)
+[0m
+[1;33m[SIGSEGV]	Write	0x742929600000  pc=0x833781b0[1;34m  (address not mapped to object)
+[0m<jemalloc>: /home/pkgbuild/worktrees/main/contrib/jemalloc/include/jemalloc/internal/rtree.h:214: Failed assertion: "state_bits <= extent_state_max"
+
+[WSH INTERNAL FAULT] sig 6 addr 0x0 pc 0x907562b4 (in libcall post-processing, not attributed to the call)
+<jemalloc>: /home/pkgbuild/worktrees/main/contrib/jemalloc/include/jemalloc/internal/rtree.h:214: Failed assertion: "state_bits <= extent_state_max"
+
+[WSH INTERNAL FAULT] sig 6 addr 0x0 pc 0x907562b4 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x67000000  pc=0x83378160[1;34m  (invalid permissions for mapped object)
+[0m
+[1;33m[SIGSEGV]	Write	0x742929600000  pc=0x833781b0[1;34m  (address not mapped to object)
+[0m<jemalloc>: /home/pkgbuild/worktrees/main/contrib/jemalloc/include/jemalloc/internal/rtree.h:214: Failed assertion: "state_bits <= extent_state_max"
+
+[WSH INTERNAL FAULT] sig 6 addr 0x0 pc 0x907562b4 (in libcall post-processing, not attributed to the call)
+<jemalloc>: /home/pkgbuild/worktrees/main/contrib/jemalloc/include/jemalloc/internal/rtree.h:214: Failed assertion: "state_bits <= extent_state_max"
+
+[WSH INTERNAL FAULT] sig 6 addr 0x0 pc 0x907562b4 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x424242  pc=0x83378160[1;34m  (invalid permissions for mapped object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Invalid argument (22)
+
+[1;33m[SIGSEGV]	Write	0x1  pc=0x83378160[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x41414141  pc=0x83378160[1;34m  (invalid permissions for mapped object)
+[0m
+[1;32m[SIGSEGV]	Read	0x41414141  pc=0x74b1a8[1;34m  (invalid permissions for mapped object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x41414151 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x41414151 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0xe8524fe6a2b0  pc=0x83378180[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0x1  pc=0x83378160[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0xffffffffffffff80  pc=0x83378130[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0xffffffffffff7fff  pc=0x83378160[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x6e000f9c  pc=0x83378160[1;34m  (invalid permissions for mapped object)
+[0mERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0xe85250a32fb0  pc=0x83378180[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0x67000000  pc=0x83378160[1;34m  (invalid permissions for mapped object)
+[0m
+[1;32m[SIGSEGV]	Read	0x43434343  pc=0x74b1a8[1;34m  (invalid permissions for mapped object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x43434353 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x43434353 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x80bd0000  pc=0x833781b4[1;34m  (address not mapped to object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x1818181818181828 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x1818181818181828 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0xfffffffffa0000fa  pc=0x83378160[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x5ffff05  pc=0x83378160[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0x8000  pc=0x83378160[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0x41414141  pc=0x83378160[1;34m  (invalid permissions for mapped object)
+[0m
+[1;32m[SIGSEGV]	Read	0x41414141  pc=0x74b1a8[1;34m  (invalid permissions for mapped object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x41414151 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x41414151 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x742929600000  pc=0x833781b0[1;34m  (address not mapped to object)
+[0m<jemalloc>: /home/pkgbuild/worktrees/main/contrib/jemalloc/include/jemalloc/internal/rtree.h:214: Failed assertion: "state_bits <= extent_state_max"
+
+[WSH INTERNAL FAULT] sig 6 addr 0x0 pc 0x907562b4 (in libcall post-processing, not attributed to the call)
+<jemalloc>: /home/pkgbuild/worktrees/main/contrib/jemalloc/include/jemalloc/internal/rtree.h:214: Failed assertion: "state_bits <= extent_state_max"
+
+[WSH INTERNAL FAULT] sig 6 addr 0x0 pc 0x907562b4 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x742929600000  pc=0x833781b0[1;34m  (address not mapped to object)
+[0m<jemalloc>: /home/pkgbuild/worktrees/main/contrib/jemalloc/include/jemalloc/internal/rtree.h:214: Failed assertion: "state_bits <= extent_state_max"
+
+[WSH INTERNAL FAULT] sig 6 addr 0x0 pc 0x907562b4 (in libcall post-processing, not attributed to the call)
+<jemalloc>: /home/pkgbuild/worktrees/main/contrib/jemalloc/include/jemalloc/internal/rtree.h:214: Failed assertion: "state_bits <= extent_state_max"
+
+[WSH INTERNAL FAULT] sig 6 addr 0x0 pc 0x907562b4 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x41414141  pc=0x83378160[1;34m  (invalid permissions for mapped object)
+[0m
+[1;32m[SIGSEGV]	Read	0x41414141  pc=0x74b1a8[1;34m  (invalid permissions for mapped object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x41414151 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x41414151 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x20  pc=0x83378160[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x3e8  pc=0x83378160[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x7f  pc=0x83378160[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0xfffffffffa0000fa  pc=0x83378160[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x1  pc=0x83378160[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x61000c00  pc=0x83378160[1;34m  (invalid permissions for mapped object)
+[0m
+[1;32m[SIGSEGV]	Read	0x42424242  pc=0x74b1a8[1;34m  (invalid permissions for mapped object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x42424252 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x42424252 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x67000000  pc=0x83378160[1;34m  (invalid permissions for mapped object)
+[0m
+[1;33m[SIGSEGV]	Write	0x742929600000  pc=0x833781b0[1;34m  (address not mapped to object)
+[0m<jemalloc>: /home/pkgbuild/worktrees/main/contrib/jemalloc/include/jemalloc/internal/sz.h:250: Failed assertion: "index < SC_NSIZES"
+
+[WSH INTERNAL FAULT] sig 6 addr 0x0 pc 0x907562b4 (in libcall post-processing, not attributed to the call)
+<jemalloc>: /home/pkgbuild/worktrees/main/contrib/jemalloc/include/jemalloc/internal/sz.h:250: Failed assertion: "index < SC_NSIZES"
+
+[WSH INTERNAL FAULT] sig 6 addr 0x0 pc 0x907562b4 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x80bd0000  pc=0x833781b4[1;34m  (address not mapped to object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0xa8a8a8a8a8a8a8b8 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0xa8a8a8a8a8a8a8b8 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x61000c00  pc=0x83378160[1;34m  (invalid permissions for mapped object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0x64  pc=0x8337814c[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x61000c00  pc=0x8337814c[1;34m  (invalid permissions for mapped object)
+[0mERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0x742929600000  pc=0x833781b0[1;34m  (address not mapped to object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x424242424242424d pc 0x74b850 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x424242424242424d pc 0x74b850 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x742929600000  pc=0x833781b0[1;34m  (address not mapped to object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x2828282828282833 pc 0x74b850 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x2828282828282833 pc 0x74b850 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x41414141  pc=0x83378160[1;34m  (invalid permissions for mapped object)
+[0m
+[1;32m[SIGSEGV]	Read	0x41414141  pc=0x74b1a8[1;34m  (invalid permissions for mapped object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x41414151 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x41414151 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x742929600000  pc=0x833781b0[1;34m  (address not mapped to object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x424242424242424d pc 0x74b850 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x424242424242424d pc 0x74b850 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x7fff  pc=0x83378160[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0x45454545  pc=0x74b1a8[1;34m  (invalid permissions for mapped object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x45454555 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x45454555 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x41414141  pc=0x83378160[1;34m  (invalid permissions for mapped object)
+[0m
+[1;32m[SIGSEGV]	Read	0x41414141  pc=0x74b1a8[1;34m  (invalid permissions for mapped object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x41414151 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x41414151 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x742929600000  pc=0x833781b0[1;34m  (address not mapped to object)
+[0m<jemalloc>: /home/pkgbuild/worktrees/main/contrib/jemalloc/include/jemalloc/internal/rtree.h:214: Failed assertion: "state_bits <= extent_state_max"
+
+[WSH INTERNAL FAULT] sig 6 addr 0x0 pc 0x907562b4 (in libcall post-processing, not attributed to the call)
+<jemalloc>: /home/pkgbuild/worktrees/main/contrib/jemalloc/include/jemalloc/internal/rtree.h:214: Failed assertion: "state_bits <= extent_state_max"
+
+[WSH INTERNAL FAULT] sig 6 addr 0x0 pc 0x907562b4 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x67000000  pc=0x83378130[1;34m  (invalid permissions for mapped object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0x80  pc=0x83378160[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x3e8  pc=0x83378160[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x742929600000  pc=0x833781b4[1;34m  (address not mapped to object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x10101010101010c pc 0x74b850 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x10101010101010c pc 0x74b850 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x742929600000  pc=0x833781b0[1;34m  (address not mapped to object)
+[0m<jemalloc>: /home/pkgbuild/worktrees/main/contrib/jemalloc/include/jemalloc/internal/rtree.h:214: Failed assertion: "state_bits <= extent_state_max"
+
+[WSH INTERNAL FAULT] sig 6 addr 0x0 pc 0x907562b4 (in libcall post-processing, not attributed to the call)
+<jemalloc>: /home/pkgbuild/worktrees/main/contrib/jemalloc/include/jemalloc/internal/rtree.h:214: Failed assertion: "state_bits <= extent_state_max"
+
+[WSH INTERNAL FAULT] sig 6 addr 0x0 pc 0x907562b4 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x67000000  pc=0x83378160[1;34m  (invalid permissions for mapped object)
+[0m
+[1;33m[SIGSEGV]	Write	0x742929600000  pc=0x833781b0[1;34m  (address not mapped to object)
+[0m<jemalloc>: /home/pkgbuild/worktrees/main/contrib/jemalloc/include/jemalloc/internal/rtree.h:214: Failed assertion: "state_bits <= extent_state_max"
+
+[WSH INTERNAL FAULT] sig 6 addr 0x0 pc 0x907562b4 (in libcall post-processing, not attributed to the call)
+<jemalloc>: /home/pkgbuild/worktrees/main/contrib/jemalloc/include/jemalloc/internal/rtree.h:214: Failed assertion: "state_bits <= extent_state_max"
+
+[WSH INTERNAL FAULT] sig 6 addr 0x0 pc 0x907562b4 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x74296bf29fab  pc=0x83378180[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0x43434343  pc=0x74b1a8[1;34m  (invalid permissions for mapped object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x43434353 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x43434353 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x424242  pc=0x83378160[1;34m  (invalid permissions for mapped object)
+[0mERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0x41414141  pc=0x83378160[1;34m  (invalid permissions for mapped object)
+[0m
+[1;32m[SIGSEGV]	Read	0x41414141  pc=0x74b1a8[1;34m  (invalid permissions for mapped object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x41414151 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x41414151 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x1000  pc=0x83378160[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x10  pc=0x83378160[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x61000c00  pc=0x83378160[1;34m  (invalid permissions for mapped object)
+[0mERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0x43434343  pc=0x74b1a8[1;34m  (invalid permissions for mapped object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x43434353 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x43434353 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x742929600000  pc=0x833781b0[1;34m  (address not mapped to object)
+[0m<jemalloc>: /home/pkgbuild/worktrees/main/contrib/jemalloc/include/jemalloc/internal/rtree.h:214: Failed assertion: "state_bits <= extent_state_max"
+
+[WSH INTERNAL FAULT] sig 6 addr 0x0 pc 0x907562b4 (in libcall post-processing, not attributed to the call)
+<jemalloc>: /home/pkgbuild/worktrees/main/contrib/jemalloc/include/jemalloc/internal/rtree.h:214: Failed assertion: "state_bits <= extent_state_max"
+
+[WSH INTERNAL FAULT] sig 6 addr 0x0 pc 0x907562b4 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x67000000  pc=0x83378160[1;34m  (invalid permissions for mapped object)
+[0mERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	0x45454545  pc=0x74b1a8[1;34m  (invalid permissions for mapped object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x45454555 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x45454555 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x67000000  pc=0x83378160[1;34m  (invalid permissions for mapped object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0x7f  pc=0x83378160[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x742991af5c68  pc=0x83378180[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0x41414141  pc=0x83378160[1;34m  (invalid permissions for mapped object)
+[0m
+[1;32m[SIGSEGV]	Read	0x41414141  pc=0x74b1a8[1;34m  (invalid permissions for mapped object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x41414151 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x41414151 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x742929600000  pc=0x833781b0[1;34m  (address not mapped to object)
+[0m<jemalloc>: /home/pkgbuild/worktrees/main/contrib/jemalloc/include/jemalloc/internal/rtree.h:214: Failed assertion: "state_bits <= extent_state_max"
+
+[WSH INTERNAL FAULT] sig 6 addr 0x0 pc 0x907562b4 (in libcall post-processing, not attributed to the call)
+<jemalloc>: /home/pkgbuild/worktrees/main/contrib/jemalloc/include/jemalloc/internal/rtree.h:214: Failed assertion: "state_bits <= extent_state_max"
+
+[WSH INTERNAL FAULT] sig 6 addr 0x0 pc 0x907562b4 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0xffffffffffff7fff  pc=0x83378160[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x742929600000  pc=0x833781b4[1;34m  (address not mapped to object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x1818181818181823 pc 0x74b850 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x1818181818181823 pc 0x74b850 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x424242  pc=0x83378160[1;34m  (invalid permissions for mapped object)
+[0m
+[1;32m[SIGSEGV]	Read	0x46464646  pc=0x74b1a8[1;34m  (invalid permissions for mapped object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x46464656 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x46464656 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x61000c00  pc=0x83378160[1;34m  (invalid permissions for mapped object)
+[0m
+[1;32m[SIGSEGV]	Read	0x43434343  pc=0x74b1a8[1;34m  (invalid permissions for mapped object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x43434353 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x43434353 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x3e8  pc=0x83378160[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0xfffffffffa0000fa  pc=0x83378160[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x80bd0000  pc=0x833781b4[1;34m  (address not mapped to object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x1818181818181828 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x1818181818181828 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x742929600000  pc=0x833781b4[1;34m  (address not mapped to object)
+[0m<jemalloc>: /home/pkgbuild/worktrees/main/contrib/jemalloc/include/jemalloc/internal/sz.h:250: Failed assertion: "index < SC_NSIZES"
+
+[WSH INTERNAL FAULT] sig 6 addr 0x0 pc 0x907562b4 (in libcall post-processing, not attributed to the call)
+<jemalloc>: /home/pkgbuild/worktrees/main/contrib/jemalloc/include/jemalloc/internal/sz.h:250: Failed assertion: "index < SC_NSIZES"
+
+[WSH INTERNAL FAULT] sig 6 addr 0x0 pc 0x907562b4 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x41414141  pc=0x83378160[1;34m  (invalid permissions for mapped object)
+[0m
+[1;32m[SIGSEGV]	Read	0x41414141  pc=0x74b1a8[1;34m  (invalid permissions for mapped object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x41414151 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x41414151 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0xe85250b7dbf0  pc=0x83378180[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x45454545  pc=0x74b1a8[1;34m  (invalid permissions for mapped object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x45454555 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x45454555 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x742929600000  pc=0x833781b0[1;34m  (address not mapped to object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x202020202020202b pc 0x74b850 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x202020202020202b pc 0x74b850 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x41414141  pc=0x83378160[1;34m  (invalid permissions for mapped object)
+[0m
+[1;32m[SIGSEGV]	Read	0x41414141  pc=0x74b1a8[1;34m  (invalid permissions for mapped object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x41414151 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x41414151 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x742929600000  pc=0x833781b0[1;34m  (address not mapped to object)
+[0m<jemalloc>: /home/pkgbuild/worktrees/main/contrib/jemalloc/include/jemalloc/internal/rtree.h:214: Failed assertion: "state_bits <= extent_state_max"
+
+[WSH INTERNAL FAULT] sig 6 addr 0x0 pc 0x907562b4 (in libcall post-processing, not attributed to the call)
+<jemalloc>: /home/pkgbuild/worktrees/main/contrib/jemalloc/include/jemalloc/internal/rtree.h:214: Failed assertion: "state_bits <= extent_state_max"
+
+[WSH INTERNAL FAULT] sig 6 addr 0x0 pc 0x907562b4 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0xffffffffffffff7f  pc=0x83378160[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x41414141  pc=0x83378160[1;34m  (invalid permissions for mapped object)
+[0m
+[1;32m[SIGSEGV]	Read	0x41414141  pc=0x74b1a8[1;34m  (invalid permissions for mapped object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x41414151 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x41414151 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x742991c48aa8  pc=0x83378180[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x46464646  pc=0x74b1a8[1;34m  (invalid permissions for mapped object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x46464656 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x46464656 pc 0x733fdc (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x424242  pc=0x83378160[1;34m  (invalid permissions for mapped object)
+[0mERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0x742929600000  pc=0x833781b0[1;34m  (address not mapped to object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x404040404040404b pc 0x74b850 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x404040404040404b pc 0x74b850 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting

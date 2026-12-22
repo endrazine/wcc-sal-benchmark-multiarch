@@ -1,0 +1,16 @@
+{
+  "os": "OpenBSD",
+  "architecture": "arm64",
+  "board": "cfarm429",
+  "kernel": "8.0",
+  "cpu_isa": "ARM Neoverse N1 r3p1",
+  "libc_type": "bsd",
+  "libc_path": "/usr/lib/libc.so.104.0",
+  "libc_version": "OpenBSD libc (libc.so.104.0)",
+  "seed": 1234,
+  "iterations": 80,
+  "perfunc_cap_s": 112,
+  "wsh_timeout_s": 10,
+  "timestamp": "2026-12-19T15:32:22Z",
+  "page_size": "4096"
+}

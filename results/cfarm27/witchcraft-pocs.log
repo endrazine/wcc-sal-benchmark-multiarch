@@ -1,0 +1,289 @@
+memcpy(0x6100c00, 0x6200c00, 0x6300c00, 0x6400c00, 0x6500c00, 0x6600c00) -- SIGSEGV invalid WRITE at address 0x6100c00 [CONTROLLED]
+memcpy(0x6700000, 0x6800000, 0x6900000, 0x6a00000, 0x6b00000, 0x6c00000) -- SIGSEGV invalid WRITE at address 0x6700000 [CONTROLLED]
+memcpy(0x6700000, 0x6200c00, 0x43434343, 0x44444444, 0x45454545, 0x6c00000) -- SIGSEGV invalid WRITE at address 0x6700000 [CONTROLLED]
+memcpy(0x6700000, "/bin/sh", 0x1, 0x6400c00, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0xfffffffffa0000fa) -- SIGSEGV invalid WRITE at address 0x6700000 [CONTROLLED]
+memcpy(0xfffffffffa0000fa, "192.168.1.1", "192.168.1.1", "%h%h%h%h%h%h%h%s%s%s%s", 0xff, 0xffffffff80000000) -- SIGSEGV invalid WRITE at address 0xfa0000fa
+memcpy(0x6700000, 0x6200c00, 0x6300c00, 0xffffffff80000000, 0x3e8, 0xffffffffb6ba2748) -- SIGSEGV invalid WRITE at address 0x6700000 [CONTROLLED]
+memcpy(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x6300c00, 0x6400c00, 0x64, 0x6d00c00) -- SIGSEGV invalid WRITE at address 0x41414141 [CONTROLLED]
+memcpy(0xffffffff80000000, "192.168.1.1", 0x7fff, 0x10, 0xffffffffb6bef410, 0x8000) -- SIGSEGV invalid WRITE at address 0x80000000
+memcpy(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/invalid/nonexistent", 0x400, 0x10, "/tmp/out.txt") -- SIGSEGV invalid WRITE at address 0x41414141 [CONTROLLED]
+memcpy(0xffffffffffffff80, 0x6800000, 0x1, 0x20, 0x45454545, 0x6600c00) -- SIGSEGV invalid WRITE at address 0xffffff80
+memcpy(0x6700000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x10000, "/etc/passwd", 0x45454545, 0xffffffffb6bef410) -- SIGSEGV invalid WRITE at address 0x6700000 [CONTROLLED]
+memcpy(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x1000, 0xffffffff80000000, 0x1, 0x1) -- SIGSEGV invalid WRITE at address 0x41414141 [CONTROLLED]
+memcpy(0x6100c00, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x64, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x6600c00) -- SIGSEGV invalid WRITE at address 0x6100c00 [CONTROLLED]
+memcpy(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/bin/ls", 0x44444444, 0xfffffffffa0000fa, 0x6c00000) -- SIGSEGV invalid WRITE at address 0x41414141 [CONTROLLED]
+memcpy(0x6700000, "/etc/shadow", 0x6300c00, 0x6a00000, "192.168.1.1", 0x6600c00) -- SIGSEGV invalid WRITE at address 0x6700000 [CONTROLLED]
+memcpy(0x41414141, "%h%h%h%h%h%h%h%s%s%s%s", 0x1, 0x6400c00, 0x7fffffff, 0x46464646) -- SIGSEGV invalid WRITE at address 0x41414141 [CONTROLLED]
+memcpy(0x6700000, 0x6200c00, 0x40, 0x6400c00, 0x6b00000, 0x6c00000) -- SIGSEGV invalid WRITE at address 0x6700000 [CONTROLLED]
+memmove(0x6100c00, 0x6200c00, 0x6300c00, 0x6400c00, 0x6500c00, 0x6600c00) -- SIGSEGV invalid WRITE at address 0x6100c00 [CONTROLLED]
+memmove(0x6700000, 0x6800000, 0x6900000, 0x6a00000, 0x6b00000, 0x6c00000) -- SIGSEGV invalid WRITE at address 0x6700000 [CONTROLLED]
+memmove(0x6700000, 0x424242, "%h%h%h%h%h%h%h%s%s%s%s", 0xffffffffffffff80, "/tmp/", 0xffffffffb6bb2748) -- SIGSEGV invalid WRITE at address 0xbd2b057f
+memmove(0x6700000, 0x1, 0x6900000, "/dddddddddddddddddddddddddddddddd", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x46464646) -- SIGSEGV invalid WRITE at address 0xcffffff
+memmove(0x41414141, 0xffffffffffff8000, "/cccccccccccccccccccccccccccccccc", 0x6400c00, 0xffffffffffff7fff, 0x46464646) -- SIGSEGV invalid WRITE at address 0xf7fccda0
+memmove("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x10000, "/cccccccccccccccccccccccccccccccc", "/tmp/out.txt", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid WRITE at address 0x6d7717bf
+memmove(0x6700000, 0x10000, "/bin/sh", 0x6a00000, 0x45454545, 0x6c00000) -- SIGSEGV invalid WRITE at address 0xbd2b1eff
+memmove(0x6700000, "/bin/sh", 0x1, 0x6400c00, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0xfffffffffa0000fa) -- SIGSEGV invalid WRITE at address 0x6700000 [CONTROLLED]
+memmove(0xffffffffb6bb2748, 0x400, "/cccccccccccccccccccccccccccccccc", 0x100, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x6600c00) -- SIGSEGV invalid WRITE at address 0x6d76b3a7
+memmove(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x6300c00, 0x6400c00, 0x64, 0x6d00c00) -- SIGSEGV invalid WRITE at address 0x41414141 [CONTROLLED]
+memmove(0xffffffff80000000, "192.168.1.1", 0x7fff, 0x10, 0xffffffffb6bff410, 0x8000) -- SIGSEGV invalid WRITE at address 0x80000000
+memmove(0x41414141, 0x200, "/cccccccccccccccccccccccccccccccc", 0xfffffffffa0000fa, 0x5ffff05, 0x10) -- SIGSEGV invalid WRITE at address 0xf7fccda0
+memmove(0xffffffffffffff80, 0x6800000, 0x1, 0x20, 0x45454545, 0x6600c00) -- SIGSEGV invalid WRITE at address 0xffffff80
+memmove(0x6700000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x10000, "/etc/passwd", 0x45454545, 0xffffffffb6bff410) -- SIGSEGV invalid WRITE at address 0x6700000 [CONTROLLED]
+memmove(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x1000, 0xffffffff80000000, 0x1, 0x1) -- SIGSEGV invalid WRITE at address 0x41414141 [CONTROLLED]
+memmove("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x424242, "/cccccccccccccccccccccccccccccccc", 0xffffffffb6bb2748, 0x80, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid WRITE at address 0x6d7717bf
+memmove(0x6700000, "/etc/shadow", 0x6300c00, 0x6a00000, "192.168.1.1", 0x6600c00) -- SIGSEGV invalid WRITE at address 0x6700000 [CONTROLLED]
+memmove("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x8000, "/cccccccccccccccccccccccccccccccc", "/dddddddddddddddddddddddddddddddd", 0x8000, 0x6600c00) -- SIGSEGV invalid WRITE at address 0x6d7717bf
+memmove(0x6700000, 0xff, 0xffffffffb6bb2748, "/dddddddddddddddddddddddddddddddd", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x200) -- SIGSEGV invalid WRITE at address 0xbd2b2747
+memmove(0x41414141, "%h%h%h%h%h%h%h%s%s%s%s", 0x1, 0x6400c00, 0x7fffffff, 0x46464646) -- SIGSEGV invalid WRITE at address 0x41414141 [CONTROLLED]
+memmove(0x6700000, 0x6200c00, 0x40, 0x6400c00, 0x6b00000, 0x6c00000) -- SIGSEGV invalid WRITE at address 0x6700000 [CONTROLLED]
+memmove(0x6700000, 0x400, "/cccccccccccccccccccccccccccccccc", 0x44444444, 0x45454545, "/tmp/") -- SIGSEGV invalid WRITE at address 0xbd2b8c5f
+memmove(0x6100c00, 0x424242, "/cccccccccccccccccccccccccccccccc", 0x1, 0x6500c00, 0x5ffff05) -- SIGSEGV invalid WRITE at address 0xbccb985f
+memset(0x41414141, 0x42424242, 0x43434343, 0x44444444, 0x45454545, 0x46464646) -- SIGSEGV invalid WRITE at address 0x84848480
+memset(0x6100c00, 0x6200c00, 0x6300c00, 0x6400c00, 0x6500c00, 0x6600c00) -- SIGSEGV invalid WRITE at address 0xc4017fc
+memset("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", "/dddddddddddddddddddddddddddddddd", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid WRITE at address 0x6d7fb7bc
+memset(0x6700000, 0x6800000, 0x6900000, 0x6a00000, 0x6b00000, 0x6c00000) -- SIGSEGV invalid WRITE at address 0xcfffffc
+memset("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", "/dddddddddddddddddddddddddddddddd", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid WRITE at address 0x6d7fb7bc
+memset("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x10, 0x424242, 0x7fffffff, 0x45454545, 0xffff) -- SIGSEGV invalid WRITE at address 0xb7021d9e
+memset("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0xffff, 0x43434343, 0x6400c00, 0xffffffffffffff7f, 0x46464646) -- SIGSEGV invalid WRITE at address 0xfa031e9f
+memset(0x6700000, 0x424242, "%h%h%h%h%h%h%h%s%s%s%s", 0xffffffffffffff80, "/tmp/", 0xffffffffb6bf7748) -- SIGSEGV invalid WRITE at address 0xbd2f557c
+memset("/tmp/", 0xffffffffb6bf7748, "/cccccccccccccccccccccccccccccccc", 0x6d00c00, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x200) -- SIGSEGV invalid WRITE at address 0x6d7f3fbc
+memset(0x6100c00, 0x200, 0x43434343, "/dddddddddddddddddddddddddddddddd", "/bin/ls", 0x46464646) -- SIGSEGV invalid WRITE at address 0x49534f3f
+memset("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "/invalid/nonexistent", 0x6300c00, 0xffffffffffffffff, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x6600c00) -- SIGSEGV invalid WRITE at address 0xbcefe75c
+memset(0x6700000, 0x1, 0x6900000, "/dddddddddddddddddddddddddddddddd", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x46464646) -- SIGSEGV invalid WRITE at address 0xcfffffc
+memset("192.168.1.1", 0x8000, 0xfffffffffa0000fa, "/etc/passwd", 0xff, 0x80) -- SIGSEGV invalid WRITE at address 0xb0bf6dd6
+memset(0x41414141, 0xff, 0x80, 0x400, 0x10000, 0xffffffffffff8000) -- SIGSEGV invalid WRITE at address 0x414141bd [CONTROLLED]
+memset(0x10000, 0xffffffffffff8000, 0x64, 0xffffffffffffffff, 0x7fff, 0xffffffffffff7fff) -- SIGSEGV invalid WRITE at address 0x10060 [CONTROLLED]
+memset(0xfffffffffa0000fa, 0x3e8, 0x43434343, 0x10, 0x6500c00, 0xffffffffffff8000) -- SIGSEGV invalid WRITE at address 0x3d434439
+memset(0x41414141, 0xffffffffffff8000, "/cccccccccccccccccccccccccccccccc", 0x6400c00, 0xffffffffffff7fff, 0x46464646) -- SIGSEGV invalid WRITE at address 0xf8011d9d
+memset(0x6700000, 0x6200c00, 0x43434343, 0x44444444, 0x45454545, 0x6c00000) -- SIGSEGV invalid WRITE at address 0x49b3433f
+memset("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x10000, "/cccccccccccccccccccccccccccccccc", "/tmp/out.txt", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid WRITE at address 0x6d7fb7bc
+memset(0x6700000, 0x10000, "/bin/sh", 0x6a00000, 0x45454545, 0x6c00000) -- SIGSEGV invalid WRITE at address 0xbd2f6efc
+memset(0x6700000, "/bin/sh", 0x1, 0x6400c00, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0xfffffffffa0000fa) -- SIGSEGV invalid WRITE at address 0x6700000 [CONTROLLED]
+memset(0xfffffffffa0000fa, "192.168.1.1", "192.168.1.1", "%h%h%h%h%h%h%h%s%s%s%s", 0xff, 0xffffffff80000000) -- SIGSEGV invalid WRITE at address 0xb0bf6dd6
+memset(0x41414141, 0xff, 0xffffffff80000000, 0xffff, 0x20, 0xff) -- SIGSEGV invalid WRITE at address 0xc141413d
+memset(0x20, 0xff, 0x6300c00, 0x44444444, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x46464646) -- SIGSEGV invalid WRITE at address 0x6300c1c [CONTROLLED]
+memset(0x6100c00, 0x42424242, 0x7f, 0x6400c00, 0x6d00c00, 0x20) -- SIGSEGV invalid WRITE at address 0x6100c7b [CONTROLLED]
+memset(0x20, "/invalid/nonexistent", 0x6300c00, 0xffffffffffffff7f, 0x6b00000, 0x80) -- SIGSEGV invalid WRITE at address 0x6300c1c [CONTROLLED]
+memset(0x6100c00, 0x80, 0x43434343, 0x7fffffff, 0x7fffffff, 0x46464646) -- SIGSEGV invalid WRITE at address 0x49534f3f
+memset(0x6700000, 0x6200c00, 0x6300c00, 0xffffffff80000000, 0x3e8, 0xffffffffb6bf7748) -- SIGSEGV invalid WRITE at address 0xca00bfc
+memset(0xffffffffb6bf7748, 0x400, "/cccccccccccccccccccccccccccccccc", 0x100, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x6600c00) -- SIGSEGV invalid WRITE at address 0x6d7f53a4
+memset(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x6300c00, 0x6400c00, 0x64, 0x6d00c00) -- SIGSEGV invalid WRITE at address 0x47714d3d
+memset("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x6a00000, 0x45454545, 0xffffffffb6bf7748) -- SIGSEGV invalid WRITE at address 0x6d7fb7bc
+memset(0xffffffff80000000, "192.168.1.1", 0x7fff, 0x10, 0xffffffffb6c44410, 0x8000) -- SIGSEGV invalid WRITE at address 0x80007ffb
+memset(0x20, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x8000, 0x8000, 0x6500c00, 0x200) -- SIGSEGV invalid WRITE at address 0x801c [CONTROLLED]
+memset(0x41414141, 0x200, "/cccccccccccccccccccccccccccccccc", 0xfffffffffa0000fa, 0x5ffff05, 0x10) -- SIGSEGV invalid WRITE at address 0xf8011d9d
+memset(0x3e8, 0x42424242, 0x43434343, 0x7f, 0x1, 0xffffffffffffffff) -- SIGSEGV invalid WRITE at address 0x43434727 [CONTROLLED]
+memset(0x7fff, 0x0, 0x10000, "/dddddddddddddddddddddddddddddddd", 0x45454545, 0x6600c00) -- SIGSEGV invalid WRITE at address 0x17ffb [CONTROLLED]
+memset(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/invalid/nonexistent", 0x400, 0x10, "/tmp/out.txt") -- SIGSEGV invalid WRITE at address 0xf800a3dd
+memset(0xffffffffffffff80, 0x6800000, 0x1, 0x20, 0x45454545, 0x6600c00) -- SIGSEGV invalid WRITE at address 0xffffff80
+memset(0x41414141, 0x42424242, 0x6900000, 0x44444444, 0x1, 0x8000) -- SIGSEGV invalid WRITE at address 0x47d1413d
+memset(0x6700000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x10000, "/etc/passwd", 0x45454545, 0xffffffffb6c44410) -- SIGSEGV invalid WRITE at address 0x670fffc [CONTROLLED]
+memset(0xffffffffb6c44410, 0x6800000, 0x43434343, "/dddddddddddddddddddddddddddddddd", 0x40, 0x6c00000) -- SIGSEGV invalid WRITE at address 0xfa07874f
+memset(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x1000, 0xffffffff80000000, 0x1, 0x1) -- SIGSEGV invalid WRITE at address 0x4141513d [CONTROLLED]
+memset(0x6700000, 0x1, 0xffff, 0xffffffffb6bf7748, 0x6500c00, 0x8000) -- SIGSEGV invalid WRITE at address 0x670fffb [CONTROLLED]
+memset(0x6700000, 0x8000, 0x6d00c00, 0x100, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x424242) -- SIGSEGV invalid WRITE at address 0xd400bfc
+memset("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x424242, "/cccccccccccccccccccccccccccccccc", 0xffffffffb6bf7748, 0x80, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid WRITE at address 0x6d7fb7bc
+memset("/bin/sh", 0x42424242, "/cccccccccccccccccccccccccccccccc", "/dddddddddddddddddddddddddddddddd", 0xffffffffffff8000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid WRITE at address 0x6d7f4b5c
+memset(0x6100c00, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x64, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x6600c00) -- SIGSEGV invalid WRITE at address 0xbccfe85c
+memset("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0xffffffffffffffff, 0x424242, 0x6400c00, 0xffffffffb6bf7748, 0xfffffffffa0000fa) -- SIGSEGV invalid WRITE at address 0xb7021d9e
+memset("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0xfffffffffa0000fa, 0x43434343, "/bin/sh", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid WRITE at address 0xfa031e9f
+memset("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "%n%n%n%n%n%n%n%n", "/cccccccccccccccccccccccccccccccc", 0x6a00000, "/tmp/", 0x6c00000) -- SIGSEGV invalid WRITE at address 0x6d7fb7bc
+memset("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0xffffffffb6c44410, "/cccccccccccccccccccccccccccccccc", 0x6a00000, "%n%n%n%n%n%n%n%n", 0x6600c00) -- SIGSEGV invalid WRITE at address 0x6d7fb7bc
+memset("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x6200c00, 0xfffffffffa0000fa, 0x10, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0xffffffff80000000) -- SIGSEGV invalid WRITE at address 0xb0bfdc56
+memset(0xffffffff80000000, 0x20, 0x43434343, "/dddddddddddddddddddddddddddddddd", 0x6500c00, 0x46464646) -- SIGSEGV invalid WRITE at address 0xc343433f
+memset(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/bin/ls", 0x44444444, 0xfffffffffa0000fa, 0x6c00000) -- SIGSEGV invalid WRITE at address 0xf800b01d
+memset(0x6700000, "/etc/shadow", 0x6300c00, 0x6a00000, "192.168.1.1", 0x6600c00) -- SIGSEGV invalid WRITE at address 0xca00bfc
+memset("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x6200c00, "/cccccccccccccccccccccccccccccccc", 0x7fffffff, 0x1, 0x46464646) -- SIGSEGV invalid WRITE at address 0x6d7fb7bc
+memset("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x8000, "/cccccccccccccccccccccccccccccccc", "/dddddddddddddddddddddddddddddddd", 0x8000, 0x6600c00) -- SIGSEGV invalid WRITE at address 0x6d7fb7bc
+memset(0x6700000, 0xff, 0xffffffffb6bf7748, "/dddddddddddddddddddddddddddddddd", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x200) -- SIGSEGV invalid WRITE at address 0xbd2f7744
+memset(0x41414141, "%h%h%h%h%h%h%h%s%s%s%s", 0x1, 0x6400c00, 0x7fffffff, 0x46464646) -- SIGSEGV invalid WRITE at address 0x41414141 [CONTROLLED]
+memset(0x6700000, 0x6200c00, 0x40, 0x6400c00, 0x6b00000, 0x6c00000) -- SIGSEGV invalid WRITE at address 0x670003c [CONTROLLED]
+memset("/etc/passwd", 0x424242, 0x43434343, 0x80, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0xffff) -- SIGSEGV invalid WRITE at address 0xfa02b17f
+memset("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0xffff, 0x6300c00, "/dddddddddddddddddddddddddddddddd", "/invalid/nonexistent", 0x6600c00) -- SIGSEGV invalid WRITE at address 0xbcefe75c
+memset(0x6700000, 0x1000, 0x10, 0x424242, 0x6b00000, 0x400) -- SIGSEGV invalid WRITE at address 0x6700000 [CONTROLLED]
+memset(0x6700000, 0x400, "/cccccccccccccccccccccccccccccccc", 0x44444444, 0x45454545, "/tmp/") -- SIGSEGV invalid WRITE at address 0xbd2fdc5c
+memset("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x6800000, 0x424242, 0x40, "/etc/passwd", 0x6c00000) -- SIGSEGV invalid WRITE at address 0xb7021d9e
+memset("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x6800000, "/etc/shadow", "/dddddddddddddddddddddddddddddddd", 0x6500c00, 0x10) -- SIGSEGV invalid WRITE at address 0x6d7f3edc
+memset("/bin/sh", 0x6e00f9c, 0xffffffff80000000, "/dddddddddddddddddddddddddddddddd", 0xffffffffb6bf7748, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid WRITE at address 0x36bf6efc
+memset(0xffffffffb6bf7748, 0x6800000, 0x6300c00, 0xff, 0x6500c00, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid WRITE at address 0xbcef8344
+memset(0x6100c00, 0x424242, "/cccccccccccccccccccccccccccccccc", 0x1, 0x6500c00, 0x5ffff05) -- SIGSEGV invalid WRITE at address 0xbccfe85c
+memset(0x5ffff05, 0xffffffff80000000, "/bin/sh", 0x6a00000, 0x45454545, 0x46464646) -- SIGSEGV invalid WRITE at address 0xbcbf6e01
+memset("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, "/dddddddddddddddddddddddddddddddd", 0x45454545, 0xffffffffb6c44410) -- SIGSEGV invalid WRITE at address 0xfa031e9f
+memset("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x3e8, 0x6900000, 0x6d00c00, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0xffff) -- SIGSEGV invalid WRITE at address 0xbd4fdb5c
+memset(0xffff, 0x42424242, "/bin/sh", 0xffffffff80000000, 0x45454545, 0x400) -- SIGSEGV invalid WRITE at address 0xffff [CONTROLLED]
+memset(0x41414141, 0x400, 0xffffffffffffffff, "/bin/sh", 0x6b00000, "/bin/sh") -- SIGSEGV invalid WRITE at address 0x4141413c [CONTROLLED]
+memset(0x6700000, "/bin/sh", "%n%n%n%n%n%n%n%n", 0x7fffffff, 0x45454545, 0x64) -- SIGSEGV invalid WRITE at address 0xbd2f62fc
+memset("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x64, 0x6900000, "192.168.1.1", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x424242) -- SIGSEGV invalid WRITE at address 0xbd4fdb5c
+memset(0x424242, 0x40, 0x43434343, 0x5ffff05, 0x100, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid WRITE at address 0x43858581
+memset(0x100, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x6300c00, 0x44444444, 0xffffffffb6bf7748, 0x46464646) -- SIGSEGV invalid WRITE at address 0x6300cfc [CONTROLLED]
+memset(0x6100c00, 0xffffffffffff8000, 0x6900000, 0x0, 0x6b00000, 0x6600c00) -- SIGSEGV invalid WRITE at address 0xca00bfc
+strcat(0x6100c00, 0x6200c00, 0x6300c00, 0x6400c00, 0x6500c00, 0x6600c00) -- SIGSEGV invalid WRITE at address 0x6100c00 [CONTROLLED]
+strcat(0x6100c00, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x64, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x6600c00) -- SIGSEGV invalid WRITE at address 0x6100c00 [CONTROLLED]
+strcpy(0x6100c00, 0x6200c00, 0x6300c00, 0x6400c00, 0x6500c00, 0x6600c00) -- SIGSEGV invalid WRITE at address 0x6100c00 [CONTROLLED]
+strcpy(0x6700000, 0x6800000, 0x6900000, 0x6a00000, 0x6b00000, 0x6c00000) -- SIGSEGV invalid WRITE at address 0x6700000 [CONTROLLED]
+strcpy(0x6700000, 0x6200c00, 0x43434343, 0x44444444, 0x45454545, 0x6c00000) -- SIGSEGV invalid WRITE at address 0x6700000 [CONTROLLED]
+strcpy(0x6700000, "/bin/sh", 0x1, 0x6400c00, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0xfffffffffa0000fa) -- SIGSEGV invalid WRITE at address 0x6700000 [CONTROLLED]
+strcpy(0xfffffffffa0000fa, "192.168.1.1", "192.168.1.1", "%h%h%h%h%h%h%h%s%s%s%s", 0xff, 0xffffffff80000000) -- SIGSEGV invalid WRITE at address 0xfa0000fa
+strcpy(0x6700000, 0x6200c00, 0x6300c00, 0xffffffff80000000, 0x3e8, 0xffffffffb6c26748) -- SIGSEGV invalid WRITE at address 0x6700000 [CONTROLLED]
+strcpy(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x6300c00, 0x6400c00, 0x64, 0x6d00c00) -- SIGSEGV invalid WRITE at address 0x41414141 [CONTROLLED]
+strcpy(0xffffffff80000000, "192.168.1.1", 0x7fff, 0x10, 0xffffffffb6c73410, 0x8000) -- SIGSEGV invalid WRITE at address 0x80000000
+strcpy(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/invalid/nonexistent", 0x400, 0x10, "/tmp/out.txt") -- SIGSEGV invalid WRITE at address 0x41414141 [CONTROLLED]
+strcpy(0xffffffffffffff80, 0x6800000, 0x1, 0x20, 0x45454545, 0x6600c00) -- SIGSEGV invalid WRITE at address 0xffffff80
+strcpy(0x6700000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x10000, "/etc/passwd", 0x45454545, 0xffffffffb6c73410) -- SIGSEGV invalid WRITE at address 0x6700000 [CONTROLLED]
+strcpy(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x1000, 0xffffffff80000000, 0x1, 0x1) -- SIGSEGV invalid WRITE at address 0x41414141 [CONTROLLED]
+strcpy(0x6100c00, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x64, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x6600c00) -- SIGSEGV invalid WRITE at address 0x6100c00 [CONTROLLED]
+strcpy(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/bin/ls", 0x44444444, 0xfffffffffa0000fa, 0x6c00000) -- SIGSEGV invalid WRITE at address 0x41414141 [CONTROLLED]
+strcpy(0x6700000, "/etc/shadow", 0x6300c00, 0x6a00000, "192.168.1.1", 0x6600c00) -- SIGSEGV invalid WRITE at address 0x6700000 [CONTROLLED]
+strcpy(0x41414141, "%h%h%h%h%h%h%h%s%s%s%s", 0x1, 0x6400c00, 0x7fffffff, 0x46464646) -- SIGSEGV invalid WRITE at address 0x41414141 [CONTROLLED]
+strcpy(0x6700000, 0x6200c00, 0x40, 0x6400c00, 0x6b00000, 0x6c00000) -- SIGSEGV invalid WRITE at address 0x6700000 [CONTROLLED]
+strncat(0x6100c00, 0x6200c00, 0x6300c00, 0x6400c00, 0x6500c00, 0x6600c00) -- SIGSEGV invalid WRITE at address 0x6100c00 [CONTROLLED]
+strncat(0x6100c00, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x64, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x6600c00) -- SIGSEGV invalid WRITE at address 0x6100c00 [CONTROLLED]
+strncpy(0x6100c00, 0x6200c00, 0x6300c00, 0x6400c00, 0x6500c00, 0x6600c00) -- SIGSEGV invalid WRITE at address 0xc4017fc
+strncpy("/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", "/dddddddddddddddddddddddddddddddd", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid WRITE at address 0x6d7b17bc
+strncpy(0x6700000, 0x6800000, 0x6900000, 0x6a00000, 0x6b00000, 0x6c00000) -- SIGSEGV invalid WRITE at address 0x6700000 [CONTROLLED]
+strncpy("/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", "/dddddddddddddddddddddddddddddddd", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid WRITE at address 0x6d7b17bc
+strncpy(0x6700000, 0x424242, "%h%h%h%h%h%h%h%s%s%s%s", 0xffffffffffffff80, "/tmp/", 0xffffffffb6bd2748) -- SIGSEGV invalid WRITE at address 0x6700000 [CONTROLLED]
+strncpy(0xffffffffb6bd1360, 0xffffffffb6bd2748, "/cccccccccccccccccccccccccccccccc", 0x6d00c00, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x200) -- SIGSEGV invalid WRITE at address 0x6d7a9fbc
+strncpy("/invalid/nonexistent", "/invalid/nonexistent", 0x6300c00, 0xffffffffffffffff, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x6600c00) -- SIGSEGV invalid WRITE at address 0xbced975c
+strncpy(0x6700000, 0x6200c00, 0x43434343, 0x44444444, 0x45454545, 0x6c00000) -- SIGSEGV invalid WRITE at address 0x49b3433f
+strncpy(0x6700000, "/bin/sh", 0x1, 0x6400c00, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0xfffffffffa0000fa) -- SIGSEGV invalid WRITE at address 0x6700000 [CONTROLLED]
+strncpy(0xfffffffffa0000fa, "192.168.1.1", "192.168.1.1", "%h%h%h%h%h%h%h%s%s%s%s", 0xff, 0xffffffff80000000) -- SIGSEGV invalid WRITE at address 0xfa0000fa
+strncpy(0x6700000, 0x6200c00, 0x6300c00, 0xffffffff80000000, 0x3e8, 0xffffffffb6bd2748) -- SIGSEGV invalid WRITE at address 0xca00bfc
+strncpy(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x6300c00, 0x6400c00, 0x64, 0x6d00c00) -- SIGSEGV invalid WRITE at address 0x41414141 [CONTROLLED]
+strncpy("/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x6a00000, 0x45454545, 0xffffffffb6bd2748) -- SIGSEGV invalid WRITE at address 0x6d7b17bc
+strncpy(0xffffffff80000000, "192.168.1.1", 0x7fff, 0x10, 0xffffffffb6c1f410, 0x8000) -- SIGSEGV invalid WRITE at address 0x80000000
+strncpy(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/invalid/nonexistent", 0x400, 0x10, "/tmp/out.txt") -- SIGSEGV invalid WRITE at address 0x41414141 [CONTROLLED]
+strncpy(0xffffffffffffff80, 0x6800000, 0x1, 0x20, 0x45454545, 0x6600c00) -- SIGSEGV invalid WRITE at address 0xffffff80
+strncpy(0x6700000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x10000, "/etc/passwd", 0x45454545, 0xffffffffb6c1f410) -- SIGSEGV invalid WRITE at address 0x6700000 [CONTROLLED]
+strncpy(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x1000, 0xffffffff80000000, 0x1, 0x1) -- SIGSEGV invalid WRITE at address 0x41414141 [CONTROLLED]
+strncpy(0xffffffffb6bd8b60, 0x424242, "/cccccccccccccccccccccccccccccccc", 0xffffffffb6bd2748, 0x80, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid WRITE at address 0x6d7b17bc
+strncpy(0x6100c00, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x64, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x6600c00) -- SIGSEGV invalid WRITE at address 0x6100c00 [CONTROLLED]
+strncpy("%n%n%n%n%n%n%n%n", "%n%n%n%n%n%n%n%n", "/cccccccccccccccccccccccccccccccc", 0x6a00000, "/tmp/", 0x6c00000) -- SIGSEGV invalid WRITE at address 0x6d7b17bc
+strncpy(0xffffffffb6bd8b60, 0xffffffffb6c1f410, "/cccccccccccccccccccccccccccccccc", 0x6a00000, "%n%n%n%n%n%n%n%n", 0x6600c00) -- SIGSEGV invalid WRITE at address 0x6d7b17bc
+strncpy("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x6200c00, 0xfffffffffa0000fa, 0x10, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0xffffffff80000000) -- SIGSEGV invalid WRITE at address 0xb0bd8c56
+strncpy(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/bin/ls", 0x44444444, 0xfffffffffa0000fa, 0x6c00000) -- SIGSEGV invalid WRITE at address 0x41414141 [CONTROLLED]
+strncpy(0x6700000, "/etc/shadow", 0x6300c00, 0x6a00000, "192.168.1.1", 0x6600c00) -- SIGSEGV invalid WRITE at address 0x6700000 [CONTROLLED]
+strncpy("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x6200c00, "/cccccccccccccccccccccccccccccccc", 0x7fffffff, 0x1, 0x46464646) -- SIGSEGV invalid WRITE at address 0x6d7b17bc
+strncpy(0x41414141, "%h%h%h%h%h%h%h%s%s%s%s", 0x1, 0x6400c00, 0x7fffffff, 0x46464646) -- SIGSEGV invalid WRITE at address 0x41414141 [CONTROLLED]
+strncpy(0x6700000, 0x6200c00, 0x40, 0x6400c00, 0x6b00000, 0x6c00000) -- SIGSEGV invalid WRITE at address 0x670003c [CONTROLLED]
+strncpy(0xffffffffb6bd1e40, 0x424242, 0x43434343, 0x80, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0xffff) -- SIGSEGV invalid WRITE at address 0xfa00617f
+strncpy(0x6100c00, 0x424242, "/cccccccccccccccccccccccccccccccc", 0x1, 0x6500c00, 0x5ffff05) -- SIGSEGV invalid WRITE at address 0x6100c00 [CONTROLLED]
+strncpy("/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x43434343, "/dddddddddddddddddddddddddddddddd", 0x45454545, 0xffffffffb6c1f410) -- SIGSEGV invalid WRITE at address 0xfa00ce9f
+strncpy(0x6700000, "/bin/sh", "%n%n%n%n%n%n%n%n", 0x7fffffff, 0x45454545, 0x64) -- SIGSEGV invalid WRITE at address 0x6700000 [CONTROLLED]
+strtod(0x6100c00, 0x6200c00, 0x6300c00, 0x6400c00, 0x6500c00, 0x6600c00) -- SIGSEGV invalid WRITE at address 0x6200c00 [CONTROLLED]
+strtod(0x6700000, 0x6800000, 0x6900000, 0x6a00000, 0x6b00000, 0x6c00000) -- SIGSEGV invalid WRITE at address 0x6800000 [CONTROLLED]
+strtod("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0xffff, 0x43434343, 0x6400c00, 0xffffffffffffff7f, 0x46464646) -- SIGSEGV invalid WRITE at address 0xffff [CONTROLLED]
+strtod("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x6200c00, 0xffff, 0xffffffffffffffff, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x46464646) -- SIGSEGV invalid WRITE at address 0x6200c00 [CONTROLLED]
+strtod(0x6700000, 0x424242, "%h%h%h%h%h%h%h%s%s%s%s", 0xffffffffffffff80, "/tmp/", 0xffffffffb6b79748) -- SIGSEGV invalid WRITE at address 0x424242 [CONTROLLED]
+strtod("192.168.1.1", 0x8000, 0xfffffffffa0000fa, "/etc/passwd", 0xff, 0x80) -- SIGSEGV invalid WRITE at address 0x8000 [CONTROLLED]
+strtod(0x6700000, 0x6200c00, 0x43434343, 0x44444444, 0x45454545, 0x6c00000) -- SIGSEGV invalid WRITE at address 0x6200c00 [CONTROLLED]
+strtod("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x10000, "/cccccccccccccccccccccccccccccccc", "/tmp/out.txt", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid WRITE at address 0x10000 [CONTROLLED]
+strtod(0x6700000, 0x10000, "/bin/sh", 0x6a00000, 0x45454545, 0x6c00000) -- SIGSEGV invalid WRITE at address 0x10000 [CONTROLLED]
+strtod(0x6100c00, 0x42424242, 0x7f, 0x6400c00, 0x6d00c00, 0x20) -- SIGSEGV invalid WRITE at address 0x42424242 [CONTROLLED]
+strtod(0x6700000, 0x6200c00, 0x6300c00, 0xffffffff80000000, 0x3e8, 0xffffffffb6b79748) -- SIGSEGV invalid WRITE at address 0x6200c00 [CONTROLLED]
+strtod(0xffffffffb6bc6410, 0x6800000, 0x43434343, "/dddddddddddddddddddddddddddddddd", 0x40, 0x6c00000) -- SIGSEGV invalid WRITE at address 0x6800000 [CONTROLLED]
+strtod(0x6700000, 0x8000, 0x6d00c00, 0x100, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x424242) -- SIGSEGV invalid WRITE at address 0x8000 [CONTROLLED]
+strtod("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x424242, "/cccccccccccccccccccccccccccccccc", 0xffffffffb6b79748, 0x80, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid WRITE at address 0x424242 [CONTROLLED]
+strtod("/bin/sh", 0x42424242, "/cccccccccccccccccccccccccccccccc", "/dddddddddddddddddddddddddddddddd", 0xffffffffffff8000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid WRITE at address 0x42424242 [CONTROLLED]
+strtod("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0xffffffffffffffff, 0x424242, 0x6400c00, 0xffffffffb6b79748, 0xfffffffffa0000fa) -- SIGSEGV invalid WRITE at address 0xffffffff
+strtod("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0xfffffffffa0000fa, 0x43434343, "/bin/sh", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid WRITE at address 0xfa0000fa
+strtod("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x6200c00, 0xfffffffffa0000fa, 0x10, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0xffffffff80000000) -- SIGSEGV invalid WRITE at address 0x6200c00 [CONTROLLED]
+strtod("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x6200c00, "/cccccccccccccccccccccccccccccccc", 0x7fffffff, 0x1, 0x46464646) -- SIGSEGV invalid WRITE at address 0x6200c00 [CONTROLLED]
+strtod("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x8000, "/cccccccccccccccccccccccccccccccc", "/dddddddddddddddddddddddddddddddd", 0x8000, 0x6600c00) -- SIGSEGV invalid WRITE at address 0x8000 [CONTROLLED]
+strtod(0x6700000, 0x6200c00, 0x40, 0x6400c00, 0x6b00000, 0x6c00000) -- SIGSEGV invalid WRITE at address 0x6200c00 [CONTROLLED]
+strtod("/etc/passwd", 0x424242, 0x43434343, 0x80, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0xffff) -- SIGSEGV invalid WRITE at address 0x424242 [CONTROLLED]
+strtod("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0xffff, 0x6300c00, "/dddddddddddddddddddddddddddddddd", "/invalid/nonexistent", 0x6600c00) -- SIGSEGV invalid WRITE at address 0xffff [CONTROLLED]
+strtod("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x6800000, 0x424242, 0x40, "/etc/passwd", 0x6c00000) -- SIGSEGV invalid WRITE at address 0x6800000 [CONTROLLED]
+strtod("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x6800000, "/etc/shadow", "/dddddddddddddddddddddddddddddddd", 0x6500c00, 0x10) -- SIGSEGV invalid WRITE at address 0x6800000 [CONTROLLED]
+strtod("/bin/sh", 0x6e00f9c, 0xffffffff80000000, "/dddddddddddddddddddddddddddddddd", 0xffffffffb6b79748, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid WRITE at address 0x6e00f9c [CONTROLLED]
+strtod(0xffffffffb6b79748, 0x6800000, 0x6300c00, 0xff, 0x6500c00, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid WRITE at address 0x6800000 [CONTROLLED]
+strtod(0x6100c00, 0x424242, "/cccccccccccccccccccccccccccccccc", 0x1, 0x6500c00, 0x5ffff05) -- SIGSEGV invalid WRITE at address 0x424242 [CONTROLLED]
+strtod(0x6100c00, 0xffffffffffff8000, 0x6900000, 0x0, 0x6b00000, 0x6600c00) -- SIGSEGV invalid WRITE at address 0xffff8000
+strtol(0x41414141, 0x42424242, 0x43434343, 0x44444444, 0x45454545, 0x46464646) -- SIGSEGV invalid WRITE at address 0x42424242 [CONTROLLED]
+strtol(0x6100c00, 0x6200c00, 0x6300c00, 0x6400c00, 0x6500c00, 0x6600c00) -- SIGSEGV invalid WRITE at address 0x6200c00 [CONTROLLED]
+strtol(0x6700000, 0x6800000, 0x6900000, 0x6a00000, 0x6b00000, 0x6c00000) -- SIGSEGV invalid WRITE at address 0x6800000 [CONTROLLED]
+strtol("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0xffff, 0x43434343, 0x6400c00, 0xffffffffffffff7f, 0x46464646) -- SIGSEGV invalid WRITE at address 0xffff [CONTROLLED]
+strtol("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x6200c00, 0xffff, 0xffffffffffffffff, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x46464646) -- SIGSEGV invalid WRITE at address 0x6200c00 [CONTROLLED]
+strtol(0x6700000, "v", "%h%h%h%h%h%h%h%s%s%s%s", 0xffffffffffffff80, "/tmp/", 0xffffffffb6c19748) -- SIGSEGV invalid WRITE at address "v" [CONTROLLED]
+strtol("192.168.1.1", 0x8000, 0xfffffffffa0000fa, "/etc/passwd", 0xff, 0x80) -- SIGSEGV invalid WRITE at address 0x8000 [CONTROLLED]
+strtol(0x10000, 0xffffffffffff8000, 0x64, 0xffffffffffffffff, 0x7fff, 0xffffffffffff7fff) -- SIGSEGV invalid WRITE at address 0xffff8000
+strtol(0x41414141, 0xffffffffffff8000, "/cccccccccccccccccccccccccccccccc", 0x6400c00, 0xffffffffffff7fff, 0x46464646) -- SIGSEGV invalid WRITE at address 0xffff8000
+strtol(0x6700000, 0x6200c00, 0x43434343, 0x44444444, 0x45454545, 0x6c00000) -- SIGSEGV invalid WRITE at address 0x6200c00 [CONTROLLED]
+strtol("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x10000, "/cccccccccccccccccccccccccccccccc", "/tmp/out.txt", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid WRITE at address 0x10000 [CONTROLLED]
+strtol(0x6700000, 0x10000, "/bin/sh", 0x6a00000, 0x45454545, 0x6c00000) -- SIGSEGV invalid WRITE at address 0x10000 [CONTROLLED]
+strtol(0x6100c00, 0x42424242, 0x7f, 0x6400c00, 0x6d00c00, 0x20) -- SIGSEGV invalid WRITE at address 0x42424242 [CONTROLLED]
+strtol(0x6700000, 0x6200c00, 0x6300c00, 0xffffffff80000000, 0x3e8, 0xffffffffb6c19748) -- SIGSEGV invalid WRITE at address 0x6200c00 [CONTROLLED]
+strtol(0x3e8, 0x42424242, 0x43434343, 0x7f, 0x1, 0xffffffffffffffff) -- SIGSEGV invalid WRITE at address 0x42424242 [CONTROLLED]
+strtol(0xffffffffffffff80, 0x6800000, 0x1, 0x20, 0x45454545, 0x6600c00) -- SIGSEGV invalid WRITE at address 0x6800000 [CONTROLLED]
+strtol(0x41414141, 0x42424242, 0x6900000, 0x44444444, 0x1, 0x8000) -- SIGSEGV invalid WRITE at address 0x42424242 [CONTROLLED]
+strtol(0xffffffffb6c66410, 0x6800000, 0x43434343, "/dddddddddddddddddddddddddddddddd", 0x40, 0x6c00000) -- SIGSEGV invalid WRITE at address 0x6800000 [CONTROLLED]
+strtol(0x6700000, 0x8000, 0x6d00c00, 0x100, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "v") -- SIGSEGV invalid WRITE at address 0x8000 [CONTROLLED]
+strtol("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "v", "/cccccccccccccccccccccccccccccccc", 0xffffffffb6c19748, 0x80, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid WRITE at address "v" [CONTROLLED]
+strtol("/bin/sh", 0x42424242, "/cccccccccccccccccccccccccccccccc", "/dddddddddddddddddddddddddddddddd", 0xffffffffffff8000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid WRITE at address 0x42424242 [CONTROLLED]
+strtol("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0xffffffffffffffff, "v", 0x6400c00, 0xffffffffb6c19748, 0xfffffffffa0000fa) -- SIGSEGV invalid WRITE at address 0xffffffff
+strtol("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0xfffffffffa0000fa, 0x43434343, "/bin/sh", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid WRITE at address 0xfa0000fa
+strtol("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x6200c00, 0xfffffffffa0000fa, 0x10, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0xffffffff80000000) -- SIGSEGV invalid WRITE at address 0x6200c00 [CONTROLLED]
+strtol("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x6200c00, "/cccccccccccccccccccccccccccccccc", 0x7fffffff, 0x1, 0x46464646) -- SIGSEGV invalid WRITE at address 0x6200c00 [CONTROLLED]
+strtol("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x8000, "/cccccccccccccccccccccccccccccccc", "/dddddddddddddddddddddddddddddddd", 0x8000, 0x6600c00) -- SIGSEGV invalid WRITE at address 0x8000 [CONTROLLED]
+strtol(0x6700000, 0x6200c00, 0x40, 0x6400c00, 0x6b00000, 0x6c00000) -- SIGSEGV invalid WRITE at address 0x6200c00 [CONTROLLED]
+strtol("/etc/passwd", "v", 0x43434343, 0x80, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0xffff) -- SIGSEGV invalid WRITE at address "v" [CONTROLLED]
+strtol("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0xffff, 0x6300c00, "/dddddddddddddddddddddddddddddddd", "/invalid/nonexistent", 0x6600c00) -- SIGSEGV invalid WRITE at address 0xffff [CONTROLLED]
+strtol("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x6800000, "v", 0x40, "/etc/passwd", 0x6c00000) -- SIGSEGV invalid WRITE at address 0x6800000 [CONTROLLED]
+strtol("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x6800000, "/etc/shadow", "/dddddddddddddddddddddddddddddddd", 0x6500c00, 0x10) -- SIGSEGV invalid WRITE at address 0x6800000 [CONTROLLED]
+strtol("/bin/sh", 0x6e00f9c, 0xffffffff80000000, "/dddddddddddddddddddddddddddddddd", 0xffffffffb6c19748, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid WRITE at address 0x6e00f9c [CONTROLLED]
+strtol(0xffffffffb6c19748, 0x6800000, 0x6300c00, 0xff, 0x6500c00, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid WRITE at address 0x6800000 [CONTROLLED]
+strtol(0x6100c00, "v", "/cccccccccccccccccccccccccccccccc", 0x1, 0x6500c00, 0x5ffff05) -- SIGSEGV invalid WRITE at address "v" [CONTROLLED]
+strtol(0x5ffff05, 0xffffffff80000000, "/bin/sh", 0x6a00000, 0x45454545, 0x46464646) -- SIGSEGV invalid WRITE at address 0x80000000
+strtol(0xffff, 0x42424242, "/bin/sh", 0xffffffff80000000, 0x45454545, 0x400) -- SIGSEGV invalid WRITE at address 0x42424242 [CONTROLLED]
+strtol(0x6100c00, 0xffffffffffff8000, 0x6900000, 0x0, 0x6b00000, 0x6600c00) -- SIGSEGV invalid WRITE at address 0xffff8000
+strtoul(0x41414141, 0x42424242, 0x43434343, 0x44444444, 0x45454545, 0x46464646) -- SIGSEGV invalid WRITE at address 0x42424242 [CONTROLLED]
+strtoul(0x6100c00, 0x6200c00, 0x6300c00, 0x6400c00, 0x6500c00, 0x6600c00) -- SIGSEGV invalid WRITE at address 0x6200c00 [CONTROLLED]
+strtoul(0x6700000, 0x6800000, 0x6900000, 0x6a00000, 0x6b00000, 0x6c00000) -- SIGSEGV invalid WRITE at address 0x6800000 [CONTROLLED]
+strtoul("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0xffff, 0x43434343, 0x6400c00, 0xffffffffffffff7f, 0x46464646) -- SIGSEGV invalid WRITE at address 0xffff [CONTROLLED]
+strtoul("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x6200c00, 0xffff, 0xffffffffffffffff, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x46464646) -- SIGSEGV invalid WRITE at address 0x6200c00 [CONTROLLED]
+strtoul(0x6700000, 0x424242, "%h%h%h%h%h%h%h%s%s%s%s", 0xffffffffffffff80, "/tmp/", 0xffffffffb6b6f748) -- SIGSEGV invalid WRITE at address 0x424242 [CONTROLLED]
+strtoul("192.168.1.1", 0x8000, 0xfffffffffa0000fa, "/etc/passwd", 0xff, 0x80) -- SIGSEGV invalid WRITE at address 0x8000 [CONTROLLED]
+strtoul(0x10000, 0xffffffffffff8000, 0x64, 0xffffffffffffffff, 0x7fff, 0xffffffffffff7fff) -- SIGSEGV invalid WRITE at address 0xffff8000
+strtoul(0x41414141, 0xffffffffffff8000, "/cccccccccccccccccccccccccccccccc", 0x6400c00, 0xffffffffffff7fff, 0x46464646) -- SIGSEGV invalid WRITE at address 0xffff8000
+strtoul(0x6700000, 0x6200c00, 0x43434343, 0x44444444, 0x45454545, 0x6c00000) -- SIGSEGV invalid WRITE at address 0x6200c00 [CONTROLLED]
+strtoul("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x10000, "/cccccccccccccccccccccccccccccccc", "/tmp/out.txt", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid WRITE at address 0x10000 [CONTROLLED]
+strtoul(0x6700000, 0x10000, "/bin/sh", 0x6a00000, 0x45454545, 0x6c00000) -- SIGSEGV invalid WRITE at address 0x10000 [CONTROLLED]
+strtoul(0x6100c00, 0x42424242, 0x7f, 0x6400c00, 0x6d00c00, 0x20) -- SIGSEGV invalid WRITE at address 0x42424242 [CONTROLLED]
+strtoul(0x6700000, 0x6200c00, 0x6300c00, 0xffffffff80000000, 0x3e8, 0xffffffffb6b6f748) -- SIGSEGV invalid WRITE at address 0x6200c00 [CONTROLLED]
+strtoul(0x3e8, 0x42424242, 0x43434343, 0x7f, 0x1, 0xffffffffffffffff) -- SIGSEGV invalid WRITE at address 0x42424242 [CONTROLLED]
+strtoul(0xffffffffffffff80, 0x6800000, 0x1, 0x20, 0x45454545, 0x6600c00) -- SIGSEGV invalid WRITE at address 0x6800000 [CONTROLLED]
+strtoul(0x41414141, 0x42424242, 0x6900000, 0x44444444, 0x1, 0x8000) -- SIGSEGV invalid WRITE at address 0x42424242 [CONTROLLED]
+strtoul(0xffffffffb6bbc410, 0x6800000, 0x43434343, "/dddddddddddddddddddddddddddddddd", 0x40, 0x6c00000) -- SIGSEGV invalid WRITE at address 0x6800000 [CONTROLLED]
+strtoul(0x6700000, 0x8000, 0x6d00c00, 0x100, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x424242) -- SIGSEGV invalid WRITE at address 0x8000 [CONTROLLED]
+strtoul("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x424242, "/cccccccccccccccccccccccccccccccc", 0xffffffffb6b6f748, 0x80, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid WRITE at address 0x424242 [CONTROLLED]
+strtoul("/bin/sh", 0x42424242, "/cccccccccccccccccccccccccccccccc", "/dddddddddddddddddddddddddddddddd", 0xffffffffffff8000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid WRITE at address 0x42424242 [CONTROLLED]
+strtoul("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0xffffffffffffffff, 0x424242, 0x6400c00, 0xffffffffb6b6f748, 0xfffffffffa0000fa) -- SIGSEGV invalid WRITE at address 0xffffffff
+strtoul("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0xfffffffffa0000fa, 0x43434343, "/bin/sh", "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid WRITE at address 0xfa0000fa
+strtoul("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x6200c00, 0xfffffffffa0000fa, 0x10, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0xffffffff80000000) -- SIGSEGV invalid WRITE at address 0x6200c00 [CONTROLLED]
+strtoul("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x6200c00, "/cccccccccccccccccccccccccccccccc", 0x7fffffff, 0x1, 0x46464646) -- SIGSEGV invalid WRITE at address 0x6200c00 [CONTROLLED]
+strtoul("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x8000, "/cccccccccccccccccccccccccccccccc", "/dddddddddddddddddddddddddddddddd", 0x8000, 0x6600c00) -- SIGSEGV invalid WRITE at address 0x8000 [CONTROLLED]
+strtoul(0x6700000, 0x6200c00, 0x40, 0x6400c00, 0x6b00000, 0x6c00000) -- SIGSEGV invalid WRITE at address 0x6200c00 [CONTROLLED]
+strtoul("/etc/passwd", 0x424242, 0x43434343, 0x80, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0xffff) -- SIGSEGV invalid WRITE at address 0x424242 [CONTROLLED]
+strtoul("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0xffff, 0x6300c00, "/dddddddddddddddddddddddddddddddd", "/invalid/nonexistent", 0x6600c00) -- SIGSEGV invalid WRITE at address 0xffff [CONTROLLED]
+strtoul("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x6800000, 0x424242, 0x40, "/etc/passwd", 0x6c00000) -- SIGSEGV invalid WRITE at address 0x6800000 [CONTROLLED]
+strtoul("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x6800000, "/etc/shadow", "/dddddddddddddddddddddddddddddddd", 0x6500c00, 0x10) -- SIGSEGV invalid WRITE at address 0x6800000 [CONTROLLED]
+strtoul("/bin/sh", 0x6e00f9c, 0xffffffff80000000, "/dddddddddddddddddddddddddddddddd", 0xffffffffb6b6f748, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid WRITE at address 0x6e00f9c [CONTROLLED]
+strtoul(0xffffffffb6b6f748, 0x6800000, 0x6300c00, 0xff, 0x6500c00, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid WRITE at address 0x6800000 [CONTROLLED]
+strtoul(0x6100c00, 0x424242, "/cccccccccccccccccccccccccccccccc", 0x1, 0x6500c00, 0x5ffff05) -- SIGSEGV invalid WRITE at address 0x424242 [CONTROLLED]
+strtoul(0x5ffff05, 0xffffffff80000000, "/bin/sh", 0x6a00000, 0x45454545, 0x46464646) -- SIGSEGV invalid WRITE at address 0x80000000
+strtoul(0xffff, 0x42424242, "/bin/sh", 0xffffffff80000000, 0x45454545, 0x400) -- SIGSEGV invalid WRITE at address 0x42424242 [CONTROLLED]
+strtoul(0x6100c00, 0xffffffffffff8000, 0x6900000, 0x0, 0x6b00000, 0x6600c00) -- SIGSEGV invalid WRITE at address 0xffff8000
+strxfrm(0x6100c00, 0x6200c00, 0x6300c00, 0x6400c00, 0x6500c00, 0x6600c00) -- SIGSEGV invalid WRITE at address 0x6100c00 [CONTROLLED]
+strxfrm(0x6700000, 0x6200c00, 0x43434343, 0x44444444, 0x45454545, 0x6c00000) -- SIGSEGV invalid WRITE at address 0x6700000 [CONTROLLED]
+strxfrm(0xfffffffffa0000fa, "192.168.1.1", "192.168.1.1", "%h%h%h%h%h%h%h%s%s%s%s", 0xff, 0xffffffff80000000) -- SIGSEGV invalid WRITE at address 0xfa0000fa
+strxfrm(0x6700000, 0x6200c00, 0x6300c00, 0xffffffff80000000, 0x3e8, 0xffffffffb6b5b748) -- SIGSEGV invalid WRITE at address 0x6700000 [CONTROLLED]
+strxfrm(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x6300c00, 0x6400c00, 0x64, 0x6d00c00) -- SIGSEGV invalid WRITE at address 0x41414141 [CONTROLLED]
+strxfrm(0xffffffff80000000, "192.168.1.1", 0x7fff, 0x10, 0xffffffffb6ba8410, 0x8000) -- SIGSEGV invalid WRITE at address 0x80000000
+strxfrm(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/invalid/nonexistent", 0x400, 0x10, "/tmp/out.txt") -- SIGSEGV invalid WRITE at address 0x41414141 [CONTROLLED]
+strxfrm(0x6700000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x10000, "/etc/passwd", 0x45454545, 0xffffffffb6ba8410) -- SIGSEGV invalid WRITE at address 0x6700000 [CONTROLLED]
+strxfrm(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x1000, 0xffffffff80000000, 0x1, 0x1) -- SIGSEGV invalid WRITE at address 0x41414141 [CONTROLLED]
+strxfrm(0x6100c00, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x64, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x6600c00) -- SIGSEGV invalid WRITE at address 0x6100c00 [CONTROLLED]
+strxfrm(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/bin/ls", 0x44444444, 0xfffffffffa0000fa, 0x6c00000) -- SIGSEGV invalid WRITE at address 0x41414141 [CONTROLLED]
+strxfrm(0x6700000, "/etc/shadow", 0x6300c00, 0x6a00000, "192.168.1.1", 0x6600c00) -- SIGSEGV invalid WRITE at address 0x6700000 [CONTROLLED]
+strxfrm(0x6700000, 0x6200c00, 0x40, 0x6400c00, 0x6b00000, 0x6c00000) -- SIGSEGV invalid WRITE at address 0x6700000 [CONTROLLED]
+strxfrm(0x6700000, "/bin/sh", "%n%n%n%n%n%n%n%n", 0x7fffffff, 0x45454545, 0x64) -- SIGSEGV invalid WRITE at address 0x6700000 [CONTROLLED]

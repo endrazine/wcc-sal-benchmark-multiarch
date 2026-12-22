@@ -1,0 +1,17 @@
+Using frame pointer walking from 0x8312a7680
+Invalid return address: 0x3d0
+Collected 0 valid frames
+Using frame pointer walking from 0x8312a75d0
+Return address 0x3f00000050 not in any mapped library
+Collected 0 valid frames
+[1;34m
+[SIGALRM]	Timeout[0m
+[1;34m
+[SIGALRM]	Timeout[0m
+[1;34m
+[SIGALRM]	Timeout[0m
+[1;34m
+[SIGALRM]	Timeout[0m
+[1;34m
+[SIGALRM]	Timeout[0m
+ [*] all tests done (85 calls)

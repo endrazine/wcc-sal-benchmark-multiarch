@@ -1,0 +1,32 @@
+WARNING: No binary loaded in memory. Try loadbin(). For help type help("loadbin").
+
+[1;32m[SIGSEGV]	Read	0x41414141  pc=0x77397790[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0x6701000  pc=0x77397808[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0x1  pc=0x77397790[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x41414141  pc=0x77397790[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0x6101000  pc=0x77397808[1;34m  (invalid permissions for mapped object)
+[0mERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0x6101000  pc=0x55c51c9c[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: /home/endrazine/wcc-env/wcc/bin/wsh terminated
+
+[1;32m[SIGABRT]	Read	0x13b2  pc=0x7733ed04[1;34m  (Error code -6)
+[0mERROR: Operation canceled (158)
+ERROR: Operation canceled (158)
+ERROR: Operation canceled (158)

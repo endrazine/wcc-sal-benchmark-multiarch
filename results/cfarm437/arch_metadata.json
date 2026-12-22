@@ -1,0 +1,16 @@
+{
+  "os": "Linux",
+  "architecture": "ppc64le",
+  "board": "cfarm437",
+  "kernel": "6.18.67-0-virt",
+  "cpu_isa": "CHRP IBM pSeries (emulated by qemu)",
+  "libc_type": "musl",
+  "libc_path": "/lib/ld-musl-powerpc64le.so.1",
+  "libc_version": "Version 1.2.5",
+  "seed": 1234,
+  "iterations": 80,
+  "perfunc_cap_s": 112,
+  "wsh_timeout_s": 10,
+  "timestamp": "2026-12-19T05:52:32Z",
+  "page_size": "65536"
+}

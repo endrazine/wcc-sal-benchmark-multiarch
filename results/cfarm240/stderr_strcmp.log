@@ -1,0 +1,237 @@
+[!] /proc/17848/maps: no Linux-format maps (No such file or directory); map() unavailable, SAL unaffected
+ERROR: Permission denied (13)
+WARNING: dlopen() /home/endrazine/wcc-env/wcc/bin/wsh: cannot load /lib/libc.so.7 since it is CheriABI 
+ERROR: dlopen() of patched file! /home/endrazine/wcc-env/wcc/bin/wsh: cannot load //tmp/.wsh-17848/libc.so.7 since it is CheriABI 
+
+[1;32m[SIGSEGV]	Read	0x41414141  pc=0x86b57c40[1;34m  (invalid permissions for mapped object)
+[0m
+[1;32m[SIGSEGV]	Read	0x41414141  pc=0x89a4d0[1;34m  (invalid permissions for mapped object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x41414151 pc 0x883bf4 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x41414151 pc 0x883bf4 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;32m[SIGSEGV]	Read	0x0  pc=0x86b57bcc[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	0x41414141  pc=0x86b57c40[1;34m  (invalid permissions for mapped object)
+[0m
+[1;32m[SIGSEGV]	Read	0x41414141  pc=0x89a4d0[1;34m  (invalid permissions for mapped object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x41414151 pc 0x883bf4 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x41414151 pc 0x883bf4 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;32m[SIGSEGV]	Read	0x1  pc=0x86b57c40[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0xffffffffffffff80  pc=0x86b57c40[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0xffffffffffff7ff0  pc=0x86b57bcc[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0xfffffffffa0000fa  pc=0x86b57c40[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x5ffff05  pc=0x86b57c40[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0x8000  pc=0x86b57c40[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0x41414141  pc=0x86b57c40[1;34m  (invalid permissions for mapped object)
+[0m
+[1;32m[SIGSEGV]	Read	0x41414141  pc=0x89a4d0[1;34m  (invalid permissions for mapped object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x41414151 pc 0x883bf4 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x41414151 pc 0x883bf4 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;32m[SIGSEGV]	Read	0xffffffffffffff7f  pc=0x86b57c44[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0xffffffffffff7ff0  pc=0x86b57bd0[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x100  pc=0x86b57c44[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x41414141  pc=0x86b57c40[1;34m  (invalid permissions for mapped object)
+[0m
+[1;32m[SIGSEGV]	Read	0x41414141  pc=0x89a4d0[1;34m  (invalid permissions for mapped object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x41414151 pc 0x883bf4 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x41414151 pc 0x883bf4 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;32m[SIGSEGV]	Read	0x20  pc=0x86b57c40[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x3e8  pc=0x86b57c40[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x7f  pc=0x86b57c40[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0xfffffffffa0000fa  pc=0x86b57c40[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x1  pc=0x86b57c40[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x42424242  pc=0x86b57c44[1;34m  (invalid permissions for mapped object)
+[0m
+[1;32m[SIGSEGV]	Read	0x42424242  pc=0x89a4d0[1;34m  (invalid permissions for mapped object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x42424252 pc 0x883bf4 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x42424252 pc 0x883bf4 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;32m[SIGSEGV]	Read	0x10  pc=0x86b57c44[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x64  pc=0x86b57c40[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x42424242  pc=0x86b57c44[1;34m  (invalid permissions for mapped object)
+[0m
+[1;32m[SIGSEGV]	Read	0x42424242  pc=0x89a4d0[1;34m  (invalid permissions for mapped object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x42424252 pc 0x883bf4 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x42424252 pc 0x883bf4 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;32m[SIGSEGV]	Read	0x41414141  pc=0x86b57c40[1;34m  (invalid permissions for mapped object)
+[0m
+[1;32m[SIGSEGV]	Read	0x41414141  pc=0x89a4d0[1;34m  (invalid permissions for mapped object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x41414151 pc 0x883bf4 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x41414151 pc 0x883bf4 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;32m[SIGSEGV]	Read	0x42424242  pc=0x86b57c44[1;34m  (invalid permissions for mapped object)
+[0m
+[1;32m[SIGSEGV]	Read	0x42424242  pc=0x89a4d0[1;34m  (invalid permissions for mapped object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x42424252 pc 0x883bf4 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x42424252 pc 0x883bf4 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;32m[SIGSEGV]	Read	0x7ff0  pc=0x86b57bcc[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0x45454545  pc=0x89a4d0[1;34m  (invalid permissions for mapped object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x45454555 pc 0x883bf4 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x45454555 pc 0x883bf4 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;32m[SIGSEGV]	Read	0x41414141  pc=0x86b57c40[1;34m  (invalid permissions for mapped object)
+[0m
+[1;32m[SIGSEGV]	Read	0x41414141  pc=0x89a4d0[1;34m  (invalid permissions for mapped object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x41414151 pc 0x883bf4 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x41414151 pc 0x883bf4 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;32m[SIGSEGV]	Read	0xff  pc=0x86b57c44[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x80  pc=0x86b57c40[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x3e8  pc=0x86b57c40[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x1  pc=0x86b57c44[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x7f  pc=0x86b57c44[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x8000  pc=0x86b57c44[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0x43434343  pc=0x89a4d0[1;34m  (invalid permissions for mapped object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x43434353 pc 0x883bf4 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x43434353 pc 0x883bf4 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;32m[SIGSEGV]	Read	0x41414141  pc=0x86b57c40[1;34m  (invalid permissions for mapped object)
+[0m
+[1;32m[SIGSEGV]	Read	0x41414141  pc=0x89a4d0[1;34m  (invalid permissions for mapped object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x41414151 pc 0x883bf4 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x41414151 pc 0x883bf4 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;32m[SIGSEGV]	Read	0x1000  pc=0x86b57c40[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x10  pc=0x86b57c40[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x1000  pc=0x86b57c44[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x10  pc=0x86b57c44[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x7f  pc=0x86b57c40[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x41414141  pc=0x86b57c40[1;34m  (invalid permissions for mapped object)
+[0m
+[1;32m[SIGSEGV]	Read	0x41414141  pc=0x89a4d0[1;34m  (invalid permissions for mapped object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x41414151 pc 0x883bf4 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x41414151 pc 0x883bf4 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;32m[SIGSEGV]	Read	0x10  pc=0x86b57c44[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0xffffffffffff7ff0  pc=0x86b57bcc[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x3e0  pc=0x86b57bcc[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0xfffffffffa0000fa  pc=0x86b57c40[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x41414141  pc=0x86b57c40[1;34m  (invalid permissions for mapped object)
+[0m
+[1;32m[SIGSEGV]	Read	0x41414141  pc=0x89a4d0[1;34m  (invalid permissions for mapped object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x41414151 pc 0x883bf4 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x41414151 pc 0x883bf4 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;32m[SIGSEGV]	Read	0x20  pc=0x86b57c44[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x41414141  pc=0x86b57c40[1;34m  (invalid permissions for mapped object)
+[0m
+[1;32m[SIGSEGV]	Read	0x41414141  pc=0x89a4d0[1;34m  (invalid permissions for mapped object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x41414151 pc 0x883bf4 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x41414151 pc 0x883bf4 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;32m[SIGSEGV]	Read	0x7ff0  pc=0x86b57bd0[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0xffffffffffffff7f  pc=0x86b57c40[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x41414141  pc=0x86b57c40[1;34m  (invalid permissions for mapped object)
+[0m
+[1;32m[SIGSEGV]	Read	0x41414141  pc=0x89a4d0[1;34m  (invalid permissions for mapped object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x41414151 pc 0x883bf4 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x41414151 pc 0x883bf4 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;32m[SIGSEGV]	Read	0x0  pc=0x86b57c44[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0x40  pc=0x86b57c44[1;34m  (address not mapped to object)
+[0m

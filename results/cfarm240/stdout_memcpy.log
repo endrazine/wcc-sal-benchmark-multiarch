@@ -1,0 +1,43 @@
+ ** libifying /lib/libc.so.7 to //tmp/.wsh-17422/libc.so.7 (2271432 bytes)
+Using frame pointer walking from 0x812fe2a0
+Frame 0: 0x87623c (/home/endrazine/wcc-env/wcc/bin/wsh)
+Frame 1: 0x87815c (/home/endrazine/wcc-env/wcc/bin/wsh)
+Return address 0x817cd1b4 not in any mapped library
+Collected 2 valid frames
+Using frame pointer walking from 0x812fe460
+Frame 0: 0x87623c (/home/endrazine/wcc-env/wcc/bin/wsh)
+Frame 1: 0x87815c (/home/endrazine/wcc-env/wcc/bin/wsh)
+Return address 0x817cd1b4 not in any mapped library
+Collected 2 valid frames
+Using frame pointer walking from 0x812fe460
+Frame 0: 0x87623c (/home/endrazine/wcc-env/wcc/bin/wsh)
+Frame 1: 0x87815c (/home/endrazine/wcc-env/wcc/bin/wsh)
+Return address 0x817cd1b4 not in any mapped library
+Collected 2 valid frames
+Using frame pointer walking from 0x812fe2a0
+Frame 0: 0x87623c (/home/endrazine/wcc-env/wcc/bin/wsh)
+Frame 1: 0x87815c (/home/endrazine/wcc-env/wcc/bin/wsh)
+Return address 0x817cd1b4 not in any mapped library
+Collected 2 valid frames
+Using frame pointer walking from 0x812fe2a0
+Frame 0: 0x87623c (/home/endrazine/wcc-env/wcc/bin/wsh)
+Frame 1: 0x87815c (/home/endrazine/wcc-env/wcc/bin/wsh)
+Return address 0x817cd1b4 not in any mapped library
+Collected 2 valid frames
+Using frame pointer walking from 0x812fe2a0
+Frame 0: 0x87623c (/home/endrazine/wcc-env/wcc/bin/wsh)
+Frame 1: 0x87815c (/home/endrazine/wcc-env/wcc/bin/wsh)
+Return address 0x817cd1b4 not in any mapped library
+Collected 2 valid frames
+Using frame pointer walking from 0x812fe2a0
+Frame 0: 0x87623c (/home/endrazine/wcc-env/wcc/bin/wsh)
+Frame 1: 0x87815c (/home/endrazine/wcc-env/wcc/bin/wsh)
+Return address 0x817cd1b4 not in any mapped library
+Collected 2 valid frames
+Using frame pointer walking from 0x812fe2a0
+Frame 0: 0x87623c (/home/endrazine/wcc-env/wcc/bin/wsh)
+Frame 1: 0x87815c (/home/endrazine/wcc-env/wcc/bin/wsh)
+Return address 0x817cd1b4 not in any mapped library
+Collected 2 valid frames
+[1;34m
+[SIGALRM]	Timeout[0m

@@ -1,0 +1,1576 @@
+jonathan@blackbox:~$ ssh endrazine@cfarm215.cfarm.net
+Last login: Mon Dec 21 14:43:27 2026 from 90.116.178.0
+Oracle Solaris 11.4.97.233.1                  Assembled November 2026
+
+This system has several installations of GCC, LLVM, and the Studio
+compilers available.  See /opt/cfarm/README for details.
+endrazine@s11-i386:~$ WCC_SRC=~/wcc-fresh WCC_CAPSTONE_SRC=~/capstone-5.0.6-src.tar.gz WCC_NO_RUST=1 bash -c "$(curl -fsSL https://raw.githubusercontent.com/endrazine/wcc-installer/v1/install-wcc.sh)"
+!! missing: cc (ask the cfarm admins to install it)
+endrazine@s11-i386:~$ alias cc=clang
+endrazine@s11-i386:~$ alias cc=gcc  
+endrazine@s11-i386:~$ export CC=gcc
+endrazine@s11-i386:~$ WCC_SRC=~/wcc-fresh WCC_CAPSTONE_SRC=~/capstone-5.0.6-src.tar.gz WCC_NO_RUST=1 bash -c "$(curl -fsSL https://raw.githubusercontent.com/endrazine/wcc-installer/v1/install-wcc.sh)"
+== WCC_NO_RUST set: skipping Rust; wsh will link a stub rust_demangle()
+== clean /home/endrazine/wcc-env
+== no apt/dpkg (SunOS/glibc): skipping fetch; using base system + source fallbacks
+== capstone missing from sysroot/system -- building 5.0.6 core-only from source
+grep: illegal option -- e
+Usage: grep [-c|-l|-q] -bhinsvw pattern file . . .
+grep: illegal option -- e
+Usage: grep [-c|-l|-q] -bhinsvw pattern file . . .
+grep: illegal option -- e
+Usage: grep [-c|-l|-q] -bhinsvw pattern file . . .
+  CC      cs.o
+  CC      utils.o
+  CC      SStream.o
+  CC      MCRegisterInfo.o
+  CC      MCInst.o
+  CC      MCInstrDesc.o
+  CC      Mapping.o
+  CC      arch/ARM/ARMMapping.o
+  CC      arch/ARM/ARMInstPrinter.o
+  CC      arch/ARM/ARMDisassembler.o
+  CC      arch/ARM/ARMModule.o
+  CC      arch/AArch64/AArch64BaseInfo.o
+  CC      arch/AArch64/AArch64InstPrinter.o
+  CC      arch/AArch64/AArch64Disassembler.o
+  CC      arch/AArch64/AArch64Mapping.o
+  CC      arch/AArch64/AArch64Module.o
+  CC      arch/M68K/M68KDisassembler.o
+  CC      arch/M68K/M68KModule.o
+  CC      arch/M68K/M68KInstPrinter.o
+  CC      arch/Mips/MipsDisassembler.o
+  CC      arch/Mips/MipsInstPrinter.o
+  CC      arch/Mips/MipsMapping.o
+  CC      arch/Mips/MipsModule.o
+  CC      arch/PowerPC/PPCDisassembler.o
+  CC      arch/PowerPC/PPCInstPrinter.o
+  CC      arch/PowerPC/PPCMapping.o
+  CC      arch/PowerPC/PPCModule.o
+  CC      arch/RISCV/RISCVDisassembler.o
+  CC      arch/RISCV/RISCVInstPrinter.o
+  CC      arch/RISCV/RISCVMapping.o
+  CC      arch/RISCV/RISCVModule.o
+  CC      arch/Sparc/SparcDisassembler.o
+  CC      arch/Sparc/SparcInstPrinter.o
+  CC      arch/Sparc/SparcMapping.o
+  CC      arch/Sparc/SparcModule.o
+  CC      arch/SystemZ/SystemZDisassembler.o
+  CC      arch/SystemZ/SystemZInstPrinter.o
+  CC      arch/SystemZ/SystemZMCTargetDesc.o
+  CC      arch/SystemZ/SystemZMapping.o
+  CC      arch/SystemZ/SystemZModule.o
+  CC      arch/SH/SHDisassembler.o
+  CC      arch/SH/SHInstPrinter.o
+  CC      arch/SH/SHModule.o
+  CC      arch/X86/X86DisassemblerDecoder.o
+  CC      arch/X86/X86Disassembler.o
+  CC      arch/X86/X86InstPrinterCommon.o
+  CC      arch/X86/X86IntelInstPrinter.o
+  CC      arch/X86/X86ATTInstPrinter.o
+  CC      arch/X86/X86Mapping.o
+  CC      arch/X86/X86Module.o
+  CC      arch/XCore/XCoreDisassembler.o
+  CC      arch/XCore/XCoreInstPrinter.o
+  CC      arch/XCore/XCoreMapping.o
+  CC      arch/XCore/XCoreModule.o
+  CC      arch/TMS320C64x/TMS320C64xDisassembler.o
+  CC      arch/TMS320C64x/TMS320C64xInstPrinter.o
+  CC      arch/TMS320C64x/TMS320C64xMapping.o
+  CC      arch/TMS320C64x/TMS320C64xModule.o
+  CC      arch/M680X/M680XDisassembler.o
+  CC      arch/M680X/M680XInstPrinter.o
+  CC      arch/M680X/M680XModule.o
+  CC      arch/EVM/EVMDisassembler.o
+  CC      arch/EVM/EVMInstPrinter.o
+  CC      arch/EVM/EVMMapping.o
+  CC      arch/EVM/EVMModule.o
+  CC      arch/MOS65XX/MOS65XXDisassembler.o
+  CC      arch/MOS65XX/MOS65XXModule.o
+  CC      arch/WASM/WASMDisassembler.o
+  CC      arch/WASM/WASMInstPrinter.o
+  CC      arch/WASM/WASMMapping.o
+  CC      arch/WASM/WASMModule.o
+  CC      arch/BPF/BPFDisassembler.o
+  CC      arch/BPF/BPFInstPrinter.o
+  CC      arch/BPF/BPFMapping.o
+  CC      arch/BPF/BPFModule.o
+  CC      arch/TriCore/TriCoreDisassembler.o
+  CC      arch/TriCore/TriCoreInstPrinter.o
+  CC      arch/TriCore/TriCoreMapping.o
+  CC      arch/TriCore/TriCoreModule.o
+  GEN     capstone.pc
+grep: illegal option -- e
+Usage: grep [-c|-l|-q] -bhinsvw pattern file . . .
+grep: illegal option -- e
+Usage: grep [-c|-l|-q] -bhinsvw pattern file . . .
+  LINK    libcapstone.so.
+  AR      libcapstone.a
+ar: creating ./libcapstone.a
+== uthash.h missing -- fetching header
+== using local tree /home/endrazine/wcc-fresh (no clone; submodules must be populated there)
+== build (-j21)
+gcc -fpie -fPIC   -c -o lapi.o lapi.c
+gcc -fpie -fPIC   -c -o lcode.o lcode.c
+gcc -fpie -fPIC   -c -o lctype.o lctype.c
+gcc -fpie -fPIC   -c -o ldebug.o ldebug.c
+gcc -fpie -fPIC   -c -o ldo.o ldo.c
+ldo.c: In function 'luaD_throw':
+ldo.c:133:1: warning: 'noreturn' function does return
+  133 | }
+      | ^
+gcc -fpie -fPIC   -c -o ldump.o ldump.c
+gcc -fpie -fPIC   -c -o lfunc.o lfunc.c
+gcc -fpie -fPIC   -c -o lgc.o lgc.c
+gcc -fpie -fPIC   -c -o llex.o llex.c
+gcc -fpie -fPIC   -c -o lmem.o lmem.c
+gcc -fpie -fPIC   -c -o lobject.o lobject.c
+gcc -fpie -fPIC   -c -o lopcodes.o lopcodes.c
+gcc -fpie -fPIC   -c -o lparser.o lparser.c
+gcc -fpie -fPIC   -c -o lstate.o lstate.c
+gcc -fpie -fPIC   -c -o lstring.o lstring.c
+gcc -fpie -fPIC   -c -o ltable.o ltable.c
+gcc -fpie -fPIC   -c -o ltm.o ltm.c
+gcc -fpie -fPIC   -c -o lundump.o lundump.c
+gcc -fpie -fPIC   -c -o lvm.o lvm.c
+gcc -fpie -fPIC   -c -o lzio.o lzio.c
+gcc -fpie -fPIC   -c -o lauxlib.o lauxlib.c
+gcc -fpie -fPIC   -c -o lbaselib.o lbaselib.c
+gcc -fpie -fPIC   -c -o lbitlib.o lbitlib.c
+gcc -fpie -fPIC   -c -o lcorolib.o lcorolib.c
+gcc -fpie -fPIC   -c -o ldblib.o ldblib.c
+gcc -fpie -fPIC   -c -o liolib.o liolib.c
+gcc -fpie -fPIC   -c -o lmathlib.o lmathlib.c
+gcc -fpie -fPIC   -c -o loslib.o loslib.c
+gcc -fpie -fPIC   -c -o lstrlib.o lstrlib.c
+gcc -fpie -fPIC   -c -o ltablib.o ltablib.c
+gcc -fpie -fPIC   -c -o lutf8lib.o lutf8lib.c
+gcc -fpie -fPIC   -c -o loadlib.o loadlib.c
+gcc -fpie -fPIC   -c -o linit.o linit.c
+ar rcu liblua.a lapi.o lcode.o lctype.o ldebug.o ldo.o ldump.o lfunc.o lgc.o llex.o lmem.o lobject.o lopcodes.o lparser.o lstate.o lstring.o ltable.o ltm.o lundump.o lvm.o lzio.o lauxlib.o lbaselib.o lbitlib.o lcorolib.o ldblib.o liolib.o lmathlib.o loslib.o lstrlib.o ltablib.o lutf8lib.o loadlib.o linit.o 
+ranlib liblua.a
+gcc  -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fno-stack-protector -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2 -L/home/endrazine/wcc-env/sysroot/usr/local/lib -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/local/lib wld.c -o wld.o -c
+== SunOS: built wld.o only (standalone wld needs libbfd/libiberty, not in *BSD/Solaris base); wsh links wld.o directly
+printf '__attribute__((weak)) char *rust_demangle(const char *s){ extern char *strdup(const char*); return s ? strdup(s) : (char*)0; }\n' > rust_demangle_stub.c && gcc  -c rust_demangle_stub.c -o rust_demangle_stub.o
+printf '__attribute__((weak)) char *cplus_demangle(const char *m,int o){(void)m;(void)o;return (char*)0;}\n' > cplus_demangle_stub.c && gcc -c cplus_demangle_stub.c -o cplus_demangle_stub.o
+== system libm (-lm): skipping openlibm build
+cd lua/src && make liblua.a CFLAGS="-fpie -fPIC"
+`liblua.a' is up to date.
+gcc  -W -Wall -Wextra -O0 -ggdb -g3 -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-incompatible-pointer-types -Wno-int-conversion -I./include -I../../include/ -I./lua/src -Wl,-z,now -L/home/endrazine/wcc-env/sysroot/usr/local/lib -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/local/lib wsh.c -o wsh.o -c -fpie -fPIC -ldl -lreadline
+wsh.c: In function 'scan_symbol':
+wsh.c:1878:18: warning: unused variable 's' [-Wunused-variable]
+ 1878 |         Elf_Sym *s = 0;
+      |                  ^
+wsh.c: In function 'phdr_callback':
+wsh.c:2238:79: warning: passing argument 4 of 'segment_add' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 2238 |                 segment_add(info->dlpi_addr + p->p_vaddr, p->p_memsz, pflags, fname, ptype, p->p_flags);
+      |                                                                               ^~~~~
+In file included from wsh.c:32:
+./include/libwitch/wsh.h:451:92: note: expected 'char *' but argument is of type 'const char *'
+  451 | static void segment_add(unsigned long int addr, unsigned long int size, char *perms, char *fname, char *ptype, int flags);
+      |                                                                                      ~~~~~~^~~~~
+wsh.c: In function 'shdr_callback':
+wsh.c:2386:23: warning: passing argument 1 of 'scan_sections' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 2386 |         scan_sections(libname, info->dlpi_addr);
+      |                       ^~~~~~~
+wsh.c:2349:25: note: expected 'char *' but argument is of type 'const char *'
+ 2349 | int scan_sections(char *fname, unsigned long int baseaddr)
+      |                   ~~~~~~^~~~~
+wsh.c: In function 'headers':
+./include/libwitch/wsh.h:179:22: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  179 |                 arg1 = luaL_checkstring(L, 1); \
+      |                      ^
+wsh.c:2556:9: note: in expansion of macro 'read_arg1'
+ 2556 |         read_arg1(libname);
+      |         ^~~~~~~~~
+wsh.c: In function 'print_symbols':
+./include/libwitch/wsh.h:179:22: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  179 |                 arg1 = luaL_checkstring(L, 1); \
+      |                      ^
+wsh.c:3014:9: note: in expansion of macro 'read_arg1'
+ 3014 |         read_arg1(symname);
+      |         ^~~~~~~~~
+./include/libwitch/wsh.h:201:22: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  201 |                 arg2 = luaL_checkstring(L, 2); \
+      |                      ^
+wsh.c:3015:9: note: in expansion of macro 'read_arg2'
+ 3015 |         read_arg2(libname);
+      |         ^~~~~~~~~
+wsh.c: In function 'print_functions':
+./include/libwitch/wsh.h:179:22: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  179 |                 arg1 = luaL_checkstring(L, 1); \
+      |                      ^
+wsh.c:3124:9: note: in expansion of macro 'read_arg1'
+ 3124 |         read_arg1(symname);
+      |         ^~~~~~~~~
+./include/libwitch/wsh.h:201:22: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  201 |                 arg2 = luaL_checkstring(L, 2); \
+      |                      ^
+wsh.c:3125:9: note: in expansion of macro 'read_arg2'
+ 3125 |         read_arg2(libname);
+      |         ^~~~~~~~~
+wsh.c: In function 'print_objects':
+./include/libwitch/wsh.h:179:22: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  179 |                 arg1 = luaL_checkstring(L, 1); \
+      |                      ^
+wsh.c:3230:9: note: in expansion of macro 'read_arg1'
+ 3230 |         read_arg1(libname);
+      |         ^~~~~~~~~
+wsh.c: In function 'man':
+wsh.c:3516:21: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 3516 |                 arg = luaL_checkstring(L, 1);
+      |                     ^
+wsh.c: In function 'info':
+wsh.c:3544:24: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 3544 |                 symbol = luaL_checkstring(L, 1);
+      |                        ^
+wsh.c:3580:64: warning: format '%lu' expects argument of type 'long unsigned int', but argument 8 has type 'int' [-Wformat=]
+ 3580 |                         printf(" * %s %s %s at %p %s:%s size:%lu\n", htype, hbind, dli.dli_sname, dli.dli_saddr, dli.dli_fname, secname, 0);
+      |                                                              ~~^                                                                         ~
+      |                                                                |                                                                         |
+      |                                                                long unsigned int                                                         int
+      |                                                              %u
+wsh.c:3638:75: warning: passing argument 1 of 'symbol_from_name' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 3638 |                                         symbols_t *sym = symbol_from_name(func_name);
+      |                                                                           ^~~~~~~~~
+wsh.c:2472:35: note: expected 'char *' but argument is of type 'const char *'
+ 2472 | symbols_t *symbol_from_name(char *fname)
+      |                             ~~~~~~^~~~~
+wsh.c:3534:18: warning: unused variable 's' [-Wunused-variable]
+ 3534 |         Elf_Sym *s = 0;
+      |                  ^
+wsh.c: In function 'setcharbuf':
+wsh.c:3756:13: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 3756 |         val = lua_tostring(L, 3);
+      |             ^
+wsh.c: In function 'prototypes':
+./include/libwitch/wsh.h:179:22: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  179 |                 arg1 = luaL_checkstring(L, 1); \
+      |                      ^
+wsh.c:4143:9: note: in expansion of macro 'read_arg1'
+ 4143 |         read_arg1(pattern);
+      |         ^~~~~~~~~
+./include/libwitch/wsh.h:201:22: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  201 |                 arg2 = luaL_checkstring(L, 2); \
+      |                      ^
+wsh.c:4144:9: note: in expansion of macro 'read_arg2'
+ 4144 |         read_arg2(patternlib);
+      |         ^~~~~~~~~
+./include/libwitch/wsh.h:223:22: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  223 |                 arg3 = luaL_checkstring(L, 3); \
+      |                      ^
+wsh.c:4145:9: note: in expansion of macro 'read_arg3'
+ 4145 |         read_arg3(patterntag);
+      |         ^~~~~~~~~
+wsh.c: In function 'prototypes_c':
+./include/libwitch/wsh.h:179:22: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  179 |                 arg1 = luaL_checkstring(L, 1); \
+      |                      ^
+wsh.c:4331:9: note: in expansion of macro 'read_arg1'
+ 4331 |         read_arg1(pattern);
+      |         ^~~~~~~~~
+./include/libwitch/wsh.h:201:22: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  201 |                 arg2 = luaL_checkstring(L, 2); \
+      |                      ^
+wsh.c:4332:9: note: in expansion of macro 'read_arg2'
+ 4332 |         read_arg2(patternlib);
+      |         ^~~~~~~~~
+wsh.c: In function 'libcall':
+wsh.c:4979:36: warning: unused variable 'notascii' [-Wunused-variable]
+ 4979 |         unsigned int n = 0, j = 0, notascii = 0;
+      |                                    ^~~~~~~~
+wsh.c:4979:22: warning: unused variable 'n' [-Wunused-variable]
+ 4979 |         unsigned int n = 0, j = 0, notascii = 0;
+      |                      ^
+wsh.c: In function 'bushandler':
+wsh.c:6553:21: warning: unused variable 'u' [-Wunused-variable]
+ 6553 |         ucontext_t *u = (ucontext_t *) ptr;
+      |                     ^
+wsh.c: In function 'traphandler':
+wsh.c:6707:15: warning: unused variable 'signame' [-Wunused-variable]
+ 6707 |         char *signame = 0;
+      |               ^~~~~~~
+wsh.c:6706:15: warning: unused variable 'hfault' [-Wunused-variable]
+ 6706 |         char *hfault = 0;
+      |               ^~~~~~
+wsh.c:6704:15: warning: unused variable 'ptrd' [-Wunused-variable]
+ 6704 |         char *ptrd = 0x00;
+      |               ^~~~
+wsh.c:6703:22: warning: unused variable 'i' [-Wunused-variable]
+ 6703 |         unsigned int i = 0;
+      |                      ^
+wsh.c: At top level:
+wsh.c:8486:1: warning: 'disable_sanitizer_instrumentation' attribute directive ignored [-Wattributes]
+ 8486 | {
+      | ^
+wsh.c: In function 'xfree':
+./include/libwitch/wsh.h:179:22: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  179 |                 arg1 = luaL_checkstring(L, 1); \
+      |                      ^
+wsh.c:8563:9: note: in expansion of macro 'read_arg1'
+ 8563 |         read_arg1(ptr);
+      |         ^~~~~~~~~
+wsh.c: In function 'loadbin':
+./include/libwitch/wsh.h:179:22: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  179 |                 arg1 = luaL_checkstring(L, 1); \
+      |                      ^
+wsh.c:8745:9: note: in expansion of macro 'read_arg1'
+ 8745 |         read_arg1(libname);
+      |         ^~~~~~~~~
+wsh.c: In function 'grep':
+./include/libwitch/wsh.h:179:22: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  179 |                 arg1 = luaL_checkstring(L, 1); \
+      |                      ^
+wsh.c:8773:9: note: in expansion of macro 'read_arg1'
+ 8773 |         read_arg1(pattern);
+      |         ^~~~~~~~~
+wsh.c: In function 'priv_memcpy':
+./include/libwitch/wsh.h:179:22: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  179 |                 arg1 = luaL_checkstring(L, 1); \
+      |                      ^
+wsh.c:8847:9: note: in expansion of macro 'read_arg1'
+ 8847 |         read_arg1(arg1);
+      |         ^~~~~~~~~
+./include/libwitch/wsh.h:201:22: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  201 |                 arg2 = luaL_checkstring(L, 2); \
+      |                      ^
+wsh.c:8848:9: note: in expansion of macro 'read_arg2'
+ 8848 |         read_arg2(arg2);
+      |         ^~~~~~~~~
+./include/libwitch/wsh.h:223:22: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  223 |                 arg3 = luaL_checkstring(L, 3); \
+      |                      ^
+wsh.c:8849:9: note: in expansion of macro 'read_arg3'
+ 8849 |         read_arg3(arg3);
+      |         ^~~~~~~~~
+wsh.c: In function 'priv_strcpy':
+./include/libwitch/wsh.h:179:22: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  179 |                 arg1 = luaL_checkstring(L, 1); \
+      |                      ^
+wsh.c:8867:9: note: in expansion of macro 'read_arg1'
+ 8867 |         read_arg1(arg1);
+      |         ^~~~~~~~~
+./include/libwitch/wsh.h:201:22: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  201 |                 arg2 = luaL_checkstring(L, 2); \
+      |                      ^
+wsh.c:8868:9: note: in expansion of macro 'read_arg2'
+ 8868 |         read_arg2(arg2);
+      |         ^~~~~~~~~
+wsh.c: In function 'priv_strcat':
+./include/libwitch/wsh.h:179:22: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  179 |                 arg1 = luaL_checkstring(L, 1); \
+      |                      ^
+wsh.c:8886:9: note: in expansion of macro 'read_arg1'
+ 8886 |         read_arg1(arg1);
+      |         ^~~~~~~~~
+./include/libwitch/wsh.h:201:22: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  201 |                 arg2 = luaL_checkstring(L, 2); \
+      |                      ^
+wsh.c:8887:9: note: in expansion of macro 'read_arg2'
+ 8887 |         read_arg2(arg2);
+      |         ^~~~~~~~~
+wsh.c: In function 'breakpoint':
+./include/libwitch/wsh.h:179:22: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  179 |                 arg1 = luaL_checkstring(L, 1); \
+      |                      ^
+wsh.c:8907:9: note: in expansion of macro 'read_arg1'
+ 8907 |         read_arg1(arg1);
+      |         ^~~~~~~~~
+./include/libwitch/wsh.h:179:22: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  179 |                 arg1 = luaL_checkstring(L, 1); \
+      |                      ^
+wsh.c:8908:9: note: in expansion of macro 'read_arg1'
+ 8908 |         read_arg1(arg2);
+      |         ^~~~~~~~~
+wsh.c: In function 'read_elf_sig':
+wsh.c:9288:28: warning: initializer-string for array of 'char' truncates NUL terminator but destination lacks 'nonstring' attribute (5 chars into 4 available) [-Wunterminated-string-initialization]
+ 9288 |         char validelf[4] = "\177ELF";
+      |                            ^~~~~~~~~
+wsh.c: In function 'add_script_arguments':
+wsh.c:9512:42: warning: 'calloc' sizes specified with 'sizeof' in the earlier argument and not in the later argument [-Wcalloc-transposed-args]
+ 9512 |         wsh->script_args = calloc(sizeof(void *), argc);
+      |                                          ^~~~
+wsh.c:9512:42: note: earlier argument should specify number of elements, later size of each element
+wsh.c: In function 'attempt_to_patch':
+wsh.c:9656:36: warning: comparison of unsigned expression in '< 0' is always false [-Wtype-limits]
+ 9656 |                         if (copied < 0) break;
+      |                                    ^
+wsh.c: In function 'teletype':
+./include/libwitch/wsh.h:179:22: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  179 |                 arg1 = luaL_checkstring(L, 1); \
+      |                      ^
+wsh.c:10017:9: note: in expansion of macro 'read_arg1'
+10017 |         read_arg1(str);
+      |         ^~~~~~~~~
+wsh.c: In function 'rawmemread':
+./include/libwitch/wsh.h:179:22: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  179 |                 arg1 = luaL_checkstring(L, 1); \
+      |                      ^
+wsh.c:10043:9: note: in expansion of macro 'read_arg1'
+10043 |         read_arg1(addr);
+      |         ^~~~~~~~~
+wsh.c: In function 'rawmemwrite':
+./include/libwitch/wsh.h:179:22: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  179 |                 arg1 = luaL_checkstring(L, 1); \
+      |                      ^
+wsh.c:10063:9: note: in expansion of macro 'read_arg1'
+10063 |         read_arg1(addr);
+      |         ^~~~~~~~~
+./include/libwitch/wsh.h:201:22: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  201 |                 arg2 = luaL_checkstring(L, 2); \
+      |                      ^
+wsh.c:10064:9: note: in expansion of macro 'read_arg2'
+10064 |         read_arg2(data);
+      |         ^~~~~~~~~
+wsh.c: In function 'rawmemstr':
+./include/libwitch/wsh.h:179:22: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  179 |                 arg1 = luaL_checkstring(L, 1); \
+      |                      ^
+wsh.c:10080:9: note: in expansion of macro 'read_arg1'
+10080 |         read_arg1(addr);
+      |         ^~~~~~~~~
+wsh.c: In function 'rawmemstrlen':
+./include/libwitch/wsh.h:179:22: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  179 |                 arg1 = luaL_checkstring(L, 1); \
+      |                      ^
+wsh.c:10128:9: note: in expansion of macro 'read_arg1'
+10128 |         read_arg1(addr);
+      |         ^~~~~~~~~
+wsh.c: In function 'wrptr':
+./include/libwitch/wsh.h:179:22: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  179 |                 arg1 = luaL_checkstring(L, 1); \
+      |                      ^
+wsh.c:10144:9: note: in expansion of macro 'read_arg1'
+10144 |         read_arg1(data);
+      |         ^~~~~~~~~
+./include/libwitch/wsh.h:223:22: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  223 |                 arg3 = luaL_checkstring(L, 3); \
+      |                      ^
+wsh.c:10146:9: note: in expansion of macro 'read_arg3'
+10146 |         read_arg3(ptr);
+      |         ^~~~~~~~~
+wsh.c: In function 'getptr':
+./include/libwitch/wsh.h:179:22: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  179 |                 arg1 = luaL_checkstring(L, 1); \
+      |                      ^
+wsh.c:10174:9: note: in expansion of macro 'read_arg1'
+10174 |         read_arg1(vname);
+      |         ^~~~~~~~~
+wsh.c: In function 'mkptr':
+./include/libwitch/wsh.h:179:22: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  179 |                 arg1 = luaL_checkstring(L, 1); \
+      |                      ^
+wsh.c:10193:9: note: in expansion of macro 'read_arg1'
+10193 |         read_arg1(vname);
+      |         ^~~~~~~~~
+./include/libwitch/wsh.h: At top level:
+./include/libwitch/wsh.h:398:12: warning: 'getsize' declared 'static' but never defined [-Wunused-function]
+  398 | static int getsize(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:399:12: warning: 'newarray' declared 'static' but never defined [-Wunused-function]
+  399 | static int newarray(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:408:12: warning: 'print_version' declared 'static' but never defined [-Wunused-function]
+  408 | static int print_version(void);
+      |            ^~~~~~~~~~~~~
+./include/libwitch/wsh.h:409:12: warning: 'setarray' declared 'static' but never defined [-Wunused-function]
+  409 | static int setarray(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:410:12: warning: 'usage' declared 'static' but never defined [-Wunused-function]
+  410 | static int usage(char *name);
+      |            ^~~~~
+wsh.c:139:12: warning: 'carray_debug' declared 'static' but never defined [-Wunused-function]
+  139 | static int carray_debug(lua_State *L);
+      |            ^~~~~~~~~~~~
+wsh.c:10746:12: warning: 'print_struct' defined but not used [-Wunused-function]
+10746 | static int print_struct(lua_State *L)
+      |            ^~~~~~~~~~~~
+wsh.c:8826:24: warning: 'sec_from_addr' defined but not used [-Wunused-function]
+ 8826 | static struct section *sec_from_addr(unsigned long int addr)
+      |                        ^~~~~~~~~~~~~
+wsh.c: In function 'scan_syms':
+wsh.c:5595:91: warning: '%s' directive output may be truncated writing up to 1023 bytes into a region of size 974 [-Wformat-truncation=]
+ 5595 |                 snprintf(luacmd,1023, "function %s (a, b, c, d, e, f, g, h) j,k = libcall(%s, a, b, c, d, e, f, g, h); return j, k; end\n", demangled, newname);
+      |                                                                                           ^~                                                           ~~~~~~~
+wsh.c:5595:17: note: 'snprintf' output 94 or more bytes (assuming 1117) into a destination of size 1023
+ 5595 |                 snprintf(luacmd,1023, "function %s (a, b, c, d, e, f, g, h) j,k = libcall(%s, a, b, c, d, e, f, g, h); return j, k; end\n", demangled, newname);
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+gcc  -W -Wall -Wextra -O0 -ggdb -g3 -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-incompatible-pointer-types -Wno-int-conversion -I./include -I../../include/ -I./lua/src -Wl,-z,now -L/home/endrazine/wcc-env/sysroot/usr/local/lib -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/local/lib wshmain.c -o wshmain.o -c -fpie -fPIC -ldl -lreadline
+In file included from wshmain.c:32:
+./include/libwitch/wsh.h:392:25: warning: 'do_loadlib' declared 'static' but never defined [-Wunused-function]
+  392 | static struct link_map *do_loadlib(char *libname);
+      |                         ^~~~~~~~~~
+./include/libwitch/wsh.h:393:12: warning: 'empty_phdrs' declared 'static' but never defined [-Wunused-function]
+  393 | static int empty_phdrs(void);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:394:12: warning: 'wsh_appear' declared 'static' but never defined [-Wunused-function]
+  394 | static int wsh_appear(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:395:12: warning: 'wsh_hide' declared 'static' but never defined [-Wunused-function]
+  395 | static int wsh_hide(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:396:12: warning: 'empty_shdrs' declared 'static' but never defined [-Wunused-function]
+  396 | static int empty_shdrs(void);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:398:12: warning: 'getsize' declared 'static' but never defined [-Wunused-function]
+  398 | static int getsize(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:399:12: warning: 'newarray' declared 'static' but never defined [-Wunused-function]
+  399 | static int newarray(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:400:12: warning: 'print_functions' declared 'static' but never defined [-Wunused-function]
+  400 | static int print_functions(lua_State * L);
+      |            ^~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:401:12: warning: 'print_indirect_functions' declared 'static' but never defined [-Wunused-function]
+  401 | static int print_indirect_functions(lua_State * L);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:402:12: warning: 'print_libs' declared 'static' but never defined [-Wunused-function]
+  402 | static int print_libs(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:403:12: warning: 'print_objects' declared 'static' but never defined [-Wunused-function]
+  403 | static int print_objects(lua_State * L);
+      |            ^~~~~~~~~~~~~
+./include/libwitch/wsh.h:404:12: warning: 'print_phdrs' declared 'static' but never defined [-Wunused-function]
+  404 | static int print_phdrs(void);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:405:12: warning: 'print_shdrs' declared 'static' but never defined [-Wunused-function]
+  405 | static int print_shdrs(void);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:406:12: warning: 'entrypoints' declared 'static' but never defined [-Wunused-function]
+  406 | static int entrypoints(lua_State * L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:407:12: warning: 'print_symbols' declared 'static' but never defined [-Wunused-function]
+  407 | static int print_symbols(lua_State * L);
+      |            ^~~~~~~~~~~~~
+./include/libwitch/wsh.h:408:12: warning: 'print_version' declared 'static' but never defined [-Wunused-function]
+  408 | static int print_version(void);
+      |            ^~~~~~~~~~~~~
+./include/libwitch/wsh.h:409:12: warning: 'setarray' declared 'static' but never defined [-Wunused-function]
+  409 | static int setarray(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:410:12: warning: 'usage' declared 'static' but never defined [-Wunused-function]
+  410 | static int usage(char *name);
+      |            ^~~~~
+./include/libwitch/wsh.h:411:13: warning: 'set_align_flag' declared 'static' but never defined [-Wunused-function]
+  411 | static void set_align_flag(void);
+      |             ^~~~~~~~~~~~~~
+./include/libwitch/wsh.h:412:13: warning: 'set_branch_flag' declared 'static' but never defined [-Wunused-function]
+  412 | static void set_branch_flag(void);
+      |             ^~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:413:13: warning: 'set_trace_flag' declared 'static' but never defined [-Wunused-function]
+  413 | static void set_trace_flag(void);
+      |             ^~~~~~~~~~~~~~
+./include/libwitch/wsh.h:414:13: warning: 'singlebranch' declared 'static' but never defined [-Wunused-function]
+  414 | static void singlebranch(lua_State * L);
+      |             ^~~~~~~~~~~~
+./include/libwitch/wsh.h:415:13: warning: 'singlestep' declared 'static' but never defined [-Wunused-function]
+  415 | static void singlestep(lua_State * L);
+      |             ^~~~~~~~~~
+./include/libwitch/wsh.h:416:13: warning: 'traceunaligned' declared 'static' but never defined [-Wunused-function]
+  416 | static void traceunaligned(lua_State * L);
+      |             ^~~~~~~~~~~~~~
+./include/libwitch/wsh.h:417:13: warning: 'unset_align_flag' declared 'static' but never defined [-Wunused-function]
+  417 | static void unset_align_flag(void);
+      |             ^~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:418:13: warning: 'unset_branch_flag' declared 'static' but never defined [-Wunused-function]
+  418 | static void unset_branch_flag(void);
+      |             ^~~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:419:13: warning: 'unset_trace_flag' declared 'static' but never defined [-Wunused-function]
+  419 | static void unset_trace_flag(void);
+      |             ^~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:420:13: warning: 'unsinglebranch' declared 'static' but never defined [-Wunused-function]
+  420 | static void unsinglebranch(lua_State * L);
+      |             ^~~~~~~~~~~~~~
+./include/libwitch/wsh.h:421:13: warning: 'unsinglestep' declared 'static' but never defined [-Wunused-function]
+  421 | static void unsinglestep(lua_State * L);
+      |             ^~~~~~~~~~~~
+./include/libwitch/wsh.h:422:13: warning: 'untraceunaligned' declared 'static' but never defined [-Wunused-function]
+  422 | static void untraceunaligned(lua_State * L);
+      |             ^~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:423:13: warning: 'unverbosetrace' declared 'static' but never defined [-Wunused-function]
+  423 | static void unverbosetrace(lua_State * L);
+      |             ^~~~~~~~~~~~~~
+./include/libwitch/wsh.h:424:13: warning: 'verbosetrace' declared 'static' but never defined [-Wunused-function]
+  424 | static void verbosetrace(lua_State * L);
+      |             ^~~~~~~~~~~~
+./include/libwitch/wsh.h:425:13: warning: 'xfree' declared 'static' but never defined [-Wunused-function]
+  425 | static void xfree(lua_State * L);
+      |             ^~~~~
+./include/libwitch/wsh.h:427:13: warning: 'systrace' declared 'static' but never defined [-Wunused-function]
+  427 | static void systrace(lua_State * L);
+      |             ^~~~~~~~
+./include/libwitch/wsh.h:428:13: warning: 'rtrace' declared 'static' but never defined [-Wunused-function]
+  428 | static void rtrace(lua_State * L);
+      |             ^~~~~~
+./include/libwitch/wsh.h:429:13: warning: 'unsystrace' declared 'static' but never defined [-Wunused-function]
+  429 | static void unsystrace(lua_State * L);
+      |             ^~~~~~~~~~
+./include/libwitch/wsh.h:430:13: warning: 'unrtrace' declared 'static' but never defined [-Wunused-function]
+  430 | static void unrtrace(lua_State * L);
+      |             ^~~~~~~~
+./include/libwitch/wsh.h:432:12: warning: 'globalstrace' declared 'static' but never defined [-Wunused-function]
+  432 | static int globalstrace(lua_State * L);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:433:12: warning: 'unglobalstrace' declared 'static' but never defined [-Wunused-function]
+  433 | static int unglobalstrace(lua_State * L);
+      |            ^~~~~~~~~~~~~~
+./include/libwitch/wsh.h:434:12: warning: 'gottrace' declared 'static' but never defined [-Wunused-function]
+  434 | static int gottrace(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:435:12: warning: 'ungottrace' declared 'static' but never defined [-Wunused-function]
+  435 | static int ungottrace(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:436:12: warning: 'globalspoison' declared 'static' but never defined [-Wunused-function]
+  436 | static int globalspoison(lua_State * L);
+      |            ^~~~~~~~~~~~~
+./include/libwitch/wsh.h:437:12: warning: 'unglobalspoison' declared 'static' but never defined [-Wunused-function]
+  437 | static int unglobalspoison(lua_State * L);
+      |            ^~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:438:12: warning: 'globals_show' declared 'static' but never defined [-Wunused-function]
+  438 | static int globals_show(lua_State * L);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:439:12: warning: 'globals_reify' declared 'static' but never defined [-Wunused-function]
+  439 | static int globals_reify(lua_State * L);
+      |            ^~~~~~~~~~~~~
+./include/libwitch/wsh.h:440:12: warning: 'globals_addr' declared 'static' but never defined [-Wunused-function]
+  440 | static int globals_addr(lua_State * L);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:445:13: warning: 'globals_protect_sections' declared 'static' but never defined [-Wunused-function]
+  445 | static void globals_protect_sections(void);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:446:13: warning: 'globals_unprotect_sections' declared 'static' but never defined [-Wunused-function]
+  446 | static void globals_unprotect_sections(void);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:447:13: warning: 'globals_poison_sections' declared 'static' but never defined [-Wunused-function]
+  447 | static void globals_poison_sections(void);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:450:12: warning: 'add_symbol' declared 'static' but never defined [-Wunused-function]
+  450 | static int add_symbol(char *symbol, char *libname, char *htype, char *hbind, unsigned long value, unsigned int size, unsigned long int addr);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:451:13: warning: 'segment_add' declared 'static' but never defined [-Wunused-function]
+  451 | static void segment_add(unsigned long int addr, unsigned long int size, char *perms, char *fname, char *ptype, int flags);
+      |             ^~~~~~~~~~~
+./include/libwitch/wsh.h:453:12: warning: 'memory2c' declared 'static' but never defined [-Wunused-function]
+  453 | static int memory2c(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:454:12: warning: 'lua2c' declared 'static' but never defined [-Wunused-function]
+  454 | static int lua2c(lua_State *L);
+      |            ^~~~~
+./include/libwitch/wsh.h:455:12: warning: 'struct2c' declared 'static' but never defined [-Wunused-function]
+  455 | static int struct2c(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:456:12: warning: 'alloccharbuf' declared 'static' but never defined [-Wunused-function]
+  456 | static int alloccharbuf(lua_State * L);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:457:12: warning: 'bfmap' declared 'static' but never defined [-Wunused-function]
+  457 | static int bfmap(lua_State * L);
+      |            ^~~~~
+./include/libwitch/wsh.h:458:12: warning: 'teletype' declared 'static' but never defined [-Wunused-function]
+  458 | static int teletype(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:459:12: warning: 'breakpoint' declared 'static' but never defined [-Wunused-function]
+  459 | static int breakpoint(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:460:12: warning: 'execlib' declared 'static' but never defined [-Wunused-function]
+  460 | static int execlib(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:461:12: warning: 'getcharbuf' declared 'static' but never defined [-Wunused-function]
+  461 | static int getcharbuf(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:462:12: warning: 'grep' declared 'static' but never defined [-Wunused-function]
+  462 | static int grep(lua_State * L);
+      |            ^~~~
+./include/libwitch/wsh.h:463:12: warning: 'grepptr' declared 'static' but never defined [-Wunused-function]
+  463 | static int grepptr(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:464:12: warning: 'help' declared 'static' but never defined [-Wunused-function]
+  464 | static int help(lua_State * L);
+      |            ^~~~
+./include/libwitch/wsh.h:465:12: warning: 'hollywood' declared 'static' but never defined [-Wunused-function]
+  465 | static int hollywood(lua_State * L);
+      |            ^~~~~~~~~
+./include/libwitch/wsh.h:466:12: warning: 'info' declared 'static' but never defined [-Wunused-function]
+  466 | static int info(lua_State * L);
+      |            ^~~~
+./include/libwitch/wsh.h:467:12: warning: 'libcall' declared 'static' but never defined [-Wunused-function]
+  467 | static int libcall(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:468:12: warning: 'loadbin' declared 'static' but never defined [-Wunused-function]
+  468 | static int loadbin(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:469:12: warning: 'man' declared 'static' but never defined [-Wunused-function]
+  469 | static int man(lua_State * L);
+      |            ^~~
+./include/libwitch/wsh.h:470:12: warning: 'map' declared 'static' but never defined [-Wunused-function]
+  470 | static int map(lua_State * L);
+      |            ^~~
+./include/libwitch/wsh.h:471:12: warning: 'phdrs' declared 'static' but never defined [-Wunused-function]
+  471 | static int phdrs(lua_State * L);
+      |            ^~~~~
+./include/libwitch/wsh.h:472:12: warning: 'priv_memcpy' declared 'static' but never defined [-Wunused-function]
+  472 | static int priv_memcpy(lua_State * L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:473:12: warning: 'priv_strcat' declared 'static' but never defined [-Wunused-function]
+  473 | static int priv_strcat(lua_State * L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:474:12: warning: 'priv_strcpy' declared 'static' but never defined [-Wunused-function]
+  474 | static int priv_strcpy(lua_State * L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:475:12: warning: 'rdnum' declared 'static' but never defined [-Wunused-function]
+  475 | static int rdnum(lua_State * L);
+      |            ^~~~~
+./include/libwitch/wsh.h:476:12: warning: 'rdstr' declared 'static' but never defined [-Wunused-function]
+  476 | static int rdstr(lua_State * L);
+      |            ^~~~~
+./include/libwitch/wsh.h:477:12: warning: 'setcharbuf' declared 'static' but never defined [-Wunused-function]
+  477 | static int setcharbuf(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:478:12: warning: 'shdrs' declared 'static' but never defined [-Wunused-function]
+  478 | static int shdrs(lua_State * L);
+      |            ^~~~~
+./include/libwitch/wsh.h:479:12: warning: 'verbose' declared 'static' but never defined [-Wunused-function]
+  479 | static int verbose(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:480:12: warning: 'xalloc' declared 'static' but never defined [-Wunused-function]
+  480 | static int xalloc(lua_State * L);
+      |            ^~~~~~
+./include/libwitch/wsh.h:481:12: warning: 'ralloc' declared 'static' but never defined [-Wunused-function]
+  481 | static int ralloc(lua_State * L);
+      |            ^~~~~~
+./include/libwitch/wsh.h:482:12: warning: 'getptr' declared 'static' but never defined [-Wunused-function]
+  482 | static int getptr(lua_State * L);
+      |            ^~~~~~
+./include/libwitch/wsh.h:483:12: warning: 'mkptr' declared 'static' but never defined [-Wunused-function]
+  483 | static int mkptr(lua_State * L);
+      |            ^~~~~
+./include/libwitch/wsh.h:484:12: warning: 'print_array' declared 'static' but never defined [-Wunused-function]
+  484 | static int print_array(lua_State *L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:490:12: warning: 'load_struct_def' declared 'static' but never defined [-Wunused-function]
+  490 | static int load_struct_def(lua_State *L);
+      |            ^~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:491:12: warning: 'load_symtab' declared 'static' but never defined [-Wunused-function]
+  491 | static int load_symtab(lua_State *L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:492:12: warning: 'ptr2struct' declared 'static' but never defined [-Wunused-function]
+  492 | static int ptr2struct(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:493:12: warning: 'headers' declared 'static' but never defined [-Wunused-function]
+  493 | static int headers(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:494:12: warning: 'prototypes' declared 'static' but never defined [-Wunused-function]
+  494 | static int prototypes(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:495:12: warning: 'prototypes_c' declared 'static' but never defined [-Wunused-function]
+  495 | static int prototypes_c(lua_State * L);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:496:12: warning: 'lsyscall' declared 'static' but never defined [-Wunused-function]
+  496 | static int lsyscall(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:497:12: warning: 'bsspolute' declared 'static' but never defined [-Wunused-function]
+  497 | static int bsspolute(lua_State * L);
+      |            ^~~~~~~~~
+./include/libwitch/wsh.h:499:12: warning: 'eflags_get' declared 'static' but never defined [-Wunused-function]
+  499 | static int eflags_get(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:500:12: warning: 'eflags_set' declared 'static' but never defined [-Wunused-function]
+  500 | static int eflags_set(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:501:12: warning: 'fsbase_get' declared 'static' but never defined [-Wunused-function]
+  501 | static int fsbase_get(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:502:12: warning: 'gsbase_get' declared 'static' but never defined [-Wunused-function]
+  502 | static int gsbase_get(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:504:12: warning: 'kcontext' declared 'static' but never defined [-Wunused-function]
+  504 | static int kcontext(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:506:21: warning: 'ltrace' declared 'static' but never defined [-Wunused-function]
+  506 | static unsigned int ltrace(void);
+      |                     ^~~~~~
+./include/libwitch/wsh.h:507:12: warning: 'procmap_lua' declared 'static' but never defined [-Wunused-function]
+  507 | static int procmap_lua(void);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:508:13: warning: 'rescan' declared 'static' but never defined [-Wunused-function]
+  508 | static void rescan(void);
+      |             ^~~~~~
+./include/libwitch/wsh.h:509:13: warning: 'hexdump' declared 'static' but never defined [-Wunused-function]
+  509 | static void hexdump(uint8_t * data, size_t size, size_t colorstart, size_t color_len);
+      |             ^~~~~~~
+./include/libwitch/wsh.h:510:12: warning: 'disable_aslr' declared 'static' but never defined [-Wunused-function]
+  510 | static int disable_aslr(void);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:511:12: warning: 'enable_aslr' declared 'static' but never defined [-Wunused-function]
+  511 | static int enable_aslr(void);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:512:12: warning: 'run_script' declared 'static' but never defined [-Wunused-function]
+  512 | static int run_script(char *name);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:514:12: warning: 'enable_core' declared 'static' but never defined [-Wunused-function]
+  514 | static int enable_core(lua_State * L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:515:12: warning: 'disable_core' declared 'static' but never defined [-Wunused-function]
+  515 | static int disable_core(lua_State * L);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:516:12: warning: 'gencore' declared 'static' but never defined [-Wunused-function]
+  516 | static int gencore(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:518:14: warning: 'signaltoname' declared 'static' but never defined [-Wunused-function]
+  518 | static char *signaltoname(int signal);
+      |              ^~~~~~~~~~~~
+./include/libwitch/wsh.h:519:14: warning: 'sicode_strerror' declared 'static' but never defined [-Wunused-function]
+  519 | static char *sicode_strerror(int signal, siginfo_t * s);
+      |              ^~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:529:12: warning: 'rawmemread' declared 'static' but never defined [-Wunused-function]
+  529 | static int rawmemread  (lua_State *L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:530:12: warning: 'rawmemwrite' declared 'static' but never defined [-Wunused-function]
+  530 | static int rawmemwrite (lua_State *L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:531:12: warning: 'rawmemstr' declared 'static' but never defined [-Wunused-function]
+  531 | static int rawmemstr   (lua_State *L);
+      |            ^~~~~~~~~
+./include/libwitch/wsh.h:532:12: warning: 'rawmemusage' declared 'static' but never defined [-Wunused-function]
+  532 | static int rawmemusage (lua_State *L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:533:12: warning: 'rawmemaddr' declared 'static' but never defined [-Wunused-function]
+  533 | static int rawmemaddr  (lua_State *L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:534:12: warning: 'rawmemstrlen' declared 'static' but never defined [-Wunused-function]
+  534 | static int rawmemstrlen(lua_State *L);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:535:12: warning: 'wrptr' declared 'static' but never defined [-Wunused-function]
+  535 | static int wrptr (lua_State *L);
+      |            ^~~~~
+./include/libwitch/wsh.h:537:14: warning: 'lua_strerror' declared 'static' but never defined [-Wunused-function]
+  537 | static char *lua_strerror(int err);
+      |              ^~~~~~~~~~~~
+gcc  -W -Wall -Wextra -O0 -ggdb -g3 -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-incompatible-pointer-types -Wno-int-conversion -I./include -I../../include/ -I./lua/src -Wl,-z,now -L/home/endrazine/wcc-env/sysroot/usr/local/lib -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/local/lib helper.c -o helper.o -c -fpie -fPIC
+gcc  -W -Wall -Wextra -O0 -ggdb -g3 -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-incompatible-pointer-types -Wno-int-conversion -I./include -I../../include/ -I./lua/src -Wl,-z,now -L/home/endrazine/wcc-env/sysroot/usr/local/lib -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/local/lib linenoise/linenoise.c -o linenoise.o -c -fpie -fPIC
+gcc -W -Wall -Wextra -O0 -ggdb -g3 -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-incompatible-pointer-types -Wno-int-conversion -I./include -I../../include/ -I./lua/src -Wl,-z,now wsh.o helper.o linenoise.o -shared -fPIC -o libwitch.so
+ar cr libwitch.a wsh.o helper.o linenoise.o
+gcc -W -Wall -Wextra -O0 -ggdb -g3 -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-incompatible-pointer-types -Wno-int-conversion -I./include -I../../include/ -I./lua/src -Wl,-z,now elfloader64.c -o elfloader64.o -c
+In file included from elfloader64.c:57:
+./include/libwitch/wsh.h:392:25: warning: 'do_loadlib' declared 'static' but never defined [-Wunused-function]
+  392 | static struct link_map *do_loadlib(char *libname);
+      |                         ^~~~~~~~~~
+./include/libwitch/wsh.h:393:12: warning: 'empty_phdrs' declared 'static' but never defined [-Wunused-function]
+  393 | static int empty_phdrs(void);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:394:12: warning: 'wsh_appear' declared 'static' but never defined [-Wunused-function]
+  394 | static int wsh_appear(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:395:12: warning: 'wsh_hide' declared 'static' but never defined [-Wunused-function]
+  395 | static int wsh_hide(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:396:12: warning: 'empty_shdrs' declared 'static' but never defined [-Wunused-function]
+  396 | static int empty_shdrs(void);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:398:12: warning: 'getsize' declared 'static' but never defined [-Wunused-function]
+  398 | static int getsize(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:399:12: warning: 'newarray' declared 'static' but never defined [-Wunused-function]
+  399 | static int newarray(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:400:12: warning: 'print_functions' declared 'static' but never defined [-Wunused-function]
+  400 | static int print_functions(lua_State * L);
+      |            ^~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:401:12: warning: 'print_indirect_functions' declared 'static' but never defined [-Wunused-function]
+  401 | static int print_indirect_functions(lua_State * L);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:402:12: warning: 'print_libs' declared 'static' but never defined [-Wunused-function]
+  402 | static int print_libs(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:403:12: warning: 'print_objects' declared 'static' but never defined [-Wunused-function]
+  403 | static int print_objects(lua_State * L);
+      |            ^~~~~~~~~~~~~
+./include/libwitch/wsh.h:404:12: warning: 'print_phdrs' declared 'static' but never defined [-Wunused-function]
+  404 | static int print_phdrs(void);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:405:12: warning: 'print_shdrs' declared 'static' but never defined [-Wunused-function]
+  405 | static int print_shdrs(void);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:406:12: warning: 'entrypoints' declared 'static' but never defined [-Wunused-function]
+  406 | static int entrypoints(lua_State * L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:407:12: warning: 'print_symbols' declared 'static' but never defined [-Wunused-function]
+  407 | static int print_symbols(lua_State * L);
+      |            ^~~~~~~~~~~~~
+./include/libwitch/wsh.h:408:12: warning: 'print_version' declared 'static' but never defined [-Wunused-function]
+  408 | static int print_version(void);
+      |            ^~~~~~~~~~~~~
+./include/libwitch/wsh.h:409:12: warning: 'setarray' declared 'static' but never defined [-Wunused-function]
+  409 | static int setarray(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:410:12: warning: 'usage' declared 'static' but never defined [-Wunused-function]
+  410 | static int usage(char *name);
+      |            ^~~~~
+./include/libwitch/wsh.h:411:13: warning: 'set_align_flag' declared 'static' but never defined [-Wunused-function]
+  411 | static void set_align_flag(void);
+      |             ^~~~~~~~~~~~~~
+./include/libwitch/wsh.h:412:13: warning: 'set_branch_flag' declared 'static' but never defined [-Wunused-function]
+  412 | static void set_branch_flag(void);
+      |             ^~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:413:13: warning: 'set_trace_flag' declared 'static' but never defined [-Wunused-function]
+  413 | static void set_trace_flag(void);
+      |             ^~~~~~~~~~~~~~
+./include/libwitch/wsh.h:414:13: warning: 'singlebranch' declared 'static' but never defined [-Wunused-function]
+  414 | static void singlebranch(lua_State * L);
+      |             ^~~~~~~~~~~~
+./include/libwitch/wsh.h:415:13: warning: 'singlestep' declared 'static' but never defined [-Wunused-function]
+  415 | static void singlestep(lua_State * L);
+      |             ^~~~~~~~~~
+./include/libwitch/wsh.h:416:13: warning: 'traceunaligned' declared 'static' but never defined [-Wunused-function]
+  416 | static void traceunaligned(lua_State * L);
+      |             ^~~~~~~~~~~~~~
+./include/libwitch/wsh.h:417:13: warning: 'unset_align_flag' declared 'static' but never defined [-Wunused-function]
+  417 | static void unset_align_flag(void);
+      |             ^~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:418:13: warning: 'unset_branch_flag' declared 'static' but never defined [-Wunused-function]
+  418 | static void unset_branch_flag(void);
+      |             ^~~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:419:13: warning: 'unset_trace_flag' declared 'static' but never defined [-Wunused-function]
+  419 | static void unset_trace_flag(void);
+      |             ^~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:420:13: warning: 'unsinglebranch' declared 'static' but never defined [-Wunused-function]
+  420 | static void unsinglebranch(lua_State * L);
+      |             ^~~~~~~~~~~~~~
+./include/libwitch/wsh.h:421:13: warning: 'unsinglestep' declared 'static' but never defined [-Wunused-function]
+  421 | static void unsinglestep(lua_State * L);
+      |             ^~~~~~~~~~~~
+./include/libwitch/wsh.h:422:13: warning: 'untraceunaligned' declared 'static' but never defined [-Wunused-function]
+  422 | static void untraceunaligned(lua_State * L);
+      |             ^~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:423:13: warning: 'unverbosetrace' declared 'static' but never defined [-Wunused-function]
+  423 | static void unverbosetrace(lua_State * L);
+      |             ^~~~~~~~~~~~~~
+./include/libwitch/wsh.h:424:13: warning: 'verbosetrace' declared 'static' but never defined [-Wunused-function]
+  424 | static void verbosetrace(lua_State * L);
+      |             ^~~~~~~~~~~~
+./include/libwitch/wsh.h:425:13: warning: 'xfree' declared 'static' but never defined [-Wunused-function]
+  425 | static void xfree(lua_State * L);
+      |             ^~~~~
+./include/libwitch/wsh.h:427:13: warning: 'systrace' declared 'static' but never defined [-Wunused-function]
+  427 | static void systrace(lua_State * L);
+      |             ^~~~~~~~
+./include/libwitch/wsh.h:428:13: warning: 'rtrace' declared 'static' but never defined [-Wunused-function]
+  428 | static void rtrace(lua_State * L);
+      |             ^~~~~~
+./include/libwitch/wsh.h:429:13: warning: 'unsystrace' declared 'static' but never defined [-Wunused-function]
+  429 | static void unsystrace(lua_State * L);
+      |             ^~~~~~~~~~
+./include/libwitch/wsh.h:430:13: warning: 'unrtrace' declared 'static' but never defined [-Wunused-function]
+  430 | static void unrtrace(lua_State * L);
+      |             ^~~~~~~~
+./include/libwitch/wsh.h:432:12: warning: 'globalstrace' declared 'static' but never defined [-Wunused-function]
+  432 | static int globalstrace(lua_State * L);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:433:12: warning: 'unglobalstrace' declared 'static' but never defined [-Wunused-function]
+  433 | static int unglobalstrace(lua_State * L);
+      |            ^~~~~~~~~~~~~~
+./include/libwitch/wsh.h:434:12: warning: 'gottrace' declared 'static' but never defined [-Wunused-function]
+  434 | static int gottrace(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:435:12: warning: 'ungottrace' declared 'static' but never defined [-Wunused-function]
+  435 | static int ungottrace(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:436:12: warning: 'globalspoison' declared 'static' but never defined [-Wunused-function]
+  436 | static int globalspoison(lua_State * L);
+      |            ^~~~~~~~~~~~~
+./include/libwitch/wsh.h:437:12: warning: 'unglobalspoison' declared 'static' but never defined [-Wunused-function]
+  437 | static int unglobalspoison(lua_State * L);
+      |            ^~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:438:12: warning: 'globals_show' declared 'static' but never defined [-Wunused-function]
+  438 | static int globals_show(lua_State * L);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:439:12: warning: 'globals_reify' declared 'static' but never defined [-Wunused-function]
+  439 | static int globals_reify(lua_State * L);
+      |            ^~~~~~~~~~~~~
+./include/libwitch/wsh.h:440:12: warning: 'globals_addr' declared 'static' but never defined [-Wunused-function]
+  440 | static int globals_addr(lua_State * L);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:445:13: warning: 'globals_protect_sections' declared 'static' but never defined [-Wunused-function]
+  445 | static void globals_protect_sections(void);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:446:13: warning: 'globals_unprotect_sections' declared 'static' but never defined [-Wunused-function]
+  446 | static void globals_unprotect_sections(void);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:447:13: warning: 'globals_poison_sections' declared 'static' but never defined [-Wunused-function]
+  447 | static void globals_poison_sections(void);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:450:12: warning: 'add_symbol' declared 'static' but never defined [-Wunused-function]
+  450 | static int add_symbol(char *symbol, char *libname, char *htype, char *hbind, unsigned long value, unsigned int size, unsigned long int addr);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:451:13: warning: 'segment_add' declared 'static' but never defined [-Wunused-function]
+  451 | static void segment_add(unsigned long int addr, unsigned long int size, char *perms, char *fname, char *ptype, int flags);
+      |             ^~~~~~~~~~~
+./include/libwitch/wsh.h:453:12: warning: 'memory2c' declared 'static' but never defined [-Wunused-function]
+  453 | static int memory2c(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:454:12: warning: 'lua2c' declared 'static' but never defined [-Wunused-function]
+  454 | static int lua2c(lua_State *L);
+      |            ^~~~~
+./include/libwitch/wsh.h:455:12: warning: 'struct2c' declared 'static' but never defined [-Wunused-function]
+  455 | static int struct2c(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:456:12: warning: 'alloccharbuf' declared 'static' but never defined [-Wunused-function]
+  456 | static int alloccharbuf(lua_State * L);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:457:12: warning: 'bfmap' declared 'static' but never defined [-Wunused-function]
+  457 | static int bfmap(lua_State * L);
+      |            ^~~~~
+./include/libwitch/wsh.h:458:12: warning: 'teletype' declared 'static' but never defined [-Wunused-function]
+  458 | static int teletype(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:459:12: warning: 'breakpoint' declared 'static' but never defined [-Wunused-function]
+  459 | static int breakpoint(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:460:12: warning: 'execlib' declared 'static' but never defined [-Wunused-function]
+  460 | static int execlib(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:461:12: warning: 'getcharbuf' declared 'static' but never defined [-Wunused-function]
+  461 | static int getcharbuf(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:462:12: warning: 'grep' declared 'static' but never defined [-Wunused-function]
+  462 | static int grep(lua_State * L);
+      |            ^~~~
+./include/libwitch/wsh.h:463:12: warning: 'grepptr' declared 'static' but never defined [-Wunused-function]
+  463 | static int grepptr(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:464:12: warning: 'help' declared 'static' but never defined [-Wunused-function]
+  464 | static int help(lua_State * L);
+      |            ^~~~
+./include/libwitch/wsh.h:465:12: warning: 'hollywood' declared 'static' but never defined [-Wunused-function]
+  465 | static int hollywood(lua_State * L);
+      |            ^~~~~~~~~
+./include/libwitch/wsh.h:466:12: warning: 'info' declared 'static' but never defined [-Wunused-function]
+  466 | static int info(lua_State * L);
+      |            ^~~~
+./include/libwitch/wsh.h:467:12: warning: 'libcall' declared 'static' but never defined [-Wunused-function]
+  467 | static int libcall(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:468:12: warning: 'loadbin' declared 'static' but never defined [-Wunused-function]
+  468 | static int loadbin(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:469:12: warning: 'man' declared 'static' but never defined [-Wunused-function]
+  469 | static int man(lua_State * L);
+      |            ^~~
+./include/libwitch/wsh.h:470:12: warning: 'map' declared 'static' but never defined [-Wunused-function]
+  470 | static int map(lua_State * L);
+      |            ^~~
+./include/libwitch/wsh.h:471:12: warning: 'phdrs' declared 'static' but never defined [-Wunused-function]
+  471 | static int phdrs(lua_State * L);
+      |            ^~~~~
+./include/libwitch/wsh.h:472:12: warning: 'priv_memcpy' declared 'static' but never defined [-Wunused-function]
+  472 | static int priv_memcpy(lua_State * L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:473:12: warning: 'priv_strcat' declared 'static' but never defined [-Wunused-function]
+  473 | static int priv_strcat(lua_State * L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:474:12: warning: 'priv_strcpy' declared 'static' but never defined [-Wunused-function]
+  474 | static int priv_strcpy(lua_State * L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:475:12: warning: 'rdnum' declared 'static' but never defined [-Wunused-function]
+  475 | static int rdnum(lua_State * L);
+      |            ^~~~~
+./include/libwitch/wsh.h:476:12: warning: 'rdstr' declared 'static' but never defined [-Wunused-function]
+  476 | static int rdstr(lua_State * L);
+      |            ^~~~~
+./include/libwitch/wsh.h:477:12: warning: 'setcharbuf' declared 'static' but never defined [-Wunused-function]
+  477 | static int setcharbuf(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:478:12: warning: 'shdrs' declared 'static' but never defined [-Wunused-function]
+  478 | static int shdrs(lua_State * L);
+      |            ^~~~~
+./include/libwitch/wsh.h:479:12: warning: 'verbose' declared 'static' but never defined [-Wunused-function]
+  479 | static int verbose(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:480:12: warning: 'xalloc' declared 'static' but never defined [-Wunused-function]
+  480 | static int xalloc(lua_State * L);
+      |            ^~~~~~
+./include/libwitch/wsh.h:481:12: warning: 'ralloc' declared 'static' but never defined [-Wunused-function]
+  481 | static int ralloc(lua_State * L);
+      |            ^~~~~~
+./include/libwitch/wsh.h:482:12: warning: 'getptr' declared 'static' but never defined [-Wunused-function]
+  482 | static int getptr(lua_State * L);
+      |            ^~~~~~
+./include/libwitch/wsh.h:483:12: warning: 'mkptr' declared 'static' but never defined [-Wunused-function]
+  483 | static int mkptr(lua_State * L);
+      |            ^~~~~
+./include/libwitch/wsh.h:484:12: warning: 'print_array' declared 'static' but never defined [-Wunused-function]
+  484 | static int print_array(lua_State *L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:490:12: warning: 'load_struct_def' declared 'static' but never defined [-Wunused-function]
+  490 | static int load_struct_def(lua_State *L);
+      |            ^~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:491:12: warning: 'load_symtab' declared 'static' but never defined [-Wunused-function]
+  491 | static int load_symtab(lua_State *L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:492:12: warning: 'ptr2struct' declared 'static' but never defined [-Wunused-function]
+  492 | static int ptr2struct(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:493:12: warning: 'headers' declared 'static' but never defined [-Wunused-function]
+  493 | static int headers(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:494:12: warning: 'prototypes' declared 'static' but never defined [-Wunused-function]
+  494 | static int prototypes(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:495:12: warning: 'prototypes_c' declared 'static' but never defined [-Wunused-function]
+  495 | static int prototypes_c(lua_State * L);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:496:12: warning: 'lsyscall' declared 'static' but never defined [-Wunused-function]
+  496 | static int lsyscall(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:497:12: warning: 'bsspolute' declared 'static' but never defined [-Wunused-function]
+  497 | static int bsspolute(lua_State * L);
+      |            ^~~~~~~~~
+./include/libwitch/wsh.h:499:12: warning: 'eflags_get' declared 'static' but never defined [-Wunused-function]
+  499 | static int eflags_get(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:500:12: warning: 'eflags_set' declared 'static' but never defined [-Wunused-function]
+  500 | static int eflags_set(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:501:12: warning: 'fsbase_get' declared 'static' but never defined [-Wunused-function]
+  501 | static int fsbase_get(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:502:12: warning: 'gsbase_get' declared 'static' but never defined [-Wunused-function]
+  502 | static int gsbase_get(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:504:12: warning: 'kcontext' declared 'static' but never defined [-Wunused-function]
+  504 | static int kcontext(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:506:21: warning: 'ltrace' declared 'static' but never defined [-Wunused-function]
+  506 | static unsigned int ltrace(void);
+      |                     ^~~~~~
+./include/libwitch/wsh.h:507:12: warning: 'procmap_lua' declared 'static' but never defined [-Wunused-function]
+  507 | static int procmap_lua(void);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:508:13: warning: 'rescan' declared 'static' but never defined [-Wunused-function]
+  508 | static void rescan(void);
+      |             ^~~~~~
+./include/libwitch/wsh.h:509:13: warning: 'hexdump' declared 'static' but never defined [-Wunused-function]
+  509 | static void hexdump(uint8_t * data, size_t size, size_t colorstart, size_t color_len);
+      |             ^~~~~~~
+./include/libwitch/wsh.h:510:12: warning: 'disable_aslr' declared 'static' but never defined [-Wunused-function]
+  510 | static int disable_aslr(void);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:511:12: warning: 'enable_aslr' declared 'static' but never defined [-Wunused-function]
+  511 | static int enable_aslr(void);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:512:12: warning: 'run_script' declared 'static' but never defined [-Wunused-function]
+  512 | static int run_script(char *name);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:514:12: warning: 'enable_core' declared 'static' but never defined [-Wunused-function]
+  514 | static int enable_core(lua_State * L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:515:12: warning: 'disable_core' declared 'static' but never defined [-Wunused-function]
+  515 | static int disable_core(lua_State * L);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:516:12: warning: 'gencore' declared 'static' but never defined [-Wunused-function]
+  516 | static int gencore(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:518:14: warning: 'signaltoname' declared 'static' but never defined [-Wunused-function]
+  518 | static char *signaltoname(int signal);
+      |              ^~~~~~~~~~~~
+./include/libwitch/wsh.h:519:14: warning: 'sicode_strerror' declared 'static' but never defined [-Wunused-function]
+  519 | static char *sicode_strerror(int signal, siginfo_t * s);
+      |              ^~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:529:12: warning: 'rawmemread' declared 'static' but never defined [-Wunused-function]
+  529 | static int rawmemread  (lua_State *L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:530:12: warning: 'rawmemwrite' declared 'static' but never defined [-Wunused-function]
+  530 | static int rawmemwrite (lua_State *L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:531:12: warning: 'rawmemstr' declared 'static' but never defined [-Wunused-function]
+  531 | static int rawmemstr   (lua_State *L);
+      |            ^~~~~~~~~
+./include/libwitch/wsh.h:532:12: warning: 'rawmemusage' declared 'static' but never defined [-Wunused-function]
+  532 | static int rawmemusage (lua_State *L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:533:12: warning: 'rawmemaddr' declared 'static' but never defined [-Wunused-function]
+  533 | static int rawmemaddr  (lua_State *L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:534:12: warning: 'rawmemstrlen' declared 'static' but never defined [-Wunused-function]
+  534 | static int rawmemstrlen(lua_State *L);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:535:12: warning: 'wrptr' declared 'static' but never defined [-Wunused-function]
+  535 | static int wrptr (lua_State *L);
+      |            ^~~~~
+./include/libwitch/wsh.h:537:14: warning: 'lua_strerror' declared 'static' but never defined [-Wunused-function]
+  537 | static char *lua_strerror(int err);
+      |              ^~~~~~~~~~~~
+gcc -W -Wall -Wextra -O0 -ggdb -g3 -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-incompatible-pointer-types -Wno-int-conversion -I./include -I../../include/ -I./lua/src -Wl,-z,now disasm.c -o disasm.o -c
+In file included from disasm.c:44:
+./include/libwitch/wsh.h:392:25: warning: 'do_loadlib' declared 'static' but never defined [-Wunused-function]
+  392 | static struct link_map *do_loadlib(char *libname);
+      |                         ^~~~~~~~~~
+./include/libwitch/wsh.h:393:12: warning: 'empty_phdrs' declared 'static' but never defined [-Wunused-function]
+  393 | static int empty_phdrs(void);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:394:12: warning: 'wsh_appear' declared 'static' but never defined [-Wunused-function]
+  394 | static int wsh_appear(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:395:12: warning: 'wsh_hide' declared 'static' but never defined [-Wunused-function]
+  395 | static int wsh_hide(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:396:12: warning: 'empty_shdrs' declared 'static' but never defined [-Wunused-function]
+  396 | static int empty_shdrs(void);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:398:12: warning: 'getsize' declared 'static' but never defined [-Wunused-function]
+  398 | static int getsize(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:399:12: warning: 'newarray' declared 'static' but never defined [-Wunused-function]
+  399 | static int newarray(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:400:12: warning: 'print_functions' declared 'static' but never defined [-Wunused-function]
+  400 | static int print_functions(lua_State * L);
+      |            ^~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:401:12: warning: 'print_indirect_functions' declared 'static' but never defined [-Wunused-function]
+  401 | static int print_indirect_functions(lua_State * L);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:402:12: warning: 'print_libs' declared 'static' but never defined [-Wunused-function]
+  402 | static int print_libs(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:403:12: warning: 'print_objects' declared 'static' but never defined [-Wunused-function]
+  403 | static int print_objects(lua_State * L);
+      |            ^~~~~~~~~~~~~
+./include/libwitch/wsh.h:404:12: warning: 'print_phdrs' declared 'static' but never defined [-Wunused-function]
+  404 | static int print_phdrs(void);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:405:12: warning: 'print_shdrs' declared 'static' but never defined [-Wunused-function]
+  405 | static int print_shdrs(void);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:406:12: warning: 'entrypoints' declared 'static' but never defined [-Wunused-function]
+  406 | static int entrypoints(lua_State * L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:407:12: warning: 'print_symbols' declared 'static' but never defined [-Wunused-function]
+  407 | static int print_symbols(lua_State * L);
+      |            ^~~~~~~~~~~~~
+./include/libwitch/wsh.h:408:12: warning: 'print_version' declared 'static' but never defined [-Wunused-function]
+  408 | static int print_version(void);
+      |            ^~~~~~~~~~~~~
+./include/libwitch/wsh.h:409:12: warning: 'setarray' declared 'static' but never defined [-Wunused-function]
+  409 | static int setarray(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:410:12: warning: 'usage' declared 'static' but never defined [-Wunused-function]
+  410 | static int usage(char *name);
+      |            ^~~~~
+./include/libwitch/wsh.h:411:13: warning: 'set_align_flag' declared 'static' but never defined [-Wunused-function]
+  411 | static void set_align_flag(void);
+      |             ^~~~~~~~~~~~~~
+./include/libwitch/wsh.h:412:13: warning: 'set_branch_flag' declared 'static' but never defined [-Wunused-function]
+  412 | static void set_branch_flag(void);
+      |             ^~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:413:13: warning: 'set_trace_flag' declared 'static' but never defined [-Wunused-function]
+  413 | static void set_trace_flag(void);
+      |             ^~~~~~~~~~~~~~
+./include/libwitch/wsh.h:414:13: warning: 'singlebranch' declared 'static' but never defined [-Wunused-function]
+  414 | static void singlebranch(lua_State * L);
+      |             ^~~~~~~~~~~~
+./include/libwitch/wsh.h:415:13: warning: 'singlestep' declared 'static' but never defined [-Wunused-function]
+  415 | static void singlestep(lua_State * L);
+      |             ^~~~~~~~~~
+./include/libwitch/wsh.h:416:13: warning: 'traceunaligned' declared 'static' but never defined [-Wunused-function]
+  416 | static void traceunaligned(lua_State * L);
+      |             ^~~~~~~~~~~~~~
+./include/libwitch/wsh.h:417:13: warning: 'unset_align_flag' declared 'static' but never defined [-Wunused-function]
+  417 | static void unset_align_flag(void);
+      |             ^~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:418:13: warning: 'unset_branch_flag' declared 'static' but never defined [-Wunused-function]
+  418 | static void unset_branch_flag(void);
+      |             ^~~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:419:13: warning: 'unset_trace_flag' declared 'static' but never defined [-Wunused-function]
+  419 | static void unset_trace_flag(void);
+      |             ^~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:420:13: warning: 'unsinglebranch' declared 'static' but never defined [-Wunused-function]
+  420 | static void unsinglebranch(lua_State * L);
+      |             ^~~~~~~~~~~~~~
+./include/libwitch/wsh.h:421:13: warning: 'unsinglestep' declared 'static' but never defined [-Wunused-function]
+  421 | static void unsinglestep(lua_State * L);
+      |             ^~~~~~~~~~~~
+./include/libwitch/wsh.h:422:13: warning: 'untraceunaligned' declared 'static' but never defined [-Wunused-function]
+  422 | static void untraceunaligned(lua_State * L);
+      |             ^~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:423:13: warning: 'unverbosetrace' declared 'static' but never defined [-Wunused-function]
+  423 | static void unverbosetrace(lua_State * L);
+      |             ^~~~~~~~~~~~~~
+./include/libwitch/wsh.h:424:13: warning: 'verbosetrace' declared 'static' but never defined [-Wunused-function]
+  424 | static void verbosetrace(lua_State * L);
+      |             ^~~~~~~~~~~~
+./include/libwitch/wsh.h:425:13: warning: 'xfree' declared 'static' but never defined [-Wunused-function]
+  425 | static void xfree(lua_State * L);
+      |             ^~~~~
+./include/libwitch/wsh.h:427:13: warning: 'systrace' declared 'static' but never defined [-Wunused-function]
+  427 | static void systrace(lua_State * L);
+      |             ^~~~~~~~
+./include/libwitch/wsh.h:428:13: warning: 'rtrace' declared 'static' but never defined [-Wunused-function]
+  428 | static void rtrace(lua_State * L);
+      |             ^~~~~~
+./include/libwitch/wsh.h:429:13: warning: 'unsystrace' declared 'static' but never defined [-Wunused-function]
+  429 | static void unsystrace(lua_State * L);
+      |             ^~~~~~~~~~
+./include/libwitch/wsh.h:430:13: warning: 'unrtrace' declared 'static' but never defined [-Wunused-function]
+  430 | static void unrtrace(lua_State * L);
+      |             ^~~~~~~~
+./include/libwitch/wsh.h:432:12: warning: 'globalstrace' declared 'static' but never defined [-Wunused-function]
+  432 | static int globalstrace(lua_State * L);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:433:12: warning: 'unglobalstrace' declared 'static' but never defined [-Wunused-function]
+  433 | static int unglobalstrace(lua_State * L);
+      |            ^~~~~~~~~~~~~~
+./include/libwitch/wsh.h:434:12: warning: 'gottrace' declared 'static' but never defined [-Wunused-function]
+  434 | static int gottrace(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:435:12: warning: 'ungottrace' declared 'static' but never defined [-Wunused-function]
+  435 | static int ungottrace(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:436:12: warning: 'globalspoison' declared 'static' but never defined [-Wunused-function]
+  436 | static int globalspoison(lua_State * L);
+      |            ^~~~~~~~~~~~~
+./include/libwitch/wsh.h:437:12: warning: 'unglobalspoison' declared 'static' but never defined [-Wunused-function]
+  437 | static int unglobalspoison(lua_State * L);
+      |            ^~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:438:12: warning: 'globals_show' declared 'static' but never defined [-Wunused-function]
+  438 | static int globals_show(lua_State * L);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:439:12: warning: 'globals_reify' declared 'static' but never defined [-Wunused-function]
+  439 | static int globals_reify(lua_State * L);
+      |            ^~~~~~~~~~~~~
+./include/libwitch/wsh.h:440:12: warning: 'globals_addr' declared 'static' but never defined [-Wunused-function]
+  440 | static int globals_addr(lua_State * L);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:445:13: warning: 'globals_protect_sections' declared 'static' but never defined [-Wunused-function]
+  445 | static void globals_protect_sections(void);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:446:13: warning: 'globals_unprotect_sections' declared 'static' but never defined [-Wunused-function]
+  446 | static void globals_unprotect_sections(void);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:447:13: warning: 'globals_poison_sections' declared 'static' but never defined [-Wunused-function]
+  447 | static void globals_poison_sections(void);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:450:12: warning: 'add_symbol' declared 'static' but never defined [-Wunused-function]
+  450 | static int add_symbol(char *symbol, char *libname, char *htype, char *hbind, unsigned long value, unsigned int size, unsigned long int addr);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:451:13: warning: 'segment_add' declared 'static' but never defined [-Wunused-function]
+  451 | static void segment_add(unsigned long int addr, unsigned long int size, char *perms, char *fname, char *ptype, int flags);
+      |             ^~~~~~~~~~~
+./include/libwitch/wsh.h:453:12: warning: 'memory2c' declared 'static' but never defined [-Wunused-function]
+  453 | static int memory2c(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:454:12: warning: 'lua2c' declared 'static' but never defined [-Wunused-function]
+  454 | static int lua2c(lua_State *L);
+      |            ^~~~~
+./include/libwitch/wsh.h:455:12: warning: 'struct2c' declared 'static' but never defined [-Wunused-function]
+  455 | static int struct2c(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:456:12: warning: 'alloccharbuf' declared 'static' but never defined [-Wunused-function]
+  456 | static int alloccharbuf(lua_State * L);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:457:12: warning: 'bfmap' declared 'static' but never defined [-Wunused-function]
+  457 | static int bfmap(lua_State * L);
+      |            ^~~~~
+./include/libwitch/wsh.h:458:12: warning: 'teletype' declared 'static' but never defined [-Wunused-function]
+  458 | static int teletype(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:459:12: warning: 'breakpoint' declared 'static' but never defined [-Wunused-function]
+  459 | static int breakpoint(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:460:12: warning: 'execlib' declared 'static' but never defined [-Wunused-function]
+  460 | static int execlib(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:461:12: warning: 'getcharbuf' declared 'static' but never defined [-Wunused-function]
+  461 | static int getcharbuf(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:462:12: warning: 'grep' declared 'static' but never defined [-Wunused-function]
+  462 | static int grep(lua_State * L);
+      |            ^~~~
+./include/libwitch/wsh.h:463:12: warning: 'grepptr' declared 'static' but never defined [-Wunused-function]
+  463 | static int grepptr(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:464:12: warning: 'help' declared 'static' but never defined [-Wunused-function]
+  464 | static int help(lua_State * L);
+      |            ^~~~
+./include/libwitch/wsh.h:465:12: warning: 'hollywood' declared 'static' but never defined [-Wunused-function]
+  465 | static int hollywood(lua_State * L);
+      |            ^~~~~~~~~
+./include/libwitch/wsh.h:466:12: warning: 'info' declared 'static' but never defined [-Wunused-function]
+  466 | static int info(lua_State * L);
+      |            ^~~~
+./include/libwitch/wsh.h:467:12: warning: 'libcall' declared 'static' but never defined [-Wunused-function]
+  467 | static int libcall(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:468:12: warning: 'loadbin' declared 'static' but never defined [-Wunused-function]
+  468 | static int loadbin(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:469:12: warning: 'man' declared 'static' but never defined [-Wunused-function]
+  469 | static int man(lua_State * L);
+      |            ^~~
+./include/libwitch/wsh.h:470:12: warning: 'map' declared 'static' but never defined [-Wunused-function]
+  470 | static int map(lua_State * L);
+      |            ^~~
+./include/libwitch/wsh.h:471:12: warning: 'phdrs' declared 'static' but never defined [-Wunused-function]
+  471 | static int phdrs(lua_State * L);
+      |            ^~~~~
+./include/libwitch/wsh.h:472:12: warning: 'priv_memcpy' declared 'static' but never defined [-Wunused-function]
+  472 | static int priv_memcpy(lua_State * L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:473:12: warning: 'priv_strcat' declared 'static' but never defined [-Wunused-function]
+  473 | static int priv_strcat(lua_State * L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:474:12: warning: 'priv_strcpy' declared 'static' but never defined [-Wunused-function]
+  474 | static int priv_strcpy(lua_State * L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:475:12: warning: 'rdnum' declared 'static' but never defined [-Wunused-function]
+  475 | static int rdnum(lua_State * L);
+      |            ^~~~~
+./include/libwitch/wsh.h:476:12: warning: 'rdstr' declared 'static' but never defined [-Wunused-function]
+  476 | static int rdstr(lua_State * L);
+      |            ^~~~~
+./include/libwitch/wsh.h:477:12: warning: 'setcharbuf' declared 'static' but never defined [-Wunused-function]
+  477 | static int setcharbuf(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:478:12: warning: 'shdrs' declared 'static' but never defined [-Wunused-function]
+  478 | static int shdrs(lua_State * L);
+      |            ^~~~~
+./include/libwitch/wsh.h:479:12: warning: 'verbose' declared 'static' but never defined [-Wunused-function]
+  479 | static int verbose(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:480:12: warning: 'xalloc' declared 'static' but never defined [-Wunused-function]
+  480 | static int xalloc(lua_State * L);
+      |            ^~~~~~
+./include/libwitch/wsh.h:481:12: warning: 'ralloc' declared 'static' but never defined [-Wunused-function]
+  481 | static int ralloc(lua_State * L);
+      |            ^~~~~~
+./include/libwitch/wsh.h:482:12: warning: 'getptr' declared 'static' but never defined [-Wunused-function]
+  482 | static int getptr(lua_State * L);
+      |            ^~~~~~
+./include/libwitch/wsh.h:483:12: warning: 'mkptr' declared 'static' but never defined [-Wunused-function]
+  483 | static int mkptr(lua_State * L);
+      |            ^~~~~
+./include/libwitch/wsh.h:484:12: warning: 'print_array' declared 'static' but never defined [-Wunused-function]
+  484 | static int print_array(lua_State *L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:490:12: warning: 'load_struct_def' declared 'static' but never defined [-Wunused-function]
+  490 | static int load_struct_def(lua_State *L);
+      |            ^~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:491:12: warning: 'load_symtab' declared 'static' but never defined [-Wunused-function]
+  491 | static int load_symtab(lua_State *L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:492:12: warning: 'ptr2struct' declared 'static' but never defined [-Wunused-function]
+  492 | static int ptr2struct(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:493:12: warning: 'headers' declared 'static' but never defined [-Wunused-function]
+  493 | static int headers(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:494:12: warning: 'prototypes' declared 'static' but never defined [-Wunused-function]
+  494 | static int prototypes(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:495:12: warning: 'prototypes_c' declared 'static' but never defined [-Wunused-function]
+  495 | static int prototypes_c(lua_State * L);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:496:12: warning: 'lsyscall' declared 'static' but never defined [-Wunused-function]
+  496 | static int lsyscall(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:497:12: warning: 'bsspolute' declared 'static' but never defined [-Wunused-function]
+  497 | static int bsspolute(lua_State * L);
+      |            ^~~~~~~~~
+./include/libwitch/wsh.h:499:12: warning: 'eflags_get' declared 'static' but never defined [-Wunused-function]
+  499 | static int eflags_get(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:500:12: warning: 'eflags_set' declared 'static' but never defined [-Wunused-function]
+  500 | static int eflags_set(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:501:12: warning: 'fsbase_get' declared 'static' but never defined [-Wunused-function]
+  501 | static int fsbase_get(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:502:12: warning: 'gsbase_get' declared 'static' but never defined [-Wunused-function]
+  502 | static int gsbase_get(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:504:12: warning: 'kcontext' declared 'static' but never defined [-Wunused-function]
+  504 | static int kcontext(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:506:21: warning: 'ltrace' declared 'static' but never defined [-Wunused-function]
+  506 | static unsigned int ltrace(void);
+      |                     ^~~~~~
+./include/libwitch/wsh.h:507:12: warning: 'procmap_lua' declared 'static' but never defined [-Wunused-function]
+  507 | static int procmap_lua(void);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:508:13: warning: 'rescan' declared 'static' but never defined [-Wunused-function]
+  508 | static void rescan(void);
+      |             ^~~~~~
+./include/libwitch/wsh.h:509:13: warning: 'hexdump' declared 'static' but never defined [-Wunused-function]
+  509 | static void hexdump(uint8_t * data, size_t size, size_t colorstart, size_t color_len);
+      |             ^~~~~~~
+./include/libwitch/wsh.h:510:12: warning: 'disable_aslr' declared 'static' but never defined [-Wunused-function]
+  510 | static int disable_aslr(void);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:511:12: warning: 'enable_aslr' declared 'static' but never defined [-Wunused-function]
+  511 | static int enable_aslr(void);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:512:12: warning: 'run_script' declared 'static' but never defined [-Wunused-function]
+  512 | static int run_script(char *name);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:514:12: warning: 'enable_core' declared 'static' but never defined [-Wunused-function]
+  514 | static int enable_core(lua_State * L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:515:12: warning: 'disable_core' declared 'static' but never defined [-Wunused-function]
+  515 | static int disable_core(lua_State * L);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:516:12: warning: 'gencore' declared 'static' but never defined [-Wunused-function]
+  516 | static int gencore(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:518:14: warning: 'signaltoname' declared 'static' but never defined [-Wunused-function]
+  518 | static char *signaltoname(int signal);
+      |              ^~~~~~~~~~~~
+./include/libwitch/wsh.h:519:14: warning: 'sicode_strerror' declared 'static' but never defined [-Wunused-function]
+  519 | static char *sicode_strerror(int signal, siginfo_t * s);
+      |              ^~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:529:12: warning: 'rawmemread' declared 'static' but never defined [-Wunused-function]
+  529 | static int rawmemread  (lua_State *L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:530:12: warning: 'rawmemwrite' declared 'static' but never defined [-Wunused-function]
+  530 | static int rawmemwrite (lua_State *L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:531:12: warning: 'rawmemstr' declared 'static' but never defined [-Wunused-function]
+  531 | static int rawmemstr   (lua_State *L);
+      |            ^~~~~~~~~
+./include/libwitch/wsh.h:532:12: warning: 'rawmemusage' declared 'static' but never defined [-Wunused-function]
+  532 | static int rawmemusage (lua_State *L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:533:12: warning: 'rawmemaddr' declared 'static' but never defined [-Wunused-function]
+  533 | static int rawmemaddr  (lua_State *L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:534:12: warning: 'rawmemstrlen' declared 'static' but never defined [-Wunused-function]
+  534 | static int rawmemstrlen(lua_State *L);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:535:12: warning: 'wrptr' declared 'static' but never defined [-Wunused-function]
+  535 | static int wrptr (lua_State *L);
+      |            ^~~~~
+./include/libwitch/wsh.h:537:14: warning: 'lua_strerror' declared 'static' but never defined [-Wunused-function]
+  537 | static char *lua_strerror(int err);
+      |              ^~~~~~~~~~~~
+gcc  -W -Wall -Wextra -O0 -ggdb -g3 -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-incompatible-pointer-types -Wno-int-conversion -I./include -I../../include/ -I./lua/src -Wl,-z,now -L/home/endrazine/wcc-env/sysroot/usr/local/lib -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/local/lib ../wld/wld.o disasm.o elfloader64.o wsh.o helper.o linenoise.o wshmain.o -o wsh  cplus_demangle_stub.o ./lua/src/liblua.a -lm rust_demangle_stub.o -ldl -lcapstone
+gcc  -W -Wall -Wextra -O0 -ggdb -g3 -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-incompatible-pointer-types -Wno-int-conversion -I./include -I../../include/ -I./lua/src -Wl,-z,now -L/home/endrazine/wcc-env/sysroot/usr/local/lib -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/local/lib ../wld/wld.o disasm.o elfloader64.o wsh.o helper.o linenoise.o wshmain.o -o wsh-`uname -m`  cplus_demangle_stub.o -lcapstone ./lua/src/liblua.a -lm rust_demangle_stub.o -ldl -Wl,-rpath=/tmp/wsh/`uname -m`/,-rpath=/tmp/wsh/,-rpath=.
+cp wsh libwsh.so
+== SunOS: skipping wld self-relink of libwsh.so (wld binary not built off-Linux)
+cp wsh ../../bin/
+host:      s11-i386.cfarm
+arch:      i86pc
+endian:    unknown
+kernel:    5.11
+pagesize:  4096
+multiarch: 
+cc:        16.2.0
+libc:      ldd: Solaris ELF Utilities: 11.4-1.3340
+wcc_ref:   master
+commit:    baffa1f467d83c6b60ded3cb645cbe34f4ae00c9
+built:     2026-12-21T13:48:36Z
+wsh:       Witchcraft Compiler Collection (WCC) version:0.0.14
+wsh:       scripts: /home/endrazine/wcc-env/share/wcc/scripts
+== done
+   run:      /home/endrazine/wcc-env/wsh /lib//libc.so.6
+   manifest: /home/endrazine/wcc-env/manifest.txt
+endrazine@s11-i386:~$ exit
+logout
+Connection to cfarm215.cfarm.net closed.
+jonathan@blackbox:~$ 

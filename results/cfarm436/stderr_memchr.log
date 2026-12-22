@@ -1,0 +1,1721 @@
+WARNING: No binary loaded in memory. Try loadbin(). For help type help("loadbin").
+WARNING: No binary loaded in memory. Try loadbin(). For help type help("loadbin").
+WARNING: No binary loaded in memory. Try loadbin(). For help type help("loadbin").
+
+[1;32m[SIGSEGV]	Read	0x41414140  pc=0x3fffaa4d31d0[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0x67001000  pc=0x3fffaa4d32c0[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	(nil)  pc=0x3fffaa4d31d0[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0x41414140  pc=0x3fffaa4d31d0[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0x61001000  pc=0x3fffaa4d32c0[1;34m  (invalid permissions for mapped object)
+[0mERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0x61001000  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001001  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001002  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001003  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001004  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001005  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001006  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001007  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001008  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001009  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100100a  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100100b  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100100c  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100100d  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100100e  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100100f  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001010  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001011  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001012  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001013  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001014  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001015  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001016  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001017  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001018  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001019  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100101a  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100101b  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100101c  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100101d  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100101e  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100101f  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001020  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001021  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001022  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001023  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001024  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001025  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001026  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001027  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001028  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001029  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100102a  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100102b  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100102c  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100102d  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100102e  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100102f  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001030  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001031  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001032  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001033  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001034  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001035  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001036  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001037  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001038  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001039  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100103a  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100103b  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100103c  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100103d  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100103e  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100103f  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001040  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001041  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001042  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001043  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001044  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001045  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001046  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001047  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001048  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001049  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100104a  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100104b  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100104c  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100104d  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100104e  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100104f  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001050  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001051  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001052  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001053  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001054  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001055  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001056  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001057  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001058  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001059  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100105a  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100105b  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100105c  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100105d  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100105e  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100105f  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001060  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001061  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001062  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001063  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c640000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x10000  pc=0x3fffaa4d3438[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0x41414140  pc=0x3fffaa4d31d0[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0x100  pc=0x3fffaa4d32c0[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x1000  pc=0x3fffaa4d32c0[1;34m  (address not mapped to object)
+[0m
+[1;34m[SIGSEGV]	Unknown	0xffffffffffff7ff8  pc=0x3fffaa4d31d0[1;34m  (segmentation fault)
+[0m
+[1;34m[SIGSEGV]	Unknown	0xfffffffffa0000f8  pc=0x3fffaa4d31d0[1;34m  (segmentation fault)
+[0m
+[1;34m[SIGSEGV]	Unknown	0xffffffffffff7ff8  pc=0x3fffaa4d31d0[1;34m  (segmentation fault)
+[0m
+[1;32m[SIGSEGV]	Read	0x41414140  pc=0x3fffaa4d31d0[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0x100  pc=0x3fffaa4d32c0[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x67001000  pc=0x3fffaa4d32c0[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0x67001000  pc=0x3fffaa4d32c0[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;34m[SIGSEGV]	Unknown	0xffffffffffff8000  pc=0x3fffaa4d32c0[1;34m  (segmentation fault)
+[0m
+[1;34m[SIGSEGV]	Unknown	0xffffffffffffff78  pc=0x3fffaa4d31d0[1;34m  (segmentation fault)
+[0m
+[1;32m[SIGSEGV]	Read	0x78  pc=0x3fffaa4d31d0[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x20  pc=0x3fffaa4d31d0[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x41414140  pc=0x3fffaa4d31d0[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0x67001000  pc=0x3fffaa4d32c0[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0x67001000  pc=0x3fffaa4d32c0[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0xf8  pc=0x3fffaa4d31d0[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	(nil)  pc=0x3fffaa4d31d0[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0x41414140  pc=0x3fffaa4d31d0[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0x67001000  pc=0x3fffaa4d32c0[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0x41414140  pc=0x3fffaa4d31d0[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0x10  pc=0x3fffaa4d31d0[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x67001000  pc=0x3fffaa4d32c0[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0x100  pc=0x3fffaa4d32c0[1;34m  (address not mapped to object)
+[0m
+[1;34m[SIGSEGV]	Unknown	0xffffffff80000000  pc=0x3fffaa4d32c0[1;34m  (segmentation fault)
+[0m
+[1;32m[SIGSEGV]	Read	0x41414140  pc=0x3fffaa4d31d0[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0xf8  pc=0x3fffaa4d31d0[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	(nil)  pc=0x3fffaa4d31d0[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0x60  pc=0x3fffaa4d31d0[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001000  pc=0x3fffaa4d32c0[1;34m  (invalid permissions for mapped object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0x61001000  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001001  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001002  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001003  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001004  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001005  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001006  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001007  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001008  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001009  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100100a  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100100b  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100100c  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100100d  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100100e  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100100f  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001010  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001011  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001012  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001013  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001014  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001015  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001016  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001017  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001018  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001019  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100101a  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100101b  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100101c  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100101d  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100101e  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100101f  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001020  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001021  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001022  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001023  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001024  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001025  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001026  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001027  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001028  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001029  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100102a  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100102b  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100102c  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100102d  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100102e  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100102f  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001030  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001031  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001032  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001033  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001034  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001035  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001036  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001037  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001038  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001039  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100103a  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100103b  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100103c  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100103d  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100103e  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100103f  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001040  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001041  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001042  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001043  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001044  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001045  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001046  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001047  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001048  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001049  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100104a  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100104b  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100104c  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100104d  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100104e  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100104f  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001050  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001051  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001052  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001053  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001054  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001055  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001056  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001057  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001058  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001059  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100105a  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100105b  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100105c  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100105d  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100105e  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100105f  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001060  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001061  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001062  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001063  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204c9a0000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x7ffffff8  pc=0x3fffaa4d3438[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0x67001000  pc=0x3fffaa4d32c0[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0x7ff8  pc=0x3fffaa4d31d0[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0x41414140  pc=0x3fffaa4d31d0[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0x67001000  pc=0x3fffaa4d32c0[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0x200  pc=0x3fffaa4d32c0[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x41414140  pc=0x3fffaa4d31d0[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0x100  pc=0x3fffaa4d32c0[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x41414140  pc=0x3fffaa4d31d0[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0x61001000  pc=0x3fffaa4d32c0[1;34m  (invalid permissions for mapped object)
+[0mERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0x61001000  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001001  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001002  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001003  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001004  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001005  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001006  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001007  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001008  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001009  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100100a  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100100b  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100100c  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100100d  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100100e  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100100f  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001010  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001011  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001012  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001013  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001014  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001015  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001016  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001017  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001018  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001019  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100101a  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100101b  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100101c  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100101d  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100101e  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100101f  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001020  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001021  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001022  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001023  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001024  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001025  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001026  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001027  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001028  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001029  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100102a  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100102b  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100102c  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100102d  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100102e  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100102f  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001030  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001031  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001032  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001033  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001034  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001035  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001036  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001037  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001038  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001039  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100103a  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100103b  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100103c  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100103d  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100103e  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100103f  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001040  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001041  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001042  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001043  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001044  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001045  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001046  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001047  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001048  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001049  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100104a  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100104b  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100104c  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100104d  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100104e  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100104f  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001050  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001051  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001052  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001053  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001054  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001055  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001056  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001057  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001058  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001059  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100105a  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100105b  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100105c  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100105d  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100105e  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x6100105f  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001060  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001061  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001062  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x61001063  pc=0x10cfe11dc[1;34m  (invalid permissions for mapped object)
+[0m*** longjmp causes uninitialized stack frame ***: terminated
+
+[1;34m[SIGABRT]	Unknown	0x204ca90000f302  pc=0x3fffaa4a998c[1;34m  (Error code -6)
+[0m
+[1;32m[SIGSEGV]	Read	0x67001000  pc=0x3fffaa4d32c0[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0x41414140  pc=0x3fffaa4d31d0[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0x7ff8  pc=0x3fffaa4d31d0[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0x7ffffff8  pc=0x3fffaa4d31d0[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)

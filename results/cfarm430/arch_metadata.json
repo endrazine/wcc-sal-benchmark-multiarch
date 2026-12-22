@@ -1,0 +1,16 @@
+{
+  "os": "FreeBSD",
+  "architecture": "amd64",
+  "board": "cfarm430",
+  "kernel": "16.0-CURRENT",
+  "cpu_isa": "AMD EPYC 7773X 64-Core Processor               ",
+  "libc_type": "bsd",
+  "libc_path": "/lib/libc.so.7",
+  "libc_version": "FreeBSD libc (libc.so.7)",
+  "seed": 1234,
+  "iterations": 80,
+  "perfunc_cap_s": 112,
+  "wsh_timeout_s": 10,
+  "timestamp": "2026-12-19T16:32:32Z",
+  "page_size": "4096"
+}

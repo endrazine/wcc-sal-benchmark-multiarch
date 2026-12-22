@@ -1,0 +1,491 @@
+WARNING: No binary loaded in memory. Try loadbin(). For help type help("loadbin").
+
+[1;33m[SIGSEGV]	Write	0x41414141  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0x61616161c00  pc=0x7f1c6cecc7ba[1;34m  (invalid permissions for mapped object)
+[0m
+[1;33m[SIGSEGV]	Write	0x47c45000  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0mfree(): invalid size
+
+[WSH INTERNAL FAULT] sig 6 addr 0xf302003c12c6 pc 0x7f1c6cda4d61 (in libcall post-processing, not attributed to the call)
+malloc(): corrupted top size
+
+[WSH INTERNAL FAULT] sig 6 addr 0xf302003c12c6 pc 0x7f1c6cda4d61 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x67676767000  pc=0x7f1c6cecc7ba[1;34m  (invalid permissions for mapped object)
+[0m
+[1;33m[SIGSEGV]	Write	0x47c45000  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0mfree(): invalid size
+
+[WSH INTERNAL FAULT] sig 6 addr 0xf302003c12cc pc 0x7f1c6cda4d61 (in libcall post-processing, not attributed to the call)
+malloc(): corrupted top size
+
+[WSH INTERNAL FAULT] sig 6 addr 0xf302003c12cc pc 0x7f1c6cda4d61 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x61616161c00  pc=0x7f1c6cecc81c[1;34m  (invalid permissions for mapped object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0x1  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x41414141  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0x61616161c00  pc=0x7f1c6cecc7ba[1;34m  (invalid permissions for mapped object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0x10000  pc=0x7f1c6cecc8b5[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0x41414141  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0x47c45000  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0mfree(): invalid size
+
+[WSH INTERNAL FAULT] sig 6 addr 0xf302003c1300 pc 0x7f1c6cda4d61 (in libcall post-processing, not attributed to the call)
+malloc(): corrupted top size
+
+[WSH INTERNAL FAULT] sig 6 addr 0xf302003c1300 pc 0x7f1c6cda4d61 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x100  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x1000  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0xffffffffffff7fff  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0xfffffffffa0000fa  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0xffffffffffff7fff  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x41414141  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0x47c45000  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x44000000 pc 0x7f1c6cdf245e (in libcall post-processing, not attributed to the call)
+malloc(): corrupted top size
+
+[WSH INTERNAL FAULT] sig 6 addr 0xf302003c130e pc 0x7f1c6cda4d61 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x100  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x61616161c00  pc=0x7f1c6cecc7ba[1;34m  (invalid permissions for mapped object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0x67676767000  pc=0x7f1c6cecc7ba[1;34m  (invalid permissions for mapped object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0x67676767000  pc=0x7f1c6cecc7ba[1;34m  (invalid permissions for mapped object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0x6d6d6d6dc00  pc=0x7f1c6cecc7ba[1;34m  (invalid permissions for mapped object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0xffffffffffff8000  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0xffffffffffffff7f  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x7f  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x20  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x41414141  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0x67676767000  pc=0x7f1c6cecc7ba[1;34m  (invalid permissions for mapped object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0x67676767000  pc=0x7f1c6cecc7ba[1;34m  (invalid permissions for mapped object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0xff  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x1  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x41414141  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0x47c66000  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0mfree(): invalid pointer
+
+[WSH INTERNAL FAULT] sig 6 addr 0xf302003c1394 pc 0x7f1c6cda4d61 (in libcall post-processing, not attributed to the call)
+wsh: malloc.c:2379: sysmalloc: Assertion `(old_top == initial_top (av) && old_size == 0) || ((unsigned long) (old_size) >= MINSIZE && prev_inuse (old_top) && ((unsigned long) old_end & (pagesize - 1)) == 0)' failed.
+
+[WSH INTERNAL FAULT] sig 6 addr 0xf302003c1394 pc 0x7f1c6cda4d61 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x47c66000  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x10 pc 0x7f1c6cdf02bd (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x10 pc 0x7f1c6cdf02bd (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x47c66000  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0mfree(): invalid pointer
+
+[WSH INTERNAL FAULT] sig 6 addr 0xf302003c1398 pc 0x7f1c6cda4d61 (in libcall post-processing, not attributed to the call)
+wsh: malloc.c:2379: sysmalloc: Assertion `(old_top == initial_top (av) && old_size == 0) || ((unsigned long) (old_size) >= MINSIZE && prev_inuse (old_top) && ((unsigned long) old_end & (pagesize - 1)) == 0)' failed.
+
+[WSH INTERNAL FAULT] sig 6 addr 0xf302003c1398 pc 0x7f1c6cda4d61 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x67676767000  pc=0x7f1c6cecc7ba[1;34m  (invalid permissions for mapped object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0x47c66000  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0mwsh: malloc.c:4036: _int_malloc: Assertion `(unsigned long) (size) >= (unsigned long) (nb)' failed.
+
+[WSH INTERNAL FAULT] sig 6 addr 0xf302003c13a7 pc 0x7f1c6cda4d61 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x0 pc 0x7f1c6cdf1ef8 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x41414141  pc=0x7f1c6cecc83c[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0x47c66000  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0mfree(): invalid pointer
+
+[WSH INTERNAL FAULT] sig 6 addr 0xf302003c13b4 pc 0x7f1c6cda4d61 (in libcall post-processing, not attributed to the call)
+wsh: malloc.c:2379: sysmalloc: Assertion `(old_top == initial_top (av) && old_size == 0) || ((unsigned long) (old_size) >= MINSIZE && prev_inuse (old_top) && ((unsigned long) old_end & (pagesize - 1)) == 0)' failed.
+
+[WSH INTERNAL FAULT] sig 6 addr 0xf302003c13b4 pc 0x7f1c6cda4d61 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x47c66000  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0mwsh: malloc.c:4036: _int_malloc: Assertion `(unsigned long) (size) >= (unsigned long) (nb)' failed.
+
+[WSH INTERNAL FAULT] sig 6 addr 0xf302003c13b6 pc 0x7f1c6cda4d61 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x10 pc 0x7f1c6cdf02bd (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x10  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x61616161c00  pc=0x7f1c6cecc83c[1;34m  (invalid permissions for mapped object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0x67676767000  pc=0x7f1c6cecc7ba[1;34m  (invalid permissions for mapped object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0x47c66000  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0mfree(): invalid pointer
+
+[WSH INTERNAL FAULT] sig 6 addr 0xf302003c13da pc 0x7f1c6cda4d61 (in libcall post-processing, not attributed to the call)
+wsh: malloc.c:2379: sysmalloc: Assertion `(old_top == initial_top (av) && old_size == 0) || ((unsigned long) (old_size) >= MINSIZE && prev_inuse (old_top) && ((unsigned long) old_end & (pagesize - 1)) == 0)' failed.
+
+[WSH INTERNAL FAULT] sig 6 addr 0xf302003c13da pc 0x7f1c6cda4d61 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x67676767000  pc=0x7f1c6cecc83c[1;34m  (invalid permissions for mapped object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0x100  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0xffffffff80000000  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x41414161  pc=0x7f1c6cecc7fc[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0x47c87000  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0mmunmap_chunk(): invalid pointer
+
+[WSH INTERNAL FAULT] sig 6 addr 0xf302003c13f7 pc 0x7f1c6cda4d61 (in libcall post-processing, not attributed to the call)
+malloc(): corrupted top size
+
+[WSH INTERNAL FAULT] sig 6 addr 0xf302003c13f7 pc 0x7f1c6cda4d61 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0xff  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x47c87000  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0mwsh: malloc.c:4036: _int_malloc: Assertion `(unsigned long) (size) >= (unsigned long) (nb)' failed.
+
+[WSH INTERNAL FAULT] sig 6 addr 0xf302003c13fd pc 0x7f1c6cda4d61 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x0 pc 0x7f1c6cdf1ef8 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x1  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x64  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x61616161c00  pc=0x7f1c6cecc7ba[1;34m  (invalid permissions for mapped object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0x7fffffff  pc=0x7f1c6cecc8bb[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0x67676767000  pc=0x7f1c6cecc7ba[1;34m  (invalid permissions for mapped object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x0 pc 0x4205a55f (in libcall post-processing, not attributed to the call)
+ERROR: State not recoverable (131)
+
+[1;33m[SIGSEGV]	Write	0x7fff  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0x41414141  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0x47c87000  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x0 pc 0x7f1c6cdee7b9 (in libcall post-processing, not attributed to the call)
+malloc(): corrupted top size
+
+[WSH INTERNAL FAULT] sig 6 addr 0xf302003c144f pc 0x7f1c6cda4d61 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x67676767000  pc=0x7f1c6cecc7ba[1;34m  (invalid permissions for mapped object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0x200  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x41414141  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0x100  pc=0x7f1c6cecc81c[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x41414141  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0x47c87000  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x0 pc 0x4205a55f (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x0 pc 0x7f1c6cdf1ef8 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x61616161c00  pc=0x7f1c6cecc7ba[1;34m  (invalid permissions for mapped object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0x67676767000  pc=0x7f1c6cecc7ba[1;34m  (invalid permissions for mapped object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0x47c87000  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0mfree(): invalid pointer
+
+[WSH INTERNAL FAULT] sig 6 addr 0xf302003c149d pc 0x7f1c6cda4d61 (in libcall post-processing, not attributed to the call)
+wsh: malloc.c:2379: sysmalloc: Assertion `(old_top == initial_top (av) && old_size == 0) || ((unsigned long) (old_size) >= MINSIZE && prev_inuse (old_top) && ((unsigned long) old_end & (pagesize - 1)) == 0)' failed.
+
+[WSH INTERNAL FAULT] sig 6 addr 0xf302003c149d pc 0x7f1c6cda4d61 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[WSH INTERNAL FAULT] sig 11 addr 0x0 pc 0x4205a55f (in libcall post-processing, not attributed to the call)
+ERROR: State not recoverable (131)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x0 pc 0x4205a55f (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x41414141  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0x7fff  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0x6d6d6d6dc00  pc=0x7f1c6cecc83c[1;34m  (invalid permissions for mapped object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0x7fffffff  pc=0x7f1c6cecc7ba[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)

@@ -1,0 +1,3313 @@
+jonathan@blackbox:~$ ssh -p 22 endrazine@cfarm428.cfarm.net
+Last login: Tue Dec 15 03:24:55 2026 from 2a01:cb1d:2c5:7900:8a81:706b:6063:49c2
+NetBSD 10.1 (GENERIC64) #0: Mon Dec 16 13:08:11 UTC 2024
+
+You have reached: cfarm428.cfarm.net (cfarm428.jing.rocks)
+
+gcc compile farm admin mailing list: cfarm-admins at lists.tetaneutral.net
+
+maintainer: Luke Yasuda <jing at jing.rocks> or <jing at gnu.org>
+
+gcc git repo mirror (synced every hour):
+git://git.jing.rocks/jing/gcc.git
+https://git.jing.rocks/git/jing/gcc.git
+
+This machine is behind a NAT4 because IPv4 address blocks are very expensive
+in Asia.
+mosh UDP port range for IPv4:
+cfarm420: 60000-60099
+cfarm421: 60100-60199
+cfarm422: 60200-60299
+cfarm423: 60300-60399
+cfarm424: 60400-60499
+cfarm425: 60500-60599
+cfarm426: 60600-60699
+cfarm427: 60700-60799
+cfarm428: 60800-60899
+cfarm429: 60900-60999
+cfarm430: 61000-61099
+cfarm431: 61100-61199
+cfarm432: 61200-61299
+cfarm433: 61300-61399
+cfarm434: 61400-61499
+cfarm435: 61500-61599
+cfarm436: 61600-61699
+cfarm437: 61700-61799
+cfarm438: 61800-61899
+cfarm439: 61900-61999
+cfarm440: 62000-62099
+(or you can use the default ssh and mosh ports on IPv6)
+
+Stats:
+https://portal.cfarm.net/munin/
+https://stats.jing.rocks/
+
+Machine list: https://portal.cfarm.net/machines/list/
+
+
+NetBSD 10.1 (GENERIC64) #0: Mon Dec 16 13:08:11 UTC 2024
+
+Welcome to NetBSD!
+
+cfarm428$ ls
+capstone-5.0.6-src.tar.gz wcc-git.tgz
+cfarm428$ tar -xvzf wcc-git.tgz 
+x ./wcc-git/
+x ./wcc-git/add-openbsd-arm64.py
+x ./wcc-git/.gitignore
+x ./wcc-git/bin/
+x ./wcc-git/README.md
+x ./wcc-git/fix-bsd-arm64-decode.py
+x ./wcc-git/valgrind.supp
+x ./wcc-git/LICENSE
+x ./wcc-git/fix-openbsd-arm64-recover.py
+x ./wcc-git/src/
+x ./wcc-git/src/wsh-mcp/
+x ./wcc-git/src/wsh-mcp/README.md
+x ./wcc-git/src/wsh-mcp/SKILL.md
+x ./wcc-git/src/wsh-mcp/pyproject.toml
+x ./wcc-git/src/wsh-mcp/wsh_mcp_server.py
+x ./wcc-git/src/tools/
+x ./wcc-git/src/tools/wcch
+x ./wcc-git/src/tools/Makefile
+x ./wcc-git/src/wsh/
+x ./wcc-git/src/wsh/loadblacklist.h
+x ./wcc-git/src/wsh/linenoise/
+x ./wcc-git/src/wsh/linenoise/.gitignore
+x ./wcc-git/src/wsh/linenoise/LICENSE
+x ./wcc-git/src/wsh/linenoise/example.c
+x ./wcc-git/src/wsh/linenoise/Makefile
+x ./wcc-git/src/wsh/linenoise/.git
+x ./wcc-git/src/wsh/linenoise/linenoise.c
+x ./wcc-git/src/wsh/linenoise/README.markdown
+x ./wcc-git/src/wsh/linenoise/linenoise.h
+x ./wcc-git/src/wsh/disasm.c
+x ./wcc-git/src/wsh/helper.c
+x ./wcc-git/src/wsh/demos/
+x ./wcc-git/src/wsh/demos/md5.wsh
+x ./wcc-git/src/wsh/demos/grep.wsh
+x ./wcc-git/src/wsh/demos/md5_bsd.wsh
+x ./wcc-git/src/wsh/demos/bfmap.wsh
+x ./wcc-git/src/wsh/demos/breakpoints.wsh
+x ./wcc-git/src/wsh/demos/read.wsh
+x ./wcc-git/src/wsh/demos/ls.wsh
+x ./wcc-git/src/wsh/demos/memread.wsh
+x ./wcc-git/src/wsh/demos/apache2.wsh
+x ./wcc-git/src/wsh/demos/symbols.wsh
+x ./wcc-git/src/wsh/demos/learnwitch.log
+x ./wcc-git/src/wsh/librustdemangle/
+x ./wcc-git/src/wsh/librustdemangle/src/
+x ./wcc-git/src/wsh/librustdemangle/src/lib.rs
+x ./wcc-git/src/wsh/librustdemangle/Cargo.toml
+x ./wcc-git/src/wsh/Makefile
+x ./wcc-git/src/wsh/lua/
+x ./wcc-git/src/wsh/lua/src/
+x ./wcc-git/src/wsh/lua/src/ldump.c
+x ./wcc-git/src/wsh/lua/src/lundump.c
+x ./wcc-git/src/wsh/lua/src/lua.hpp
+x ./wcc-git/src/wsh/lua/src/lctype.h
+x ./wcc-git/src/wsh/lua/src/ltm.c
+x ./wcc-git/src/wsh/lua/src/lzio.c
+x ./wcc-git/src/wsh/lua/src/loadlib.c
+x ./wcc-git/src/wsh/lua/src/lcode.h
+x ./wcc-git/src/wsh/lua/src/lbaselib.c
+x ./wcc-git/src/wsh/lua/src/lua.h
+x ./wcc-git/src/wsh/lua/src/lvm.h
+x ./wcc-git/src/wsh/lua/src/llex.h
+x ./wcc-git/src/wsh/lua/src/ldblib.c
+x ./wcc-git/src/wsh/lua/src/lgc.h
+x ./wcc-git/src/wsh/lua/src/lobject.h
+x ./wcc-git/src/wsh/lua/src/lstate.h
+x ./wcc-git/src/wsh/lua/src/lmathlib.c
+x ./wcc-git/src/wsh/lua/src/lauxlib.c
+x ./wcc-git/src/wsh/lua/src/lundump.h
+x ./wcc-git/src/wsh/lua/src/luaconf.h
+x ./wcc-git/src/wsh/lua/src/liolib.c
+x ./wcc-git/src/wsh/lua/src/linit.c
+x ./wcc-git/src/wsh/lua/src/lua.c
+x ./wcc-git/src/wsh/lua/src/llex.c
+x ./wcc-git/src/wsh/lua/src/ldo.h
+x ./wcc-git/src/wsh/lua/src/lfunc.h
+x ./wcc-git/src/wsh/lua/src/lvm.c
+x ./wcc-git/src/wsh/lua/src/lparser.h
+x ./wcc-git/src/wsh/lua/src/lparser.c
+x ./wcc-git/src/wsh/lua/src/lapi.c
+x ./wcc-git/src/wsh/lua/src/ltm.h
+x ./wcc-git/src/wsh/lua/src/lstate.c
+x ./wcc-git/src/wsh/lua/src/loslib.c
+x ./wcc-git/src/wsh/lua/src/lgc.c
+x ./wcc-git/src/wsh/lua/src/lmem.c
+x ./wcc-git/src/wsh/lua/src/lctype.c
+x ./wcc-git/src/wsh/lua/src/Makefile
+x ./wcc-git/src/wsh/lua/src/lcorolib.c
+x ./wcc-git/src/wsh/lua/src/lfunc.c
+x ./wcc-git/src/wsh/lua/src/ldebug.c
+x ./wcc-git/src/wsh/lua/src/ltable.c
+x ./wcc-git/src/wsh/lua/src/lcode.c
+x ./wcc-git/src/wsh/lua/src/ltable.h
+x ./wcc-git/src/wsh/lua/src/lopcodes.h
+x ./wcc-git/src/wsh/lua/src/luac.c
+x ./wcc-git/src/wsh/lua/src/lstring.h
+x ./wcc-git/src/wsh/lua/src/lstring.c
+x ./wcc-git/src/wsh/lua/src/ldo.c
+x ./wcc-git/src/wsh/lua/src/lmem.h
+x ./wcc-git/src/wsh/lua/src/lobject.c
+x ./wcc-git/src/wsh/lua/src/lzio.h
+x ./wcc-git/src/wsh/lua/src/ltablib.c
+x ./wcc-git/src/wsh/lua/src/lutf8lib.c
+x ./wcc-git/src/wsh/lua/src/llimits.h
+x ./wcc-git/src/wsh/lua/src/lprefix.h
+x ./wcc-git/src/wsh/lua/src/lbitlib.c
+x ./wcc-git/src/wsh/lua/src/lstrlib.c
+x ./wcc-git/src/wsh/lua/src/lualib.h
+x ./wcc-git/src/wsh/lua/src/lauxlib.h
+x ./wcc-git/src/wsh/lua/src/lopcodes.c
+x ./wcc-git/src/wsh/lua/src/lapi.h
+x ./wcc-git/src/wsh/lua/src/ldebug.h
+x ./wcc-git/src/wsh/lua/README
+x ./wcc-git/src/wsh/lua/Makefile
+x ./wcc-git/src/wsh/lua/doc/
+x ./wcc-git/src/wsh/lua/doc/contents.html
+x ./wcc-git/src/wsh/lua/doc/lua.css
+x ./wcc-git/src/wsh/lua/doc/manual.html
+x ./wcc-git/src/wsh/lua/doc/lua.1
+x ./wcc-git/src/wsh/lua/doc/readme.html
+x ./wcc-git/src/wsh/lua/doc/index.css
+x ./wcc-git/src/wsh/lua/doc/logo.gif
+x ./wcc-git/src/wsh/lua/doc/manual.css
+x ./wcc-git/src/wsh/lua/doc/osi-certified-72x60.png
+x ./wcc-git/src/wsh/lua/doc/luac.1
+x ./wcc-git/src/wsh/musl_shims.c
+x ./wcc-git/src/wsh/Makefile.orig
+x ./wcc-git/src/wsh/include/
+x ./wcc-git/src/wsh/include/libwitch/
+x ./wcc-git/src/wsh/include/libwitch/wsh_help.h
+x ./wcc-git/src/wsh/include/libwitch/mylaux.h
+x ./wcc-git/src/wsh/include/libwitch/wsh_functions.h
+x ./wcc-git/src/wsh/include/libwitch/wsh.h
+x ./wcc-git/src/wsh/include/libwitch/disasm.h
+x ./wcc-git/src/wsh/include/libwitch/sigs.h
+x ./wcc-git/src/wsh/include/libwitch/helper.h
+x ./wcc-git/src/wsh/include/lua.h
+x ./wcc-git/src/wsh/include/luaconf.h
+x ./wcc-git/src/wsh/include/colors.h
+x ./wcc-git/src/wsh/include/lualib.h
+x ./wcc-git/src/wsh/include/lauxlib.h
+x ./wcc-git/src/wsh/include/linenoise.h
+x ./wcc-git/src/wsh/script.lds
+x ./wcc-git/src/wsh/tests/
+x ./wcc-git/src/wsh/tests/sshd/
+x ./wcc-git/src/wsh/tests/sshd/ssh.c
+x ./wcc-git/src/wsh/tests/sshd/ssh.h
+x ./wcc-git/src/wsh/tests/sshd/Makefile
+x ./wcc-git/src/wsh/tests/globals/
+x ./wcc-git/src/wsh/tests/globals/symtab.wsh
+x ./wcc-git/src/wsh/tests/globals/globals_target.c
+x ./wcc-git/src/wsh/tests/globals/globals.wsh
+x ./wcc-git/src/wsh/tests/globals/Makefile
+x ./wcc-git/src/wsh/tests/globals/reify.wsh
+x ./wcc-git/src/wsh/tests/globals/globals_static.c
+x ./wcc-git/src/wsh/tests/globals/run_test.sh
+x ./wcc-git/src/wsh/tests/syscall/
+x ./wcc-git/src/wsh/tests/syscall/Makefile
+x ./wcc-git/src/wsh/tests/syscall/syscall.wsh
+x ./wcc-git/src/wsh/tests/syscall/run_test.sh
+x ./wcc-git/src/wsh/tests/apache2/
+x ./wcc-git/src/wsh/tests/apache2/Makefile
+x ./wcc-git/src/wsh/tests/apache2/ap2v.c
+x ./wcc-git/src/wsh/tests/apache2/ap.h
+x ./wcc-git/src/wsh/tests/Makefile
+x ./wcc-git/src/wsh/tests/prototypes/
+x ./wcc-git/src/wsh/tests/prototypes/prototypes.wsh
+x ./wcc-git/src/wsh/tests/prototypes/Makefile
+x ./wcc-git/src/wsh/tests/prototypes/run_test.sh
+x ./wcc-git/src/wsh/tests/sshd2/
+x ./wcc-git/src/wsh/tests/sshd2/sshd2.c
+x ./wcc-git/src/wsh/tests/sshd2/ssh.h
+x ./wcc-git/src/wsh/tests/sshd2/Makefile
+x ./wcc-git/src/wsh/wsh.c
+x ./wcc-git/src/wsh/Makefile-i386
+x ./wcc-git/src/wsh/scripts/
+x ./wcc-git/src/wsh/scripts/md5.wsh
+x ./wcc-git/src/wsh/scripts/md5_bsd.wsh
+x ./wcc-git/src/wsh/scripts/memory
+x ./wcc-git/src/wsh/scripts/INDEX
+x ./wcc-git/src/wsh/scripts/annotate
+x ./wcc-git/src/wsh/scripts/json.lua
+x ./wcc-git/src/wsh/scripts/libmain
+x ./wcc-git/src/wsh/scripts/headers
+x ./wcc-git/src/wsh/scripts/read.wsh
+x ./wcc-git/src/wsh/scripts/searchobj
+x ./wcc-git/src/wsh/scripts/print_G
+x ./wcc-git/src/wsh/scripts/dumptable
+x ./wcc-git/src/wsh/scripts/scope
+x ./wcc-git/src/wsh/scripts/map
+x ./wcc-git/src/wsh/scripts/debug
+x ./wcc-git/src/wsh/scripts/dumpbin.wsh
+x ./wcc-git/src/wsh/scripts/internals.lua
+x ./wcc-git/src/wsh/scripts/store
+x ./wcc-git/src/wsh/scripts/main.wsh
+x ./wcc-git/src/wsh/scripts/search
+x ./wcc-git/src/wsh/scripts/breakpoints
+x ./wcc-git/src/wsh/scripts/hexdump
+x ./wcc-git/src/wsh/scripts/callmain.wsh
+x ./wcc-git/src/wsh/scripts/hashing
+x ./wcc-git/src/wsh/wsh.c.orig
+x ./wcc-git/src/wsh/elfloader64.c
+x ./wcc-git/src/wsh/wshmain.c
+x ./wcc-git/src/wsh/openlibm/
+x ./wcc-git/src/wsh/openlibm/amd64/
+x ./wcc-git/src/wsh/openlibm/amd64/fenv.c
+x ./wcc-git/src/wsh/openlibm/amd64/s_llrintf.S
+x ./wcc-git/src/wsh/openlibm/amd64/bsd_fpu.h
+x ./wcc-git/src/wsh/openlibm/amd64/Make.files
+x ./wcc-git/src/wsh/openlibm/amd64/e_sqrtf.S
+x ./wcc-git/src/wsh/openlibm/amd64/e_remainder.S
+x ./wcc-git/src/wsh/openlibm/amd64/e_fmodf.S
+x ./wcc-git/src/wsh/openlibm/amd64/bsd_ieeefp.h
+x ./wcc-git/src/wsh/openlibm/amd64/s_rintl.S
+x ./wcc-git/src/wsh/openlibm/amd64/s_remquol.S
+x ./wcc-git/src/wsh/openlibm/amd64/e_fmodl.S
+x ./wcc-git/src/wsh/openlibm/amd64/s_scalbn.S
+x ./wcc-git/src/wsh/openlibm/amd64/s_logbl.S
+x ./wcc-git/src/wsh/openlibm/amd64/s_lrintl.S
+x ./wcc-git/src/wsh/openlibm/amd64/e_remainderl.S
+x ./wcc-git/src/wsh/openlibm/amd64/bsd_asm.h
+x ./wcc-git/src/wsh/openlibm/amd64/s_lrintf.S
+x ./wcc-git/src/wsh/openlibm/amd64/s_lrint.S
+x ./wcc-git/src/wsh/openlibm/amd64/s_scalbnl.S
+x ./wcc-git/src/wsh/openlibm/amd64/s_remquof.S
+x ./wcc-git/src/wsh/openlibm/amd64/s_scalbnf.S
+x ./wcc-git/src/wsh/openlibm/amd64/s_llrint.S
+x ./wcc-git/src/wsh/openlibm/amd64/e_sqrt.S
+x ./wcc-git/src/wsh/openlibm/amd64/s_remquo.S
+x ./wcc-git/src/wsh/openlibm/amd64/e_sqrtl.S
+x ./wcc-git/src/wsh/openlibm/amd64/s_llrintl.S
+x ./wcc-git/src/wsh/openlibm/amd64/e_fmod.S
+x ./wcc-git/src/wsh/openlibm/amd64/e_remainderf.S
+x ./wcc-git/src/wsh/openlibm/.github/
+x ./wcc-git/src/wsh/openlibm/.github/workflows/
+x ./wcc-git/src/wsh/openlibm/.github/workflows/cross-loongarch64.yml
+x ./wcc-git/src/wsh/openlibm/.github/workflows/cross.yml
+x ./wcc-git/src/wsh/openlibm/.github/workflows/ci.yml
+x ./wcc-git/src/wsh/openlibm/.github/dependabot.yml
+x ./wcc-git/src/wsh/openlibm/test/
+x ./wcc-git/src/wsh/openlibm/test/libm-bench.cpp
+x ./wcc-git/src/wsh/openlibm/test/test-double.c
+x ./wcc-git/src/wsh/openlibm/test/libm-test-ulps.h
+x ./wcc-git/src/wsh/openlibm/test/.gitignore
+x ./wcc-git/src/wsh/openlibm/test/libm-test.c
+x ./wcc-git/src/wsh/openlibm/test/test-float.c
+x ./wcc-git/src/wsh/openlibm/test/Makefile
+x ./wcc-git/src/wsh/openlibm/test/inf_torture.c
+x ./wcc-git/src/wsh/openlibm/test/test-211.c
+x ./wcc-git/src/wsh/openlibm/ld128/
+x ./wcc-git/src/wsh/openlibm/ld128/e_coshl.c
+x ./wcc-git/src/wsh/openlibm/ld128/k_sinl.c
+x ./wcc-git/src/wsh/openlibm/ld128/e_acoshl.c
+x ./wcc-git/src/wsh/openlibm/ld128/Make.files
+x ./wcc-git/src/wsh/openlibm/ld128/s_exp2l.c
+x ./wcc-git/src/wsh/openlibm/ld128/e_fmodl.c
+x ./wcc-git/src/wsh/openlibm/ld128/s_remquol.c
+x ./wcc-git/src/wsh/openlibm/ld128/e_tgammal.c
+x ./wcc-git/src/wsh/openlibm/ld128/s_ceill.c
+x ./wcc-git/src/wsh/openlibm/ld128/s_nexttoward.c
+x ./wcc-git/src/wsh/openlibm/ld128/s_modfl.c
+x ./wcc-git/src/wsh/openlibm/ld128/s_floorl.c
+x ./wcc-git/src/wsh/openlibm/ld128/k_tanl.c
+x ./wcc-git/src/wsh/openlibm/ld128/e_sinhl.c
+x ./wcc-git/src/wsh/openlibm/ld128/s_truncl.c
+x ./wcc-git/src/wsh/openlibm/ld128/invtrig.h
+x ./wcc-git/src/wsh/openlibm/ld128/s_nexttowardf.c
+x ./wcc-git/src/wsh/openlibm/ld128/k_cosl.c
+x ./wcc-git/src/wsh/openlibm/ld128/s_nextafterl.c
+x ./wcc-git/src/wsh/openlibm/ld128/e_hypotl.c
+x ./wcc-git/src/wsh/openlibm/ld128/e_powl.c
+x ./wcc-git/src/wsh/openlibm/ld128/invtrig.c
+x ./wcc-git/src/wsh/openlibm/ld128/s_asinhl.c
+x ./wcc-git/src/wsh/openlibm/ld128/s_tanhl.c
+x ./wcc-git/src/wsh/openlibm/ld128/e_logl.c
+x ./wcc-git/src/wsh/openlibm/ld128/e_atanhl.c
+x ./wcc-git/src/wsh/openlibm/ld128/e_expl.c
+x ./wcc-git/src/wsh/openlibm/ld128/s_erfl.c
+x ./wcc-git/src/wsh/openlibm/ld128/s_expm1l.c
+x ./wcc-git/src/wsh/openlibm/ld128/e_log10l.c
+x ./wcc-git/src/wsh/openlibm/ld128/e_lgammal_r.c
+x ./wcc-git/src/wsh/openlibm/ld128/s_log1pl.c
+x ./wcc-git/src/wsh/openlibm/ld128/e_log2l.c
+x ./wcc-git/src/wsh/openlibm/ld128/s_nanl.c
+x ./wcc-git/src/wsh/openlibm/ld128/e_rem_pio2l.h
+x ./wcc-git/src/wsh/openlibm/.gitignore
+x ./wcc-git/src/wsh/openlibm/README.md
+x ./wcc-git/src/wsh/openlibm/i387/
+x ./wcc-git/src/wsh/openlibm/i387/fenv.c
+x ./wcc-git/src/wsh/openlibm/i387/s_truncf.S
+x ./wcc-git/src/wsh/openlibm/i387/s_logb.S
+x ./wcc-git/src/wsh/openlibm/i387/s_llrintf.S
+x ./wcc-git/src/wsh/openlibm/i387/s_sin.S
+x ./wcc-git/src/wsh/openlibm/i387/Make.files
+x ./wcc-git/src/wsh/openlibm/i387/s_trunc.S
+x ./wcc-git/src/wsh/openlibm/i387/e_sqrtf.S
+x ./wcc-git/src/wsh/openlibm/i387/s_logbf.S
+x ./wcc-git/src/wsh/openlibm/i387/s_cos.S
+x ./wcc-git/src/wsh/openlibm/i387/e_log10f.S
+x ./wcc-git/src/wsh/openlibm/i387/s_ceil.S
+x ./wcc-git/src/wsh/openlibm/i387/e_remainder.S
+x ./wcc-git/src/wsh/openlibm/i387/s_floor.S
+x ./wcc-git/src/wsh/openlibm/i387/bsd_ieeefp.h
+x ./wcc-git/src/wsh/openlibm/i387/s_rintl.S
+x ./wcc-git/src/wsh/openlibm/i387/s_remquol.S
+x ./wcc-git/src/wsh/openlibm/i387/s_scalbn.S
+x ./wcc-git/src/wsh/openlibm/i387/s_copysign.S
+x ./wcc-git/src/wsh/openlibm/i387/s_rint.S
+x ./wcc-git/src/wsh/openlibm/i387/s_logbl.S
+x ./wcc-git/src/wsh/openlibm/i387/s_copysignf.S
+x ./wcc-git/src/wsh/openlibm/i387/s_lrintl.S
+x ./wcc-git/src/wsh/openlibm/i387/s_floorf.S
+x ./wcc-git/src/wsh/openlibm/i387/e_remainderl.S
+x ./wcc-git/src/wsh/openlibm/i387/bsd_asm.h
+x ./wcc-git/src/wsh/openlibm/i387/s_lrintf.S
+x ./wcc-git/src/wsh/openlibm/i387/s_lrint.S
+x ./wcc-git/src/wsh/openlibm/i387/osx_asm.h
+x ./wcc-git/src/wsh/openlibm/i387/s_scalbnl.S
+x ./wcc-git/src/wsh/openlibm/i387/s_remquof.S
+x ./wcc-git/src/wsh/openlibm/i387/s_scalbnf.S
+x ./wcc-git/src/wsh/openlibm/i387/s_llrint.S
+x ./wcc-git/src/wsh/openlibm/i387/invtrig.c
+x ./wcc-git/src/wsh/openlibm/i387/s_ceilf.S
+x ./wcc-git/src/wsh/openlibm/i387/e_log.S
+x ./wcc-git/src/wsh/openlibm/i387/e_sqrt.S
+x ./wcc-git/src/wsh/openlibm/i387/s_copysignl.S
+x ./wcc-git/src/wsh/openlibm/i387/s_truncl.S
+x ./wcc-git/src/wsh/openlibm/i387/e_logf.S
+x ./wcc-git/src/wsh/openlibm/i387/s_tan.S
+x ./wcc-git/src/wsh/openlibm/i387/e_log10.S
+x ./wcc-git/src/wsh/openlibm/i387/s_remquo.S
+x ./wcc-git/src/wsh/openlibm/i387/e_sqrtl.S
+x ./wcc-git/src/wsh/openlibm/i387/s_llrintl.S
+x ./wcc-git/src/wsh/openlibm/i387/e_fmod.S
+x ./wcc-git/src/wsh/openlibm/i387/bsd_npx.h
+x ./wcc-git/src/wsh/openlibm/i387/s_rintf.S
+x ./wcc-git/src/wsh/openlibm/i387/e_exp.S
+x ./wcc-git/src/wsh/openlibm/i387/s_floorl.S
+x ./wcc-git/src/wsh/openlibm/i387/s_ceill.S
+x ./wcc-git/src/wsh/openlibm/i387/e_remainderf.S
+x ./wcc-git/src/wsh/openlibm/arm/
+x ./wcc-git/src/wsh/openlibm/arm/fenv.c
+x ./wcc-git/src/wsh/openlibm/arm/Make.files
+x ./wcc-git/src/wsh/openlibm/src/
+x ./wcc-git/src/wsh/openlibm/src/e_lgammaf_r.c
+x ./wcc-git/src/wsh/openlibm/src/s_fabsl.c
+x ./wcc-git/src/wsh/openlibm/src/k_tanf.c
+x ./wcc-git/src/wsh/openlibm/src/s_conjf.c
+x ./wcc-git/src/wsh/openlibm/src/s_asinhf.c
+x ./wcc-git/src/wsh/openlibm/src/s_nextafter.c
+x ./wcc-git/src/wsh/openlibm/src/s_lroundf.c
+x ./wcc-git/src/wsh/openlibm/src/s_round.c
+x ./wcc-git/src/wsh/openlibm/src/s_erf.c
+x ./wcc-git/src/wsh/openlibm/src/s_roundl.c
+x ./wcc-git/src/wsh/openlibm/src/e_jnf.c
+x ./wcc-git/src/wsh/openlibm/src/powerpc_fpmath.h
+x ./wcc-git/src/wsh/openlibm/src/e_acosh.c
+x ./wcc-git/src/wsh/openlibm/src/s_fabs.c
+x ./wcc-git/src/wsh/openlibm/src/s_fmal.c
+x ./wcc-git/src/wsh/openlibm/src/e_jn.c
+x ./wcc-git/src/wsh/openlibm/src/s_lrintl.c
+x ./wcc-git/src/wsh/openlibm/src/e_atan2.c
+x ./wcc-git/src/wsh/openlibm/src/e_asinl.c
+x ./wcc-git/src/wsh/openlibm/src/s_llroundf.c
+x ./wcc-git/src/wsh/openlibm/src/s_fma.c
+x ./wcc-git/src/wsh/openlibm/src/Make.files
+x ./wcc-git/src/wsh/openlibm/src/e_remainderf.c
+x ./wcc-git/src/wsh/openlibm/src/s_modf.c
+x ./wcc-git/src/wsh/openlibm/src/w_cabsl.c
+x ./wcc-git/src/wsh/openlibm/src/s_casinh.c
+x ./wcc-git/src/wsh/openlibm/src/s_cbrtl.c
+x ./wcc-git/src/wsh/openlibm/src/e_sinhf.c
+x ./wcc-git/src/wsh/openlibm/src/e_atan2l.c
+x ./wcc-git/src/wsh/openlibm/src/k_log.h
+x ./wcc-git/src/wsh/openlibm/src/s_cpow.c
+x ./wcc-git/src/wsh/openlibm/src/s_clogf.c
+x ./wcc-git/src/wsh/openlibm/src/w_cabsf.c
+x ./wcc-git/src/wsh/openlibm/src/s_sinl.c
+x ./wcc-git/src/wsh/openlibm/src/s_ccosf.c
+x ./wcc-git/src/wsh/openlibm/src/e_fmodl.c
+x ./wcc-git/src/wsh/openlibm/src/s_clogl.c
+x ./wcc-git/src/wsh/openlibm/src/s_cexpl.c
+x ./wcc-git/src/wsh/openlibm/src/s_catanhf.c
+x ./wcc-git/src/wsh/openlibm/src/s_rintf.c
+x ./wcc-git/src/wsh/openlibm/src/s_frexpf.c
+x ./wcc-git/src/wsh/openlibm/src/cdefs-compat.h
+x ./wcc-git/src/wsh/openlibm/src/s_log1pf.c
+x ./wcc-git/src/wsh/openlibm/src/s_ilogbl.c
+x ./wcc-git/src/wsh/openlibm/src/e_coshf.c
+x ./wcc-git/src/wsh/openlibm/src/s_tanf.c
+x ./wcc-git/src/wsh/openlibm/src/s_fdim.c
+x ./wcc-git/src/wsh/openlibm/src/math_private_openbsd.h
+x ./wcc-git/src/wsh/openlibm/src/s_cacosl.c
+x ./wcc-git/src/wsh/openlibm/src/s_cabsl.c
+x ./wcc-git/src/wsh/openlibm/src/common.c
+x ./wcc-git/src/wsh/openlibm/src/s_cexp.c
+x ./wcc-git/src/wsh/openlibm/src/e_acosl.c
+x ./wcc-git/src/wsh/openlibm/src/s_cacosh.c
+x ./wcc-git/src/wsh/openlibm/src/e_sqrtl.c
+x ./wcc-git/src/wsh/openlibm/src/s_scalbln.c
+x ./wcc-git/src/wsh/openlibm/src/s_floorf.c
+x ./wcc-git/src/wsh/openlibm/src/e_asin.c
+x ./wcc-git/src/wsh/openlibm/src/e_atanhf.c
+x ./wcc-git/src/wsh/openlibm/src/s_ceilf.c
+x ./wcc-git/src/wsh/openlibm/src/bsd_cdefs.h
+x ./wcc-git/src/wsh/openlibm/src/s_copysign.c
+x ./wcc-git/src/wsh/openlibm/src/s_remquol.c
+x ./wcc-git/src/wsh/openlibm/src/s_catanf.c
+x ./wcc-git/src/wsh/openlibm/src/e_lgammal.c
+x ./wcc-git/src/wsh/openlibm/src/s_csinhl.c
+x ./wcc-git/src/wsh/openlibm/src/s_llrint.c
+x ./wcc-git/src/wsh/openlibm/src/s_creall.c
+x ./wcc-git/src/wsh/openlibm/src/s_rintl.c
+x ./wcc-git/src/wsh/openlibm/src/s_ceill.c
+x ./wcc-git/src/wsh/openlibm/src/s_isinf.c
+x ./wcc-git/src/wsh/openlibm/src/s_fmaxl.c
+x ./wcc-git/src/wsh/openlibm/src/aarch64_fpmath.h
+x ./wcc-git/src/wsh/openlibm/src/s_fmaxf.c
+x ./wcc-git/src/wsh/openlibm/src/e_logf.c
+x ./wcc-git/src/wsh/openlibm/src/i386_fpmath.h
+x ./wcc-git/src/wsh/openlibm/src/s_nexttoward.c
+x ./wcc-git/src/wsh/openlibm/src/e_sqrtf.c
+x ./wcc-git/src/wsh/openlibm/src/s_logbf.c
+x ./wcc-git/src/wsh/openlibm/src/s_csin.c
+x ./wcc-git/src/wsh/openlibm/src/s_modfl.c
+x ./wcc-git/src/wsh/openlibm/src/k_rem_pio2.c
+x ./wcc-git/src/wsh/openlibm/src/e_exp.c
+x ./wcc-git/src/wsh/openlibm/src/s_llrintf.c
+x ./wcc-git/src/wsh/openlibm/src/s_expm1.c
+x ./wcc-git/src/wsh/openlibm/src/s_csinhf.c
+x ./wcc-git/src/wsh/openlibm/src/s_ccosh.c
+x ./wcc-git/src/wsh/openlibm/src/s_cosf.c
+x ./wcc-git/src/wsh/openlibm/src/e_fmod.c
+x ./wcc-git/src/wsh/openlibm/src/s_fminf.c
+x ./wcc-git/src/wsh/openlibm/src/e_j0f.c
+x ./wcc-git/src/wsh/openlibm/src/e_sinh.c
+x ./wcc-git/src/wsh/openlibm/src/e_rem_pio2f.c
+x ./wcc-git/src/wsh/openlibm/src/s_scalbnl.c
+x ./wcc-git/src/wsh/openlibm/src/s_cimagf.c
+x ./wcc-git/src/wsh/openlibm/src/s_isfinite.c
+x ./wcc-git/src/wsh/openlibm/src/k_expf.c
+x ./wcc-git/src/wsh/openlibm/src/s_cacoshf.c
+x ./wcc-git/src/wsh/openlibm/src/riscv_fpmath.h
+x ./wcc-git/src/wsh/openlibm/src/s_truncf.c
+x ./wcc-git/src/wsh/openlibm/src/s_atanf.c
+x ./wcc-git/src/wsh/openlibm/src/s_floorl.c
+x ./wcc-git/src/wsh/openlibm/src/s_crealf.c
+x ./wcc-git/src/wsh/openlibm/src/k_exp.c
+x ./wcc-git/src/wsh/openlibm/src/s_cpowf.c
+x ./wcc-git/src/wsh/openlibm/src/e_fmodf.c
+x ./wcc-git/src/wsh/openlibm/src/s_fpclassify.c
+x ./wcc-git/src/wsh/openlibm/src/s_lrint.c
+x ./wcc-git/src/wsh/openlibm/src/s_isnormal.c
+x ./wcc-git/src/wsh/openlibm/src/s_frexp.c
+x ./wcc-git/src/wsh/openlibm/src/s_clog.c
+x ./wcc-git/src/wsh/openlibm/src/s_nextafterf.c
+x ./wcc-git/src/wsh/openlibm/src/s_ctan.c
+x ./wcc-git/src/wsh/openlibm/src/s_cbrtf.c
+x ./wcc-git/src/wsh/openlibm/src/types-compat.h
+x ./wcc-git/src/wsh/openlibm/src/math_private.h
+x ./wcc-git/src/wsh/openlibm/src/s_catan.c
+x ./wcc-git/src/wsh/openlibm/src/s_asinh.c
+x ./wcc-git/src/wsh/openlibm/src/s_nearbyint.c
+x ./wcc-git/src/wsh/openlibm/src/s_ctanf.c
+x ./wcc-git/src/wsh/openlibm/src/s_truncl.c
+x ./wcc-git/src/wsh/openlibm/src/s_llroundl.c
+x ./wcc-git/src/wsh/openlibm/src/s_nexttowardf.c
+x ./wcc-git/src/wsh/openlibm/src/amd64_fpmath.h
+x ./wcc-git/src/wsh/openlibm/src/s_tanhf.c
+x ./wcc-git/src/wsh/openlibm/src/s_fabsf.c
+x ./wcc-git/src/wsh/openlibm/src/e_pow.c
+x ./wcc-git/src/wsh/openlibm/src/s_ctanhf.c
+x ./wcc-git/src/wsh/openlibm/src/e_lgamma_r.c
+x ./wcc-git/src/wsh/openlibm/src/s_lroundl.c
+x ./wcc-git/src/wsh/openlibm/src/s_tgammaf.c
+x ./wcc-git/src/wsh/openlibm/src/s_casinf.c
+x ./wcc-git/src/wsh/openlibm/src/e_log10.c
+x ./wcc-git/src/wsh/openlibm/src/e_log2.c
+x ./wcc-git/src/wsh/openlibm/src/s_nextafterl.c
+x ./wcc-git/src/wsh/openlibm/src/e_hypotl.c
+x ./wcc-git/src/wsh/openlibm/src/s_lround.c
+x ./wcc-git/src/wsh/openlibm/src/s_ilogbf.c
+x ./wcc-git/src/wsh/openlibm/src/s_rint.c
+x ./wcc-git/src/wsh/openlibm/src/e_asinf.c
+x ./wcc-git/src/wsh/openlibm/src/e_powf.c
+x ./wcc-git/src/wsh/openlibm/src/e_rem_pio2.c
+x ./wcc-git/src/wsh/openlibm/src/s_tan.c
+x ./wcc-git/src/wsh/openlibm/src/s_casinhl.c
+x ./wcc-git/src/wsh/openlibm/src/s_remquof.c
+x ./wcc-git/src/wsh/openlibm/src/s_cabs.c
+x ./wcc-git/src/wsh/openlibm/src/s_cproj.c
+x ./wcc-git/src/wsh/openlibm/src/s_ctanhl.c
+x ./wcc-git/src/wsh/openlibm/src/e_acos.c
+x ./wcc-git/src/wsh/openlibm/src/s_log1p.c
+x ./wcc-git/src/wsh/openlibm/src/s_atanl.c
+x ./wcc-git/src/wsh/openlibm/src/s_csqrt.c
+x ./wcc-git/src/wsh/openlibm/src/e_j1f.c
+x ./wcc-git/src/wsh/openlibm/src/k_cosf.c
+x ./wcc-git/src/wsh/openlibm/src/s_fminl.c
+x ./wcc-git/src/wsh/openlibm/src/s_modff.c
+x ./wcc-git/src/wsh/openlibm/src/e_sqrt.c
+x ./wcc-git/src/wsh/openlibm/src/s_tanh.c
+x ./wcc-git/src/wsh/openlibm/src/s_csqrtl.c
+x ./wcc-git/src/wsh/openlibm/src/e_hypot.c
+x ./wcc-git/src/wsh/openlibm/src/s_cabsf.c
+x ./wcc-git/src/wsh/openlibm/src/s_roundf.c
+x ./wcc-git/src/wsh/openlibm/src/s_cargl.c
+x ./wcc-git/src/wsh/openlibm/src/s_cargf.c
+x ./wcc-git/src/wsh/openlibm/src/s_catanh.c
+x ./wcc-git/src/wsh/openlibm/src/s_frexpl.c
+x ./wcc-git/src/wsh/openlibm/src/s_casin.c
+x ./wcc-git/src/wsh/openlibm/src/k_cos.c
+x ./wcc-git/src/wsh/openlibm/src/s_signgam.c
+x ./wcc-git/src/wsh/openlibm/src/fpmath.h
+x ./wcc-git/src/wsh/openlibm/src/s_logbl.c
+x ./wcc-git/src/wsh/openlibm/src/s_logb.c
+x ./wcc-git/src/wsh/openlibm/src/s390_fpmath.h
+x ./wcc-git/src/wsh/openlibm/src/s_ilogb.c
+x ./wcc-git/src/wsh/openlibm/src/s_cpowl.c
+x ./wcc-git/src/wsh/openlibm/src/s_ceil.c
+x ./wcc-git/src/wsh/openlibm/src/loongarch64_fpmath.h
+x ./wcc-git/src/wsh/openlibm/src/e_acoshf.c
+x ./wcc-git/src/wsh/openlibm/src/s_conjl.c
+x ./wcc-git/src/wsh/openlibm/src/s_signbit.c
+x ./wcc-git/src/wsh/openlibm/src/s_cos.c
+x ./wcc-git/src/wsh/openlibm/src/s_scalbn.c
+x ./wcc-git/src/wsh/openlibm/src/s_fmaf.c
+x ./wcc-git/src/wsh/openlibm/src/s_ccos.c
+x ./wcc-git/src/wsh/openlibm/src/s_casinhf.c
+x ./wcc-git/src/wsh/openlibm/src/s_cacosf.c
+x ./wcc-git/src/wsh/openlibm/src/e_acosf.c
+x ./wcc-git/src/wsh/openlibm/src/e_j0.c
+x ./wcc-git/src/wsh/openlibm/src/s_ccoshl.c
+x ./wcc-git/src/wsh/openlibm/src/w_cabs.c
+x ./wcc-git/src/wsh/openlibm/src/s_sincosl.c
+x ./wcc-git/src/wsh/openlibm/src/e_atanh.c
+x ./wcc-git/src/wsh/openlibm/src/e_atan2f.c
+x ./wcc-git/src/wsh/openlibm/src/s_conj.c
+x ./wcc-git/src/wsh/openlibm/src/e_remainderl.c
+x ./wcc-git/src/wsh/openlibm/src/k_sin.c
+x ./wcc-git/src/wsh/openlibm/src/s_cprojf.c
+x ./wcc-git/src/wsh/openlibm/src/s_expm1f.c
+x ./wcc-git/src/wsh/openlibm/src/s_llround.c
+x ./wcc-git/src/wsh/openlibm/src/k_logf.h
+x ./wcc-git/src/wsh/openlibm/src/s_cimag.c
+x ./wcc-git/src/wsh/openlibm/src/s_sincosf.c
+x ./wcc-git/src/wsh/openlibm/src/s_catanhl.c
+x ./wcc-git/src/wsh/openlibm/src/s_creal.c
+x ./wcc-git/src/wsh/openlibm/src/s_csinf.c
+x ./wcc-git/src/wsh/openlibm/src/s_nan.c
+x ./wcc-git/src/wsh/openlibm/src/s_trunc.c
+x ./wcc-git/src/wsh/openlibm/src/s_exp2.c
+x ./wcc-git/src/wsh/openlibm/src/s_ccosl.c
+x ./wcc-git/src/wsh/openlibm/src/s_ctanl.c
+x ./wcc-git/src/wsh/openlibm/src/s_erff.c
+x ./wcc-git/src/wsh/openlibm/src/s_carg.c
+x ./wcc-git/src/wsh/openlibm/src/e_remainder.c
+x ./wcc-git/src/wsh/openlibm/src/s_fmax.c
+x ./wcc-git/src/wsh/openlibm/src/s_csinh.c
+x ./wcc-git/src/wsh/openlibm/src/e_log10f.c
+x ./wcc-git/src/wsh/openlibm/src/s_remquo.c
+x ./wcc-git/src/wsh/openlibm/src/s_scalbnf.c
+x ./wcc-git/src/wsh/openlibm/src/e_lgamma.c
+x ./wcc-git/src/wsh/openlibm/src/s_isnan.c
+x ./wcc-git/src/wsh/openlibm/src/k_tan.c
+x ./wcc-git/src/wsh/openlibm/src/s_cosl.c
+x ./wcc-git/src/wsh/openlibm/src/s_sin.c
+x ./wcc-git/src/wsh/openlibm/src/s_cacoshl.c
+x ./wcc-git/src/wsh/openlibm/src/s_copysignl.c
+x ./wcc-git/src/wsh/openlibm/src/s_atan.c
+x ./wcc-git/src/wsh/openlibm/src/mips_fpmath.h
+x ./wcc-git/src/wsh/openlibm/src/s_csqrtf.c
+x ./wcc-git/src/wsh/openlibm/src/e_lgammaf.c
+x ./wcc-git/src/wsh/openlibm/src/s_cacos.c
+x ./wcc-git/src/wsh/openlibm/src/s_llrintl.c
+x ./wcc-git/src/wsh/openlibm/src/e_log2f.c
+x ./wcc-git/src/wsh/openlibm/src/s_lrintf.c
+x ./wcc-git/src/wsh/openlibm/src/s_tanl.c
+x ./wcc-git/src/wsh/openlibm/src/polevll.c
+x ./wcc-git/src/wsh/openlibm/src/s_cbrt.c
+x ./wcc-git/src/wsh/openlibm/src/s_exp2f.c
+x ./wcc-git/src/wsh/openlibm/src/s_cimagl.c
+x ./wcc-git/src/wsh/openlibm/src/e_cosh.c
+x ./wcc-git/src/wsh/openlibm/src/s_fmin.c
+x ./wcc-git/src/wsh/openlibm/src/s_floor.c
+x ./wcc-git/src/wsh/openlibm/src/s_sincos.c
+x ./wcc-git/src/wsh/openlibm/src/s_catanl.c
+x ./wcc-git/src/wsh/openlibm/src/s_ctanh.c
+x ./wcc-git/src/wsh/openlibm/src/s_cprojl.c
+x ./wcc-git/src/wsh/openlibm/src/s_csinl.c
+x ./wcc-git/src/wsh/openlibm/src/k_sinf.c
+x ./wcc-git/src/wsh/openlibm/src/e_hypotf.c
+x ./wcc-git/src/wsh/openlibm/src/e_expf.c
+x ./wcc-git/src/wsh/openlibm/src/s_casinl.c
+x ./wcc-git/src/wsh/openlibm/src/s_ccoshf.c
+x ./wcc-git/src/wsh/openlibm/src/s_sinf.c
+x ./wcc-git/src/wsh/openlibm/src/e_log.c
+x ./wcc-git/src/wsh/openlibm/src/s_cexpf.c
+x ./wcc-git/src/wsh/openlibm/src/s_copysignf.c
+x ./wcc-git/src/wsh/openlibm/src/e_j1.c
+x ./wcc-git/src/wsh/openlibm/bsdsrc/
+x ./wcc-git/src/wsh/openlibm/bsdsrc/Make.files
+x ./wcc-git/src/wsh/openlibm/bsdsrc/b_tgamma.c
+x ./wcc-git/src/wsh/openlibm/bsdsrc/b_exp.c
+x ./wcc-git/src/wsh/openlibm/bsdsrc/b_log.c
+x ./wcc-git/src/wsh/openlibm/bsdsrc/mathimpl.h
+x ./wcc-git/src/wsh/openlibm/loongarch64/
+x ./wcc-git/src/wsh/openlibm/loongarch64/fenv.c
+x ./wcc-git/src/wsh/openlibm/loongarch64/Make.files
+x ./wcc-git/src/wsh/openlibm/Makefile
+x ./wcc-git/src/wsh/openlibm/.git
+x ./wcc-git/src/wsh/openlibm/s390/
+x ./wcc-git/src/wsh/openlibm/s390/fenv.c
+x ./wcc-git/src/wsh/openlibm/s390/Make.files
+x ./wcc-git/src/wsh/openlibm/include/
+x ./wcc-git/src/wsh/openlibm/include/openlibm_fenv_arm.h
+x ./wcc-git/src/wsh/openlibm/include/openlibm_fenv.h
+x ./wcc-git/src/wsh/openlibm/include/openlibm_math.h
+x ./wcc-git/src/wsh/openlibm/include/openlibm_defs.h
+x ./wcc-git/src/wsh/openlibm/include/openlibm.h
+x ./wcc-git/src/wsh/openlibm/include/openlibm_fenv_i387.h
+x ./wcc-git/src/wsh/openlibm/include/openlibm_fenv_powerpc.h
+x ./wcc-git/src/wsh/openlibm/include/openlibm_fenv_s390.h
+x ./wcc-git/src/wsh/openlibm/include/openlibm_complex.h
+x ./wcc-git/src/wsh/openlibm/include/openlibm_fenv_amd64.h
+x ./wcc-git/src/wsh/openlibm/include/openlibm_fenv_mips.h
+x ./wcc-git/src/wsh/openlibm/include/openlibm_fenv_aarch64.h
+x ./wcc-git/src/wsh/openlibm/include/openlibm_fenv_loongarch64.h
+x ./wcc-git/src/wsh/openlibm/include/openlibm_fenv_riscv.h
+x ./wcc-git/src/wsh/openlibm/LICENSE.md
+x ./wcc-git/src/wsh/openlibm/wasm32/
+x ./wcc-git/src/wsh/openlibm/wasm32/stdint.h
+x ./wcc-git/src/wsh/openlibm/wasm32/Make.files
+x ./wcc-git/src/wsh/openlibm/wasm32/limits.h
+x ./wcc-git/src/wsh/openlibm/wasm32/assert.h
+x ./wcc-git/src/wsh/openlibm/wasm32/float.h
+x ./wcc-git/src/wsh/openlibm/mips/
+x ./wcc-git/src/wsh/openlibm/mips/fenv.c
+x ./wcc-git/src/wsh/openlibm/mips/Make.files
+x ./wcc-git/src/wsh/openlibm/mips/fenv-softfloat.h
+x ./wcc-git/src/wsh/openlibm/Make.inc
+x ./wcc-git/src/wsh/openlibm/openlibm.pc.in
+x ./wcc-git/src/wsh/openlibm/riscv64/
+x ./wcc-git/src/wsh/openlibm/riscv64/fenv.c
+x ./wcc-git/src/wsh/openlibm/riscv64/Make.files
+x ./wcc-git/src/wsh/openlibm/powerpc/
+x ./wcc-git/src/wsh/openlibm/powerpc/fenv.c
+x ./wcc-git/src/wsh/openlibm/powerpc/Make.files
+x ./wcc-git/src/wsh/openlibm/CMakeLists.txt
+x ./wcc-git/src/wsh/openlibm/aarch64/
+x ./wcc-git/src/wsh/openlibm/aarch64/fenv.c
+x ./wcc-git/src/wsh/openlibm/aarch64/Make.files
+x ./wcc-git/src/wsh/openlibm/ld80/
+x ./wcc-git/src/wsh/openlibm/ld80/e_coshl.c
+x ./wcc-git/src/wsh/openlibm/ld80/k_sinl.c
+x ./wcc-git/src/wsh/openlibm/ld80/e_acoshl.c
+x ./wcc-git/src/wsh/openlibm/ld80/Make.files
+x ./wcc-git/src/wsh/openlibm/ld80/s_exp2l.c
+x ./wcc-git/src/wsh/openlibm/ld80/e_fmodl.c
+x ./wcc-git/src/wsh/openlibm/ld80/s_remquol.c
+x ./wcc-git/src/wsh/openlibm/ld80/e_tgammal.c
+x ./wcc-git/src/wsh/openlibm/ld80/s_ceill.c
+x ./wcc-git/src/wsh/openlibm/ld80/s_nexttoward.c
+x ./wcc-git/src/wsh/openlibm/ld80/s_modfl.c
+x ./wcc-git/src/wsh/openlibm/ld80/s_floorl.c
+x ./wcc-git/src/wsh/openlibm/ld80/k_tanl.c
+x ./wcc-git/src/wsh/openlibm/ld80/e_sinhl.c
+x ./wcc-git/src/wsh/openlibm/ld80/s_truncl.c
+x ./wcc-git/src/wsh/openlibm/ld80/invtrig.h
+x ./wcc-git/src/wsh/openlibm/ld80/s_nexttowardf.c
+x ./wcc-git/src/wsh/openlibm/ld80/k_cosl.c
+x ./wcc-git/src/wsh/openlibm/ld80/s_nextafterl.c
+x ./wcc-git/src/wsh/openlibm/ld80/e_hypotl.c
+x ./wcc-git/src/wsh/openlibm/ld80/e_powl.c
+x ./wcc-git/src/wsh/openlibm/ld80/invtrig.c
+x ./wcc-git/src/wsh/openlibm/ld80/s_asinhl.c
+x ./wcc-git/src/wsh/openlibm/ld80/s_tanhl.c
+x ./wcc-git/src/wsh/openlibm/ld80/e_logl.c
+x ./wcc-git/src/wsh/openlibm/ld80/e_atanhl.c
+x ./wcc-git/src/wsh/openlibm/ld80/e_expl.c
+x ./wcc-git/src/wsh/openlibm/ld80/s_erfl.c
+x ./wcc-git/src/wsh/openlibm/ld80/s_expm1l.c
+x ./wcc-git/src/wsh/openlibm/ld80/e_log10l.c
+x ./wcc-git/src/wsh/openlibm/ld80/e_lgammal_r.c
+x ./wcc-git/src/wsh/openlibm/ld80/s_log1pl.c
+x ./wcc-git/src/wsh/openlibm/ld80/e_log2l.c
+x ./wcc-git/src/wsh/openlibm/ld80/s_nanl.c
+x ./wcc-git/src/wsh/openlibm/ld80/e_rem_pio2l.h
+x ./wcc-git/src/wsh/openlibm/.mailmap
+x ./wcc-git/src/wsh/openlibm/docs/
+x ./wcc-git/src/wsh/openlibm/docs/index.html
+x ./wcc-git/src/wsh/openlibm/docs/images/
+x ./wcc-git/src/wsh/openlibm/docs/images/arrow-down.png
+x ./wcc-git/src/wsh/openlibm/docs/images/octocat-small.png
+x ./wcc-git/src/wsh/openlibm/docs/javascripts/
+x ./wcc-git/src/wsh/openlibm/docs/javascripts/scale.fix.js
+x ./wcc-git/src/wsh/openlibm/docs/CNAME
+x ./wcc-git/src/wsh/openlibm/docs/params.json
+x ./wcc-git/src/wsh/openlibm/docs/stylesheets/
+x ./wcc-git/src/wsh/openlibm/docs/stylesheets/pygment_trac.css
+x ./wcc-git/src/wsh/openlibm/docs/stylesheets/styles.css
+x ./wcc-git/src/wldd/
+x ./wcc-git/src/wldd/Makefile
+x ./wcc-git/src/wldd/wldd.c
+x ./wcc-git/src/tex/
+x ./wcc-git/src/tex/footer.tex
+x ./wcc-git/src/tex/project.cfg
+x ./wcc-git/src/tex/header.tex
+x ./wcc-git/src/tex/doxygen.sty
+x ./wcc-git/src/Makefile
+x ./wcc-git/src/wcc/
+x ./wcc-git/src/wcc/wcc.c
+x ./wcc-git/src/wcc/Makefile
+x ./wcc-git/src/wld/
+x ./wcc-git/src/wld/wld.h
+x ./wcc-git/src/wld/Makefile
+x ./wcc-git/src/wld/wld.c
+x ./wcc-git/src/wld/main.c
+x ./wcc-git/Makefile
+x ./wcc-git/.git/
+x ./wcc-git/.git/ORIG_HEAD
+x ./wcc-git/.git/objects/
+x ./wcc-git/.git/objects/5a/
+x ./wcc-git/.git/objects/5a/23d7585e7e917b639426c26695322f59ed9051
+x ./wcc-git/.git/objects/5a/1c5fda3043b29fbbb3bb94559f3fcd4a7565c4
+x ./wcc-git/.git/objects/44/
+x ./wcc-git/.git/objects/44/29cfed9db43ad2f81bc60347a169ada2fa0eff
+x ./wcc-git/.git/objects/44/e94c01a1eb9779feb9d54b7f4be55bc9758850
+x ./wcc-git/.git/objects/9d/
+x ./wcc-git/.git/objects/9d/f9f383d9015525f59f6b42e6e1db8e17aa8fa3
+x ./wcc-git/.git/objects/9d/2c700262e1282fe5f473a458c1f5cecdc76b2c
+x ./wcc-git/.git/objects/9d/3854fc3610bea68b035aabecb5b32a31136fc1
+x ./wcc-git/.git/objects/e9/
+x ./wcc-git/.git/objects/e9/a1d660ace0240cf8dce3408e90ea4efd311f20
+x ./wcc-git/.git/objects/57/
+x ./wcc-git/.git/objects/57/5d81408a03d8dc2bc9f05a010c5db26781b5fd
+x ./wcc-git/.git/objects/57/f626e8f9ce16e2e729a84f3f2520465b7751c3
+x ./wcc-git/.git/objects/57/bba67e300ebe2ff6ccfd06584721251345cd9c
+x ./wcc-git/.git/objects/af/
+x ./wcc-git/.git/objects/af/f76c1be98ecc345025963942cc72c82ff73f76
+x ./wcc-git/.git/objects/54/
+x ./wcc-git/.git/objects/54/920195a9870c0bdad4d6115ebea9ea783b557c
+x ./wcc-git/.git/objects/54/4fbd9c0d2cfa227a5279cdfcbd36d6fdc08bd3
+x ./wcc-git/.git/objects/4a/
+x ./wcc-git/.git/objects/4a/a2b82bf9dfeb865d50151e589261ba367d3e4e
+x ./wcc-git/.git/objects/4a/108ffd032a87428fd53b168d7bcad1c1bacc92
+x ./wcc-git/.git/objects/c2/
+x ./wcc-git/.git/objects/c2/9f608d8a8408c150f938930aa757824fb579bc
+x ./wcc-git/.git/objects/c2/1b183d74bb7fddc85f9aa06fb0f9cb20081a3b
+x ./wcc-git/.git/objects/c2/90c7cbc6c23e1f89161c0e55b8ab7208e34932
+x ./wcc-git/.git/objects/48/
+x ./wcc-git/.git/objects/48/ab62a7675d299c2edb46ab7734715a03bed056
+x ./wcc-git/.git/objects/48/7009fdeeb2fd4891831750df14b8f39e360855
+x ./wcc-git/.git/objects/48/1fbca125cc5f3b720b95114b72f4ce37c6406b
+x ./wcc-git/.git/objects/48/a389c3052eb830792532008eab425084be7bb2
+x ./wcc-git/.git/objects/48/52b89cf7f1fc2a5dad4e65f0b71f7145faf0d6
+x ./wcc-git/.git/objects/48/cf16a103097504fe3e288d91688408211e027e
+x ./wcc-git/.git/objects/14/
+x ./wcc-git/.git/objects/14/903029307fd96d79f3180a4ed1af2cbfee2522
+x ./wcc-git/.git/objects/14/9a1e642fa38dc6a9c71eb92a43fa6e65c63ea3
+x ./wcc-git/.git/objects/5b/
+x ./wcc-git/.git/objects/5b/90bb96c92768491d8873f3944934efe9cc0f1d
+x ./wcc-git/.git/objects/7e/
+x ./wcc-git/.git/objects/7e/df2bc2e407087e1becd5b052ce3564bf155f41
+x ./wcc-git/.git/objects/d5/
+x ./wcc-git/.git/objects/d5/cb926e2b18f3dd9b5d7fe35d4a09b1556ae6af
+x ./wcc-git/.git/objects/5d/
+x ./wcc-git/.git/objects/5d/28d9fdee1c3f1f5a61565cc107b71dbd2639ac
+x ./wcc-git/.git/objects/5d/aed08e254de8ffea3e9fe784ea4dfd744a85e7
+x ./wcc-git/.git/objects/5d/a70ff76dbdcb997e03b74053ac9d28d0a33c80
+x ./wcc-git/.git/objects/5d/f896690b41778dd0c9974ee80e78913c74f750
+x ./wcc-git/.git/objects/5d/9c332b6e36011699428b197fcd218b2e80bc3f
+x ./wcc-git/.git/objects/5d/12c504b8710f0ad32a29c616b3f54fe2ed24f3
+x ./wcc-git/.git/objects/a3/
+x ./wcc-git/.git/objects/a3/874fcffbd502c70e8fee74e82c02a1f9f5b925
+x ./wcc-git/.git/objects/a3/a049635f406d5b9df3258d9e3857e42eb54208
+x ./wcc-git/.git/objects/a3/d066804b5bfe29dff2f38a114153aa1fa9b379
+x ./wcc-git/.git/objects/a3/b22a72868d9fe6c00a12d4f4e0283cc2a4da99
+x ./wcc-git/.git/objects/a3/d8c8f23bb29252e6ebf41d5d72de2cb2ccf8da
+x ./wcc-git/.git/objects/7b/
+x ./wcc-git/.git/objects/7b/865e03a29d00d6598e2c746ba87b2b58809818
+x ./wcc-git/.git/objects/7b/822d69f364ca5a4542d7d2f2ced9b05e962b47
+x ./wcc-git/.git/objects/7b/0516ea515e51ab12ef5b3b561278df8bc17b48
+x ./wcc-git/.git/objects/27/
+x ./wcc-git/.git/objects/27/4fc7703d955082d3455c5f6878fa541d2cc47e
+x ./wcc-git/.git/objects/0a/
+x ./wcc-git/.git/objects/0a/4995d0f847ade3b0335a5a0204624242294c57
+x ./wcc-git/.git/objects/0a/ad741578e5ac77d0d89943a9d992b58767285b
+x ./wcc-git/.git/objects/68/
+x ./wcc-git/.git/objects/68/02ba364915c9958b23d249737b796ee9e33ee5
+x ./wcc-git/.git/objects/68/c1e7859b3d70e72b4d21932317a11eb40f4b5c
+x ./wcc-git/.git/objects/68/2b41c44351b33d4af403056abff651074b5155
+x ./wcc-git/.git/objects/68/cb6f341fba29fcd14a04a97679bbc978c24576
+x ./wcc-git/.git/objects/be/
+x ./wcc-git/.git/objects/be/c305a1cf90bad33d46fa8829fe6a4c973929f8
+x ./wcc-git/.git/objects/be/cf2903cec676b8f18f4fba6de4bd4a29c79d8e
+x ./wcc-git/.git/objects/38/
+x ./wcc-git/.git/objects/38/0fdd2adbda9ca009b8f3ce66e98de9bd1fd35f
+x ./wcc-git/.git/objects/38/db41d58ca52b6ff92d6e64701528d749e8a453
+x ./wcc-git/.git/objects/38/b9ce5a480110c927652928c36b03cd243eb83b
+x ./wcc-git/.git/objects/38/fbc136dda5bfab00fae84021d58632f991f979
+x ./wcc-git/.git/objects/8a/
+x ./wcc-git/.git/objects/8a/66d82ab3fd31fa3efb500a4cf7244cd1a7d950
+x ./wcc-git/.git/objects/8a/7a59660532f539c85f42394b623cd7f4eb3635
+x ./wcc-git/.git/objects/f0/
+x ./wcc-git/.git/objects/f0/5e426c834f0e75340b0145ba3efb4b52611d5b
+x ./wcc-git/.git/objects/80/
+x ./wcc-git/.git/objects/80/e283e0f3a090b232bf451c9d633c9c82be8fab
+x ./wcc-git/.git/objects/d3/
+x ./wcc-git/.git/objects/d3/e9b5395c075f15e0ae63910bc5848bbfc8a803
+x ./wcc-git/.git/objects/d3/bc88d85d37670a8f5a24beed870bcaf7ed23d5
+x ./wcc-git/.git/objects/d3/ea28b3299837d6eeeb2a96583ba3636ac61d23
+x ./wcc-git/.git/objects/d3/1a1e7dc1a2a90d902944c85a182bd9106435ef
+x ./wcc-git/.git/objects/d3/c2e3cf2c600cc38b9a304c669655b7f7e36053
+x ./wcc-git/.git/objects/d3/831ddd9ab3d31e198e60854d33988b8f39889d
+x ./wcc-git/.git/objects/d3/50d43688ee0681f9e3a33c81049df4e5cc9d7f
+x ./wcc-git/.git/objects/45/
+x ./wcc-git/.git/objects/45/885341cf67a0f15f4162c3b4c65441a4963ad2
+x ./wcc-git/.git/objects/e8/
+x ./wcc-git/.git/objects/e8/3938f54ec95750e791b3912756b92525b96bbe
+x ./wcc-git/.git/objects/e8/55dea7bb9587f1cb726bbdee55c17e18e6af49
+x ./wcc-git/.git/objects/e8/35e1b68ab79913a3828e4036e150a344667b35
+x ./wcc-git/.git/objects/66/
+x ./wcc-git/.git/objects/66/43ed1f1766967c340e646209c845a7faa21680
+x ./wcc-git/.git/objects/97/
+x ./wcc-git/.git/objects/97/dfead3137ca23ba3cd03a0feeca7ab7baf9c46
+x ./wcc-git/.git/objects/pack/
+x ./wcc-git/.git/objects/pack/pack-44e0e63ec4cda95ae4ce4fcc9103723ecf689582.rev
+x ./wcc-git/.git/objects/pack/pack-44e0e63ec4cda95ae4ce4fcc9103723ecf689582.idx
+x ./wcc-git/.git/objects/pack/pack-44e0e63ec4cda95ae4ce4fcc9103723ecf689582.pack
+x ./wcc-git/.git/objects/98/
+x ./wcc-git/.git/objects/98/d102c59ce4077da289e7864fe2762b99c6b4e2
+x ./wcc-git/.git/objects/98/2c55177d33707f710df9f61a3fcb640ce2174b
+x ./wcc-git/.git/objects/a8/
+x ./wcc-git/.git/objects/a8/bacf5052a56e5c0bd8251a56d9884df2fc4704
+x ./wcc-git/.git/objects/a8/fd5d7d35c58d103b6ff441138841ee138ae932
+x ./wcc-git/.git/objects/a8/fa599cdc821c489bb7ef2b150aa95ee9723cc1
+x ./wcc-git/.git/objects/a8/05b34a250444a9169ac74912cdd49beb4ca131
+x ./wcc-git/.git/objects/a8/fa2ed676542c05d9801bf301c9f0c801d23f4f
+x ./wcc-git/.git/objects/6b/
+x ./wcc-git/.git/objects/6b/bf055864be843c7069785d9c899a759b769cd4
+x ./wcc-git/.git/objects/6b/6a095588673159cebd262f4ce09a245af2cda1
+x ./wcc-git/.git/objects/ea/
+x ./wcc-git/.git/objects/ea/fbc2f585c02f9b9183c32a77589d5cf057a43d
+x ./wcc-git/.git/objects/8e/
+x ./wcc-git/.git/objects/8e/b243533290223d89adac47e341366663c7e4f3
+x ./wcc-git/.git/objects/1c/
+x ./wcc-git/.git/objects/1c/687f46e0ba852c5e0fce55dc14add8d36ea498
+x ./wcc-git/.git/objects/1c/6374927944a828e9c36d2268a061dfbb99bfd0
+x ./wcc-git/.git/objects/1c/bf882693c28da2a1fa27909cde891a91354269
+x ./wcc-git/.git/objects/1c/0447ae8bbf53f84fd6038d26d37499497cf0be
+x ./wcc-git/.git/objects/5f/
+x ./wcc-git/.git/objects/5f/6bff3565de32ee2cdddc6a22749786272afc54
+x ./wcc-git/.git/objects/5f/1cf3d65b983e149a3aa04a19924b7f3419b41b
+x ./wcc-git/.git/objects/c8/
+x ./wcc-git/.git/objects/c8/d5adf7de3daf00ae0788f3a8103814a03c294a
+x ./wcc-git/.git/objects/c8/b1197fd57722efdfc713521d63684d346f412b
+x ./wcc-git/.git/objects/b4/
+x ./wcc-git/.git/objects/b4/26e94d872dff49509c901c0b4a31bd0a16cefc
+x ./wcc-git/.git/objects/b4/f03b9e5ffd236d529b1b4e6f685c2a727ec02e
+x ./wcc-git/.git/objects/6f/
+x ./wcc-git/.git/objects/6f/c4f69973c74ce82d6464861ccf7ebcbce2c5e7
+x ./wcc-git/.git/objects/0e/
+x ./wcc-git/.git/objects/0e/e271a2974f317b30a3e880a2c434171d1df35b
+x ./wcc-git/.git/objects/0e/6f68b02e3cedc8bf9531b6a4e70df765c86d11
+x ./wcc-git/.git/objects/1e/
+x ./wcc-git/.git/objects/1e/5ea892b266a78010d3c56be74bbb4963c61b5b
+x ./wcc-git/.git/objects/1e/978de86e292b52168128755c9c2293172d4e79
+x ./wcc-git/.git/objects/32/
+x ./wcc-git/.git/objects/32/1b5e932d2714c88d779da8cc0c0af9c2b3ee0d
+x ./wcc-git/.git/objects/32/ca49d263f0a2dc6e308dfbed59596dbea6ec54
+x ./wcc-git/.git/objects/b9/
+x ./wcc-git/.git/objects/b9/515a89d338c029c68a922bab7c218ff3f2cbfc
+x ./wcc-git/.git/objects/b9/226404e4b516dbb0e0dd50de7e090eca7c1cc8
+x ./wcc-git/.git/objects/d6/
+x ./wcc-git/.git/objects/d6/3402be2664dc3c0c64409b0b39d9401d5d201b
+x ./wcc-git/.git/objects/d6/dfb3bdd6591bb6bc7228bf9d521a6f5f890369
+x ./wcc-git/.git/objects/58/
+x ./wcc-git/.git/objects/58/324b9256acb902ad421eb2127b753cd5f6a3bf
+x ./wcc-git/.git/objects/b1/
+x ./wcc-git/.git/objects/b1/d1ec8b8fce5c21a9153f918d64da69be7fc6b7
+x ./wcc-git/.git/objects/b1/63525c55968efb5689567a464299137bdeed64
+x ./wcc-git/.git/objects/50/
+x ./wcc-git/.git/objects/50/15cca2807f341b543c04b70914419725a35945
+x ./wcc-git/.git/objects/50/ee8ccddcbbd7db4b995cd08c35dc1b97a76adc
+x ./wcc-git/.git/objects/50/4677d2ab7dbdcbe41a6ce76dbe7bd7f77ba1ad
+x ./wcc-git/.git/objects/89/
+x ./wcc-git/.git/objects/89/33bf280cf5ddab70477b8fa19226289ccda594
+x ./wcc-git/.git/objects/89/07ddafaea22374313f04cc7e912b97f78ef386
+x ./wcc-git/.git/objects/9e/
+x ./wcc-git/.git/objects/9e/fcab395ebe4eb55f03cd8dc9078b16da1d6352
+x ./wcc-git/.git/objects/c1/
+x ./wcc-git/.git/objects/c1/7de4c3eaf2d9d1232d07bc332350f336f401a4
+x ./wcc-git/.git/objects/de/
+x ./wcc-git/.git/objects/de/705446ff8a7d2236e41301f40cf39036587aac
+x ./wcc-git/.git/objects/de/3f14c147fef8b7ef974df5ec805560975e6d92
+x ./wcc-git/.git/objects/37/
+x ./wcc-git/.git/objects/37/c62b6bc8a088e67c464f0dc7edaebcd9922dc2
+x ./wcc-git/.git/objects/37/4f83252a3149f5d26b067f3378ddcc18f9f327
+x ./wcc-git/.git/objects/37/3c110823c283374939070753aa2825e08a1369
+x ./wcc-git/.git/objects/37/150df6518e7d293d22cc8ebfeecc488a25a723
+x ./wcc-git/.git/objects/37/8160292bca72a952d33db00f403a5ba8aeda28
+x ./wcc-git/.git/objects/35/
+x ./wcc-git/.git/objects/35/87f976d74ff0e5d230e8166cb80ef4a0391be5
+x ./wcc-git/.git/objects/35/1cc508d2d7fa6d1d14091e31dcd0f731a95156
+x ./wcc-git/.git/objects/35/7ccb60036787344df6c9391d84fbd46553822d
+x ./wcc-git/.git/objects/35/048e907140965dff59748f02525b1f18e7ceb7
+x ./wcc-git/.git/objects/35/390bc81d806080dbf1c6e5f7e278911bf321e9
+x ./wcc-git/.git/objects/41/
+x ./wcc-git/.git/objects/41/527407e6c560ce56c7007273f90ec244b7d282
+x ./wcc-git/.git/objects/72/
+x ./wcc-git/.git/objects/72/7e06ee2b44010491d9759eb4445f585e000a05
+x ./wcc-git/.git/objects/72/2a9d6eab5fe200095e66b609037e739a614482
+x ./wcc-git/.git/objects/72/7a444d2e727ef2a6dea2c13afa83e5ec56f110
+x ./wcc-git/.git/objects/16/
+x ./wcc-git/.git/objects/16/445240b62bc9fb0a92319e9da71efcd60ce051
+x ./wcc-git/.git/objects/16/099586b85eb51b6c242a2cfb133a9bc450b9dc
+x ./wcc-git/.git/objects/12/
+x ./wcc-git/.git/objects/12/bd377ba7feaf0f3f9066937ec91b73219f4f26
+x ./wcc-git/.git/objects/12/545537fa7c287001def5674a74ed4c2f948aa9
+x ./wcc-git/.git/objects/12/41a7a4386e2a5fd030e1b520dd9c01d39aacc2
+x ./wcc-git/.git/objects/06/
+x ./wcc-git/.git/objects/06/773109478e4de964a86c2604d1683d9067adcf
+x ./wcc-git/.git/objects/06/2db3064347aa33627df6949c15531667449951
+x ./wcc-git/.git/objects/06/84071f90ca1e2719098c78dc874656c0ed888d
+x ./wcc-git/.git/objects/06/853c8acdd7ec659dd4d4dcf917b4f580dc6fc1
+x ./wcc-git/.git/objects/9b/
+x ./wcc-git/.git/objects/9b/a0ecc06ae0344ebaa3c653a1d8b8a11254ddf0
+x ./wcc-git/.git/objects/e7/
+x ./wcc-git/.git/objects/e7/f199200d7c89eaba162284f003992fd28ddbc0
+x ./wcc-git/.git/objects/e7/0c4cf771b3e2f8a6a7140179baccedaf21ca3e
+x ./wcc-git/.git/objects/2d/
+x ./wcc-git/.git/objects/2d/7e75746eb7210bdbab2c9a9492743a4e302184
+x ./wcc-git/.git/objects/25/
+x ./wcc-git/.git/objects/25/04f3dcba5822789055b27f5addf3fb826d538e
+x ./wcc-git/.git/objects/25/beee8f4b581f9ed2727ad512aaed3a3de0ac9a
+x ./wcc-git/.git/objects/f9/
+x ./wcc-git/.git/objects/f9/c8e7147826f13b904745c8d1d953e361bb9328
+x ./wcc-git/.git/objects/f9/f1dfd277d872c03a560a9970aca3013e9d0b25
+x ./wcc-git/.git/objects/ce/
+x ./wcc-git/.git/objects/ce/4c318aa64bcc1bc0f943d71c05048afb6621dc
+x ./wcc-git/.git/objects/ce/65f99f2b7963563a330728c4beab4d6d3e15c7
+x ./wcc-git/.git/objects/ce/caac8f46a3cdf0a147ee53cf3bb8094c113935
+x ./wcc-git/.git/objects/ce/66589a738301d16ee564c80f8957a49d950340
+x ./wcc-git/.git/objects/ce/20f31de3c1a030792f88226c6ba249e3cb2521
+x ./wcc-git/.git/objects/c3/
+x ./wcc-git/.git/objects/c3/a99f3736d12f1a6835be89ef002d5a422c7660
+x ./wcc-git/.git/objects/1d/
+x ./wcc-git/.git/objects/1d/e2ce5b83d7e0b16430b3da3f1d25d460930b0d
+x ./wcc-git/.git/objects/1d/1b2876f28396700d024cf5113424af7e2c92d6
+x ./wcc-git/.git/objects/10/
+x ./wcc-git/.git/objects/10/ee8992cce09fe1c8d6c1b3403943cbc48804c9
+x ./wcc-git/.git/objects/23/
+x ./wcc-git/.git/objects/23/21593ea4a3938eb6cf24d64c4b3a88ae2667bc
+x ./wcc-git/.git/objects/23/5f1be500c49480f4a3067931770842ba64bde1
+x ./wcc-git/.git/objects/09/
+x ./wcc-git/.git/objects/09/b8c3d43adf6d377bb96c933eb278f0909acbf5
+x ./wcc-git/.git/objects/09/0bb37aadb25101d08d031866e7df4e2d0259ca
+x ./wcc-git/.git/objects/00/
+x ./wcc-git/.git/objects/00/d090ca83e87d1d0eb39def021b097e17c1d6e9
+x ./wcc-git/.git/objects/d4/
+x ./wcc-git/.git/objects/d4/9bdb4ba6c661d0822950d29a636d9684914616
+x ./wcc-git/.git/objects/d4/8398922c574165630f8449580007c99a16fde8
+x ./wcc-git/.git/objects/f7/
+x ./wcc-git/.git/objects/f7/456962b2628d1f39798a2fe29d57e9f514786a
+x ./wcc-git/.git/objects/b3/
+x ./wcc-git/.git/objects/b3/0bbbba8d6f5929cf46cd93dc58ac3c88f5b2af
+x ./wcc-git/.git/objects/b3/176c2304d084abec676e549edf0c2c72eaf4e4
+x ./wcc-git/.git/objects/b5/
+x ./wcc-git/.git/objects/b5/2d5993f6d3313fb2f499748e727f3ae917f21f
+x ./wcc-git/.git/objects/20/
+x ./wcc-git/.git/objects/20/4898c690c72cfeb66517245bdbae46d58259d6
+x ./wcc-git/.git/objects/04/
+x ./wcc-git/.git/objects/04/41a9cbfc235c4b44662c57e850415d3df9c0e9
+x ./wcc-git/.git/objects/3e/
+x ./wcc-git/.git/objects/3e/8792b58d025a137990c75f6e3ee3178fa26cc2
+x ./wcc-git/.git/objects/3e/191cfec87ec87a359c238d571367768952152b
+x ./wcc-git/.git/objects/82/
+x ./wcc-git/.git/objects/82/b016e79b57b955fb945c2cb9b2e3ed62c6c651
+x ./wcc-git/.git/objects/info/
+x ./wcc-git/.git/objects/ff/
+x ./wcc-git/.git/objects/ff/fd194db1c23cc18e2d6f29fe968aa1a59cab2c
+x ./wcc-git/.git/objects/c9/
+x ./wcc-git/.git/objects/c9/58263e76883182a440cd377a11f6802f4973d4
+x ./wcc-git/.git/objects/39/
+x ./wcc-git/.git/objects/39/73f83df254a66b2eeb8473f10d801b2ab4d116
+x ./wcc-git/.git/objects/39/75f3f6e01f61ed6619c8aa21b82588803e5102
+x ./wcc-git/.git/objects/29/
+x ./wcc-git/.git/objects/29/472797698a1699a338205056fc6c206c2ef474
+x ./wcc-git/.git/objects/29/4e544cb52da49a9c2e1c80698ab1da55699969
+x ./wcc-git/.git/objects/f5/
+x ./wcc-git/.git/objects/f5/1a21d69abc94955ebf3bdd91ed6850eaf0520b
+x ./wcc-git/.git/objects/fe/
+x ./wcc-git/.git/objects/fe/2151ee918bd4ebfebeff00cf4b1c865e02111f
+x ./wcc-git/.git/objects/fe/1c891ad8aeb75bc18cc75f79696ad527c567ac
+x ./wcc-git/.git/objects/ed/
+x ./wcc-git/.git/objects/ed/4097b6c9058aefe639099dd8566b23c0103588
+x ./wcc-git/.git/objects/ed/58be47b37a729b1777c63ded266f820a0d4ffe
+x ./wcc-git/.git/objects/ed/5c08e3b90dbdd45e495a0872469629fc564b6d
+x ./wcc-git/.git/objects/ef/
+x ./wcc-git/.git/objects/ef/f512524390b9134c4a1f81e9c511177c84000b
+x ./wcc-git/.git/objects/49/
+x ./wcc-git/.git/objects/49/62ea1a4c5c90b2b53728a64e47cc517db16e63
+x ./wcc-git/.git/objects/49/5a1057fa9814e89e72efd0131c11c7641e3444
+x ./wcc-git/.git/objects/30/
+x ./wcc-git/.git/objects/30/b2987ad0c32948c1c1720b93344d876bd0fb1a
+x ./wcc-git/.git/objects/2e/
+x ./wcc-git/.git/objects/2e/2b73bc28de2f563e3833618c7f085e25f05b31
+x ./wcc-git/.git/objects/2e/130b28c22c76808f9f2c603f3498dfed6990c8
+x ./wcc-git/.git/objects/2e/de54ee5d20b8f5e6c5c8aea89bd55b6dd92c77
+x ./wcc-git/.git/objects/2e/4cfdd12a93cb495d8076ebfd0afe2e0139ca86
+x ./wcc-git/.git/objects/6e/
+x ./wcc-git/.git/objects/6e/eb8e30640e59e716eba7381992f96a2536e799
+x ./wcc-git/.git/objects/7a/
+x ./wcc-git/.git/objects/7a/4f567e297f3554778d9a27026ae341ab185b0c
+x ./wcc-git/.git/objects/7a/b9e654e5fec700f4ae4bbc4ead5fcfb633c765
+x ./wcc-git/.git/objects/93/
+x ./wcc-git/.git/objects/93/10368ad5476815c4ad0e6714934eab7dca51f3
+x ./wcc-git/.git/objects/93/cb0da989a4009ae223d32d6c4a9e6a6622eee5
+x ./wcc-git/.git/objects/ad/
+x ./wcc-git/.git/objects/ad/ec4680cc70c10f658fc091d1ffcd3ec8826d20
+x ./wcc-git/.git/objects/53/
+x ./wcc-git/.git/objects/53/06ebc2e31ca3a37bbfe5f6a061e2f3ab5b8acf
+x ./wcc-git/.git/objects/cb/
+x ./wcc-git/.git/objects/cb/d9e61345ab5ef5c057a131aa28d624c13628ed
+x ./wcc-git/.git/objects/81/
+x ./wcc-git/.git/objects/81/a56048312736db6dc2ad04bd3d50236d0aa2dd
+x ./wcc-git/.git/objects/ca/
+x ./wcc-git/.git/objects/ca/a27cd4704fe29a75cd5c110281d3cec5093d3f
+x ./wcc-git/.git/objects/ca/bf022dc80e2cebae901d611763949d0d449765
+x ./wcc-git/.git/objects/c5/
+x ./wcc-git/.git/objects/c5/7d4b793b4fdf2735840a0e377693656657797b
+x ./wcc-git/.git/objects/c5/6e92130e7a105ff5521fe57e59b7f7c5c1f429
+x ./wcc-git/.git/objects/e0/
+x ./wcc-git/.git/objects/e0/cd0970672f4abbdefc83044f5ae95c73c3af8d
+x ./wcc-git/.git/objects/e0/1ad087d3d8b112f98066d45c344c8bf9ffcc1e
+x ./wcc-git/.git/objects/15/
+x ./wcc-git/.git/objects/15/438414e50bd8d24fdd8bed45cfaafca6dbd959
+x ./wcc-git/.git/objects/cd/
+x ./wcc-git/.git/objects/cd/5a6a33b437895acb80b2361f015454c0c432d6
+x ./wcc-git/.git/objects/c0/
+x ./wcc-git/.git/objects/c0/e79d1e04950f17813d3e9dec73257bcb1bf6fa
+x ./wcc-git/.git/objects/c0/49ccb6e9752d77d12e6158cd7cf58e97fc7c09
+x ./wcc-git/.git/objects/c0/08bbc1488e2c61ad8ce6f43df0e48ac0b5b23a
+x ./wcc-git/.git/objects/dd/
+x ./wcc-git/.git/objects/dd/e71dfc8b7ac3e83a7910d074d8fb3da651e2a1
+x ./wcc-git/.git/objects/dd/8428038c4ddb969d0057969a81159f646fb8d5
+x ./wcc-git/.git/objects/dd/a2b3a6ce1a18cac3328c28ddbe472064261787
+x ./wcc-git/.git/objects/e1/
+x ./wcc-git/.git/objects/e1/2dfdc87215bd8df62c6bdeeb443a05de58d3e5
+x ./wcc-git/.git/objects/e1/6752c583005b53dbe00795b98ff8ee3171ee8a
+x ./wcc-git/.git/objects/a4/
+x ./wcc-git/.git/objects/a4/c6d709385be266c2f999b896350a327d7a37f1
+x ./wcc-git/.git/objects/51/
+x ./wcc-git/.git/objects/51/2ce6c5fa01dae19cc50ec59c28bad6d50def08
+x ./wcc-git/.git/objects/51/97e113bcf520d01e86e8144e6eee54306980fc
+x ./wcc-git/.git/objects/33/
+x ./wcc-git/.git/objects/33/75379b8cc103d744226c22e04b85ed7fd862eb
+x ./wcc-git/.git/objects/c7/
+x ./wcc-git/.git/objects/c7/30c75c3cbc66978cbeef3526db3e8e6b25687d
+x ./wcc-git/.git/objects/0f/
+x ./wcc-git/.git/objects/0f/975a2cc5fbccc6dba3348867730363615ac09e
+x ./wcc-git/.git/objects/0f/858f103526ff44f73864a958ad80ab23c28bad
+x ./wcc-git/.git/objects/0f/322c9b83798f9b582f9be6f5fba21487313347
+x ./wcc-git/.git/objects/ba/
+x ./wcc-git/.git/objects/ba/31e600746504773b3e86c0cb94266b87d58036
+x ./wcc-git/.git/objects/ab/
+x ./wcc-git/.git/objects/ab/6e3c30b333ca76c31924c4a686a640739332e0
+x ./wcc-git/.git/objects/ab/7033de399edb2c06c3a8d06dd43c23cfb6aee2
+x ./wcc-git/.git/objects/63/
+x ./wcc-git/.git/objects/63/23a3893568a8a5267dc2c4cff7f9c7b382cbf0
+x ./wcc-git/.git/objects/63/c17535b474d1dc69186e510f6063164fb386a7
+x ./wcc-git/.git/objects/63/73528e758b88b029f57d262039f6d8a4cdfe1d
+x ./wcc-git/.git/objects/d0/
+x ./wcc-git/.git/objects/d0/c25132b55e47a8e1317315d22108b93555b1a2
+x ./wcc-git/.git/objects/d0/7f2c56a6cb89ea9c7fc4765a91b647f178e5e1
+x ./wcc-git/.git/objects/d0/adfb85bdb824a33835de509defbef42ba020b9
+x ./wcc-git/.git/objects/d0/763d614a74b55ea3d8fd4b72aa50eb27f01b2e
+x ./wcc-git/.git/objects/d0/85c1704331fcf1f929c2773c542a6d43e1d8c5
+x ./wcc-git/.git/objects/7d/
+x ./wcc-git/.git/objects/7d/f1f5e57708d2f65a24ed7bbd4513996fbad3bf
+x ./wcc-git/.git/objects/7d/b046ce6989a59ffa06b95db1636ac43117f05f
+x ./wcc-git/.git/objects/8f/
+x ./wcc-git/.git/objects/8f/bec6e7b070a0fde4f61881f96eab65983bd3a0
+x ./wcc-git/.git/objects/f2/
+x ./wcc-git/.git/objects/f2/4102093831bf47a9a020a7ee8a3b0a01563f88
+x ./wcc-git/.git/objects/f2/3be68b3dfd035fffb0282fdf4cbdf9eebe6732
+x ./wcc-git/.git/objects/f2/80786dd2c23d5a86a28533d175b61058ab31ee
+x ./wcc-git/.git/objects/f2/8868bfdb043e555b61aca4a6137669918a663e
+x ./wcc-git/.git/objects/f6/
+x ./wcc-git/.git/objects/f6/88b2d71015c04f4fbca99191e288edf88fd13a
+x ./wcc-git/.git/objects/f6/7777991c415856394495a2c6b56b7ff7d58e1f
+x ./wcc-git/.git/objects/fa/
+x ./wcc-git/.git/objects/fa/86fc6f19808421a7d66db9a57fb069f3396878
+x ./wcc-git/.git/objects/fa/49b901873603c19ea812b81b72084e29ca3a74
+x ./wcc-git/.git/objects/b8/
+x ./wcc-git/.git/objects/b8/94f4f78dc61d524377f56a84c4f0a5ec108f35
+x ./wcc-git/.git/objects/fd/
+x ./wcc-git/.git/objects/fd/461a537dc5adc9f0ed04de1d15c470fa8905c1
+x ./wcc-git/.git/objects/fd/c836746469e0a537834525c53091e9234fc5ac
+x ./wcc-git/.git/objects/fd/42efad24f334181d1ee714a8720dde8bbbf1df
+x ./wcc-git/.git/objects/fd/f0b7ceadfdeae3f0da058320d5d64bc0faadd7
+x ./wcc-git/.git/objects/bf/
+x ./wcc-git/.git/objects/bf/ed815467a6cb03fadbb2197292deadd533de68
+x ./wcc-git/.git/objects/da/
+x ./wcc-git/.git/objects/da/e0bf62b1399888844979b6d196c7ebe966f186
+x ./wcc-git/.git/objects/a2/
+x ./wcc-git/.git/objects/a2/89ef864bd665bb433b7ff3d5ead848afa72ee7
+x ./wcc-git/.git/objects/a2/7e042ff340b9ed46384611dfe96e0856bc96a8
+x ./wcc-git/.git/objects/a2/ec4eadc90f4236b5885ef7799568c13e5d7ad9
+x ./wcc-git/.git/objects/a2/836aec05af62f6bc9300bcc5843d88fe3bcb03
+x ./wcc-git/.git/objects/a2/1f34a84c4727c0ce6e3100a3ab05d3396d48f8
+x ./wcc-git/.git/objects/a2/f348a22740dd46fb7a15cea81f2232f24a9ac5
+x ./wcc-git/.git/objects/d8/
+x ./wcc-git/.git/objects/d8/ef5d13d27b3c07f64551ccd3edea8a7f816a58
+x ./wcc-git/.git/objects/d8/6b158e3e6916864848d52594c4aab27b479871
+x ./wcc-git/.git/objects/d8/7150dba0e9222cf5332b66572e4e27faf5ca3f
+x ./wcc-git/.git/objects/ee/
+x ./wcc-git/.git/objects/ee/9567c25e7247afae8f79e207f28fb5f5f7262e
+x ./wcc-git/.git/objects/ee/354b682cc4000e492f1b788cc330486c5e6591
+x ./wcc-git/.git/objects/3d/
+x ./wcc-git/.git/objects/3d/0ea20cabf7631183916287e08977d82a383e2b
+x ./wcc-git/.git/objects/3d/5cbf34414f57af7d4aeefd800004184a6a87e5
+x ./wcc-git/.git/objects/85/
+x ./wcc-git/.git/objects/85/7a70c30f1a5b162be24a399eb677b0df7cf386
+x ./wcc-git/.git/objects/85/7c6418e6ff6582d0263885676ab0f6902e35e7
+x ./wcc-git/.git/objects/85/75da485c845152e30d4858ebd69a1d6c3474bc
+x ./wcc-git/.git/objects/85/4bc7a68a2239177a05d1cfa46124e25cc3e761
+x ./wcc-git/.git/objects/55/
+x ./wcc-git/.git/objects/55/fcef92ffcf5568dfb02b66be9e5b19adb1ba58
+x ./wcc-git/.git/objects/b2/
+x ./wcc-git/.git/objects/b2/58ce9492ed5389eb9adc1232a2a951feaefec8
+x ./wcc-git/.git/objects/a9/
+x ./wcc-git/.git/objects/a9/d2452b561f3f0f08182c4c4e091f85fbbbc95a
+x ./wcc-git/.git/objects/a9/df89f09dfb7c0d7e2ee3a455fb93d57beaa2cf
+x ./wcc-git/.git/objects/67/
+x ./wcc-git/.git/objects/67/b0e94ecbf4ff7aa3980efdee5d625212b090ee
+x ./wcc-git/.git/objects/67/6c2a6609ec948eb80d3dda8ddecd04bcda8698
+x ./wcc-git/.git/objects/75/
+x ./wcc-git/.git/objects/75/326e9f55e3da766a7681ef80c1f831104c7e85
+x ./wcc-git/.git/objects/75/a350f052fec7d063b7a4653d78e66f9a7c02f5
+x ./wcc-git/.git/objects/90/
+x ./wcc-git/.git/objects/90/e75ce5913b5df21c30da4ea7281128ea8f5fe0
+x ./wcc-git/.git/objects/34/
+x ./wcc-git/.git/objects/34/ca13fb882d02665790b891a5d6a99570aa859f
+x ./wcc-git/.git/objects/b6/
+x ./wcc-git/.git/objects/b6/541338b4514be477a6da47da7b873646235f7b
+x ./wcc-git/.git/objects/3a/
+x ./wcc-git/.git/objects/3a/ec1de17117265544d31e55f69e50715e06807c
+x ./wcc-git/.git/objects/3a/bdf6d798568d1d8139b0839f35b4cfe5b3d72f
+x ./wcc-git/.git/objects/aa/
+x ./wcc-git/.git/objects/aa/416dfad6470371bb14b3380520d87fb0c75fed
+x ./wcc-git/.git/objects/aa/b6c91c4638ba64a121ac1297ff638f8bc7f5b7
+x ./wcc-git/.git/objects/aa/e09fed68e96cfb1cf9c9e2f5858502f915c360
+x ./wcc-git/.git/objects/aa/43b0e2a9de0c40874a2aa83a3f8ccf3992bae0
+x ./wcc-git/.git/objects/aa/dfe4e59fcef6a520d8d6f24bc59184d73e708d
+x ./wcc-git/.git/objects/e4/
+x ./wcc-git/.git/objects/e4/520f865ba77ad70a8d5875b5d635481e9b27a8
+x ./wcc-git/.git/objects/e4/681e2bc749a915471212ed9f56349cc1cce37c
+x ./wcc-git/.git/objects/02/
+x ./wcc-git/.git/objects/02/d65c31cf4af4cdab81514afbdc681901782329
+x ./wcc-git/.git/objects/ec/
+x ./wcc-git/.git/objects/ec/3c9379e85555b91488da1a340393037904bdf0
+x ./wcc-git/.git/objects/ec/f9b2f08f1109d31d17449908aed437842ae43e
+x ./wcc-git/.git/objects/03/
+x ./wcc-git/.git/objects/03/cfdfa3c35561691db056cae6a084fb5c0d1020
+x ./wcc-git/.git/objects/6d/
+x ./wcc-git/.git/objects/6d/d7a38aa666d9bd632f4b608f106e5a28b25944
+x ./wcc-git/.git/objects/6d/9224ca1a9c10d7c589b975b84eb7fc725d92b8
+x ./wcc-git/.git/objects/62/
+x ./wcc-git/.git/objects/62/3f3eae5dac8f544b699ed372cc4ae0a0bca24e
+x ./wcc-git/.git/objects/62/2c74f1fbff09033df5000b75134ddf867ca227
+x ./wcc-git/.git/objects/65/
+x ./wcc-git/.git/objects/65/c3398c95203bd69b09e5409f7a7cbce1d2d159
+x ./wcc-git/.git/objects/65/f0eac55932d39e7cd3cc7a108fc4d3613638df
+x ./wcc-git/.git/objects/65/8ad3a468cf941b2cba491c7c81f3ee10405fcd
+x ./wcc-git/.git/objects/5e/
+x ./wcc-git/.git/objects/5e/3e1d0201f7b6c81b161a42417a110dc087abef
+x ./wcc-git/.git/objects/5e/e3685124b2f02b317412861865f71f66350b16
+x ./wcc-git/.git/objects/5e/bfa9b2af25dc3a6bd62d37c6ed421380cd09e8
+x ./wcc-git/.git/objects/a6/
+x ./wcc-git/.git/objects/a6/190f62711bbf0d345f6b6d687aa97544b3cab3
+x ./wcc-git/.git/objects/a6/141f1b09778f9a813a827e0ef8dfba7a83ad14
+x ./wcc-git/.git/objects/4c/
+x ./wcc-git/.git/objects/4c/10d41bedaf07f98c456e598c2d30f2e21ca503
+x ./wcc-git/.git/objects/2c/
+x ./wcc-git/.git/objects/2c/5be547f9c09d3fdbbad4a79462b7a6c9ce9d93
+x ./wcc-git/.git/objects/7f/
+x ./wcc-git/.git/objects/7f/7cc71742f67efbc607cd3c5091dda7bde76b02
+x ./wcc-git/.git/objects/7f/6c94f56730f2b7d861effaa9c95cc1be376f11
+x ./wcc-git/.git/objects/7f/22a75897c49d4f66268c314bf9d2c243e94f17
+x ./wcc-git/.git/objects/88/
+x ./wcc-git/.git/objects/88/ea2d3c8b0842a8c2a1f05db873ecae212b628e
+x ./wcc-git/.git/objects/84/
+x ./wcc-git/.git/objects/84/6d8eda11cfcdfdd84fb84bd777a834bd7b4e09
+x ./wcc-git/.git/objects/84/20f5157a8939495cad3072b45e81b8fd0c79d4
+x ./wcc-git/.git/objects/84/48fdd2269d453ad021f06d67f444be1448b542
+x ./wcc-git/.git/objects/86/
+x ./wcc-git/.git/objects/86/0f387213033bd99801ab23a14ea49baee048bf
+x ./wcc-git/.git/objects/86/c9aed6b42af81415e5bcefee19d1011dec96c6
+x ./wcc-git/.git/objects/56/
+x ./wcc-git/.git/objects/56/38268a7fc82d27c5e42a3d686e83caed3ef1c4
+x ./wcc-git/.git/objects/56/01df808c27f1e18c166cb5b912944666b3145c
+x ./wcc-git/.git/objects/56/b785392ca359fcc79c39501c6922f147098525
+x ./wcc-git/.git/objects/64/
+x ./wcc-git/.git/objects/64/feca5b87623dfdb63a724c3eb836121ecacdb6
+x ./wcc-git/.git/objects/8d/
+x ./wcc-git/.git/objects/8d/8b67d55e81587d064c31a2a622b3d2784c03fd
+x ./wcc-git/.git/objects/1f/
+x ./wcc-git/.git/objects/1f/351393cac6a44d087117201e25784f72dbe209
+x ./wcc-git/.git/objects/1f/31dc493466b6c32b496dc22aa6a69213cab5c6
+x ./wcc-git/.git/objects/1f/bfd52c5ba72fc373027ba4ea51e21aeb0e6457
+x ./wcc-git/.git/objects/46/
+x ./wcc-git/.git/objects/46/d92a5a322e3fd42c620f39c8c2efebda56e299
+x ./wcc-git/.git/objects/05/
+x ./wcc-git/.git/objects/05/0becebf8b75c19f35420c84e81482e55feb490
+x ./wcc-git/.git/objects/05/9890984c8448c55366b6a8b10321c311affec1
+x ./wcc-git/.git/objects/79/
+x ./wcc-git/.git/objects/79/405dca2ec4a01d489fca84d98ab1817ae54dba
+x ./wcc-git/.git/objects/79/740207f393360c56b25a5c270adc2eaa07af29
+x ./wcc-git/.git/objects/77/
+x ./wcc-git/.git/objects/77/f0bdb257dee0277232c2382821cf1d97e0d4f6
+x ./wcc-git/.git/objects/77/89af35bcd86b0106cfd155d420c9f760f121b9
+x ./wcc-git/.git/objects/91/
+x ./wcc-git/.git/objects/91/ddc6f03b422eb0d447511258d40f9a64e16f39
+x ./wcc-git/.git/objects/91/eb49040d8be0b987e11dcafc29675284f04c50
+x ./wcc-git/.git/objects/f1/
+x ./wcc-git/.git/objects/f1/1f49a4a91b17f774bb21922cd399013449f4a7
+x ./wcc-git/.git/objects/f1/a2f94bbc1ba64cb0758638c34a5052664e3ba6
+x ./wcc-git/.git/objects/83/
+x ./wcc-git/.git/objects/83/1079c81b079e9588e37d2cd85f1bde378aa330
+x ./wcc-git/.git/objects/e5/
+x ./wcc-git/.git/objects/e5/b02e73e4c74978d411c20d672ebe42855d73f4
+x ./wcc-git/.git/objects/36/
+x ./wcc-git/.git/objects/36/9f7b1e16ed17355aeb416a4765934eabeca91e
+x ./wcc-git/.git/objects/f8/
+x ./wcc-git/.git/objects/f8/7524913c6583135dc09e5878c4b3af290704e1
+x ./wcc-git/.git/objects/bc/
+x ./wcc-git/.git/objects/bc/c36fc080131efc8af62df68b8005ad5e428b77
+x ./wcc-git/.git/objects/21/
+x ./wcc-git/.git/objects/21/cfb82d4db140e783de61d330663e7d34f4587f
+x ./wcc-git/.git/objects/fb/
+x ./wcc-git/.git/objects/fb/fe528ca310fd4f6b1b4f36403df628d81ab93b
+x ./wcc-git/.git/objects/52/
+x ./wcc-git/.git/objects/52/a1993e7e8ba209f8a76061588298fbb756448f
+x ./wcc-git/.git/objects/11/
+x ./wcc-git/.git/objects/11/1c33932c5b7bbb9abd2e5cd2c87bb625492d7c
+x ./wcc-git/.git/objects/42/
+x ./wcc-git/.git/objects/42/234a6de249131216f1e21e4bb5e0dbd6c6b8bd
+x ./wcc-git/.git/objects/42/ce3e528ca8adb523fd1592ac7717cd9424156d
+x ./wcc-git/.git/objects/a1/
+x ./wcc-git/.git/objects/a1/8f303b5181ced7ecbbfa6a392599c8ef4c8819
+x ./wcc-git/.git/objects/cf/
+x ./wcc-git/.git/objects/cf/95d4ee99b226bd52b5e5036ffd4f9490b95409
+x ./wcc-git/.git/objects/cf/9d5c9a71792d63dc52311ddea4f6f59edbb110
+x ./wcc-git/.git/objects/cf/251ac050103da5064d65cafee2bec84e3c0fd5
+x ./wcc-git/.git/objects/cf/9f004a9c1f2835249db318f934977e9fa1c8cc
+x ./wcc-git/.git/objects/e3/
+x ./wcc-git/.git/objects/e3/d07e4006f7fd58232b1f1606ab1f8fd88434a9
+x ./wcc-git/.git/objects/e3/c993082ec09ea67f59df99173809b4a403c134
+x ./wcc-git/.git/objects/2a/
+x ./wcc-git/.git/objects/2a/1f9785f20e1fe6d7353e37b3297a1225c8888b
+x ./wcc-git/.git/objects/d2/
+x ./wcc-git/.git/objects/d2/dd37bb7dd0f1e77f8a02e89f192e99907d4e4b
+x ./wcc-git/.git/objects/d2/a45f6258e09fbae7fb40566009e588846f3332
+x ./wcc-git/.git/objects/1b/
+x ./wcc-git/.git/objects/1b/e83f267f54be54351c83a1414516993755b9a6
+x ./wcc-git/.git/objects/1b/ba44b817d3b8cadd72b27d6bcec60f073c8539
+x ./wcc-git/.git/objects/1b/1078c8fdc5591f200d948d373a2e214aa0200f
+x ./wcc-git/.git/objects/f4/
+x ./wcc-git/.git/objects/f4/f38aaf3f0b5000cefff851d0ceb485fe0a244f
+x ./wcc-git/.git/objects/f4/20abd610e22aed528e451ca1db010b974a7773
+x ./wcc-git/.git/objects/f4/296e9f0e09a86a8c77846e1f57584993e769aa
+x ./wcc-git/.git/objects/cc/
+x ./wcc-git/.git/objects/cc/b07e3aa9afdee2080a16d5886f252dafa78b2b
+x ./wcc-git/.git/objects/87/
+x ./wcc-git/.git/objects/87/04f2d5ff2f87a5588dfbde920548c24480a715
+x ./wcc-git/.git/objects/87/1f65f24c4c5ec9d91ac2e9f1015f97c94c1853
+x ./wcc-git/.git/objects/2b/
+x ./wcc-git/.git/objects/2b/3faa77ed7a38ba388b81e61851b2905d442c59
+x ./wcc-git/.git/objects/2b/ba7c3267f250bf5195a1de9ecdc2cff99a4c5c
+x ./wcc-git/.git/objects/94/
+x ./wcc-git/.git/objects/94/946d79900b9e2a256d21c5da5e6ff8e222b180
+x ./wcc-git/.git/objects/a5/
+x ./wcc-git/.git/objects/a5/570e1d0093f938d5b8af531836c294a4cc9503
+x ./wcc-git/.git/objects/a5/c33cda73fe5e9f6afe045ac3d3cfdfe7f2415a
+x ./wcc-git/.git/objects/a5/a15aeb28d4afe807589b8fd0b936e1e498cb11
+x ./wcc-git/.git/objects/c6/
+x ./wcc-git/.git/objects/c6/d4e4f402bda2a40c2cda47f2754d595ebce094
+x ./wcc-git/.git/objects/c6/2eaf3e8feacbf8bd3064ca88b1e91fd436eecc
+x ./wcc-git/.git/objects/a7/
+x ./wcc-git/.git/objects/a7/c2d14fc152ca7bfe82d52e18b5fd43d01d52d5
+x ./wcc-git/.git/objects/d1/
+x ./wcc-git/.git/objects/d1/f1a1495980843b41f0fdf8e3e56cb74df84e8b
+x ./wcc-git/.git/objects/d1/230f08a0818d3bdf993f03a9e5d37763cffd91
+x ./wcc-git/.git/objects/e6/
+x ./wcc-git/.git/objects/e6/804a4c50b92487e7cb4a7ed9f5716803c62e95
+x ./wcc-git/.git/objects/df/
+x ./wcc-git/.git/objects/df/6bf2f1d8de4e08bce95fc460b1cd1a9a68c337
+x ./wcc-git/.git/objects/df/cc7d82cc8f9b870fa30e9c2537211119ad11cd
+x ./wcc-git/.git/objects/df/53b7cc28a87407d76f341414771389e7b3daa6
+x ./wcc-git/.git/objects/df/39956e7361491f0d10d92dabc50d1d459b9c02
+x ./wcc-git/.git/objects/df/e124e050d9ac9c9ece761180ad9b882ee32ce2
+x ./wcc-git/.git/objects/df/4f533fd49b1e1eec12e24f2e57faf2dc535987
+x ./wcc-git/.git/objects/96/
+x ./wcc-git/.git/objects/96/fe48615e876dc526fc48fe10ebad563cc7aaad
+x ./wcc-git/.git/objects/96/e1c0b0d9200029ba78d5cc62b3ec1dd3d8e75e
+x ./wcc-git/.git/objects/96/e88f4876e30e60e64504266617107ba531b8d6
+x ./wcc-git/.git/objects/a0/
+x ./wcc-git/.git/objects/a0/dcb844df5f45c793dc32ff97e85c7187645e3c
+x ./wcc-git/.git/objects/08/
+x ./wcc-git/.git/objects/08/31fb4c8b6c940cc1113fc96d18ac2193b6b775
+x ./wcc-git/.git/objects/08/0e60f8828cbd7900f44a68d2e59942b3e640d1
+x ./wcc-git/.git/objects/08/23bd3c1e3ea2749ec48bdad5012cfb153eedf9
+x ./wcc-git/.git/objects/4f/
+x ./wcc-git/.git/objects/4f/5f18cf6a85f847ede727edcca176c1098f460a
+x ./wcc-git/.git/objects/4f/fa077168da2a41dc4337d5a7923e1131adb8ae
+x ./wcc-git/.git/objects/0b/
+x ./wcc-git/.git/objects/0b/f48ad6f222ff6cd9ee5ef1df3da122a11228ce
+x ./wcc-git/.git/objects/70/
+x ./wcc-git/.git/objects/70/a9bd84086e0783c56cd9057b40985a91a11405
+x ./wcc-git/.git/objects/70/277ddc62fcd4b7fe859df5c31ba4a2f8820b2b
+x ./wcc-git/.git/objects/eb/
+x ./wcc-git/.git/objects/eb/cc908adbf04ce2d644b70f7c80b2166b779909
+x ./wcc-git/.git/objects/eb/3ff38d156c119e566330d5f4e5cf7191d46af0
+x ./wcc-git/.git/objects/92/
+x ./wcc-git/.git/objects/92/2f77cd8c808e30c7151d4a068ca8dee8b218e1
+x ./wcc-git/.git/objects/76/
+x ./wcc-git/.git/objects/76/1248eb1a92137338a10ed87375aef856050256
+x ./wcc-git/.git/objects/3f/
+x ./wcc-git/.git/objects/3f/89cb66cd8f63d5202fa82dafd19407baa9fd4a
+x ./wcc-git/.git/objects/4e/
+x ./wcc-git/.git/objects/4e/fc4769c5115886afa97eb8e5b53418247ee10d
+x ./wcc-git/.git/objects/4e/165456a0680272ecf003e6cd148a755eeacbcd
+x ./wcc-git/.git/objects/4e/62423d2f134d67ba60f08efc11d7e7469b9d67
+x ./wcc-git/.git/objects/07/
+x ./wcc-git/.git/objects/07/7cb9498aa730912e186a47e7946140bee0d2d9
+x ./wcc-git/.git/objects/07/6137a99ec6dd783e52d4dccc901ba69d280a69
+x ./wcc-git/.git/objects/07/ce734879cf9560114d4e02ac3fcc13260ba07b
+x ./wcc-git/.git/objects/07/7a34b79f4e13272f56010001f8e912074a0b6d
+x ./wcc-git/.git/objects/31/
+x ./wcc-git/.git/objects/31/2f83062506163ecbbaa46da43f42299faf0219
+x ./wcc-git/.git/objects/31/5a5e953245b1c46ed2a3408398e5bec5d82c93
+x ./wcc-git/.git/objects/28/
+x ./wcc-git/.git/objects/28/2d688a806eb5d3381649d84af91dfedf8df57f
+x ./wcc-git/.git/objects/dc/
+x ./wcc-git/.git/objects/dc/9781d1cec8e03e38ee833473f6ffcded2c3afa
+x ./wcc-git/.git/objects/ac/
+x ./wcc-git/.git/objects/ac/64246d1eecb413174de3ff01892eea96fe1011
+x ./wcc-git/.git/objects/ac/821a7c2b82a82c2279c60d25530dfee12502ae
+x ./wcc-git/.git/objects/ac/d803f8c4d92c186326b44f8d34b1f516a0d7aa
+x ./wcc-git/.git/objects/73/
+x ./wcc-git/.git/objects/73/5fe452e940d6d7fea9648cd95b36c8e99f4313
+x ./wcc-git/.git/objects/73/67d64530e5ac4bc14e82298e377e6f2a14cb2e
+x ./wcc-git/.git/objects/bb/
+x ./wcc-git/.git/objects/bb/4bd0c8a1557340242df31689033f9357468c70
+x ./wcc-git/.git/objects/d9/
+x ./wcc-git/.git/objects/d9/c962adcae7d95fa4a028c5cc9436421064cf62
+x ./wcc-git/.git/objects/d9/546aca8c3425f942a8622191ccae0901b244fb
+x ./wcc-git/.git/objects/7c/
+x ./wcc-git/.git/objects/7c/013856a035fb6ce444db869b6c7fc90c3f1724
+x ./wcc-git/.git/logs/
+x ./wcc-git/.git/logs/HEAD
+x ./wcc-git/.git/logs/refs/
+x ./wcc-git/.git/logs/refs/heads/
+x ./wcc-git/.git/logs/refs/heads/master
+x ./wcc-git/.git/logs/refs/remotes/
+x ./wcc-git/.git/logs/refs/remotes/origin/
+x ./wcc-git/.git/logs/refs/remotes/origin/HEAD
+x ./wcc-git/.git/logs/refs/remotes/origin/android-arm32
+x ./wcc-git/.git/logs/refs/remotes/origin/master
+x ./wcc-git/.git/COMMIT_EDITMSG
+x ./wcc-git/.git/HEAD
+x ./wcc-git/.git/modules/
+x ./wcc-git/.git/modules/src/
+x ./wcc-git/.git/modules/src/wsh/
+x ./wcc-git/.git/modules/src/wsh/luajit-2.0/
+x ./wcc-git/.git/modules/src/wsh/luajit-2.0/objects/
+x ./wcc-git/.git/modules/src/wsh/luajit-2.0/objects/pack/
+x ./wcc-git/.git/modules/src/wsh/luajit-2.0/objects/pack/pack-df5633823ff4d3cb4afb64156f98b58ce8007198.idx
+x ./wcc-git/.git/modules/src/wsh/luajit-2.0/objects/pack/pack-df5633823ff4d3cb4afb64156f98b58ce8007198.pack
+x ./wcc-git/.git/modules/src/wsh/luajit-2.0/objects/pack/pack-df5633823ff4d3cb4afb64156f98b58ce8007198.rev
+x ./wcc-git/.git/modules/src/wsh/luajit-2.0/objects/info/
+x ./wcc-git/.git/modules/src/wsh/luajit-2.0/objects/8c/
+x ./wcc-git/.git/modules/src/wsh/luajit-2.0/objects/59/
+x ./wcc-git/.git/modules/src/wsh/luajit-2.0/logs/
+x ./wcc-git/.git/modules/src/wsh/luajit-2.0/logs/HEAD
+x ./wcc-git/.git/modules/src/wsh/luajit-2.0/logs/refs/
+x ./wcc-git/.git/modules/src/wsh/luajit-2.0/logs/refs/heads/
+x ./wcc-git/.git/modules/src/wsh/luajit-2.0/logs/refs/heads/master
+x ./wcc-git/.git/modules/src/wsh/luajit-2.0/logs/refs/remotes/
+x ./wcc-git/.git/modules/src/wsh/luajit-2.0/logs/refs/remotes/origin/
+x ./wcc-git/.git/modules/src/wsh/luajit-2.0/logs/refs/remotes/origin/HEAD
+x ./wcc-git/.git/modules/src/wsh/luajit-2.0/HEAD
+x ./wcc-git/.git/modules/src/wsh/luajit-2.0/description
+x ./wcc-git/.git/modules/src/wsh/luajit-2.0/packed-refs
+x ./wcc-git/.git/modules/src/wsh/luajit-2.0/info/
+x ./wcc-git/.git/modules/src/wsh/luajit-2.0/info/exclude
+x ./wcc-git/.git/modules/src/wsh/luajit-2.0/refs/
+x ./wcc-git/.git/modules/src/wsh/luajit-2.0/refs/tags/
+x ./wcc-git/.git/modules/src/wsh/luajit-2.0/refs/heads/
+x ./wcc-git/.git/modules/src/wsh/luajit-2.0/refs/heads/master
+x ./wcc-git/.git/modules/src/wsh/luajit-2.0/refs/remotes/
+x ./wcc-git/.git/modules/src/wsh/luajit-2.0/refs/remotes/origin/
+x ./wcc-git/.git/modules/src/wsh/luajit-2.0/refs/remotes/origin/HEAD
+x ./wcc-git/.git/modules/src/wsh/luajit-2.0/config
+x ./wcc-git/.git/modules/src/wsh/luajit-2.0/hooks/
+x ./wcc-git/.git/modules/src/wsh/luajit-2.0/hooks/pre-applypatch.sample
+x ./wcc-git/.git/modules/src/wsh/luajit-2.0/hooks/pre-rebase.sample
+x ./wcc-git/.git/modules/src/wsh/luajit-2.0/hooks/pre-push.sample
+x ./wcc-git/.git/modules/src/wsh/luajit-2.0/hooks/pre-merge-commit.sample
+x ./wcc-git/.git/modules/src/wsh/luajit-2.0/hooks/sendemail-validate.sample
+x ./wcc-git/.git/modules/src/wsh/luajit-2.0/hooks/update.sample
+x ./wcc-git/.git/modules/src/wsh/luajit-2.0/hooks/fsmonitor-watchman.sample
+x ./wcc-git/.git/modules/src/wsh/luajit-2.0/hooks/commit-msg.sample
+x ./wcc-git/.git/modules/src/wsh/luajit-2.0/hooks/push-to-checkout.sample
+x ./wcc-git/.git/modules/src/wsh/luajit-2.0/hooks/applypatch-msg.sample
+x ./wcc-git/.git/modules/src/wsh/luajit-2.0/hooks/pre-commit.sample
+x ./wcc-git/.git/modules/src/wsh/luajit-2.0/hooks/post-update.sample
+x ./wcc-git/.git/modules/src/wsh/luajit-2.0/hooks/prepare-commit-msg.sample
+x ./wcc-git/.git/modules/src/wsh/luajit-2.0/hooks/pre-receive.sample
+x ./wcc-git/.git/modules/src/wsh/luajit-2.0/index
+x ./wcc-git/.git/modules/src/wsh/linenoise/
+x ./wcc-git/.git/modules/src/wsh/linenoise/objects/
+x ./wcc-git/.git/modules/src/wsh/linenoise/objects/pack/
+x ./wcc-git/.git/modules/src/wsh/linenoise/objects/pack/pack-3fc925a913249684768c556582ec2198b6f1e788.pack
+x ./wcc-git/.git/modules/src/wsh/linenoise/objects/pack/pack-3fc925a913249684768c556582ec2198b6f1e788.idx
+x ./wcc-git/.git/modules/src/wsh/linenoise/objects/pack/pack-3fc925a913249684768c556582ec2198b6f1e788.rev
+x ./wcc-git/.git/modules/src/wsh/linenoise/objects/info/
+x ./wcc-git/.git/modules/src/wsh/linenoise/logs/
+x ./wcc-git/.git/modules/src/wsh/linenoise/logs/HEAD
+x ./wcc-git/.git/modules/src/wsh/linenoise/logs/refs/
+x ./wcc-git/.git/modules/src/wsh/linenoise/logs/refs/heads/
+x ./wcc-git/.git/modules/src/wsh/linenoise/logs/refs/heads/master
+x ./wcc-git/.git/modules/src/wsh/linenoise/logs/refs/remotes/
+x ./wcc-git/.git/modules/src/wsh/linenoise/logs/refs/remotes/origin/
+x ./wcc-git/.git/modules/src/wsh/linenoise/logs/refs/remotes/origin/HEAD
+x ./wcc-git/.git/modules/src/wsh/linenoise/HEAD
+x ./wcc-git/.git/modules/src/wsh/linenoise/description
+x ./wcc-git/.git/modules/src/wsh/linenoise/packed-refs
+x ./wcc-git/.git/modules/src/wsh/linenoise/info/
+x ./wcc-git/.git/modules/src/wsh/linenoise/info/exclude
+x ./wcc-git/.git/modules/src/wsh/linenoise/refs/
+x ./wcc-git/.git/modules/src/wsh/linenoise/refs/tags/
+x ./wcc-git/.git/modules/src/wsh/linenoise/refs/heads/
+x ./wcc-git/.git/modules/src/wsh/linenoise/refs/heads/master
+x ./wcc-git/.git/modules/src/wsh/linenoise/refs/remotes/
+x ./wcc-git/.git/modules/src/wsh/linenoise/refs/remotes/origin/
+x ./wcc-git/.git/modules/src/wsh/linenoise/refs/remotes/origin/HEAD
+x ./wcc-git/.git/modules/src/wsh/linenoise/config
+x ./wcc-git/.git/modules/src/wsh/linenoise/hooks/
+x ./wcc-git/.git/modules/src/wsh/linenoise/hooks/pre-applypatch.sample
+x ./wcc-git/.git/modules/src/wsh/linenoise/hooks/pre-rebase.sample
+x ./wcc-git/.git/modules/src/wsh/linenoise/hooks/pre-push.sample
+x ./wcc-git/.git/modules/src/wsh/linenoise/hooks/pre-merge-commit.sample
+x ./wcc-git/.git/modules/src/wsh/linenoise/hooks/sendemail-validate.sample
+x ./wcc-git/.git/modules/src/wsh/linenoise/hooks/update.sample
+x ./wcc-git/.git/modules/src/wsh/linenoise/hooks/fsmonitor-watchman.sample
+x ./wcc-git/.git/modules/src/wsh/linenoise/hooks/commit-msg.sample
+x ./wcc-git/.git/modules/src/wsh/linenoise/hooks/push-to-checkout.sample
+x ./wcc-git/.git/modules/src/wsh/linenoise/hooks/applypatch-msg.sample
+x ./wcc-git/.git/modules/src/wsh/linenoise/hooks/pre-commit.sample
+x ./wcc-git/.git/modules/src/wsh/linenoise/hooks/post-update.sample
+x ./wcc-git/.git/modules/src/wsh/linenoise/hooks/prepare-commit-msg.sample
+x ./wcc-git/.git/modules/src/wsh/linenoise/hooks/pre-receive.sample
+x ./wcc-git/.git/modules/src/wsh/linenoise/index
+x ./wcc-git/.git/modules/src/wsh/openlibm/
+x ./wcc-git/.git/modules/src/wsh/openlibm/objects/
+x ./wcc-git/.git/modules/src/wsh/openlibm/objects/pack/
+x ./wcc-git/.git/modules/src/wsh/openlibm/objects/pack/pack-8e04a4ff139616e72715995f60efbafaa6f2bb22.rev
+x ./wcc-git/.git/modules/src/wsh/openlibm/objects/pack/pack-8e04a4ff139616e72715995f60efbafaa6f2bb22.idx
+x ./wcc-git/.git/modules/src/wsh/openlibm/objects/pack/pack-8e04a4ff139616e72715995f60efbafaa6f2bb22.pack
+x ./wcc-git/.git/modules/src/wsh/openlibm/objects/info/
+x ./wcc-git/.git/modules/src/wsh/openlibm/logs/
+x ./wcc-git/.git/modules/src/wsh/openlibm/logs/HEAD
+x ./wcc-git/.git/modules/src/wsh/openlibm/logs/refs/
+x ./wcc-git/.git/modules/src/wsh/openlibm/logs/refs/heads/
+x ./wcc-git/.git/modules/src/wsh/openlibm/logs/refs/heads/master
+x ./wcc-git/.git/modules/src/wsh/openlibm/logs/refs/remotes/
+x ./wcc-git/.git/modules/src/wsh/openlibm/logs/refs/remotes/origin/
+x ./wcc-git/.git/modules/src/wsh/openlibm/logs/refs/remotes/origin/HEAD
+x ./wcc-git/.git/modules/src/wsh/openlibm/HEAD
+x ./wcc-git/.git/modules/src/wsh/openlibm/description
+x ./wcc-git/.git/modules/src/wsh/openlibm/packed-refs
+x ./wcc-git/.git/modules/src/wsh/openlibm/info/
+x ./wcc-git/.git/modules/src/wsh/openlibm/info/exclude
+x ./wcc-git/.git/modules/src/wsh/openlibm/refs/
+x ./wcc-git/.git/modules/src/wsh/openlibm/refs/tags/
+x ./wcc-git/.git/modules/src/wsh/openlibm/refs/heads/
+x ./wcc-git/.git/modules/src/wsh/openlibm/refs/heads/master
+x ./wcc-git/.git/modules/src/wsh/openlibm/refs/remotes/
+x ./wcc-git/.git/modules/src/wsh/openlibm/refs/remotes/origin/
+x ./wcc-git/.git/modules/src/wsh/openlibm/refs/remotes/origin/HEAD
+x ./wcc-git/.git/modules/src/wsh/openlibm/config
+x ./wcc-git/.git/modules/src/wsh/openlibm/hooks/
+x ./wcc-git/.git/modules/src/wsh/openlibm/hooks/pre-applypatch.sample
+x ./wcc-git/.git/modules/src/wsh/openlibm/hooks/pre-rebase.sample
+x ./wcc-git/.git/modules/src/wsh/openlibm/hooks/pre-push.sample
+x ./wcc-git/.git/modules/src/wsh/openlibm/hooks/pre-merge-commit.sample
+x ./wcc-git/.git/modules/src/wsh/openlibm/hooks/sendemail-validate.sample
+x ./wcc-git/.git/modules/src/wsh/openlibm/hooks/update.sample
+x ./wcc-git/.git/modules/src/wsh/openlibm/hooks/fsmonitor-watchman.sample
+x ./wcc-git/.git/modules/src/wsh/openlibm/hooks/commit-msg.sample
+x ./wcc-git/.git/modules/src/wsh/openlibm/hooks/push-to-checkout.sample
+x ./wcc-git/.git/modules/src/wsh/openlibm/hooks/applypatch-msg.sample
+x ./wcc-git/.git/modules/src/wsh/openlibm/hooks/pre-commit.sample
+x ./wcc-git/.git/modules/src/wsh/openlibm/hooks/post-update.sample
+x ./wcc-git/.git/modules/src/wsh/openlibm/hooks/prepare-commit-msg.sample
+x ./wcc-git/.git/modules/src/wsh/openlibm/hooks/pre-receive.sample
+x ./wcc-git/.git/modules/src/wsh/openlibm/index
+x ./wcc-git/.git/modules/doc/
+x ./wcc-git/.git/modules/doc/wikidocs/
+x ./wcc-git/.git/modules/doc/wikidocs/objects/
+x ./wcc-git/.git/modules/doc/wikidocs/objects/pack/
+x ./wcc-git/.git/modules/doc/wikidocs/objects/pack/pack-4799b8dddbd6a189f9eca876be960e34a190df53.idx
+x ./wcc-git/.git/modules/doc/wikidocs/objects/pack/pack-4799b8dddbd6a189f9eca876be960e34a190df53.rev
+x ./wcc-git/.git/modules/doc/wikidocs/objects/pack/pack-4799b8dddbd6a189f9eca876be960e34a190df53.pack
+x ./wcc-git/.git/modules/doc/wikidocs/objects/info/
+x ./wcc-git/.git/modules/doc/wikidocs/logs/
+x ./wcc-git/.git/modules/doc/wikidocs/logs/HEAD
+x ./wcc-git/.git/modules/doc/wikidocs/logs/refs/
+x ./wcc-git/.git/modules/doc/wikidocs/logs/refs/heads/
+x ./wcc-git/.git/modules/doc/wikidocs/logs/refs/heads/master
+x ./wcc-git/.git/modules/doc/wikidocs/logs/refs/remotes/
+x ./wcc-git/.git/modules/doc/wikidocs/logs/refs/remotes/origin/
+x ./wcc-git/.git/modules/doc/wikidocs/logs/refs/remotes/origin/HEAD
+x ./wcc-git/.git/modules/doc/wikidocs/HEAD
+x ./wcc-git/.git/modules/doc/wikidocs/description
+x ./wcc-git/.git/modules/doc/wikidocs/packed-refs
+x ./wcc-git/.git/modules/doc/wikidocs/info/
+x ./wcc-git/.git/modules/doc/wikidocs/info/exclude
+x ./wcc-git/.git/modules/doc/wikidocs/refs/
+x ./wcc-git/.git/modules/doc/wikidocs/refs/tags/
+x ./wcc-git/.git/modules/doc/wikidocs/refs/heads/
+x ./wcc-git/.git/modules/doc/wikidocs/refs/heads/master
+x ./wcc-git/.git/modules/doc/wikidocs/refs/remotes/
+x ./wcc-git/.git/modules/doc/wikidocs/refs/remotes/origin/
+x ./wcc-git/.git/modules/doc/wikidocs/refs/remotes/origin/HEAD
+x ./wcc-git/.git/modules/doc/wikidocs/config
+x ./wcc-git/.git/modules/doc/wikidocs/hooks/
+x ./wcc-git/.git/modules/doc/wikidocs/hooks/pre-applypatch.sample
+x ./wcc-git/.git/modules/doc/wikidocs/hooks/pre-rebase.sample
+x ./wcc-git/.git/modules/doc/wikidocs/hooks/pre-push.sample
+x ./wcc-git/.git/modules/doc/wikidocs/hooks/pre-merge-commit.sample
+x ./wcc-git/.git/modules/doc/wikidocs/hooks/sendemail-validate.sample
+x ./wcc-git/.git/modules/doc/wikidocs/hooks/update.sample
+x ./wcc-git/.git/modules/doc/wikidocs/hooks/fsmonitor-watchman.sample
+x ./wcc-git/.git/modules/doc/wikidocs/hooks/commit-msg.sample
+x ./wcc-git/.git/modules/doc/wikidocs/hooks/push-to-checkout.sample
+x ./wcc-git/.git/modules/doc/wikidocs/hooks/applypatch-msg.sample
+x ./wcc-git/.git/modules/doc/wikidocs/hooks/pre-commit.sample
+x ./wcc-git/.git/modules/doc/wikidocs/hooks/post-update.sample
+x ./wcc-git/.git/modules/doc/wikidocs/hooks/prepare-commit-msg.sample
+x ./wcc-git/.git/modules/doc/wikidocs/hooks/pre-receive.sample
+x ./wcc-git/.git/modules/doc/wikidocs/index
+x ./wcc-git/.git/description
+x ./wcc-git/.git/packed-refs
+x ./wcc-git/.git/info/
+x ./wcc-git/.git/info/exclude
+x ./wcc-git/.git/FETCH_HEAD
+x ./wcc-git/.git/refs/
+x ./wcc-git/.git/refs/tags/
+x ./wcc-git/.git/refs/tags/v0.0.14
+x ./wcc-git/.git/refs/tags/android-arm32-native-validated
+x ./wcc-git/.git/refs/heads/
+x ./wcc-git/.git/refs/heads/master
+x ./wcc-git/.git/refs/remotes/
+x ./wcc-git/.git/refs/remotes/origin/
+x ./wcc-git/.git/refs/remotes/origin/HEAD
+x ./wcc-git/.git/refs/remotes/origin/android-arm32
+x ./wcc-git/.git/refs/remotes/origin/master
+x ./wcc-git/.git/config
+x ./wcc-git/.git/hooks/
+x ./wcc-git/.git/hooks/pre-applypatch.sample
+x ./wcc-git/.git/hooks/pre-rebase.sample
+x ./wcc-git/.git/hooks/pre-push.sample
+x ./wcc-git/.git/hooks/pre-merge-commit.sample
+x ./wcc-git/.git/hooks/sendemail-validate.sample
+x ./wcc-git/.git/hooks/update.sample
+x ./wcc-git/.git/hooks/fsmonitor-watchman.sample
+x ./wcc-git/.git/hooks/commit-msg.sample
+x ./wcc-git/.git/hooks/push-to-checkout.sample
+x ./wcc-git/.git/hooks/applypatch-msg.sample
+x ./wcc-git/.git/hooks/pre-commit.sample
+x ./wcc-git/.git/hooks/post-update.sample
+x ./wcc-git/.git/hooks/prepare-commit-msg.sample
+x ./wcc-git/.git/hooks/pre-receive.sample
+x ./wcc-git/.git/index
+x ./wcc-git/insert-freebsd-arm64.py
+x ./wcc-git/include/
+x ./wcc-git/include/config.h
+x ./wcc-git/include/nametotype.h
+x ./wcc-git/include/elf-em.h
+x ./wcc-git/include/nametoalign.h
+x ./wcc-git/include/uthash.h
+x ./wcc-git/include/nametoentsz.h
+x ./wcc-git/include/nametolink.h
+x ./wcc-git/include/aux.h
+x ./wcc-git/include/nametoinfo.h
+x ./wcc-git/include/arch.h
+x ./wcc-git/include/utlist.h
+x ./wcc-git/Dockerfile.trixie
+x ./wcc-git/doc/
+x ./wcc-git/doc/wikidocs/
+x ./wcc-git/doc/wikidocs/_Sidebar.md
+x ./wcc-git/doc/wikidocs/https:--github.com-endrazine-wcc-wiki-_new_Footer?.md
+x ./wcc-git/doc/wikidocs/wcc.md
+x ./wcc-git/doc/wikidocs/wld.md
+x ./wcc-git/doc/wikidocs/Other-resources.md
+x ./wcc-git/doc/wikidocs/wsh-Core-API.md
+x ./wcc-git/doc/wikidocs/wsh-commands.md
+x ./wcc-git/doc/wikidocs/.git
+x ./wcc-git/doc/wikidocs/GettingStarted.md
+x ./wcc-git/doc/wikidocs/wsh-with-ARM.md
+x ./wcc-git/doc/wikidocs/Home.md
+x ./wcc-git/doc/wikidocs/wcch.md
+x ./wcc-git/doc/wikidocs/wsh.md
+x ./wcc-git/doc/wikidocs/wldd.md
+x ./wcc-git/doc/wikidocs/wsh-the-Punk-C-language.md
+x ./wcc-git/doc/manpages/
+x ./wcc-git/doc/manpages/wcch.1
+x ./wcc-git/doc/manpages/wsh.1
+x ./wcc-git/doc/manpages/wld.1
+x ./wcc-git/doc/manpages/wcc.1
+x ./wcc-git/doc/manpages/wldd.1
+x ./wcc-git/doc/presentations/
+x ./wcc-git/doc/presentations/demos_defcon24_2016/
+x ./wcc-git/doc/presentations/demos_defcon24_2016/proftpd/
+x ./wcc-git/doc/presentations/demos_defcon24_2016/proftpd/demo1.c
+x ./wcc-git/doc/presentations/demos_defcon24_2016/proftpd/README
+x ./wcc-git/doc/presentations/demos_defcon24_2016/proftpd/Makefile
+x ./wcc-git/doc/presentations/demos_defcon24_2016/proftpd/demo2.c
+x ./wcc-git/doc/presentations/demos_defcon24_2016/proftpd/demo0.c
+x ./wcc-git/doc/presentations/demos_defcon24_2016/proftpd/script.lds
+x ./wcc-git/doc/presentations/demos_defcon24_2016/proftpd/demo3.c
+x ./wcc-git/doc/presentations/demos_defcon24_2016/bsd2linux/
+x ./wcc-git/doc/presentations/demos_defcon24_2016/bsd2linux/linuxify2.sh
+x ./wcc-git/doc/presentations/demos_defcon24_2016/bsd2linux/linuxify.sh
+x ./wcc-git/doc/presentations/demos_defcon24_2016/bsd2linux/fmt.c.O0_amd64
+x ./wcc-git/doc/presentations/demos_defcon24_2016/bsd2linux/fmt.c
+x ./wcc-git/doc/presentations/demos_defcon24_2016/bsd2linux/README
+x ./wcc-git/doc/presentations/demos_defcon24_2016/bsd2linux/Makefile
+x ./wcc-git/doc/presentations/demos_defcon24_2016/bsd2linux/missing/
+x ./wcc-git/doc/presentations/demos_defcon24_2016/bsd2linux/missing/Makefile
+x ./wcc-git/doc/presentations/demos_defcon24_2016/bsd2linux/missing/missing.c
+x ./wcc-git/doc/presentations/demos_defcon24_2016/README
+x ./wcc-git/doc/presentations/demos_defcon24_2016/apache/
+x ./wcc-git/doc/presentations/demos_defcon24_2016/apache/README
+x ./wcc-git/doc/presentations/demos_defcon24_2016/apache/Makefile
+x ./wcc-git/doc/presentations/demos_defcon24_2016/apache/ap2version.c
+x ./wcc-git/doc/presentations/demos_defcon24_2016/smbserver_exploit/
+x ./wcc-git/doc/presentations/demos_defcon24_2016/smbserver_exploit/README
+x ./wcc-git/doc/presentations/demos_defcon24_2016/smbserver_exploit/poc.wsh
+x ./wcc-git/doc/presentations/demos_defcon24_2016/relinking/
+x ./wcc-git/doc/presentations/demos_defcon24_2016/relinking/README
+x ./wcc-git/doc/presentations/demos_defcon24_2016/relinking/Makefile
+x ./wcc-git/doc/presentations/demos_defcon24_2016/relinking/small.c
+x ./wcc-git/doc/presentations/Jonathan_Brossard_Witchract_Compiler_Collection_Defcon24_2016.pdf
+x ./wcc-git/doc/WCC_internal_documentation.pdf
+x ./wcc-git/AUTHORS
+x ./wcc-git/.gitmodules
+x ./wcc-git/Dockerfile.ubuntu-26.04
+x ./wcc-git/learnwitch.log
+cfarm428$ mv wcc-git wcc-fresh
+cfarm428$ WCC_SRC=$HOME/wcc-fresh WCC_CAPSTONE_SRC=$HOME/capstone-5.0.6-src.tar.gz WCC_NO_RUST=1 \
+> bash -c "$(curl -fsSL https://raw.githubusercontent.com/endrazine/wcc-installer/v1/install-wcc.sh)"
+== WCC_NO_RUST set: skipping Rust; wsh will link a stub rust_demangle()
+== clean /home/endrazine/wcc-env
+== non-Linux (NetBSD): skipping apt/dpkg fetch; using base system + source fallbacks
+== capstone missing from sysroot/system -- building 5.0.6 core-only from source
+  CC      cs.o
+  CC      MCInst.o
+  CC      Mapping.o
+  CC      SStream.o
+  CC      MCRegisterInfo.o
+  CC      MCInstrDesc.o
+  CC      utils.o
+  CC      arch/ARM/ARMInstPrinter.o
+  CC      arch/ARM/ARMMapping.o
+  CC      arch/ARM/ARMModule.o
+  CC      arch/ARM/ARMDisassembler.o
+  CC      arch/AArch64/AArch64BaseInfo.o
+  CC      arch/AArch64/AArch64InstPrinter.o
+  CC      arch/AArch64/AArch64Disassembler.o
+  CC      arch/AArch64/AArch64Module.o
+  CC      arch/AArch64/AArch64Mapping.o
+  CC      arch/M68K/M68KDisassembler.o
+  CC      arch/M68K/M68KInstPrinter.o
+  CC      arch/M68K/M68KModule.o
+  CC      arch/Mips/MipsDisassembler.o
+  CC      arch/Mips/MipsInstPrinter.o
+  CC      arch/Mips/MipsMapping.o
+  CC      arch/PowerPC/PPCDisassembler.o
+  CC      arch/Mips/MipsModule.o
+  CC      arch/PowerPC/PPCInstPrinter.o
+  CC      arch/PowerPC/PPCMapping.o
+  CC      arch/PowerPC/PPCModule.o
+  CC      arch/RISCV/RISCVDisassembler.o
+  CC      arch/RISCV/RISCVInstPrinter.o
+  CC      arch/RISCV/RISCVMapping.o
+  CC      arch/RISCV/RISCVModule.o
+  CC      arch/Sparc/SparcDisassembler.o
+  CC      arch/Sparc/SparcInstPrinter.o
+  CC      arch/Sparc/SparcMapping.o
+  CC      arch/Sparc/SparcModule.o
+  CC      arch/SystemZ/SystemZDisassembler.o
+  CC      arch/SystemZ/SystemZInstPrinter.o
+  CC      arch/SystemZ/SystemZMCTargetDesc.o
+  CC      arch/SystemZ/SystemZMapping.o
+  CC      arch/SystemZ/SystemZModule.o
+  CC      arch/SH/SHDisassembler.o
+  CC      arch/SH/SHInstPrinter.o
+  CC      arch/SH/SHModule.o
+  CC      arch/X86/X86DisassemblerDecoder.o
+  CC      arch/X86/X86Disassembler.o
+  CC      arch/X86/X86InstPrinterCommon.o
+  CC      arch/X86/X86IntelInstPrinter.o
+  CC      arch/X86/X86ATTInstPrinter.o
+  CC      arch/X86/X86Mapping.o
+  CC      arch/X86/X86Module.o
+  CC      arch/XCore/XCoreDisassembler.o
+  CC      arch/XCore/XCoreInstPrinter.o
+  CC      arch/XCore/XCoreMapping.o
+  CC      arch/XCore/XCoreModule.o
+  CC      arch/TMS320C64x/TMS320C64xDisassembler.o
+  CC      arch/TMS320C64x/TMS320C64xInstPrinter.o
+  CC      arch/TMS320C64x/TMS320C64xMapping.o
+  CC      arch/TMS320C64x/TMS320C64xModule.o
+  CC      arch/M680X/M680XDisassembler.o
+  CC      arch/M680X/M680XInstPrinter.o
+  CC      arch/M680X/M680XModule.o
+  CC      arch/EVM/EVMDisassembler.o
+  CC      arch/EVM/EVMInstPrinter.o
+  CC      arch/EVM/EVMMapping.o
+  CC      arch/EVM/EVMModule.o
+  CC      arch/MOS65XX/MOS65XXDisassembler.o
+  CC      arch/MOS65XX/MOS65XXModule.o
+  CC      arch/WASM/WASMDisassembler.o
+  CC      arch/WASM/WASMInstPrinter.o
+  CC      arch/WASM/WASMMapping.o
+  CC      arch/WASM/WASMModule.o
+  CC      arch/BPF/BPFDisassembler.o
+  CC      arch/BPF/BPFInstPrinter.o
+  CC      arch/BPF/BPFMapping.o
+  CC      arch/BPF/BPFModule.o
+  CC      arch/TriCore/TriCoreDisassembler.o
+  CC      arch/TriCore/TriCoreInstPrinter.o
+  CC      arch/TriCore/TriCoreMapping.o
+  GEN     capstone.pc
+  CC      arch/TriCore/TriCoreModule.o
+  LINK    libcapstone.so.5
+  AR      libcapstone.a
+ar: creating ./libcapstone.a
+== uthash.h missing -- fetching header
+== using local tree /home/endrazine/wcc-fresh (no clone; submodules must be populated there)
+== build (-j16)
+cc -fpie -fPIC   -c -o lapi.o lapi.c
+cc -fpie -fPIC   -c -o lcode.o lcode.c
+cc -fpie -fPIC   -c -o lctype.o lctype.c
+cc -fpie -fPIC   -c -o ldebug.o ldebug.c
+cc -fpie -fPIC   -c -o ldo.o ldo.c
+cc -fpie -fPIC   -c -o ldump.o ldump.c
+cc -fpie -fPIC   -c -o lfunc.o lfunc.c
+cc -fpie -fPIC   -c -o lgc.o lgc.c
+cc -fpie -fPIC   -c -o llex.o llex.c
+cc -fpie -fPIC   -c -o lmem.o lmem.c
+cc -fpie -fPIC   -c -o lobject.o lobject.c
+cc -fpie -fPIC   -c -o lopcodes.o lopcodes.c
+cc -fpie -fPIC   -c -o lparser.o lparser.c
+cc -fpie -fPIC   -c -o lstate.o lstate.c
+cc -fpie -fPIC   -c -o lstring.o lstring.c
+cc -fpie -fPIC   -c -o ltable.o ltable.c
+cc -fpie -fPIC   -c -o ltm.o ltm.c
+cc -fpie -fPIC   -c -o lundump.o lundump.c
+cc -fpie -fPIC   -c -o lvm.o lvm.c
+cc -fpie -fPIC   -c -o lzio.o lzio.c
+cc -fpie -fPIC   -c -o lauxlib.o lauxlib.c
+cc -fpie -fPIC   -c -o lbaselib.o lbaselib.c
+cc -fpie -fPIC   -c -o lbitlib.o lbitlib.c
+cc -fpie -fPIC   -c -o lcorolib.o lcorolib.c
+cc -fpie -fPIC   -c -o ldblib.o ldblib.c
+cc -fpie -fPIC   -c -o liolib.o liolib.c
+cc -fpie -fPIC   -c -o lmathlib.o lmathlib.c
+cc -fpie -fPIC   -c -o loslib.o loslib.c
+cc -fpie -fPIC   -c -o lstrlib.o lstrlib.c
+cc -fpie -fPIC   -c -o ltablib.o ltablib.c
+cc -fpie -fPIC   -c -o lutf8lib.o lutf8lib.c
+cc -fpie -fPIC   -c -o loadlib.o loadlib.c
+cc -fpie -fPIC   -c -o linit.o linit.c
+ar rcu liblua.a lapi.o lcode.o lctype.o ldebug.o ldo.o ldump.o lfunc.o lgc.o llex.o lmem.o lobject.o lopcodes.o lparser.o lstate.o lstring.o ltable.o ltm.o lundump.o lvm.o lzio.o lauxlib.o lbaselib.o lbitlib.o lcorolib.o ldblib.o liolib.o lmathlib.o loslib.o lstrlib.o ltablib.o lutf8lib.o loadlib.o linit.o 
+ranlib liblua.a
+cc  -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2 -L/home/endrazine/wcc-env/sysroot/usr/local/lib -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/local/lib wld.c -o wld.o -c
+In file included from wld.c:58:
+wld.h:67: warning: "Elf_Sword" redefined
+   67 | #define Elf_Sword   Elf64_Sxword
+      | 
+In file included from wld.c:53:
+/usr/include/elf.h:1235: note: this is the location of the previous definition
+ 1235 | #define Elf_Sword Elf64_Sword
+      | 
+== NetBSD: built wld.o only (standalone wld needs libbfd/libiberty, not in *BSD/Solaris base); wsh links wld.o directly
+printf '__attribute__((weak)) char *rust_demangle(const char *s){ extern char *strdup(const char*); return s ? strdup(s) : (char*)0; }\n' > rust_demangle_stub.c && cc  -c rust_demangle_stub.c -o rust_demangle_stub.o
+printf '__attribute__((weak)) char *cplus_demangle(const char *m,int o){(void)m;(void)o;return (char*)0;}\n' > cplus_demangle_stub.c && cc -c cplus_demangle_stub.c -o cplus_demangle_stub.o
+== system libm (-lm): skipping openlibm build
+cd lua/src && make liblua.a CFLAGS="-fpie -fPIC"
+`liblua.a' is up to date.
+cc  -rdynamic -W -Wall -Wextra -O0 -ggdb -g3 -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-incompatible-pointer-types -Wno-int-conversion -I./include -rdynamic -I../../include/ -I./lua/src -Wl,-E -Wl,-z,now -L/home/endrazine/wcc-env/sysroot/usr/local/lib -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/local/lib wsh.c -o wsh.o -c -fpie -fPIC -ldl -lreadline
+wsh.c:221: warning: "Elf_Sword" redefined
+  221 | #define Elf_Sword   Elf64_Sxword
+      | 
+In file included from /usr/include/link_elf.h:7,
+                 from /usr/include/link.h:40,
+                 from ./include/libwitch/wsh.h:36,
+                 from wsh.c:32:
+/usr/include/sys/exec_elf.h:1235: note: this is the location of the previous definition
+ 1235 | #define Elf_Sword Elf64_Sword
+      | 
+wsh.c: In function 'scan_symbol':
+wsh.c:1651:11: warning: unused variable 's' [-Wunused-variable]
+ 1651 |  Elf_Sym *s = 0;
+      |           ^
+wsh.c: In function 'phdr_callback':
+wsh.c:1994:65: warning: passing argument 4 of 'segment_add' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 1994 |   segment_add(info->dlpi_addr + p->p_vaddr, p->p_memsz, pflags, fname, ptype, p->p_flags);
+      |                                                                 ^~~~~
+In file included from wsh.c:32:
+./include/libwitch/wsh.h:449:92: note: expected 'char *' but argument is of type 'const char *'
+  449 | static void segment_add(unsigned long int addr, unsigned long int size, char *perms, char *fname, char *ptype, int flags);
+      |                                                                                      ~~~~~~^~~~~
+wsh.c: In function 'shdr_callback':
+wsh.c:2138:16: warning: passing argument 1 of 'scan_sections' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 2138 |  scan_sections(libname, info->dlpi_addr);
+      |                ^~~~~~~
+wsh.c:2105:25: note: expected 'char *' but argument is of type 'const char *'
+ 2105 | int scan_sections(char *fname, unsigned long int baseaddr)
+      |                   ~~~~~~^~~~~
+In file included from wsh.c:32:
+wsh.c: In function 'headers':
+./include/libwitch/wsh.h:177:8: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  177 |   arg1 = luaL_checkstring(L, 1); \
+      |        ^
+wsh.c:2278:2: note: in expansion of macro 'read_arg1'
+ 2278 |  read_arg1(libname);
+      |  ^~~~~~~~~
+wsh.c: In function 'print_symbols':
+./include/libwitch/wsh.h:177:8: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  177 |   arg1 = luaL_checkstring(L, 1); \
+      |        ^
+wsh.c:2736:2: note: in expansion of macro 'read_arg1'
+ 2736 |  read_arg1(symname);
+      |  ^~~~~~~~~
+./include/libwitch/wsh.h:199:8: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  199 |   arg2 = luaL_checkstring(L, 2); \
+      |        ^
+wsh.c:2737:2: note: in expansion of macro 'read_arg2'
+ 2737 |  read_arg2(libname);
+      |  ^~~~~~~~~
+wsh.c: In function 'print_functions':
+./include/libwitch/wsh.h:177:8: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  177 |   arg1 = luaL_checkstring(L, 1); \
+      |        ^
+wsh.c:2846:2: note: in expansion of macro 'read_arg1'
+ 2846 |  read_arg1(symname);
+      |  ^~~~~~~~~
+./include/libwitch/wsh.h:199:8: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  199 |   arg2 = luaL_checkstring(L, 2); \
+      |        ^
+wsh.c:2847:2: note: in expansion of macro 'read_arg2'
+ 2847 |  read_arg2(libname);
+      |  ^~~~~~~~~
+wsh.c: In function 'print_objects':
+./include/libwitch/wsh.h:177:8: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  177 |   arg1 = luaL_checkstring(L, 1); \
+      |        ^
+wsh.c:2952:2: note: in expansion of macro 'read_arg1'
+ 2952 |  read_arg1(libname);
+      |  ^~~~~~~~~
+wsh.c: In function 'man':
+wsh.c:3238:7: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 3238 |   arg = luaL_checkstring(L, 1);
+      |       ^
+wsh.c: In function 'info':
+wsh.c:3266:10: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 3266 |   symbol = luaL_checkstring(L, 1);
+      |          ^
+wsh.c:3302:43: warning: format '%lu' expects argument of type 'long unsigned int', but argument 8 has type 'int' [-Wformat=]
+ 3302 |    printf(" * %s %s %s at %p %s:%s size:%lu\n", htype, hbind, dli.dli_sname, dli.dli_saddr, dli.dli_fname, secname, 0);
+      |                                         ~~^                                                                         ~
+      |                                           |                                                                         |
+      |                                           long unsigned int                                                         int
+      |                                         %u
+wsh.c:3360:40: warning: passing argument 1 of 'symbol_from_name' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 3360 |      symbols_t *sym = symbol_from_name(func_name);
+      |                                        ^~~~~~~~~
+wsh.c:2224:35: note: expected 'char *' but argument is of type 'const char *'
+ 2224 | symbols_t *symbol_from_name(char *fname)
+      |                             ~~~~~~^~~~~
+wsh.c:3256:11: warning: unused variable 's' [-Wunused-variable]
+ 3256 |  Elf_Sym *s = 0;
+      |           ^
+wsh.c: In function 'setcharbuf':
+wsh.c:3478:6: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 3478 |  val = lua_tostring(L, 3);
+      |      ^
+In file included from wsh.c:32:
+wsh.c: In function 'prototypes':
+./include/libwitch/wsh.h:177:8: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  177 |   arg1 = luaL_checkstring(L, 1); \
+      |        ^
+wsh.c:3864:2: note: in expansion of macro 'read_arg1'
+ 3864 |  read_arg1(pattern);
+      |  ^~~~~~~~~
+./include/libwitch/wsh.h:199:8: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  199 |   arg2 = luaL_checkstring(L, 2); \
+      |        ^
+wsh.c:3865:2: note: in expansion of macro 'read_arg2'
+ 3865 |  read_arg2(patternlib);
+      |  ^~~~~~~~~
+./include/libwitch/wsh.h:221:8: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  221 |   arg3 = luaL_checkstring(L, 3); \
+      |        ^
+wsh.c:3866:2: note: in expansion of macro 'read_arg3'
+ 3866 |  read_arg3(patterntag);
+      |  ^~~~~~~~~
+wsh.c: In function 'prototypes_c':
+./include/libwitch/wsh.h:177:8: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  177 |   arg1 = luaL_checkstring(L, 1); \
+      |        ^
+wsh.c:4052:2: note: in expansion of macro 'read_arg1'
+ 4052 |  read_arg1(pattern);
+      |  ^~~~~~~~~
+./include/libwitch/wsh.h:199:8: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  199 |   arg2 = luaL_checkstring(L, 2); \
+      |        ^
+wsh.c:4053:2: note: in expansion of macro 'read_arg2'
+ 4053 |  read_arg2(patternlib);
+      |  ^~~~~~~~~
+wsh.c: In function 'libcall':
+wsh.c:4687:29: warning: unused variable 'notascii' [-Wunused-variable]
+ 4687 |  unsigned int n = 0, j = 0, notascii = 0;
+      |                             ^~~~~~~~
+wsh.c:4687:15: warning: unused variable 'n' [-Wunused-variable]
+ 4687 |  unsigned int n = 0, j = 0, notascii = 0;
+      |               ^
+wsh.c: In function 'parse_dyn':
+wsh.c:5462:41: warning: passing argument 4 of 'scan_syms' discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 5462 |  scan_syms(dynstr, dynsym, dynstrsz, map->l_name, 0);
+      |                                      ~~~^~~~~~~~
+wsh.c:5197:73: note: expected 'char *' but argument is of type 'const char *'
+ 5197 | void scan_syms(char *dynstr, Elf_Sym * sym, unsigned long int sz, char *libname, unsigned int nsym)
+      |                                                                   ~~~~~~^~~~~~~
+wsh.c: In function 'bushandler':
+wsh.c:6256:14: warning: unused variable 'u' [-Wunused-variable]
+ 6256 |  ucontext_t *u = (ucontext_t *) ptr;
+      |              ^
+wsh.c: In function 'traphandler':
+wsh.c:6410:8: warning: unused variable 'signame' [-Wunused-variable]
+ 6410 |  char *signame = 0;
+      |        ^~~~~~~
+wsh.c:6409:8: warning: unused variable 'hfault' [-Wunused-variable]
+ 6409 |  char *hfault = 0;
+      |        ^~~~~~
+wsh.c:6407:8: warning: unused variable 'ptrd' [-Wunused-variable]
+ 6407 |  char *ptrd = 0x00;
+      |        ^~~~
+wsh.c:6406:15: warning: unused variable 'i' [-Wunused-variable]
+ 6406 |  unsigned int i = 0;
+      |               ^
+wsh.c: At top level:
+wsh.c:8166:1: warning: 'disable_sanitizer_instrumentation' attribute directive ignored [-Wattributes]
+ 8166 | {
+      | ^
+In file included from wsh.c:32:
+wsh.c: In function 'xfree':
+./include/libwitch/wsh.h:177:8: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  177 |   arg1 = luaL_checkstring(L, 1); \
+      |        ^
+wsh.c:8232:2: note: in expansion of macro 'read_arg1'
+ 8232 |  read_arg1(ptr);
+      |  ^~~~~~~~~
+wsh.c: In function 'loadbin':
+./include/libwitch/wsh.h:177:8: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  177 |   arg1 = luaL_checkstring(L, 1); \
+      |        ^
+wsh.c:8414:2: note: in expansion of macro 'read_arg1'
+ 8414 |  read_arg1(libname);
+      |  ^~~~~~~~~
+wsh.c: In function 'grep':
+./include/libwitch/wsh.h:177:8: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  177 |   arg1 = luaL_checkstring(L, 1); \
+      |        ^
+wsh.c:8442:2: note: in expansion of macro 'read_arg1'
+ 8442 |  read_arg1(pattern);
+      |  ^~~~~~~~~
+wsh.c: In function 'priv_memcpy':
+./include/libwitch/wsh.h:177:8: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  177 |   arg1 = luaL_checkstring(L, 1); \
+      |        ^
+wsh.c:8516:2: note: in expansion of macro 'read_arg1'
+ 8516 |  read_arg1(arg1);
+      |  ^~~~~~~~~
+./include/libwitch/wsh.h:199:8: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  199 |   arg2 = luaL_checkstring(L, 2); \
+      |        ^
+wsh.c:8517:2: note: in expansion of macro 'read_arg2'
+ 8517 |  read_arg2(arg2);
+      |  ^~~~~~~~~
+./include/libwitch/wsh.h:221:8: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  221 |   arg3 = luaL_checkstring(L, 3); \
+      |        ^
+wsh.c:8518:2: note: in expansion of macro 'read_arg3'
+ 8518 |  read_arg3(arg3);
+      |  ^~~~~~~~~
+wsh.c: In function 'priv_strcpy':
+./include/libwitch/wsh.h:177:8: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  177 |   arg1 = luaL_checkstring(L, 1); \
+      |        ^
+wsh.c:8536:2: note: in expansion of macro 'read_arg1'
+ 8536 |  read_arg1(arg1);
+      |  ^~~~~~~~~
+./include/libwitch/wsh.h:199:8: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  199 |   arg2 = luaL_checkstring(L, 2); \
+      |        ^
+wsh.c:8537:2: note: in expansion of macro 'read_arg2'
+ 8537 |  read_arg2(arg2);
+      |  ^~~~~~~~~
+wsh.c: In function 'priv_strcat':
+./include/libwitch/wsh.h:177:8: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  177 |   arg1 = luaL_checkstring(L, 1); \
+      |        ^
+wsh.c:8555:2: note: in expansion of macro 'read_arg1'
+ 8555 |  read_arg1(arg1);
+      |  ^~~~~~~~~
+./include/libwitch/wsh.h:199:8: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  199 |   arg2 = luaL_checkstring(L, 2); \
+      |        ^
+wsh.c:8556:2: note: in expansion of macro 'read_arg2'
+ 8556 |  read_arg2(arg2);
+      |  ^~~~~~~~~
+wsh.c: In function 'breakpoint':
+./include/libwitch/wsh.h:177:8: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  177 |   arg1 = luaL_checkstring(L, 1); \
+      |        ^
+wsh.c:8576:2: note: in expansion of macro 'read_arg1'
+ 8576 |  read_arg1(arg1);
+      |  ^~~~~~~~~
+./include/libwitch/wsh.h:177:8: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  177 |   arg1 = luaL_checkstring(L, 1); \
+      |        ^
+wsh.c:8577:2: note: in expansion of macro 'read_arg1'
+ 8577 |  read_arg1(arg2);
+      |  ^~~~~~~~~
+wsh.c: In function 'attempt_to_patch':
+wsh.c:9325:15: warning: comparison of unsigned expression in '< 0' is always false [-Wtype-limits]
+ 9325 |    if (copied < 0) break;
+      |               ^
+In file included from wsh.c:32:
+wsh.c: In function 'teletype':
+./include/libwitch/wsh.h:177:8: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  177 |   arg1 = luaL_checkstring(L, 1); \
+      |        ^
+wsh.c:9686:2: note: in expansion of macro 'read_arg1'
+ 9686 |  read_arg1(str);
+      |  ^~~~~~~~~
+wsh.c: In function 'rawmemread':
+./include/libwitch/wsh.h:177:8: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  177 |   arg1 = luaL_checkstring(L, 1); \
+      |        ^
+wsh.c:9712:2: note: in expansion of macro 'read_arg1'
+ 9712 |  read_arg1(addr);
+      |  ^~~~~~~~~
+wsh.c: In function 'rawmemwrite':
+./include/libwitch/wsh.h:177:8: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  177 |   arg1 = luaL_checkstring(L, 1); \
+      |        ^
+wsh.c:9732:2: note: in expansion of macro 'read_arg1'
+ 9732 |  read_arg1(addr);
+      |  ^~~~~~~~~
+./include/libwitch/wsh.h:199:8: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  199 |   arg2 = luaL_checkstring(L, 2); \
+      |        ^
+wsh.c:9733:2: note: in expansion of macro 'read_arg2'
+ 9733 |  read_arg2(data);
+      |  ^~~~~~~~~
+wsh.c: In function 'rawmemstr':
+./include/libwitch/wsh.h:177:8: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  177 |   arg1 = luaL_checkstring(L, 1); \
+      |        ^
+wsh.c:9749:2: note: in expansion of macro 'read_arg1'
+ 9749 |  read_arg1(addr);
+      |  ^~~~~~~~~
+wsh.c: In function 'rawmemstrlen':
+./include/libwitch/wsh.h:177:8: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  177 |   arg1 = luaL_checkstring(L, 1); \
+      |        ^
+wsh.c:9797:2: note: in expansion of macro 'read_arg1'
+ 9797 |  read_arg1(addr);
+      |  ^~~~~~~~~
+wsh.c: In function 'wrptr':
+./include/libwitch/wsh.h:177:8: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  177 |   arg1 = luaL_checkstring(L, 1); \
+      |        ^
+wsh.c:9813:2: note: in expansion of macro 'read_arg1'
+ 9813 |  read_arg1(data);
+      |  ^~~~~~~~~
+./include/libwitch/wsh.h:221:8: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  221 |   arg3 = luaL_checkstring(L, 3); \
+      |        ^
+wsh.c:9815:2: note: in expansion of macro 'read_arg3'
+ 9815 |  read_arg3(ptr);
+      |  ^~~~~~~~~
+wsh.c: In function 'getptr':
+./include/libwitch/wsh.h:177:8: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  177 |   arg1 = luaL_checkstring(L, 1); \
+      |        ^
+wsh.c:9843:2: note: in expansion of macro 'read_arg1'
+ 9843 |  read_arg1(vname);
+      |  ^~~~~~~~~
+wsh.c: In function 'mkptr':
+./include/libwitch/wsh.h:177:8: warning: assignment discards 'const' qualifier from pointer target type [-Wdiscarded-qualifiers]
+  177 |   arg1 = luaL_checkstring(L, 1); \
+      |        ^
+wsh.c:9862:2: note: in expansion of macro 'read_arg1'
+ 9862 |  read_arg1(vname);
+      |  ^~~~~~~~~
+wsh.c: At top level:
+./include/libwitch/wsh.h:396:12: warning: 'getsize' declared 'static' but never defined [-Wunused-function]
+  396 | static int getsize(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:397:12: warning: 'newarray' declared 'static' but never defined [-Wunused-function]
+  397 | static int newarray(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:406:12: warning: 'print_version' declared 'static' but never defined [-Wunused-function]
+  406 | static int print_version(void);
+      |            ^~~~~~~~~~~~~
+./include/libwitch/wsh.h:407:12: warning: 'setarray' declared 'static' but never defined [-Wunused-function]
+  407 | static int setarray(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:408:12: warning: 'usage' declared 'static' but never defined [-Wunused-function]
+  408 | static int usage(char *name);
+      |            ^~~~~
+wsh.c:133:12: warning: 'carray_debug' declared 'static' but never defined [-Wunused-function]
+  133 | static int carray_debug(lua_State *L);
+      |            ^~~~~~~~~~~~
+wsh.c: In function 'scan_syms':
+wsh.c:5302:91: warning: '%s' directive output may be truncated writing up to 1023 bytes into a region of size 974 [-Wformat-truncation=]
+ 5302 |                 snprintf(luacmd,1023, "function %s (a, b, c, d, e, f, g, h) j,k = libcall(%s, a, b, c, d, e, f, g, h); return j, k; end\n", demangled, newname);
+      |                                                                                           ^~                                                           ~~~~~~~
+wsh.c:5302:17: note: 'snprintf' output 94 or more bytes (assuming 1117) into a destination of size 1023
+ 5302 |                 snprintf(luacmd,1023, "function %s (a, b, c, d, e, f, g, h) j,k = libcall(%s, a, b, c, d, e, f, g, h); return j, k; end\n", demangled, newname);
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+At top level:
+wsh.c:10415:12: warning: 'print_struct' defined but not used [-Wunused-function]
+10415 | static int print_struct(lua_State *L)
+      |            ^~~~~~~~~~~~
+wsh.c:8495:24: warning: 'sec_from_addr' defined but not used [-Wunused-function]
+ 8495 | static struct section *sec_from_addr(unsigned long int addr)
+      |                        ^~~~~~~~~~~~~
+wsh.c:1531:26: warning: 'resolve_addr' defined but not used [-Wunused-function]
+ 1531 | static unsigned long int resolve_addr(char *symbol, char *libname)
+      |                          ^~~~~~~~~~~~
+cc  -rdynamic -W -Wall -Wextra -O0 -ggdb -g3 -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-incompatible-pointer-types -Wno-int-conversion -I./include -rdynamic -I../../include/ -I./lua/src -Wl,-E -Wl,-z,now -L/home/endrazine/wcc-env/sysroot/usr/local/lib -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/local/lib wshmain.c -o wshmain.o -c -fpie -fPIC -ldl -lreadline
+In file included from wshmain.c:32:
+./include/libwitch/wsh.h:390:25: warning: 'do_loadlib' declared 'static' but never defined [-Wunused-function]
+  390 | static struct link_map *do_loadlib(char *libname);
+      |                         ^~~~~~~~~~
+./include/libwitch/wsh.h:391:12: warning: 'empty_phdrs' declared 'static' but never defined [-Wunused-function]
+  391 | static int empty_phdrs(void);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:392:12: warning: 'wsh_appear' declared 'static' but never defined [-Wunused-function]
+  392 | static int wsh_appear(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:393:12: warning: 'wsh_hide' declared 'static' but never defined [-Wunused-function]
+  393 | static int wsh_hide(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:394:12: warning: 'empty_shdrs' declared 'static' but never defined [-Wunused-function]
+  394 | static int empty_shdrs(void);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:396:12: warning: 'getsize' declared 'static' but never defined [-Wunused-function]
+  396 | static int getsize(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:397:12: warning: 'newarray' declared 'static' but never defined [-Wunused-function]
+  397 | static int newarray(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:398:12: warning: 'print_functions' declared 'static' but never defined [-Wunused-function]
+  398 | static int print_functions(lua_State * L);
+      |            ^~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:399:12: warning: 'print_indirect_functions' declared 'static' but never defined [-Wunused-function]
+  399 | static int print_indirect_functions(lua_State * L);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:400:12: warning: 'print_libs' declared 'static' but never defined [-Wunused-function]
+  400 | static int print_libs(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:401:12: warning: 'print_objects' declared 'static' but never defined [-Wunused-function]
+  401 | static int print_objects(lua_State * L);
+      |            ^~~~~~~~~~~~~
+./include/libwitch/wsh.h:402:12: warning: 'print_phdrs' declared 'static' but never defined [-Wunused-function]
+  402 | static int print_phdrs(void);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:403:12: warning: 'print_shdrs' declared 'static' but never defined [-Wunused-function]
+  403 | static int print_shdrs(void);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:404:12: warning: 'entrypoints' declared 'static' but never defined [-Wunused-function]
+  404 | static int entrypoints(lua_State * L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:405:12: warning: 'print_symbols' declared 'static' but never defined [-Wunused-function]
+  405 | static int print_symbols(lua_State * L);
+      |            ^~~~~~~~~~~~~
+./include/libwitch/wsh.h:406:12: warning: 'print_version' declared 'static' but never defined [-Wunused-function]
+  406 | static int print_version(void);
+      |            ^~~~~~~~~~~~~
+./include/libwitch/wsh.h:407:12: warning: 'setarray' declared 'static' but never defined [-Wunused-function]
+  407 | static int setarray(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:408:12: warning: 'usage' declared 'static' but never defined [-Wunused-function]
+  408 | static int usage(char *name);
+      |            ^~~~~
+./include/libwitch/wsh.h:409:13: warning: 'set_align_flag' declared 'static' but never defined [-Wunused-function]
+  409 | static void set_align_flag(void);
+      |             ^~~~~~~~~~~~~~
+./include/libwitch/wsh.h:410:13: warning: 'set_branch_flag' declared 'static' but never defined [-Wunused-function]
+  410 | static void set_branch_flag(void);
+      |             ^~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:411:13: warning: 'set_trace_flag' declared 'static' but never defined [-Wunused-function]
+  411 | static void set_trace_flag(void);
+      |             ^~~~~~~~~~~~~~
+./include/libwitch/wsh.h:412:13: warning: 'singlebranch' declared 'static' but never defined [-Wunused-function]
+  412 | static void singlebranch(lua_State * L);
+      |             ^~~~~~~~~~~~
+./include/libwitch/wsh.h:413:13: warning: 'singlestep' declared 'static' but never defined [-Wunused-function]
+  413 | static void singlestep(lua_State * L);
+      |             ^~~~~~~~~~
+./include/libwitch/wsh.h:414:13: warning: 'traceunaligned' declared 'static' but never defined [-Wunused-function]
+  414 | static void traceunaligned(lua_State * L);
+      |             ^~~~~~~~~~~~~~
+./include/libwitch/wsh.h:415:13: warning: 'unset_align_flag' declared 'static' but never defined [-Wunused-function]
+  415 | static void unset_align_flag(void);
+      |             ^~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:416:13: warning: 'unset_branch_flag' declared 'static' but never defined [-Wunused-function]
+  416 | static void unset_branch_flag(void);
+      |             ^~~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:417:13: warning: 'unset_trace_flag' declared 'static' but never defined [-Wunused-function]
+  417 | static void unset_trace_flag(void);
+      |             ^~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:418:13: warning: 'unsinglebranch' declared 'static' but never defined [-Wunused-function]
+  418 | static void unsinglebranch(lua_State * L);
+      |             ^~~~~~~~~~~~~~
+./include/libwitch/wsh.h:419:13: warning: 'unsinglestep' declared 'static' but never defined [-Wunused-function]
+  419 | static void unsinglestep(lua_State * L);
+      |             ^~~~~~~~~~~~
+./include/libwitch/wsh.h:420:13: warning: 'untraceunaligned' declared 'static' but never defined [-Wunused-function]
+  420 | static void untraceunaligned(lua_State * L);
+      |             ^~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:421:13: warning: 'unverbosetrace' declared 'static' but never defined [-Wunused-function]
+  421 | static void unverbosetrace(lua_State * L);
+      |             ^~~~~~~~~~~~~~
+./include/libwitch/wsh.h:422:13: warning: 'verbosetrace' declared 'static' but never defined [-Wunused-function]
+  422 | static void verbosetrace(lua_State * L);
+      |             ^~~~~~~~~~~~
+./include/libwitch/wsh.h:423:13: warning: 'xfree' declared 'static' but never defined [-Wunused-function]
+  423 | static void xfree(lua_State * L);
+      |             ^~~~~
+./include/libwitch/wsh.h:425:13: warning: 'systrace' declared 'static' but never defined [-Wunused-function]
+  425 | static void systrace(lua_State * L);
+      |             ^~~~~~~~
+./include/libwitch/wsh.h:426:13: warning: 'rtrace' declared 'static' but never defined [-Wunused-function]
+  426 | static void rtrace(lua_State * L);
+      |             ^~~~~~
+./include/libwitch/wsh.h:427:13: warning: 'unsystrace' declared 'static' but never defined [-Wunused-function]
+  427 | static void unsystrace(lua_State * L);
+      |             ^~~~~~~~~~
+./include/libwitch/wsh.h:428:13: warning: 'unrtrace' declared 'static' but never defined [-Wunused-function]
+  428 | static void unrtrace(lua_State * L);
+      |             ^~~~~~~~
+./include/libwitch/wsh.h:430:12: warning: 'globalstrace' declared 'static' but never defined [-Wunused-function]
+  430 | static int globalstrace(lua_State * L);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:431:12: warning: 'unglobalstrace' declared 'static' but never defined [-Wunused-function]
+  431 | static int unglobalstrace(lua_State * L);
+      |            ^~~~~~~~~~~~~~
+./include/libwitch/wsh.h:432:12: warning: 'gottrace' declared 'static' but never defined [-Wunused-function]
+  432 | static int gottrace(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:433:12: warning: 'ungottrace' declared 'static' but never defined [-Wunused-function]
+  433 | static int ungottrace(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:434:12: warning: 'globalspoison' declared 'static' but never defined [-Wunused-function]
+  434 | static int globalspoison(lua_State * L);
+      |            ^~~~~~~~~~~~~
+./include/libwitch/wsh.h:435:12: warning: 'unglobalspoison' declared 'static' but never defined [-Wunused-function]
+  435 | static int unglobalspoison(lua_State * L);
+      |            ^~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:436:12: warning: 'globals_show' declared 'static' but never defined [-Wunused-function]
+  436 | static int globals_show(lua_State * L);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:437:12: warning: 'globals_reify' declared 'static' but never defined [-Wunused-function]
+  437 | static int globals_reify(lua_State * L);
+      |            ^~~~~~~~~~~~~
+./include/libwitch/wsh.h:438:12: warning: 'globals_addr' declared 'static' but never defined [-Wunused-function]
+  438 | static int globals_addr(lua_State * L);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:443:13: warning: 'globals_protect_sections' declared 'static' but never defined [-Wunused-function]
+  443 | static void globals_protect_sections(void);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:444:13: warning: 'globals_unprotect_sections' declared 'static' but never defined [-Wunused-function]
+  444 | static void globals_unprotect_sections(void);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:445:13: warning: 'globals_poison_sections' declared 'static' but never defined [-Wunused-function]
+  445 | static void globals_poison_sections(void);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:448:12: warning: 'add_symbol' declared 'static' but never defined [-Wunused-function]
+  448 | static int add_symbol(char *symbol, char *libname, char *htype, char *hbind, unsigned long value, unsigned int size, unsigned long int addr);
+      |            ^~~~~~~~~~
+In file included from wshmain.c:32:
+./include/libwitch/wsh.h:449:13: warning: 'segment_add' declared 'static' but never defined [-Wunused-function]
+  449 | static void segment_add(unsigned long int addr, unsigned long int size, char *perms, char *fname, char *ptype, int flags);
+      |             ^~~~~~~~~~~
+./include/libwitch/wsh.h:451:12: warning: 'memory2c' declared 'static' but never defined [-Wunused-function]
+  451 | static int memory2c(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:452:12: warning: 'lua2c' declared 'static' but never defined [-Wunused-function]
+  452 | static int lua2c(lua_State *L);
+      |            ^~~~~
+./include/libwitch/wsh.h:453:12: warning: 'struct2c' declared 'static' but never defined [-Wunused-function]
+  453 | static int struct2c(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:454:12: warning: 'alloccharbuf' declared 'static' but never defined [-Wunused-function]
+  454 | static int alloccharbuf(lua_State * L);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:455:12: warning: 'bfmap' declared 'static' but never defined [-Wunused-function]
+  455 | static int bfmap(lua_State * L);
+      |            ^~~~~
+./include/libwitch/wsh.h:456:12: warning: 'teletype' declared 'static' but never defined [-Wunused-function]
+  456 | static int teletype(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:457:12: warning: 'breakpoint' declared 'static' but never defined [-Wunused-function]
+  457 | static int breakpoint(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:458:12: warning: 'execlib' declared 'static' but never defined [-Wunused-function]
+  458 | static int execlib(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:459:12: warning: 'getcharbuf' declared 'static' but never defined [-Wunused-function]
+  459 | static int getcharbuf(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:460:12: warning: 'grep' declared 'static' but never defined [-Wunused-function]
+  460 | static int grep(lua_State * L);
+      |            ^~~~
+./include/libwitch/wsh.h:461:12: warning: 'grepptr' declared 'static' but never defined [-Wunused-function]
+  461 | static int grepptr(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:462:12: warning: 'help' declared 'static' but never defined [-Wunused-function]
+  462 | static int help(lua_State * L);
+      |            ^~~~
+./include/libwitch/wsh.h:463:12: warning: 'hollywood' declared 'static' but never defined [-Wunused-function]
+  463 | static int hollywood(lua_State * L);
+      |            ^~~~~~~~~
+./include/libwitch/wsh.h:464:12: warning: 'info' declared 'static' but never defined [-Wunused-function]
+  464 | static int info(lua_State * L);
+      |            ^~~~
+./include/libwitch/wsh.h:465:12: warning: 'libcall' declared 'static' but never defined [-Wunused-function]
+  465 | static int libcall(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:466:12: warning: 'loadbin' declared 'static' but never defined [-Wunused-function]
+  466 | static int loadbin(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:467:12: warning: 'man' declared 'static' but never defined [-Wunused-function]
+  467 | static int man(lua_State * L);
+      |            ^~~
+./include/libwitch/wsh.h:468:12: warning: 'map' declared 'static' but never defined [-Wunused-function]
+  468 | static int map(lua_State * L);
+      |            ^~~
+./include/libwitch/wsh.h:469:12: warning: 'phdrs' declared 'static' but never defined [-Wunused-function]
+  469 | static int phdrs(lua_State * L);
+      |            ^~~~~
+./include/libwitch/wsh.h:470:12: warning: 'priv_memcpy' declared 'static' but never defined [-Wunused-function]
+  470 | static int priv_memcpy(lua_State * L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:471:12: warning: 'priv_strcat' declared 'static' but never defined [-Wunused-function]
+  471 | static int priv_strcat(lua_State * L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:472:12: warning: 'priv_strcpy' declared 'static' but never defined [-Wunused-function]
+  472 | static int priv_strcpy(lua_State * L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:473:12: warning: 'rdnum' declared 'static' but never defined [-Wunused-function]
+  473 | static int rdnum(lua_State * L);
+      |            ^~~~~
+./include/libwitch/wsh.h:474:12: warning: 'rdstr' declared 'static' but never defined [-Wunused-function]
+  474 | static int rdstr(lua_State * L);
+      |            ^~~~~
+./include/libwitch/wsh.h:475:12: warning: 'setcharbuf' declared 'static' but never defined [-Wunused-function]
+  475 | static int setcharbuf(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:476:12: warning: 'shdrs' declared 'static' but never defined [-Wunused-function]
+  476 | static int shdrs(lua_State * L);
+      |            ^~~~~
+./include/libwitch/wsh.h:477:12: warning: 'verbose' declared 'static' but never defined [-Wunused-function]
+  477 | static int verbose(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:478:12: warning: 'xalloc' declared 'static' but never defined [-Wunused-function]
+  478 | static int xalloc(lua_State * L);
+      |            ^~~~~~
+./include/libwitch/wsh.h:479:12: warning: 'ralloc' declared 'static' but never defined [-Wunused-function]
+  479 | static int ralloc(lua_State * L);
+      |            ^~~~~~
+./include/libwitch/wsh.h:480:12: warning: 'getptr' declared 'static' but never defined [-Wunused-function]
+  480 | static int getptr(lua_State * L);
+      |            ^~~~~~
+./include/libwitch/wsh.h:481:12: warning: 'mkptr' declared 'static' but never defined [-Wunused-function]
+  481 | static int mkptr(lua_State * L);
+      |            ^~~~~
+./include/libwitch/wsh.h:482:12: warning: 'print_array' declared 'static' but never defined [-Wunused-function]
+  482 | static int print_array(lua_State *L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:488:12: warning: 'load_struct_def' declared 'static' but never defined [-Wunused-function]
+  488 | static int load_struct_def(lua_State *L);
+      |            ^~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:489:12: warning: 'load_symtab' declared 'static' but never defined [-Wunused-function]
+  489 | static int load_symtab(lua_State *L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:490:12: warning: 'ptr2struct' declared 'static' but never defined [-Wunused-function]
+  490 | static int ptr2struct(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:491:12: warning: 'headers' declared 'static' but never defined [-Wunused-function]
+  491 | static int headers(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:492:12: warning: 'prototypes' declared 'static' but never defined [-Wunused-function]
+  492 | static int prototypes(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:493:12: warning: 'prototypes_c' declared 'static' but never defined [-Wunused-function]
+  493 | static int prototypes_c(lua_State * L);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:494:12: warning: 'lsyscall' declared 'static' but never defined [-Wunused-function]
+  494 | static int lsyscall(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:495:12: warning: 'bsspolute' declared 'static' but never defined [-Wunused-function]
+  495 | static int bsspolute(lua_State * L);
+      |            ^~~~~~~~~
+./include/libwitch/wsh.h:497:12: warning: 'eflags_get' declared 'static' but never defined [-Wunused-function]
+  497 | static int eflags_get(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:498:12: warning: 'eflags_set' declared 'static' but never defined [-Wunused-function]
+  498 | static int eflags_set(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:499:12: warning: 'fsbase_get' declared 'static' but never defined [-Wunused-function]
+  499 | static int fsbase_get(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:500:12: warning: 'gsbase_get' declared 'static' but never defined [-Wunused-function]
+  500 | static int gsbase_get(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:502:12: warning: 'kcontext' declared 'static' but never defined [-Wunused-function]
+  502 | static int kcontext(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:504:21: warning: 'ltrace' declared 'static' but never defined [-Wunused-function]
+  504 | static unsigned int ltrace(void);
+      |                     ^~~~~~
+./include/libwitch/wsh.h:505:12: warning: 'procmap_lua' declared 'static' but never defined [-Wunused-function]
+  505 | static int procmap_lua(void);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:506:13: warning: 'rescan' declared 'static' but never defined [-Wunused-function]
+  506 | static void rescan(void);
+      |             ^~~~~~
+./include/libwitch/wsh.h:507:13: warning: 'hexdump' declared 'static' but never defined [-Wunused-function]
+  507 | static void hexdump(uint8_t * data, size_t size, size_t colorstart, size_t color_len);
+      |             ^~~~~~~
+./include/libwitch/wsh.h:508:12: warning: 'disable_aslr' declared 'static' but never defined [-Wunused-function]
+  508 | static int disable_aslr(void);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:509:12: warning: 'enable_aslr' declared 'static' but never defined [-Wunused-function]
+  509 | static int enable_aslr(void);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:510:12: warning: 'run_script' declared 'static' but never defined [-Wunused-function]
+  510 | static int run_script(char *name);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:512:12: warning: 'enable_core' declared 'static' but never defined [-Wunused-function]
+  512 | static int enable_core(lua_State * L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:513:12: warning: 'disable_core' declared 'static' but never defined [-Wunused-function]
+  513 | static int disable_core(lua_State * L);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:514:12: warning: 'gencore' declared 'static' but never defined [-Wunused-function]
+  514 | static int gencore(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:516:14: warning: 'signaltoname' declared 'static' but never defined [-Wunused-function]
+  516 | static char *signaltoname(int signal);
+      |              ^~~~~~~~~~~~
+./include/libwitch/wsh.h:517:14: warning: 'sicode_strerror' declared 'static' but never defined [-Wunused-function]
+  517 | static char *sicode_strerror(int signal, siginfo_t * s);
+      |              ^~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:527:12: warning: 'rawmemread' declared 'static' but never defined [-Wunused-function]
+  527 | static int rawmemread  (lua_State *L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:528:12: warning: 'rawmemwrite' declared 'static' but never defined [-Wunused-function]
+  528 | static int rawmemwrite (lua_State *L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:529:12: warning: 'rawmemstr' declared 'static' but never defined [-Wunused-function]
+  529 | static int rawmemstr   (lua_State *L);
+      |            ^~~~~~~~~
+./include/libwitch/wsh.h:530:12: warning: 'rawmemusage' declared 'static' but never defined [-Wunused-function]
+  530 | static int rawmemusage (lua_State *L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:531:12: warning: 'rawmemaddr' declared 'static' but never defined [-Wunused-function]
+  531 | static int rawmemaddr  (lua_State *L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:532:12: warning: 'rawmemstrlen' declared 'static' but never defined [-Wunused-function]
+  532 | static int rawmemstrlen(lua_State *L);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:533:12: warning: 'wrptr' declared 'static' but never defined [-Wunused-function]
+  533 | static int wrptr (lua_State *L);
+      |            ^~~~~
+./include/libwitch/wsh.h:535:14: warning: 'lua_strerror' declared 'static' but never defined [-Wunused-function]
+  535 | static char *lua_strerror(int err);
+      |              ^~~~~~~~~~~~
+cc  -rdynamic -W -Wall -Wextra -O0 -ggdb -g3 -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-incompatible-pointer-types -Wno-int-conversion -I./include -rdynamic -I../../include/ -I./lua/src -Wl,-E -Wl,-z,now -L/home/endrazine/wcc-env/sysroot/usr/local/lib -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/local/lib helper.c -o helper.o -c -fpie -fPIC
+cc  -rdynamic -W -Wall -Wextra -O0 -ggdb -g3 -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-incompatible-pointer-types -Wno-int-conversion -I./include -rdynamic -I../../include/ -I./lua/src -Wl,-E -Wl,-z,now -L/home/endrazine/wcc-env/sysroot/usr/local/lib -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/local/lib linenoise/linenoise.c -o linenoise.o -c -fpie -fPIC
+linenoise/linenoise.c: In function 'linenoiseEditFeed':
+linenoise/linenoise.c:946:15: warning: comparison is always false due to limited range of data type [-Wtype-limits]
+  946 |         if (c < 0) return NULL;
+      |               ^
+cc -rdynamic -W -Wall -Wextra -O0 -ggdb -g3 -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-incompatible-pointer-types -Wno-int-conversion -I./include -rdynamic -I../../include/ -I./lua/src -Wl,-E -Wl,-z,now wsh.o helper.o linenoise.o -shared -fPIC -o libwitch.so
+ar cr libwitch.a wsh.o helper.o linenoise.o
+cc -rdynamic -W -Wall -Wextra -O0 -ggdb -g3 -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-incompatible-pointer-types -Wno-int-conversion -I./include -rdynamic -I../../include/ -I./lua/src -Wl,-E -Wl,-z,now elfloader64.c -o elfloader64.o -c
+In file included from elfloader64.c:57:
+./include/libwitch/wsh.h:390:25: warning: 'do_loadlib' declared 'static' but never defined [-Wunused-function]
+  390 | static struct link_map *do_loadlib(char *libname);
+      |                         ^~~~~~~~~~
+./include/libwitch/wsh.h:391:12: warning: 'empty_phdrs' declared 'static' but never defined [-Wunused-function]
+  391 | static int empty_phdrs(void);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:392:12: warning: 'wsh_appear' declared 'static' but never defined [-Wunused-function]
+  392 | static int wsh_appear(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:393:12: warning: 'wsh_hide' declared 'static' but never defined [-Wunused-function]
+  393 | static int wsh_hide(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:394:12: warning: 'empty_shdrs' declared 'static' but never defined [-Wunused-function]
+  394 | static int empty_shdrs(void);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:396:12: warning: 'getsize' declared 'static' but never defined [-Wunused-function]
+  396 | static int getsize(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:397:12: warning: 'newarray' declared 'static' but never defined [-Wunused-function]
+  397 | static int newarray(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:398:12: warning: 'print_functions' declared 'static' but never defined [-Wunused-function]
+  398 | static int print_functions(lua_State * L);
+      |            ^~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:399:12: warning: 'print_indirect_functions' declared 'static' but never defined [-Wunused-function]
+  399 | static int print_indirect_functions(lua_State * L);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:400:12: warning: 'print_libs' declared 'static' but never defined [-Wunused-function]
+  400 | static int print_libs(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:401:12: warning: 'print_objects' declared 'static' but never defined [-Wunused-function]
+  401 | static int print_objects(lua_State * L);
+      |            ^~~~~~~~~~~~~
+./include/libwitch/wsh.h:402:12: warning: 'print_phdrs' declared 'static' but never defined [-Wunused-function]
+  402 | static int print_phdrs(void);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:403:12: warning: 'print_shdrs' declared 'static' but never defined [-Wunused-function]
+  403 | static int print_shdrs(void);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:404:12: warning: 'entrypoints' declared 'static' but never defined [-Wunused-function]
+  404 | static int entrypoints(lua_State * L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:405:12: warning: 'print_symbols' declared 'static' but never defined [-Wunused-function]
+  405 | static int print_symbols(lua_State * L);
+      |            ^~~~~~~~~~~~~
+./include/libwitch/wsh.h:406:12: warning: 'print_version' declared 'static' but never defined [-Wunused-function]
+  406 | static int print_version(void);
+      |            ^~~~~~~~~~~~~
+./include/libwitch/wsh.h:407:12: warning: 'setarray' declared 'static' but never defined [-Wunused-function]
+  407 | static int setarray(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:408:12: warning: 'usage' declared 'static' but never defined [-Wunused-function]
+  408 | static int usage(char *name);
+      |            ^~~~~
+./include/libwitch/wsh.h:409:13: warning: 'set_align_flag' declared 'static' but never defined [-Wunused-function]
+  409 | static void set_align_flag(void);
+      |             ^~~~~~~~~~~~~~
+./include/libwitch/wsh.h:410:13: warning: 'set_branch_flag' declared 'static' but never defined [-Wunused-function]
+  410 | static void set_branch_flag(void);
+      |             ^~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:411:13: warning: 'set_trace_flag' declared 'static' but never defined [-Wunused-function]
+  411 | static void set_trace_flag(void);
+      |             ^~~~~~~~~~~~~~
+./include/libwitch/wsh.h:412:13: warning: 'singlebranch' declared 'static' but never defined [-Wunused-function]
+  412 | static void singlebranch(lua_State * L);
+      |             ^~~~~~~~~~~~
+./include/libwitch/wsh.h:413:13: warning: 'singlestep' declared 'static' but never defined [-Wunused-function]
+  413 | static void singlestep(lua_State * L);
+      |             ^~~~~~~~~~
+./include/libwitch/wsh.h:414:13: warning: 'traceunaligned' declared 'static' but never defined [-Wunused-function]
+  414 | static void traceunaligned(lua_State * L);
+      |             ^~~~~~~~~~~~~~
+./include/libwitch/wsh.h:415:13: warning: 'unset_align_flag' declared 'static' but never defined [-Wunused-function]
+  415 | static void unset_align_flag(void);
+      |             ^~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:416:13: warning: 'unset_branch_flag' declared 'static' but never defined [-Wunused-function]
+  416 | static void unset_branch_flag(void);
+      |             ^~~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:417:13: warning: 'unset_trace_flag' declared 'static' but never defined [-Wunused-function]
+  417 | static void unset_trace_flag(void);
+      |             ^~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:418:13: warning: 'unsinglebranch' declared 'static' but never defined [-Wunused-function]
+  418 | static void unsinglebranch(lua_State * L);
+      |             ^~~~~~~~~~~~~~
+./include/libwitch/wsh.h:419:13: warning: 'unsinglestep' declared 'static' but never defined [-Wunused-function]
+  419 | static void unsinglestep(lua_State * L);
+      |             ^~~~~~~~~~~~
+./include/libwitch/wsh.h:420:13: warning: 'untraceunaligned' declared 'static' but never defined [-Wunused-function]
+  420 | static void untraceunaligned(lua_State * L);
+      |             ^~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:421:13: warning: 'unverbosetrace' declared 'static' but never defined [-Wunused-function]
+  421 | static void unverbosetrace(lua_State * L);
+      |             ^~~~~~~~~~~~~~
+./include/libwitch/wsh.h:422:13: warning: 'verbosetrace' declared 'static' but never defined [-Wunused-function]
+  422 | static void verbosetrace(lua_State * L);
+      |             ^~~~~~~~~~~~
+./include/libwitch/wsh.h:423:13: warning: 'xfree' declared 'static' but never defined [-Wunused-function]
+  423 | static void xfree(lua_State * L);
+      |             ^~~~~
+./include/libwitch/wsh.h:425:13: warning: 'systrace' declared 'static' but never defined [-Wunused-function]
+  425 | static void systrace(lua_State * L);
+      |             ^~~~~~~~
+./include/libwitch/wsh.h:426:13: warning: 'rtrace' declared 'static' but never defined [-Wunused-function]
+  426 | static void rtrace(lua_State * L);
+      |             ^~~~~~
+./include/libwitch/wsh.h:427:13: warning: 'unsystrace' declared 'static' but never defined [-Wunused-function]
+  427 | static void unsystrace(lua_State * L);
+      |             ^~~~~~~~~~
+./include/libwitch/wsh.h:428:13: warning: 'unrtrace' declared 'static' but never defined [-Wunused-function]
+  428 | static void unrtrace(lua_State * L);
+      |             ^~~~~~~~
+./include/libwitch/wsh.h:430:12: warning: 'globalstrace' declared 'static' but never defined [-Wunused-function]
+  430 | static int globalstrace(lua_State * L);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:431:12: warning: 'unglobalstrace' declared 'static' but never defined [-Wunused-function]
+  431 | static int unglobalstrace(lua_State * L);
+      |            ^~~~~~~~~~~~~~
+./include/libwitch/wsh.h:432:12: warning: 'gottrace' declared 'static' but never defined [-Wunused-function]
+  432 | static int gottrace(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:433:12: warning: 'ungottrace' declared 'static' but never defined [-Wunused-function]
+  433 | static int ungottrace(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:434:12: warning: 'globalspoison' declared 'static' but never defined [-Wunused-function]
+  434 | static int globalspoison(lua_State * L);
+      |            ^~~~~~~~~~~~~
+./include/libwitch/wsh.h:435:12: warning: 'unglobalspoison' declared 'static' but never defined [-Wunused-function]
+  435 | static int unglobalspoison(lua_State * L);
+      |            ^~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:436:12: warning: 'globals_show' declared 'static' but never defined [-Wunused-function]
+  436 | static int globals_show(lua_State * L);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:437:12: warning: 'globals_reify' declared 'static' but never defined [-Wunused-function]
+  437 | static int globals_reify(lua_State * L);
+      |            ^~~~~~~~~~~~~
+./include/libwitch/wsh.h:438:12: warning: 'globals_addr' declared 'static' but never defined [-Wunused-function]
+  438 | static int globals_addr(lua_State * L);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:443:13: warning: 'globals_protect_sections' declared 'static' but never defined [-Wunused-function]
+  443 | static void globals_protect_sections(void);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:444:13: warning: 'globals_unprotect_sections' declared 'static' but never defined [-Wunused-function]
+  444 | static void globals_unprotect_sections(void);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:445:13: warning: 'globals_poison_sections' declared 'static' but never defined [-Wunused-function]
+  445 | static void globals_poison_sections(void);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:448:12: warning: 'add_symbol' declared 'static' but never defined [-Wunused-function]
+  448 | static int add_symbol(char *symbol, char *libname, char *htype, char *hbind, unsigned long value, unsigned int size, unsigned long int addr);
+      |            ^~~~~~~~~~
+In file included from elfloader64.c:57:
+./include/libwitch/wsh.h:449:13: warning: 'segment_add' declared 'static' but never defined [-Wunused-function]
+  449 | static void segment_add(unsigned long int addr, unsigned long int size, char *perms, char *fname, char *ptype, int flags);
+      |             ^~~~~~~~~~~
+./include/libwitch/wsh.h:451:12: warning: 'memory2c' declared 'static' but never defined [-Wunused-function]
+  451 | static int memory2c(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:452:12: warning: 'lua2c' declared 'static' but never defined [-Wunused-function]
+  452 | static int lua2c(lua_State *L);
+      |            ^~~~~
+./include/libwitch/wsh.h:453:12: warning: 'struct2c' declared 'static' but never defined [-Wunused-function]
+  453 | static int struct2c(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:454:12: warning: 'alloccharbuf' declared 'static' but never defined [-Wunused-function]
+  454 | static int alloccharbuf(lua_State * L);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:455:12: warning: 'bfmap' declared 'static' but never defined [-Wunused-function]
+  455 | static int bfmap(lua_State * L);
+      |            ^~~~~
+./include/libwitch/wsh.h:456:12: warning: 'teletype' declared 'static' but never defined [-Wunused-function]
+  456 | static int teletype(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:457:12: warning: 'breakpoint' declared 'static' but never defined [-Wunused-function]
+  457 | static int breakpoint(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:458:12: warning: 'execlib' declared 'static' but never defined [-Wunused-function]
+  458 | static int execlib(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:459:12: warning: 'getcharbuf' declared 'static' but never defined [-Wunused-function]
+  459 | static int getcharbuf(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:460:12: warning: 'grep' declared 'static' but never defined [-Wunused-function]
+  460 | static int grep(lua_State * L);
+      |            ^~~~
+./include/libwitch/wsh.h:461:12: warning: 'grepptr' declared 'static' but never defined [-Wunused-function]
+  461 | static int grepptr(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:462:12: warning: 'help' declared 'static' but never defined [-Wunused-function]
+  462 | static int help(lua_State * L);
+      |            ^~~~
+./include/libwitch/wsh.h:463:12: warning: 'hollywood' declared 'static' but never defined [-Wunused-function]
+  463 | static int hollywood(lua_State * L);
+      |            ^~~~~~~~~
+./include/libwitch/wsh.h:464:12: warning: 'info' declared 'static' but never defined [-Wunused-function]
+  464 | static int info(lua_State * L);
+      |            ^~~~
+./include/libwitch/wsh.h:465:12: warning: 'libcall' declared 'static' but never defined [-Wunused-function]
+  465 | static int libcall(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:466:12: warning: 'loadbin' declared 'static' but never defined [-Wunused-function]
+  466 | static int loadbin(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:467:12: warning: 'man' declared 'static' but never defined [-Wunused-function]
+  467 | static int man(lua_State * L);
+      |            ^~~
+./include/libwitch/wsh.h:468:12: warning: 'map' declared 'static' but never defined [-Wunused-function]
+  468 | static int map(lua_State * L);
+      |            ^~~
+./include/libwitch/wsh.h:469:12: warning: 'phdrs' declared 'static' but never defined [-Wunused-function]
+  469 | static int phdrs(lua_State * L);
+      |            ^~~~~
+./include/libwitch/wsh.h:470:12: warning: 'priv_memcpy' declared 'static' but never defined [-Wunused-function]
+  470 | static int priv_memcpy(lua_State * L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:471:12: warning: 'priv_strcat' declared 'static' but never defined [-Wunused-function]
+  471 | static int priv_strcat(lua_State * L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:472:12: warning: 'priv_strcpy' declared 'static' but never defined [-Wunused-function]
+  472 | static int priv_strcpy(lua_State * L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:473:12: warning: 'rdnum' declared 'static' but never defined [-Wunused-function]
+  473 | static int rdnum(lua_State * L);
+      |            ^~~~~
+./include/libwitch/wsh.h:474:12: warning: 'rdstr' declared 'static' but never defined [-Wunused-function]
+  474 | static int rdstr(lua_State * L);
+      |            ^~~~~
+./include/libwitch/wsh.h:475:12: warning: 'setcharbuf' declared 'static' but never defined [-Wunused-function]
+  475 | static int setcharbuf(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:476:12: warning: 'shdrs' declared 'static' but never defined [-Wunused-function]
+  476 | static int shdrs(lua_State * L);
+      |            ^~~~~
+./include/libwitch/wsh.h:477:12: warning: 'verbose' declared 'static' but never defined [-Wunused-function]
+  477 | static int verbose(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:478:12: warning: 'xalloc' declared 'static' but never defined [-Wunused-function]
+  478 | static int xalloc(lua_State * L);
+      |            ^~~~~~
+./include/libwitch/wsh.h:479:12: warning: 'ralloc' declared 'static' but never defined [-Wunused-function]
+  479 | static int ralloc(lua_State * L);
+      |            ^~~~~~
+./include/libwitch/wsh.h:480:12: warning: 'getptr' declared 'static' but never defined [-Wunused-function]
+  480 | static int getptr(lua_State * L);
+      |            ^~~~~~
+./include/libwitch/wsh.h:481:12: warning: 'mkptr' declared 'static' but never defined [-Wunused-function]
+  481 | static int mkptr(lua_State * L);
+      |            ^~~~~
+./include/libwitch/wsh.h:482:12: warning: 'print_array' declared 'static' but never defined [-Wunused-function]
+  482 | static int print_array(lua_State *L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:488:12: warning: 'load_struct_def' declared 'static' but never defined [-Wunused-function]
+  488 | static int load_struct_def(lua_State *L);
+      |            ^~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:489:12: warning: 'load_symtab' declared 'static' but never defined [-Wunused-function]
+  489 | static int load_symtab(lua_State *L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:490:12: warning: 'ptr2struct' declared 'static' but never defined [-Wunused-function]
+  490 | static int ptr2struct(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:491:12: warning: 'headers' declared 'static' but never defined [-Wunused-function]
+  491 | static int headers(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:492:12: warning: 'prototypes' declared 'static' but never defined [-Wunused-function]
+  492 | static int prototypes(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:493:12: warning: 'prototypes_c' declared 'static' but never defined [-Wunused-function]
+  493 | static int prototypes_c(lua_State * L);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:494:12: warning: 'lsyscall' declared 'static' but never defined [-Wunused-function]
+  494 | static int lsyscall(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:495:12: warning: 'bsspolute' declared 'static' but never defined [-Wunused-function]
+  495 | static int bsspolute(lua_State * L);
+      |            ^~~~~~~~~
+./include/libwitch/wsh.h:497:12: warning: 'eflags_get' declared 'static' but never defined [-Wunused-function]
+  497 | static int eflags_get(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:498:12: warning: 'eflags_set' declared 'static' but never defined [-Wunused-function]
+  498 | static int eflags_set(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:499:12: warning: 'fsbase_get' declared 'static' but never defined [-Wunused-function]
+  499 | static int fsbase_get(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:500:12: warning: 'gsbase_get' declared 'static' but never defined [-Wunused-function]
+  500 | static int gsbase_get(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:502:12: warning: 'kcontext' declared 'static' but never defined [-Wunused-function]
+  502 | static int kcontext(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:504:21: warning: 'ltrace' declared 'static' but never defined [-Wunused-function]
+  504 | static unsigned int ltrace(void);
+      |                     ^~~~~~
+./include/libwitch/wsh.h:505:12: warning: 'procmap_lua' declared 'static' but never defined [-Wunused-function]
+  505 | static int procmap_lua(void);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:506:13: warning: 'rescan' declared 'static' but never defined [-Wunused-function]
+  506 | static void rescan(void);
+      |             ^~~~~~
+./include/libwitch/wsh.h:507:13: warning: 'hexdump' declared 'static' but never defined [-Wunused-function]
+  507 | static void hexdump(uint8_t * data, size_t size, size_t colorstart, size_t color_len);
+      |             ^~~~~~~
+./include/libwitch/wsh.h:508:12: warning: 'disable_aslr' declared 'static' but never defined [-Wunused-function]
+  508 | static int disable_aslr(void);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:509:12: warning: 'enable_aslr' declared 'static' but never defined [-Wunused-function]
+  509 | static int enable_aslr(void);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:510:12: warning: 'run_script' declared 'static' but never defined [-Wunused-function]
+  510 | static int run_script(char *name);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:512:12: warning: 'enable_core' declared 'static' but never defined [-Wunused-function]
+  512 | static int enable_core(lua_State * L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:513:12: warning: 'disable_core' declared 'static' but never defined [-Wunused-function]
+  513 | static int disable_core(lua_State * L);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:514:12: warning: 'gencore' declared 'static' but never defined [-Wunused-function]
+  514 | static int gencore(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:516:14: warning: 'signaltoname' declared 'static' but never defined [-Wunused-function]
+  516 | static char *signaltoname(int signal);
+      |              ^~~~~~~~~~~~
+./include/libwitch/wsh.h:517:14: warning: 'sicode_strerror' declared 'static' but never defined [-Wunused-function]
+  517 | static char *sicode_strerror(int signal, siginfo_t * s);
+      |              ^~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:527:12: warning: 'rawmemread' declared 'static' but never defined [-Wunused-function]
+  527 | static int rawmemread  (lua_State *L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:528:12: warning: 'rawmemwrite' declared 'static' but never defined [-Wunused-function]
+  528 | static int rawmemwrite (lua_State *L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:529:12: warning: 'rawmemstr' declared 'static' but never defined [-Wunused-function]
+  529 | static int rawmemstr   (lua_State *L);
+      |            ^~~~~~~~~
+./include/libwitch/wsh.h:530:12: warning: 'rawmemusage' declared 'static' but never defined [-Wunused-function]
+  530 | static int rawmemusage (lua_State *L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:531:12: warning: 'rawmemaddr' declared 'static' but never defined [-Wunused-function]
+  531 | static int rawmemaddr  (lua_State *L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:532:12: warning: 'rawmemstrlen' declared 'static' but never defined [-Wunused-function]
+  532 | static int rawmemstrlen(lua_State *L);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:533:12: warning: 'wrptr' declared 'static' but never defined [-Wunused-function]
+  533 | static int wrptr (lua_State *L);
+      |            ^~~~~
+./include/libwitch/wsh.h:535:14: warning: 'lua_strerror' declared 'static' but never defined [-Wunused-function]
+  535 | static char *lua_strerror(int err);
+      |              ^~~~~~~~~~~~
+cc -rdynamic -W -Wall -Wextra -O0 -ggdb -g3 -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-incompatible-pointer-types -Wno-int-conversion -I./include -rdynamic -I../../include/ -I./lua/src -Wl,-E -Wl,-z,now disasm.c -o disasm.o -c
+In file included from disasm.c:44:
+./include/libwitch/wsh.h:390:25: warning: 'do_loadlib' declared 'static' but never defined [-Wunused-function]
+  390 | static struct link_map *do_loadlib(char *libname);
+      |                         ^~~~~~~~~~
+./include/libwitch/wsh.h:391:12: warning: 'empty_phdrs' declared 'static' but never defined [-Wunused-function]
+  391 | static int empty_phdrs(void);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:392:12: warning: 'wsh_appear' declared 'static' but never defined [-Wunused-function]
+  392 | static int wsh_appear(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:393:12: warning: 'wsh_hide' declared 'static' but never defined [-Wunused-function]
+  393 | static int wsh_hide(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:394:12: warning: 'empty_shdrs' declared 'static' but never defined [-Wunused-function]
+  394 | static int empty_shdrs(void);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:396:12: warning: 'getsize' declared 'static' but never defined [-Wunused-function]
+  396 | static int getsize(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:397:12: warning: 'newarray' declared 'static' but never defined [-Wunused-function]
+  397 | static int newarray(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:398:12: warning: 'print_functions' declared 'static' but never defined [-Wunused-function]
+  398 | static int print_functions(lua_State * L);
+      |            ^~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:399:12: warning: 'print_indirect_functions' declared 'static' but never defined [-Wunused-function]
+  399 | static int print_indirect_functions(lua_State * L);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:400:12: warning: 'print_libs' declared 'static' but never defined [-Wunused-function]
+  400 | static int print_libs(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:401:12: warning: 'print_objects' declared 'static' but never defined [-Wunused-function]
+  401 | static int print_objects(lua_State * L);
+      |            ^~~~~~~~~~~~~
+./include/libwitch/wsh.h:402:12: warning: 'print_phdrs' declared 'static' but never defined [-Wunused-function]
+  402 | static int print_phdrs(void);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:403:12: warning: 'print_shdrs' declared 'static' but never defined [-Wunused-function]
+  403 | static int print_shdrs(void);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:404:12: warning: 'entrypoints' declared 'static' but never defined [-Wunused-function]
+  404 | static int entrypoints(lua_State * L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:405:12: warning: 'print_symbols' declared 'static' but never defined [-Wunused-function]
+  405 | static int print_symbols(lua_State * L);
+      |            ^~~~~~~~~~~~~
+./include/libwitch/wsh.h:406:12: warning: 'print_version' declared 'static' but never defined [-Wunused-function]
+  406 | static int print_version(void);
+      |            ^~~~~~~~~~~~~
+./include/libwitch/wsh.h:407:12: warning: 'setarray' declared 'static' but never defined [-Wunused-function]
+  407 | static int setarray(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:408:12: warning: 'usage' declared 'static' but never defined [-Wunused-function]
+  408 | static int usage(char *name);
+      |            ^~~~~
+./include/libwitch/wsh.h:409:13: warning: 'set_align_flag' declared 'static' but never defined [-Wunused-function]
+  409 | static void set_align_flag(void);
+      |             ^~~~~~~~~~~~~~
+./include/libwitch/wsh.h:410:13: warning: 'set_branch_flag' declared 'static' but never defined [-Wunused-function]
+  410 | static void set_branch_flag(void);
+      |             ^~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:411:13: warning: 'set_trace_flag' declared 'static' but never defined [-Wunused-function]
+  411 | static void set_trace_flag(void);
+      |             ^~~~~~~~~~~~~~
+./include/libwitch/wsh.h:412:13: warning: 'singlebranch' declared 'static' but never defined [-Wunused-function]
+  412 | static void singlebranch(lua_State * L);
+      |             ^~~~~~~~~~~~
+./include/libwitch/wsh.h:413:13: warning: 'singlestep' declared 'static' but never defined [-Wunused-function]
+  413 | static void singlestep(lua_State * L);
+      |             ^~~~~~~~~~
+./include/libwitch/wsh.h:414:13: warning: 'traceunaligned' declared 'static' but never defined [-Wunused-function]
+  414 | static void traceunaligned(lua_State * L);
+      |             ^~~~~~~~~~~~~~
+./include/libwitch/wsh.h:415:13: warning: 'unset_align_flag' declared 'static' but never defined [-Wunused-function]
+  415 | static void unset_align_flag(void);
+      |             ^~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:416:13: warning: 'unset_branch_flag' declared 'static' but never defined [-Wunused-function]
+  416 | static void unset_branch_flag(void);
+      |             ^~~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:417:13: warning: 'unset_trace_flag' declared 'static' but never defined [-Wunused-function]
+  417 | static void unset_trace_flag(void);
+      |             ^~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:418:13: warning: 'unsinglebranch' declared 'static' but never defined [-Wunused-function]
+  418 | static void unsinglebranch(lua_State * L);
+      |             ^~~~~~~~~~~~~~
+./include/libwitch/wsh.h:419:13: warning: 'unsinglestep' declared 'static' but never defined [-Wunused-function]
+  419 | static void unsinglestep(lua_State * L);
+      |             ^~~~~~~~~~~~
+./include/libwitch/wsh.h:420:13: warning: 'untraceunaligned' declared 'static' but never defined [-Wunused-function]
+  420 | static void untraceunaligned(lua_State * L);
+      |             ^~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:421:13: warning: 'unverbosetrace' declared 'static' but never defined [-Wunused-function]
+  421 | static void unverbosetrace(lua_State * L);
+      |             ^~~~~~~~~~~~~~
+./include/libwitch/wsh.h:422:13: warning: 'verbosetrace' declared 'static' but never defined [-Wunused-function]
+  422 | static void verbosetrace(lua_State * L);
+      |             ^~~~~~~~~~~~
+./include/libwitch/wsh.h:423:13: warning: 'xfree' declared 'static' but never defined [-Wunused-function]
+  423 | static void xfree(lua_State * L);
+      |             ^~~~~
+./include/libwitch/wsh.h:425:13: warning: 'systrace' declared 'static' but never defined [-Wunused-function]
+  425 | static void systrace(lua_State * L);
+      |             ^~~~~~~~
+./include/libwitch/wsh.h:426:13: warning: 'rtrace' declared 'static' but never defined [-Wunused-function]
+  426 | static void rtrace(lua_State * L);
+      |             ^~~~~~
+./include/libwitch/wsh.h:427:13: warning: 'unsystrace' declared 'static' but never defined [-Wunused-function]
+  427 | static void unsystrace(lua_State * L);
+      |             ^~~~~~~~~~
+./include/libwitch/wsh.h:428:13: warning: 'unrtrace' declared 'static' but never defined [-Wunused-function]
+  428 | static void unrtrace(lua_State * L);
+      |             ^~~~~~~~
+./include/libwitch/wsh.h:430:12: warning: 'globalstrace' declared 'static' but never defined [-Wunused-function]
+  430 | static int globalstrace(lua_State * L);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:431:12: warning: 'unglobalstrace' declared 'static' but never defined [-Wunused-function]
+  431 | static int unglobalstrace(lua_State * L);
+      |            ^~~~~~~~~~~~~~
+./include/libwitch/wsh.h:432:12: warning: 'gottrace' declared 'static' but never defined [-Wunused-function]
+  432 | static int gottrace(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:433:12: warning: 'ungottrace' declared 'static' but never defined [-Wunused-function]
+  433 | static int ungottrace(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:434:12: warning: 'globalspoison' declared 'static' but never defined [-Wunused-function]
+  434 | static int globalspoison(lua_State * L);
+      |            ^~~~~~~~~~~~~
+./include/libwitch/wsh.h:435:12: warning: 'unglobalspoison' declared 'static' but never defined [-Wunused-function]
+  435 | static int unglobalspoison(lua_State * L);
+      |            ^~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:436:12: warning: 'globals_show' declared 'static' but never defined [-Wunused-function]
+  436 | static int globals_show(lua_State * L);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:437:12: warning: 'globals_reify' declared 'static' but never defined [-Wunused-function]
+  437 | static int globals_reify(lua_State * L);
+      |            ^~~~~~~~~~~~~
+./include/libwitch/wsh.h:438:12: warning: 'globals_addr' declared 'static' but never defined [-Wunused-function]
+  438 | static int globals_addr(lua_State * L);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:443:13: warning: 'globals_protect_sections' declared 'static' but never defined [-Wunused-function]
+  443 | static void globals_protect_sections(void);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:444:13: warning: 'globals_unprotect_sections' declared 'static' but never defined [-Wunused-function]
+  444 | static void globals_unprotect_sections(void);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:445:13: warning: 'globals_poison_sections' declared 'static' but never defined [-Wunused-function]
+  445 | static void globals_poison_sections(void);
+      |             ^~~~~~~~~~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:448:12: warning: 'add_symbol' declared 'static' but never defined [-Wunused-function]
+  448 | static int add_symbol(char *symbol, char *libname, char *htype, char *hbind, unsigned long value, unsigned int size, unsigned long int addr);
+      |            ^~~~~~~~~~
+In file included from disasm.c:44:
+./include/libwitch/wsh.h:449:13: warning: 'segment_add' declared 'static' but never defined [-Wunused-function]
+  449 | static void segment_add(unsigned long int addr, unsigned long int size, char *perms, char *fname, char *ptype, int flags);
+      |             ^~~~~~~~~~~
+./include/libwitch/wsh.h:451:12: warning: 'memory2c' declared 'static' but never defined [-Wunused-function]
+  451 | static int memory2c(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:452:12: warning: 'lua2c' declared 'static' but never defined [-Wunused-function]
+  452 | static int lua2c(lua_State *L);
+      |            ^~~~~
+./include/libwitch/wsh.h:453:12: warning: 'struct2c' declared 'static' but never defined [-Wunused-function]
+  453 | static int struct2c(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:454:12: warning: 'alloccharbuf' declared 'static' but never defined [-Wunused-function]
+  454 | static int alloccharbuf(lua_State * L);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:455:12: warning: 'bfmap' declared 'static' but never defined [-Wunused-function]
+  455 | static int bfmap(lua_State * L);
+      |            ^~~~~
+./include/libwitch/wsh.h:456:12: warning: 'teletype' declared 'static' but never defined [-Wunused-function]
+  456 | static int teletype(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:457:12: warning: 'breakpoint' declared 'static' but never defined [-Wunused-function]
+  457 | static int breakpoint(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:458:12: warning: 'execlib' declared 'static' but never defined [-Wunused-function]
+  458 | static int execlib(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:459:12: warning: 'getcharbuf' declared 'static' but never defined [-Wunused-function]
+  459 | static int getcharbuf(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:460:12: warning: 'grep' declared 'static' but never defined [-Wunused-function]
+  460 | static int grep(lua_State * L);
+      |            ^~~~
+./include/libwitch/wsh.h:461:12: warning: 'grepptr' declared 'static' but never defined [-Wunused-function]
+  461 | static int grepptr(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:462:12: warning: 'help' declared 'static' but never defined [-Wunused-function]
+  462 | static int help(lua_State * L);
+      |            ^~~~
+./include/libwitch/wsh.h:463:12: warning: 'hollywood' declared 'static' but never defined [-Wunused-function]
+  463 | static int hollywood(lua_State * L);
+      |            ^~~~~~~~~
+./include/libwitch/wsh.h:464:12: warning: 'info' declared 'static' but never defined [-Wunused-function]
+  464 | static int info(lua_State * L);
+      |            ^~~~
+./include/libwitch/wsh.h:465:12: warning: 'libcall' declared 'static' but never defined [-Wunused-function]
+  465 | static int libcall(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:466:12: warning: 'loadbin' declared 'static' but never defined [-Wunused-function]
+  466 | static int loadbin(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:467:12: warning: 'man' declared 'static' but never defined [-Wunused-function]
+  467 | static int man(lua_State * L);
+      |            ^~~
+./include/libwitch/wsh.h:468:12: warning: 'map' declared 'static' but never defined [-Wunused-function]
+  468 | static int map(lua_State * L);
+      |            ^~~
+./include/libwitch/wsh.h:469:12: warning: 'phdrs' declared 'static' but never defined [-Wunused-function]
+  469 | static int phdrs(lua_State * L);
+      |            ^~~~~
+./include/libwitch/wsh.h:470:12: warning: 'priv_memcpy' declared 'static' but never defined [-Wunused-function]
+  470 | static int priv_memcpy(lua_State * L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:471:12: warning: 'priv_strcat' declared 'static' but never defined [-Wunused-function]
+  471 | static int priv_strcat(lua_State * L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:472:12: warning: 'priv_strcpy' declared 'static' but never defined [-Wunused-function]
+  472 | static int priv_strcpy(lua_State * L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:473:12: warning: 'rdnum' declared 'static' but never defined [-Wunused-function]
+  473 | static int rdnum(lua_State * L);
+      |            ^~~~~
+./include/libwitch/wsh.h:474:12: warning: 'rdstr' declared 'static' but never defined [-Wunused-function]
+  474 | static int rdstr(lua_State * L);
+      |            ^~~~~
+./include/libwitch/wsh.h:475:12: warning: 'setcharbuf' declared 'static' but never defined [-Wunused-function]
+  475 | static int setcharbuf(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:476:12: warning: 'shdrs' declared 'static' but never defined [-Wunused-function]
+  476 | static int shdrs(lua_State * L);
+      |            ^~~~~
+./include/libwitch/wsh.h:477:12: warning: 'verbose' declared 'static' but never defined [-Wunused-function]
+  477 | static int verbose(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:478:12: warning: 'xalloc' declared 'static' but never defined [-Wunused-function]
+  478 | static int xalloc(lua_State * L);
+      |            ^~~~~~
+./include/libwitch/wsh.h:479:12: warning: 'ralloc' declared 'static' but never defined [-Wunused-function]
+  479 | static int ralloc(lua_State * L);
+      |            ^~~~~~
+./include/libwitch/wsh.h:480:12: warning: 'getptr' declared 'static' but never defined [-Wunused-function]
+  480 | static int getptr(lua_State * L);
+      |            ^~~~~~
+./include/libwitch/wsh.h:481:12: warning: 'mkptr' declared 'static' but never defined [-Wunused-function]
+  481 | static int mkptr(lua_State * L);
+      |            ^~~~~
+./include/libwitch/wsh.h:482:12: warning: 'print_array' declared 'static' but never defined [-Wunused-function]
+  482 | static int print_array(lua_State *L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:488:12: warning: 'load_struct_def' declared 'static' but never defined [-Wunused-function]
+  488 | static int load_struct_def(lua_State *L);
+      |            ^~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:489:12: warning: 'load_symtab' declared 'static' but never defined [-Wunused-function]
+  489 | static int load_symtab(lua_State *L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:490:12: warning: 'ptr2struct' declared 'static' but never defined [-Wunused-function]
+  490 | static int ptr2struct(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:491:12: warning: 'headers' declared 'static' but never defined [-Wunused-function]
+  491 | static int headers(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:492:12: warning: 'prototypes' declared 'static' but never defined [-Wunused-function]
+  492 | static int prototypes(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:493:12: warning: 'prototypes_c' declared 'static' but never defined [-Wunused-function]
+  493 | static int prototypes_c(lua_State * L);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:494:12: warning: 'lsyscall' declared 'static' but never defined [-Wunused-function]
+  494 | static int lsyscall(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:495:12: warning: 'bsspolute' declared 'static' but never defined [-Wunused-function]
+  495 | static int bsspolute(lua_State * L);
+      |            ^~~~~~~~~
+./include/libwitch/wsh.h:497:12: warning: 'eflags_get' declared 'static' but never defined [-Wunused-function]
+  497 | static int eflags_get(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:498:12: warning: 'eflags_set' declared 'static' but never defined [-Wunused-function]
+  498 | static int eflags_set(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:499:12: warning: 'fsbase_get' declared 'static' but never defined [-Wunused-function]
+  499 | static int fsbase_get(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:500:12: warning: 'gsbase_get' declared 'static' but never defined [-Wunused-function]
+  500 | static int gsbase_get(lua_State * L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:502:12: warning: 'kcontext' declared 'static' but never defined [-Wunused-function]
+  502 | static int kcontext(lua_State * L);
+      |            ^~~~~~~~
+./include/libwitch/wsh.h:504:21: warning: 'ltrace' declared 'static' but never defined [-Wunused-function]
+  504 | static unsigned int ltrace(void);
+      |                     ^~~~~~
+./include/libwitch/wsh.h:505:12: warning: 'procmap_lua' declared 'static' but never defined [-Wunused-function]
+  505 | static int procmap_lua(void);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:506:13: warning: 'rescan' declared 'static' but never defined [-Wunused-function]
+  506 | static void rescan(void);
+      |             ^~~~~~
+./include/libwitch/wsh.h:507:13: warning: 'hexdump' declared 'static' but never defined [-Wunused-function]
+  507 | static void hexdump(uint8_t * data, size_t size, size_t colorstart, size_t color_len);
+      |             ^~~~~~~
+./include/libwitch/wsh.h:508:12: warning: 'disable_aslr' declared 'static' but never defined [-Wunused-function]
+  508 | static int disable_aslr(void);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:509:12: warning: 'enable_aslr' declared 'static' but never defined [-Wunused-function]
+  509 | static int enable_aslr(void);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:510:12: warning: 'run_script' declared 'static' but never defined [-Wunused-function]
+  510 | static int run_script(char *name);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:512:12: warning: 'enable_core' declared 'static' but never defined [-Wunused-function]
+  512 | static int enable_core(lua_State * L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:513:12: warning: 'disable_core' declared 'static' but never defined [-Wunused-function]
+  513 | static int disable_core(lua_State * L);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:514:12: warning: 'gencore' declared 'static' but never defined [-Wunused-function]
+  514 | static int gencore(lua_State * L);
+      |            ^~~~~~~
+./include/libwitch/wsh.h:516:14: warning: 'signaltoname' declared 'static' but never defined [-Wunused-function]
+  516 | static char *signaltoname(int signal);
+      |              ^~~~~~~~~~~~
+./include/libwitch/wsh.h:517:14: warning: 'sicode_strerror' declared 'static' but never defined [-Wunused-function]
+  517 | static char *sicode_strerror(int signal, siginfo_t * s);
+      |              ^~~~~~~~~~~~~~~
+./include/libwitch/wsh.h:527:12: warning: 'rawmemread' declared 'static' but never defined [-Wunused-function]
+  527 | static int rawmemread  (lua_State *L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:528:12: warning: 'rawmemwrite' declared 'static' but never defined [-Wunused-function]
+  528 | static int rawmemwrite (lua_State *L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:529:12: warning: 'rawmemstr' declared 'static' but never defined [-Wunused-function]
+  529 | static int rawmemstr   (lua_State *L);
+      |            ^~~~~~~~~
+./include/libwitch/wsh.h:530:12: warning: 'rawmemusage' declared 'static' but never defined [-Wunused-function]
+  530 | static int rawmemusage (lua_State *L);
+      |            ^~~~~~~~~~~
+./include/libwitch/wsh.h:531:12: warning: 'rawmemaddr' declared 'static' but never defined [-Wunused-function]
+  531 | static int rawmemaddr  (lua_State *L);
+      |            ^~~~~~~~~~
+./include/libwitch/wsh.h:532:12: warning: 'rawmemstrlen' declared 'static' but never defined [-Wunused-function]
+  532 | static int rawmemstrlen(lua_State *L);
+      |            ^~~~~~~~~~~~
+./include/libwitch/wsh.h:533:12: warning: 'wrptr' declared 'static' but never defined [-Wunused-function]
+  533 | static int wrptr (lua_State *L);
+      |            ^~~~~
+./include/libwitch/wsh.h:535:14: warning: 'lua_strerror' declared 'static' but never defined [-Wunused-function]
+  535 | static char *lua_strerror(int err);
+      |              ^~~~~~~~~~~~
+cc  -rdynamic -W -Wall -Wextra -O0 -ggdb -g3 -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-incompatible-pointer-types -Wno-int-conversion -I./include -rdynamic -I../../include/ -I./lua/src -Wl,-E -Wl,-z,now -L/home/endrazine/wcc-env/sysroot/usr/local/lib -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/local/lib ../wld/wld.o disasm.o elfloader64.o wsh.o helper.o linenoise.o wshmain.o -o wsh  cplus_demangle_stub.o ./lua/src/liblua.a -lm rust_demangle_stub.o  -lcapstone
+ld: ./lua/src/liblua.a(loslib.o): in function `os_tmpname':
+loslib.c:(.text+0x154): warning: warning: tmpnam() possibly used unsafely, use mkstemp() or mkdtemp()
+cc  -rdynamic -W -Wall -Wextra -O0 -ggdb -g3 -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-incompatible-pointer-types -Wno-int-conversion -I./include -rdynamic -I../../include/ -I./lua/src -Wl,-E -Wl,-z,now -L/home/endrazine/wcc-env/sysroot/usr/local/lib -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/local/lib ../wld/wld.o disasm.o elfloader64.o wsh.o helper.o linenoise.o wshmain.o -o wsh-`uname -m`  cplus_demangle_stub.o -lcapstone ./lua/src/liblua.a -lm rust_demangle_stub.o  -Wl,-rpath=/tmp/wsh/`uname -m`/,-rpath=/tmp/wsh/,-rpath=.
+ld: ./lua/src/liblua.a(loslib.o): in function `os_tmpname':
+loslib.c:(.text+0x154): warning: warning: tmpnam() possibly used unsafely, use mkstemp() or mkdtemp()
+cp wsh libwsh.so
+== NetBSD: skipping wld self-relink of libwsh.so (wld binary not built off-Linux)
+cp wsh ../../bin/
+host:      cfarm428.jing.rocks
+arch:      evbarm
+endian:    unknown
+kernel:    10.1
+pagesize:  4096
+multiarch: 
+cc:        10.5.0
+libc:      ldd: unknown option -- -
+wcc_ref:   master
+commit:    ec3c9379e85555b91488da1a340393037904bdf0
+built:     2026-12-15T03:56:22Z
+wsh:       Witchcraft Compiler Collection (WCC) version:0.0.14
+wsh:       scripts: /home/endrazine/wcc-env/share/wcc/scripts
+== done
+   run:      /home/endrazine/wcc-env/wsh /lib//libc.so.6
+   manifest: /home/endrazine/wcc-env/manifest.txt
+cfarm428$ ./wcc-env/wsh 
+ERROR: Permission denied (13)
+> a,res =memcpy(0x41414141, 0x4242424242, 0x4343434343)
+
+[SIGSEGV]	Read	0x4242424242  pc=0xf55142935610  (address not mapped to object)
+> a,res =memcpy(0x41414141, "aaaa", 0x4343434343)
+
+[SIGSEGV]	Write	0x41414141  pc=0xf55142935614  (address not mapped to object)
+> 
+cfarm428$ exit
+Connection to cfarm428.cfarm.net closed.
+jonathan@blackbox:~$ 

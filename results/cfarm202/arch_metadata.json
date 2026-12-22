@@ -1,0 +1,16 @@
+{
+  "os": "Linux",
+  "architecture": "sparc64",
+  "board": "cfarm202",
+  "kernel": "7.3.9+deb14-sparc64",
+  "cpu_isa": "",
+  "libc_type": "glibc",
+  "libc_path": "/lib/sparc64-linux-gnu/libc.so.6",
+  "libc_version": "ldd (Debian GLIBC 2.43-7) 2.43",
+  "seed": 1234,
+  "iterations": 80,
+  "perfunc_cap_s": 112,
+  "wsh_timeout_s": 10,
+  "timestamp": "2026-12-20T11:27:54Z",
+  "page_size": "8192"
+}

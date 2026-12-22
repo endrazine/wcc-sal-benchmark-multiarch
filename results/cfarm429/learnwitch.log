@@ -1,0 +1,2276 @@
+TAG /usr/lib/libc.so.104.0 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x7fffffff CONTROLLED
+SIG atof SIGSEGV READ 0xffff CONTROLLED
+SIG atof SIGSEGV READ 0x7f CONTROLLED
+SIG atof SIGSEGV READ 0x0
+SIG atof SIGSEGV READ 0x10
+SIG atof SIGSEGV READ 0x7fff CONTROLLED
+SIG atof SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG atof SIGSEGV READ 0x0
+SIG atof SIGSEGV READ 0x8000 CONTROLLED
+SIG atof SIGSEGV READ 0x5ffff05 CONTROLLED
+TAG /usr/lib/libc.so.104.0 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x80
+SIG atof SIGSEGV READ 0x0
+SIG atof SIGSEGV READ 0x64
+SIG atof SIGSEGV READ 0x1
+SIG atof SIGSEGV READ 0x40
+SIG atof SIGSEGV READ 0x0
+SIG atof SIGSEGV READ 0x80
+TAG /usr/lib/libc.so.104.0 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x64
+SIG atof SIGSEGV READ 0x0
+SIG atof SIGSEGV READ 0x10000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x3e8
+SIG atof SIGSEGV READ 0x200
+SIG atof SIGSEGV READ 0x1
+TAG /usr/lib/libc.so.104.0 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x1
+TAG /usr/lib/libc.so.104.0 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x64
+SIG atoi SIGSEGV READ 0x8000 CONTROLLED
+SIG atoi SIGSEGV READ 0x20 CONTROLLED
+SIG atoi SIGSEGV READ 0x40
+SIG atoi SIGSEGV READ 0xff CONTROLLED
+SIG atoi SIGSEGV READ 0x20
+TAG /usr/lib/libc.so.104.0 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x20
+SIG atoi SIGSEGV READ 0x100
+SIG atoi SIGSEGV READ 0x100
+SIG atoi SIGSEGV READ 0x8000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x7fffffff CONTROLLED
+SIG atoi SIGSEGV READ 0x0
+SIG atoi SIGSEGV READ 0x1
+TAG /usr/lib/libc.so.104.0 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x0
+SIG atoi SIGSEGV READ 0xff
+SIG atoi SIGSEGV READ 0x0
+SIG atoi SIGSEGV READ 0xff CONTROLLED
+SIG atoi SIGSEGV READ 0x20
+SIG atoi SIGSEGV READ 0x10
+SIG atoi SIGSEGV READ 0x1
+SIG atoi SIGSEGV READ 0x64
+SIG atoi SIGSEGV READ 0xffff CONTROLLED
+SIG atoi SIGSEGV READ 0x80
+TAG /usr/lib/libc.so.104.0 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x10
+TAG /usr/lib/libc.so.104.0 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x100
+TAG /usr/lib/libc.so.104.0 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x7fffffff CONTROLLED
+SIG atol SIGSEGV READ 0x7fffffff CONTROLLED
+SIG atol SIGSEGV READ 0x100
+SIG atol SIGSEGV READ 0x20
+SIG atol SIGSEGV READ 0x20
+SIG atol SIGSEGV READ 0x8000 CONTROLLED
+SIG atol SIGSEGV READ 0x40 CONTROLLED
+TAG /usr/lib/libc.so.104.0 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x40
+SIG atol SIGSEGV READ 0x0
+SIG atol SIGSEGV READ 0x7f
+SIG atol SIGSEGV READ 0xffff CONTROLLED
+TAG /usr/lib/libc.so.104.0 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG atol SIGSEGV READ 0x400
+TAG /usr/lib/libc.so.104.0 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x200
+SIG atol SIGSEGV READ 0x1
+SIG atol SIGSEGV READ 0x3e8
+TAG /usr/lib/libc.so.104.0 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x0
+SIG atol SIGSEGV READ 0x0
+SIG atol SIGSEGV READ 0x64
+TAG /usr/lib/libc.so.104.0 bcmp argument1 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 bcmp argument1 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 bcmp argument1 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 bcmp argument2 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x42424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 bcmp argument2 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x42424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 bcmp argument1 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG bcmp SIGSEGV READ 0x1
+TAG /usr/lib/libc.so.104.0 bcmp argument1 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 bcmp argument2 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x42424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 bcmp argument1 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG bcmp SIGSEGV READ 0x7fff CONTROLLED
+SIG bcmp SIGSEGV READ 0x400
+TAG /usr/lib/libc.so.104.0 bcmp argument1 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG bcmp SIGSEGV READ 0x0
+SIG bcmp SIGSEGV READ 0x200
+TAG /usr/lib/libc.so.104.0 bcmp argument1 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG bcmp SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 bcmp argument1 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 bcmp argument2 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG bcmp SIGSEGV READ 0xffff CONTROLLED
+SIG bcmp SIGSEGV READ 0x7fff CONTROLLED
+TAG /usr/lib/libc.so.104.0 bcmp argument1 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG bcmp SIGSEGV READ 0x80
+SIG bcmp SIGSEGV READ 0x5ffff05 CONTROLLED
+TAG /usr/lib/libc.so.104.0 bcmp argument2 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG bcmp SIGSEGV READ 0x3e8
+SIG bcmp SIGSEGV READ 0x424242 CONTROLLED
+SIG bcmp SIGSEGV READ 0x0
+SIG bcmp SIGSEGV READ 0x20 CONTROLLED
+SIG bcmp SIGSEGV READ 0x100 CONTROLLED
+SIG bcmp SIGSEGV READ 0x7fff CONTROLLED
+SIG bcmp SIGSEGV READ 0x7fffffff CONTROLLED
+SIG bcmp SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG bcmp SIGSEGV READ 0x200
+SIG bcmp SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 bcmp argument1 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG bcmp SIGSEGV READ 0x20
+SIG bcmp SIGSEGV READ 0x0
+SIG bcmp SIGSEGV READ 0x400
+SIG bcmp SIGSEGV READ 0xffff CONTROLLED
+SIG bcmp SIGSEGV READ 0x20
+SIG bcmp SIGSEGV READ 0xff
+SIG bcmp SIGSEGV READ 0x0
+SIG bcmp SIGSEGV READ 0xffff CONTROLLED
+TAG /usr/lib/libc.so.104.0 bcmp argument2 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG bcmp SIGSEGV READ 0xff
+SIG bcmp SIGSEGV READ 0x0
+SIG bcmp SIGSEGV READ 0x424242 CONTROLLED
+SIG bcmp SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG bcmp SIGSEGV READ 0x8000 CONTROLLED
+SIG bcmp SIGSEGV READ 0x10
+SIG bcmp SIGSEGV READ 0x100
+TAG /usr/lib/libc.so.104.0 bcmp argument1 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG bcmp SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 bcmp argument1 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strchr SIGSEGV READ 0x1
+SIG strchr SIGSEGV READ 0x0
+SIG strchr SIGSEGV READ 0xffff CONTROLLED
+SIG strchr SIGSEGV READ 0x0
+SIG strchr SIGSEGV READ 0x64
+SIG strchr SIGSEGV READ 0x80
+TAG /usr/lib/libc.so.104.0 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x200
+SIG strchr SIGSEGV READ 0x10
+SIG strchr SIGSEGV READ 0xffff CONTROLLED
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x0
+SIG strchr SIGSEGV READ 0xffff CONTROLLED
+SIG strchr SIGSEGV READ 0x0
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strchr SIGSEGV READ 0x0
+SIG strchr SIGSEGV READ 0x0
+SIG strchr SIGSEGV READ 0x0
+SIG strchr SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strchr SIGSEGV READ 0x0
+SIG strchr SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG strchr SIGSEGV READ 0x8000 CONTROLLED
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strchr SIGSEGV READ 0x1000
+SIG strchr SIGSEGV READ 0x0
+SIG strchr SIGSEGV READ 0xff
+SIG strchr SIGSEGV READ 0x80
+SIG strchr SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x0
+SIG strchr SIGSEGV READ 0x0
+SIG strchr SIGSEGV READ 0x8000 CONTROLLED
+SIG strchr SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG strchr SIGSEGV READ 0x1
+TAG /usr/lib/libc.so.104.0 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x100
+SIG strrchr SIGSEGV READ 0x0
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x7fff CONTROLLED
+SIG strrchr SIGSEGV READ 0x0
+SIG strrchr SIGSEGV READ 0x0
+SIG strrchr SIGSEGV READ 0x64
+SIG strrchr SIGSEGV READ 0x0
+SIG strrchr SIGSEGV READ 0x100 CONTROLLED
+SIG strrchr SIGSEGV READ 0x8000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x0
+SIG strrchr SIGSEGV READ 0x400 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x400
+TAG /usr/lib/libc.so.104.0 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0xffff CONTROLLED
+SIG strrchr SIGSEGV READ 0x100 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x0
+SIG strrchr SIGSEGV READ 0x10000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x64
+SIG strrchr SIGSEGV READ 0x20
+TAG /usr/lib/libc.so.104.0 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x1 CONTROLLED
+SIG strrchr SIGSEGV READ 0x64
+SIG strrchr SIGSEGV READ 0x10
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x7f CONTROLLED
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x0
+SIG strrchr SIGSEGV READ 0x1
+SIG strrchr SIGSEGV READ 0x0
+SIG strrchr SIGSEGV READ 0x0
+SIG strrchr SIGSEGV READ 0x64 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG memchr SIGSEGV READ 0xff
+SIG memchr SIGSEGV READ 0x7fffffff CONTROLLED
+SIG memchr SIGSEGV READ 0x7fffffff CONTROLLED
+SIG memchr SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV READ 0xff
+SIG memchr SIGSEGV READ 0x0
+SIG memchr SIGSEGV READ 0x7fff CONTROLLED
+SIG memchr SIGSEGV READ 0x61001000 CONTROLLED
+SIG memchr SIGSEGV READ 0x400 CONTROLLED
+TAG /usr/lib/libc.so.104.0 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV READ 0x1 CONTROLLED
+SIG memchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG memchr SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV READ 0x40
+SIG memchr SIGSEGV READ 0x64
+SIG memchr SIGSEGV READ 0x61001000 CONTROLLED
+SIG memchr SIGSEGV READ 0x100
+SIG memchr SIGSEGV READ 0x61001000 CONTROLLED
+SIG memchr SIGSEGV READ 0x64
+SIG memchr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG memchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG memchr SIGSEGV READ 0x100
+TAG /usr/lib/libc.so.104.0 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV READ 0x64
+TAG /usr/lib/libc.so.104.0 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV READ 0x80
+SIG memchr SIGSEGV READ 0x100 CONTROLLED
+SIG memchr SIGSEGV READ 0x10
+SIG memchr SIGSEGV READ 0x1000
+SIG memchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG memchr SIGSEGV READ 0x7fff CONTROLLED
+SIG memchr SIGSEGV READ 0x61001000 CONTROLLED
+SIG memchr SIGSEGV READ 0x1
+SIG memchr SIGSEGV READ 0x0
+SIG memchr SIGSEGV READ 0x0
+SIG memchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG memchr SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x0
+SIG memcmp SIGSEGV READ 0x0
+SIG memcmp SIGSEGV READ 0x10
+SIG memcmp SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x0
+SIG memcmp SIGSEGV READ 0x0
+SIG memcmp SIGSEGV READ 0x1
+SIG memcmp SIGSEGV READ 0x1
+SIG memcmp SIGSEGV READ 0x0
+SIG memcmp SIGSEGV READ 0x1000
+TAG /usr/lib/libc.so.104.0 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x7fff CONTROLLED
+SIG memcmp SIGSEGV READ 0x424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x7fffffff CONTROLLED
+SIG memcmp SIGSEGV READ 0x3e8
+SIG memcmp SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /usr/lib/libc.so.104.0 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x400
+SIG memcmp SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x0
+SIG memcmp SIGSEGV READ 0x64
+TAG /usr/lib/libc.so.104.0 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x10000 CONTROLLED
+SIG memcmp SIGSEGV READ 0x10000 CONTROLLED
+SIG memcmp SIGSEGV READ 0x64
+SIG memcmp SIGSEGV READ 0x10
+SIG memcmp SIGSEGV READ 0x0
+SIG memcmp SIGSEGV READ 0x1000
+TAG /usr/lib/libc.so.104.0 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x10
+SIG memcmp SIGSEGV READ 0x424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x7fff CONTROLLED
+SIG memcmp SIGSEGV READ 0x424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /usr/lib/libc.so.104.0 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x0
+SIG memcmp SIGSEGV READ 0x1000 CONTROLLED
+SIG memcmp SIGSEGV READ 0x8000 CONTROLLED
+SIG memcmp SIGSEGV READ 0x0
+SIG memcmp SIGSEGV READ 0x40
+TAG /usr/lib/libc.so.104.0 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x1
+SIG memcmp SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG memcmp SIGSEGV READ 0x10 CONTROLLED
+SIG memcmp SIGSEGV READ 0x424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0xffff CONTROLLED
+SIG memcmp SIGSEGV READ 0x7f
+SIG memcmp SIGSEGV READ 0xff
+TAG /usr/lib/libc.so.104.0 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x0
+SIG memcmp SIGSEGV READ 0x0
+SIG memcpy SIGABRT 8 0x0
+SIG memcpy SIGABRT 8 0x0
+SIG memcpy SIGABRT 8 0x0
+SIG memcpy SIGABRT 8 0x0
+SIG memcpy SIGABRT 8 0x0
+SIG memcpy SIGSEGV READ 0x8
+SIG memcpy SIGABRT 8 0x0
+SIG memcpy SIGSEGV READ 0x62001008 CONTROLLED
+SIG memcpy SIGABRT 8 0x0
+SIG memcpy SIGABRT 8 0x0
+SIG memcpy SIGABRT 8 0x0
+SIG memcpy SIGSEGV WRITE 0x0 CONTROLLED
+SIG memcpy SIGABRT 8 0x0
+SIG memcpy SIGABRT 8 0x0
+SIG memcpy SIGSEGV READ 0x408
+SIG memcpy SIGSEGV READ 0x1008
+SIG memcpy SIGABRT 8 0x0
+SIG memcpy SIGABRT 8 0x0
+SIG memcpy SIGABRT 8 0x0
+SIG memcpy SIGSEGV READ 0x100
+SIG memcpy SIGABRT 8 0x0
+SIG memcpy SIGABRT 8 0x0
+TAG /usr/lib/libc.so.104.0 memcpy argument1 _output_ptr 8
+SIG memcpy SIGSEGV WRITE 0x67000008 CONTROLLED
+SIG memcpy SIGABRT 8 0x0
+SIG memcpy SIGABRT 8 0x0
+SIG memcpy SIGSEGV WRITE 0x28
+SIG memcpy SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 memcpy argument1 _output_ptr 8
+SIG memcpy SIGSEGV WRITE 0x67000008 CONTROLLED
+SIG memcpy SIGABRT 8 0x0
+TAG /usr/lib/libc.so.104.0 memcpy argument2 _input_ptr 1
+SIG memcpy SIGSEGV READ 0x42424243 CONTROLLED
+SIG memcpy SIGSEGV WRITE 0x424242 CONTROLLED
+SIG memcpy SIGSEGV READ 0x100
+SIG memcpy SIGABRT 8 0x0
+TAG /usr/lib/libc.so.104.0 memcpy argument2 _input_ptr 1
+SIG memcpy SIGSEGV READ 0x42424243 CONTROLLED
+SIG memcpy SIGABRT 8 0x0
+SIG memcpy SIGSEGV READ 0x3f0
+TAG /usr/lib/libc.so.104.0 memcpy argument1 _output_ptr 8
+SIG memcpy SIGSEGV WRITE 0x61000c08 CONTROLLED
+SIG memcpy SIGSEGV READ 0x8000 CONTROLLED
+SIG memcpy SIGSEGV WRITE 0x5ffff05 CONTROLLED
+SIG memcpy SIGSEGV READ 0x0
+SIG memcpy SIGSEGV READ 0x8
+SIG memcpy SIGABRT 8 0x0
+SIG memcpy SIGSEGV WRITE 0x0
+SIG memcpy SIGSEGV WRITE 0x0
+SIG memcpy SIGABRT 8 0x0
+SIG memcpy SIGSEGV WRITE 0x108
+TAG /usr/lib/libc.so.104.0 memcpy argument2 _input_ptr 1
+SIG memcpy SIGSEGV READ 0x42424243 CONTROLLED
+SIG memcpy SIGABRT 8 0x0
+SIG memcpy SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 memcpy argument2 _input_ptr 1
+SIG memcpy SIGSEGV READ 0x42424243 CONTROLLED
+SIG memcpy SIGSEGV WRITE 0x0
+SIG memcpy SIGSEGV READ 0x3f0
+SIG memcpy SIGSEGV READ 0x2
+TAG /usr/lib/libc.so.104.0 memcpy argument1 _output_ptr 8
+SIG memcpy SIGSEGV WRITE 0x67000008 CONTROLLED
+SIG memcpy SIGSEGV READ 0x7fff CONTROLLED
+SIG memcpy SIGABRT 8 0x0
+SIG memcpy SIGABRT 8 0x0
+SIG memcpy SIGSEGV WRITE 0x7fff CONTROLLED
+SIG memcpy SIGABRT 8 0x0
+SIG memcpy SIGSEGV READ 0x0
+SIG memcpy SIGABRT 8 0x0
+SIG memcpy SIGSEGV READ 0x8001 CONTROLLED
+SIG memcpy SIGSEGV WRITE 0x0
+TAG /usr/lib/libc.so.104.0 memcpy argument2 _input_ptr 1
+SIG memcpy SIGSEGV READ 0x42424243 CONTROLLED
+SIG memcpy SIGABRT 8 0x0
+SIG memcpy SIGSEGV READ 0x0
+SIG memcpy SIGSEGV READ 0x8008 CONTROLLED
+SIG memcpy SIGABRT 8 0x0
+TAG /usr/lib/libc.so.104.0 memcpy argument2 _input_ptr 1
+SIG memcpy SIGSEGV READ 0x42424243 CONTROLLED
+SIG memcpy SIGABRT 8 0x0
+SIG memcpy SIGABRT 8 0x0
+SIG memcpy SIGABRT 8 0x0
+SIG memcpy SIGSEGV READ 0x0
+SIG memcpy SIGSEGV READ 0x10001 CONTROLLED
+SIG memcpy SIGSEGV READ 0x0
+SIG memcpy SIGSEGV READ 0x0
+SIG memcpy SIGSEGV READ 0x2 CONTROLLED
+SIG memcpy SIGABRT 8 0x0
+SIG memcpy SIGSEGV WRITE 0x7f
+TAG /usr/lib/libc.so.104.0 memcpy argument2 _input_ptr 1
+SIG memcpy SIGSEGV READ 0x42424243 CONTROLLED
+TAG /usr/lib/libc.so.104.0 memcpy argument1 _output_ptr 8
+SIG memcpy SIGSEGV WRITE 0x61000c08 CONTROLLED
+TAG /usr/lib/libc.so.104.0 memcpy argument1 _output_ptr 8
+SIG memcpy SIGSEGV WRITE 0x61000c08 CONTROLLED
+TAG /usr/lib/libc.so.104.0 memmove argument2 _input_ptr 1
+SIG memmove SIGSEGV READ 0x42424243 CONTROLLED
+TAG /usr/lib/libc.so.104.0 memmove argument1 _output_ptr 8
+SIG memmove SIGSEGV WRITE 0x61000c08 CONTROLLED
+SIG memmove SIGSEGV READ 0x21c98d1428
+TAG /usr/lib/libc.so.104.0 memmove argument1 _output_ptr 8
+SIG memmove SIGSEGV WRITE 0x67000008 CONTROLLED
+SIG memmove SIGSEGV READ 0x21c98d1428
+SIG memmove SIGSEGV READ 0x112809b1ca
+TAG /usr/lib/libc.so.104.0 memmove argument1 _output_ptr 8
+SIG memmove SIGSEGV WRITE 0x61000c08 CONTROLLED
+SIG memmove SIGSEGV WRITE 0x8
+SIG memmove SIGSEGV READ 0x10e50ac72c
+TAG /usr/lib/libc.so.104.0 memmove argument1 _output_ptr 8
+SIG memmove SIGSEGV WRITE 0x67000008 CONTROLLED
+SIG memmove SIGSEGV READ 0x10e508a6fc
+TAG /usr/lib/libc.so.104.0 memmove argument2 _input_ptr 1
+SIG memmove SIGSEGV READ 0x42424243 CONTROLLED
+SIG memmove SIGSEGV READ 0x1147c5ee50
+SIG memmove SIGSEGV READ 0x10008 CONTROLLED
+TAG /usr/lib/libc.so.104.0 memmove argument1 _output_ptr 8
+SIG memmove SIGSEGV WRITE 0x67000008 CONTROLLED
+TAG /usr/lib/libc.so.104.0 memmove argument3 _input_ptr 15
+SIG memmove SIGSEGV READ 0x43434352 CONTROLLED
+SIG memmove SIGSEGV WRITE 0x8
+SIG memmove SIGSEGV READ 0x68fffff8
+SIG memmove SIGSEGV READ 0x101f1 CONTROLLED
+SIG memmove SIGSEGV READ 0xd0fffff8
+SIG memmove SIGSEGV READ 0x1064c664c0
+TAG /usr/lib/libc.so.104.0 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memmove SIGSEGV WRITE 0x1145c77628
+SIG memmove SIGSEGV WRITE 0x10dec732c2
+SIG memmove SIGSEGV READ 0x21c98d4c88
+SIG memmove SIGSEGV WRITE 0xca000bf8
+SIG memmove SIGSEGV READ 0x112809259a
+TAG /usr/lib/libc.so.104.0 memmove argument1 _output_ptr 8
+SIG memmove SIGSEGV WRITE 0x61000c08 CONTROLLED
+SIG memmove SIGSEGV WRITE 0x424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 memmove argument1 _output_ptr 8
+SIG memmove SIGSEGV WRITE 0x61000c08 CONTROLLED
+SIG memmove SIGSEGV READ 0x1164c76189
+SIG memmove SIGSEGV READ 0x1147c5ee50
+TAG /usr/lib/libc.so.104.0 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x6e000f9c CONTROLLED
+TAG /usr/lib/libc.so.104.0 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memmove SIGSEGV READ 0x110be2dcec
+SIG memmove SIGSEGV READ 0xab424234
+SIG memmove SIGSEGV WRITE 0x10008 CONTROLLED
+SIG memmove SIGSEGV READ 0x1147c5ee4a
+SIG memmove SIGSEGV WRITE 0xffff CONTROLLED
+TAG /usr/lib/libc.so.104.0 memmove argument2 _input_ptr 1
+SIG memmove SIGSEGV READ 0x42424243 CONTROLLED
+SIG memmove SIGSEGV READ 0x0
+SIG memmove SIGSEGV READ 0xd6000bf8
+SIG memmove SIGSEGV READ 0xcb000bf8
+SIG memmove SIGSEGV WRITE 0x112aa0a6b0
+SIG memmove SIGSEGV READ 0x0 CONTROLLED
+SIG memmove SIGSEGV READ 0xbfffdfc
+SIG memmove SIGSEGV READ 0x1151c77630
+SIG memmove SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 memmove argument1 _output_ptr 8
+SIG memmove SIGSEGV WRITE 0x61000c08 CONTROLLED
+SIG memmove SIGSEGV READ 0x7fffffff CONTROLLED
+SIG memmove SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 memmove argument2 _input_ptr 1
+SIG memmove SIGSEGV READ 0x42424243 CONTROLLED
+SIG memmove SIGSEGV READ 0xe7fffffe
+SIG memmove SIGSEGV WRITE 0x424242 CONTROLLED
+SIG memmove SIGSEGV WRITE 0x48
+SIG memmove SIGSEGV READ 0x101
+SIG memmove SIGSEGV WRITE 0x408
+SIG memmove SIGSEGV READ 0xc50017f8
+SIG memmove SIGSEGV READ 0x6d010bfe CONTROLLED
+SIG memmove SIGSEGV READ 0x0
+SIG memmove SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG memmove SIGSEGV WRITE 0x88
+SIG memmove SIGSEGV READ 0x112709740c
+SIG memmove SIGSEGV READ 0x114cc731d0
+SIG memmove SIGSEGV READ 0x1f1
+TAG /usr/lib/libc.so.104.0 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memmove SIGSEGV WRITE 0x18
+SIG memmove SIGSEGV READ 0xa5434f42
+SIG memmove SIGSEGV READ 0x21c98e58c8
+TAG /usr/lib/libc.so.104.0 memmove argument1 _output_ptr 8
+SIG memmove SIGSEGV WRITE 0x61000c08 CONTROLLED
+TAG /usr/lib/libc.so.104.0 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG memmove SIGSEGV WRITE 0xa4414d40
+SIG memmove SIGSEGV READ 0x3f8
+TAG /usr/lib/libc.so.104.0 memmove argument2 _input_ptr 1
+SIG memmove SIGSEGV READ 0x42424243 CONTROLLED
+TAG /usr/lib/libc.so.104.0 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /usr/lib/libc.so.104.0 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memset SIGSEGV WRITE 0x1
+SIG memset SIGSEGV WRITE 0x0
+SIG memset SIGSEGV WRITE 0x0
+SIG memset SIGSEGV WRITE 0x64 CONTROLLED
+SIG memset SIGSEGV WRITE 0x40
+TAG /usr/lib/libc.so.104.0 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memset SIGSEGV WRITE 0x200 CONTROLLED
+TAG /usr/lib/libc.so.104.0 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memset SIGSEGV WRITE 0x0
+SIG memset SIGSEGV WRITE 0x0
+TAG /usr/lib/libc.so.104.0 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memset SIGSEGV WRITE 0x0
+TAG /usr/lib/libc.so.104.0 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG memset SIGSEGV WRITE 0x40 CONTROLLED
+SIG memset SIGSEGV WRITE 0x0
+TAG /usr/lib/libc.so.104.0 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG memset SIGSEGV WRITE 0x0
+SIG memset SIGSEGV WRITE 0x7fff CONTROLLED
+SIG memset SIGSEGV WRITE 0x7f
+SIG memset SIGSEGV WRITE 0x2406c81005 CONTROLLED
+TAG /usr/lib/libc.so.104.0 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /usr/lib/libc.so.104.0 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memset SIGSEGV WRITE 0x0
+SIG memset SIGSEGV WRITE 0x200 CONTROLLED
+TAG /usr/lib/libc.so.104.0 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memset SIGSEGV WRITE 0x0
+TAG /usr/lib/libc.so.104.0 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memset SIGSEGV WRITE 0x3e8 CONTROLLED
+TAG /usr/lib/libc.so.104.0 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /usr/lib/libc.so.104.0 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memset SIGSEGV WRITE 0x1
+TAG /usr/lib/libc.so.104.0 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG memset SIGSEGV WRITE 0x0
+SIG memset SIGSEGV WRITE 0x0 CONTROLLED
+SIG memset SIGSEGV WRITE 0x0
+TAG /usr/lib/libc.so.104.0 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memset SIGSEGV WRITE 0x7fff CONTROLLED
+SIG memset SIGSEGV WRITE 0xffff CONTROLLED
+TAG /usr/lib/libc.so.104.0 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6d000c00 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcat argument1 _output_ptr 0
+SIG strcat SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strcat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strcat SIGSEGV READ 0x1
+TAG /usr/lib/libc.so.104.0 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcat argument1 _output_ptr 0
+SIG strcat SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcat argument1 _output_ptr 0
+SIG strcat SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strcat SIGSEGV READ 0x40
+TAG /usr/lib/libc.so.104.0 strcat argument2 _input_ptr 0
+SIG strcat SIGSEGV READ 0x42424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcat argument2 _input_ptr 0
+SIG strcat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strcat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strcat SIGSEGV READ 0xffff CONTROLLED
+SIG strcat SIGSEGV READ 0x1 CONTROLLED
+SIG strcat SIGSEGV READ 0x0
+SIG strcat SIGSEGV READ 0xffff CONTROLLED
+SIG strcat SIGSEGV READ 0x400
+SIG strcat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strcat SIGSEGV READ 0x3e8
+SIG strcat SIGSEGV READ 0x0
+SIG strcat SIGSEGV READ 0x68001000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcat SIGSEGV READ 0x1000
+SIG strcat SIGSEGV READ 0x0
+SIG strcat SIGSEGV READ 0x10
+SIG strcat SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strcat SIGSEGV READ 0x80
+SIG strcat SIGSEGV READ 0xff
+SIG strcat SIGSEGV READ 0x8000 CONTROLLED
+SIG strcat SIGSEGV READ 0x400
+TAG /usr/lib/libc.so.104.0 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcat SIGSEGV READ 0x1000
+SIG strcat SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcat argument1 _output_ptr 0
+SIG strcat SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strcat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strcat SIGSEGV READ 0x80
+SIG strcat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strcat SIGSEGV READ 0x7f CONTROLLED
+SIG strcat SIGSEGV READ 0x7fff CONTROLLED
+SIG strcat SIGSEGV READ 0x7fff CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcat argument1 _output_ptr 0
+SIG strcat SIGSEGV WRITE 0x6d000c00 CONTROLLED
+SIG strcat SIGSEGV READ 0x10000 CONTROLLED
+SIG strcat SIGSEGV READ 0x1
+SIG strcat SIGSEGV READ 0x10
+SIG strcat SIGSEGV READ 0x5ffff05 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcat SIGSEGV READ 0x1000
+SIG strcat SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG strcat SIGSEGV READ 0x424242 CONTROLLED
+SIG strcat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strcat SIGSEGV READ 0x1
+TAG /usr/lib/libc.so.104.0 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcat SIGSEGV READ 0xffff CONTROLLED
+SIG strcat SIGSEGV READ 0x40
+SIG strcat SIGSEGV READ 0x0
+SIG strcat SIGSEGV READ 0x424242 CONTROLLED
+SIG strcat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strcat SIGSEGV READ 0x1
+SIG strcat SIGSEGV READ 0x7f
+TAG /usr/lib/libc.so.104.0 strcat argument1 _output_ptr 0
+SIG strcat SIGSEGV WRITE 0x6d000c00 CONTROLLED
+SIG strcat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strcat SIGSEGV READ 0x424242 CONTROLLED
+SIG strcat SIGSEGV READ 0xffff CONTROLLED
+SIG strcat SIGSEGV READ 0x0
+SIG strcat SIGSEGV READ 0x400
+TAG /usr/lib/libc.so.104.0 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strchr SIGSEGV READ 0x10
+SIG strchr SIGSEGV READ 0x3e8 CONTROLLED
+SIG strchr SIGSEGV READ 0x10
+SIG strchr SIGSEGV READ 0x1
+SIG strchr SIGSEGV READ 0x7fff CONTROLLED
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strchr SIGSEGV READ 0x424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x1
+TAG /usr/lib/libc.so.104.0 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strchr SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strchr SIGSEGV READ 0xffff CONTROLLED
+SIG strchr SIGSEGV READ 0x0
+SIG strchr SIGSEGV READ 0xff
+TAG /usr/lib/libc.so.104.0 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x1
+SIG strchr SIGSEGV READ 0xffff CONTROLLED
+SIG strchr SIGSEGV READ 0x1
+TAG /usr/lib/libc.so.104.0 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x200
+TAG /usr/lib/libc.so.104.0 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strchr SIGSEGV READ 0x1000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x0
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strchr SIGSEGV READ 0x40
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strchr SIGSEGV READ 0x40
+TAG /usr/lib/libc.so.104.0 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strchr SIGSEGV READ 0xffff CONTROLLED
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strchr SIGSEGV READ 0x8000 CONTROLLED
+SIG strchr SIGSEGV READ 0x0
+SIG strchr SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strchr SIGSEGV READ 0x7fff CONTROLLED
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x20
+SIG strchr SIGSEGV READ 0x64
+TAG /usr/lib/libc.so.104.0 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x20
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x7fff CONTROLLED
+SIG strcmp SIGSEGV READ 0x0 CONTROLLED
+SIG strcmp SIGSEGV READ 0x200 CONTROLLED
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 strcmp argument2 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcmp SIGSEGV READ 0x100
+SIG strcmp SIGSEGV READ 0x64
+SIG strcmp SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 strcmp argument2 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcmp SIGSEGV READ 0x64
+SIG strcmp SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 strcmp argument2 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x42424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcmp argument2 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcmp SIGSEGV READ 0xffff CONTROLLED
+SIG strcmp SIGSEGV READ 0x7f
+TAG /usr/lib/libc.so.104.0 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0xff
+SIG strcmp SIGSEGV READ 0x0 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcmp argument2 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcmp SIGSEGV READ 0x1
+SIG strcmp SIGSEGV READ 0x1000
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x200
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x424242 CONTROLLED
+SIG strcmp SIGSEGV READ 0x400 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x20
+SIG strcmp SIGSEGV READ 0xff
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x1000 CONTROLLED
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x7f
+SIG strcmp SIGSEGV READ 0x64
+SIG strcmp SIGSEGV READ 0x40
+SIG strcmp SIGSEGV READ 0x400
+SIG strcmp SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcmp argument2 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x42424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcmp argument2 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x42424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcmp argument2 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcmp SIGSEGV READ 0xff
+TAG /usr/lib/libc.so.104.0 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x1000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcmp argument2 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcmp SIGSEGV READ 0x1
+TAG /usr/lib/libc.so.104.0 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x10000 CONTROLLED
+SIG strcoll SIGSEGV READ 0x20
+SIG strcoll SIGSEGV READ 0x0
+SIG strcoll SIGSEGV READ 0x0
+SIG strcoll SIGSEGV READ 0xffff CONTROLLED
+SIG strcoll SIGSEGV READ 0x200
+SIG strcoll SIGSEGV READ 0x10000 CONTROLLED
+SIG strcoll SIGSEGV READ 0x0
+SIG strcoll SIGSEGV READ 0x0
+SIG strcoll SIGSEGV READ 0x424242 CONTROLLED
+SIG strcoll SIGSEGV READ 0x7f
+SIG strcoll SIGSEGV READ 0x0
+SIG strcoll SIGSEGV READ 0x5ffff05 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcoll argument2 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x42424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x400
+SIG strcoll SIGSEGV READ 0x0
+SIG strcoll SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 strcoll argument2 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcoll SIGSEGV READ 0x200
+SIG strcoll SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strcoll SIGSEGV READ 0x3e8
+SIG strcoll SIGSEGV READ 0xff
+SIG strcoll SIGSEGV READ 0x0
+SIG strcoll SIGSEGV READ 0x1000
+SIG strcoll SIGSEGV READ 0x100 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcoll argument2 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x42424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcoll argument2 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcoll SIGSEGV READ 0x5ffff05 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x7f
+SIG strcoll SIGSEGV READ 0x10000 CONTROLLED
+SIG strcoll SIGSEGV READ 0x3e8
+SIG strcoll SIGSEGV READ 0x200 CONTROLLED
+SIG strcoll SIGSEGV READ 0x80
+SIG strcoll SIGSEGV READ 0x400
+SIG strcoll SIGSEGV READ 0xff
+TAG /usr/lib/libc.so.104.0 strcoll argument2 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x42424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x1 CONTROLLED
+SIG strcoll SIGSEGV READ 0x7f
+TAG /usr/lib/libc.so.104.0 strcoll argument2 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcoll SIGSEGV READ 0x0 CONTROLLED
+SIG strcoll SIGSEGV READ 0x0
+SIG strcoll SIGSEGV READ 0x20 CONTROLLED
+SIG strcoll SIGSEGV READ 0x10000 CONTROLLED
+SIG strcoll SIGSEGV READ 0x7f
+SIG strcoll SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 strcoll argument2 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcoll SIGSEGV READ 0x0
+SIG strcoll SIGSEGV READ 0xffff CONTROLLED
+SIG strcoll SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x40
+SIG strcpy SIGSEGV READ 0x1000
+SIG strcpy SIGSEGV READ 0x100 CONTROLLED
+SIG strcpy SIGSEGV READ 0x0
+SIG strcpy SIGSEGV READ 0x1 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x0 CONTROLLED
+SIG strcpy SIGSEGV READ 0x10000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x7fff CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x424242 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x7f
+SIG strcpy SIGSEGV READ 0x100
+TAG /usr/lib/libc.so.104.0 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x7f
+SIG strcpy SIGSEGV READ 0x3e8
+SIG strcpy SIGSEGV READ 0x80
+SIG strcpy SIGSEGV READ 0x7f
+TAG /usr/lib/libc.so.104.0 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strcpy SIGSEGV READ 0xff CONTROLLED
+SIG strcpy SIGSEGV READ 0x0
+SIG strcpy SIGSEGV READ 0x400
+SIG strcpy SIGSEGV WRITE 0x10000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcpy SIGSEGV READ 0x200
+SIG strcpy SIGSEGV READ 0x7f
+TAG /usr/lib/libc.so.104.0 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x424242 CONTROLLED
+SIG strcpy SIGSEGV READ 0x1 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x400
+SIG strcpy SIGSEGV READ 0x20
+SIG strcpy SIGSEGV READ 0x0 CONTROLLED
+SIG strcpy SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x64
+SIG strcpy SIGSEGV WRITE 0x0
+SIG strcpy SIGSEGV WRITE 0x0
+SIG strcpy SIGSEGV READ 0x68001000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x0
+SIG strcpy SIGSEGV WRITE 0x5ffff05 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x10000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x8000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x0
+SIG strcpy SIGSEGV READ 0xffff CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x8000 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x20
+SIG strcpy SIGSEGV READ 0x1000
+TAG /usr/lib/libc.so.104.0 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x1
+SIG strcpy SIGSEGV READ 0x0
+SIG strcpy SIGSEGV READ 0x68001000 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x1
+TAG /usr/lib/libc.so.104.0 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strcpy SIGSEGV READ 0x68001000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x100
+SIG strcspn SIGSEGV READ 0x0
+SIG strcspn SIGSEGV READ 0xffff CONTROLLED
+SIG strcspn SIGSEGV READ 0xffff CONTROLLED
+SIG strcspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x40
+SIG strcspn SIGSEGV READ 0x1
+SIG strcspn SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG strcspn SIGSEGV READ 0x3e8 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcspn SIGSEGV READ 0x64
+SIG strcspn SIGSEGV READ 0x0
+SIG strcspn SIGSEGV READ 0x424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x10
+SIG strcspn SIGSEGV READ 0x3e8
+SIG strcspn SIGSEGV READ 0x5ffff05 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcspn SIGSEGV READ 0x64
+SIG strcspn SIGSEGV READ 0x0
+SIG strcspn SIGSEGV READ 0x1
+SIG strcspn SIGSEGV READ 0x7fff CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcspn SIGSEGV READ 0x64 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcspn SIGSEGV READ 0x200
+SIG strcspn SIGSEGV READ 0x424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x10000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x0
+SIG strcspn SIGSEGV READ 0x67001000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcspn SIGSEGV READ 0x0
+SIG strcspn SIGSEGV READ 0x424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x20
+SIG strcspn SIGSEGV READ 0x67001000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x7f
+SIG strcspn SIGSEGV READ 0x7f CONTROLLED
+SIG strcspn SIGSEGV READ 0x7f
+SIG strcspn SIGSEGV READ 0x200
+SIG strcspn SIGSEGV READ 0x7f
+TAG /usr/lib/libc.so.104.0 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcspn SIGSEGV READ 0x67001000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x7f
+SIG strcspn SIGSEGV READ 0x40 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcspn SIGSEGV READ 0x200
+SIG strcspn SIGSEGV READ 0x10
+SIG strcspn SIGSEGV READ 0x68001000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcspn SIGSEGV READ 0x200
+SIG strcspn SIGSEGV READ 0x68001000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcspn SIGSEGV READ 0x10000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x1000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strdup argument1 _input_ptr 0
+SIG strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG strdup SIGSEGV READ 0x67001000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strdup argument1 _input_ptr 0
+SIG strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG strdup SIGSEGV READ 0x10 CONTROLLED
+SIG strdup SIGSEGV READ 0x0
+SIG strdup SIGSEGV READ 0x100
+SIG strdup SIGSEGV READ 0x0
+SIG strdup SIGSEGV READ 0x67001000 CONTROLLED
+SIG strdup SIGSEGV READ 0x7f
+SIG strdup SIGSEGV READ 0x0
+SIG strdup SIGSEGV READ 0x7fff CONTROLLED
+TAG /usr/lib/libc.so.104.0 strdup argument1 _input_ptr 0
+SIG strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG strdup SIGSEGV READ 0x0
+SIG strdup SIGSEGV READ 0xff
+SIG strdup SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /usr/lib/libc.so.104.0 strdup argument1 _input_ptr 0
+SIG strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG strdup SIGSEGV READ 0x67001000 CONTROLLED
+SIG strdup SIGSEGV READ 0x100
+TAG /usr/lib/libc.so.104.0 strdup argument1 _input_ptr 0
+SIG strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG strdup SIGSEGV READ 0x80
+SIG strdup SIGSEGV READ 0x0
+SIG strdup SIGSEGV READ 0x67001000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strdup argument1 _input_ptr 0
+SIG strdup SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strdup argument1 _input_ptr 0
+SIG strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG strdup SIGSEGV READ 0x10000 CONTROLLED
+SIG strdup SIGSEGV READ 0x1
+SIG strdup SIGSEGV READ 0x8000 CONTROLLED
+SIG strdup SIGSEGV READ 0x67001000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strdup argument1 _input_ptr 0
+SIG strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG strdup SIGSEGV READ 0x100 CONTROLLED
+SIG strdup SIGSEGV READ 0x67001000 CONTROLLED
+SIG strdup SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strdup SIGSEGV READ 0x10000 CONTROLLED
+SIG strdup SIGSEGV READ 0x67001000 CONTROLLED
+SIG strdup SIGSEGV READ 0x67001000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strdup argument1 _input_ptr 0
+SIG strdup SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strdup argument1 _input_ptr 0
+SIG strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG strdup SIGSEGV READ 0x67001000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strdup argument1 _input_ptr 0
+SIG strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG strdup SIGSEGV READ 0x3e8
+SIG strdup SIGSEGV READ 0x67001000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strdup argument1 _input_ptr 0
+SIG strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG strdup SIGSEGV READ 0x67001000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strdup argument1 _input_ptr 0
+SIG strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG strdup SIGSEGV READ 0x0
+SIG strdup SIGSEGV READ 0x0
+SIG strdup SIGSEGV READ 0x40 CONTROLLED
+SIG strdup SIGSEGV READ 0x0
+SIG strdup SIGSEGV READ 0x7fff CONTROLLED
+TAG /usr/lib/libc.so.104.0 strdup argument1 _input_ptr 0
+SIG strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG strdup SIGSEGV READ 0x0
+SIG strdup SIGSEGV READ 0x1000
+TAG /usr/lib/libc.so.104.0 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x67001000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x1
+SIG strlen SIGSEGV READ 0x8000 CONTROLLED
+SIG strlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strlen SIGSEGV READ 0x64
+TAG /usr/lib/libc.so.104.0 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strlen SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strlen SIGSEGV READ 0x1 CONTROLLED
+SIG strlen SIGSEGV READ 0x64 CONTROLLED
+SIG strlen SIGSEGV READ 0x67001000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x200 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strlen SIGSEGV READ 0x424242 CONTROLLED
+SIG strlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strlen SIGSEGV READ 0x7f
+TAG /usr/lib/libc.so.104.0 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x3e8
+SIG strlen SIGSEGV READ 0x8000 CONTROLLED
+SIG strlen SIGSEGV READ 0x0
+SIG strlen SIGSEGV READ 0x3e8
+SIG strlen SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG strlen SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strlen SIGSEGV READ 0x7f
+SIG strlen SIGSEGV READ 0xffff CONTROLLED
+SIG strlen SIGSEGV READ 0xffff CONTROLLED
+SIG strlen SIGSEGV READ 0x1000
+SIG strlen SIGSEGV READ 0x0
+SIG strlen SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /usr/lib/libc.so.104.0 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x67001000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strncat argument1 _output_ptr 0
+SIG strncat SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strncat SIGSEGV READ 0x67001000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strncat SIGSEGV READ 0x20
+SIG strncat SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 strncat argument1 _output_ptr 0
+SIG strncat SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncat SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 strncat argument1 _output_ptr 0
+SIG strncat SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strncat SIGSEGV READ 0xff
+SIG strncat SIGSEGV READ 0x10
+TAG /usr/lib/libc.so.104.0 strncat argument1 _output_ptr 0
+SIG strncat SIGSEGV WRITE 0x6d000c00 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strncat argument2 _input_ptr 0
+SIG strncat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncat SIGSEGV READ 0x10
+SIG strncat SIGSEGV READ 0xffff CONTROLLED
+TAG /usr/lib/libc.so.104.0 strncat argument1 _output_ptr 0
+SIG strncat SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strncat SIGSEGV READ 0x0
+SIG strncat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strncat SIGSEGV READ 0x1 CONTROLLED
+SIG strncat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strncat SIGSEGV READ 0x0
+SIG strncat SIGSEGV READ 0x424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncat SIGSEGV READ 0x400
+TAG /usr/lib/libc.so.104.0 strncat argument2 _input_ptr 0
+SIG strncat SIGSEGV READ 0x42424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strncat argument2 _input_ptr 0
+SIG strncat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncat SIGSEGV READ 0x3e8 CONTROLLED
+SIG strncat SIGSEGV READ 0x7f
+SIG strncat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strncat SIGSEGV READ 0x3e8
+TAG /usr/lib/libc.so.104.0 strncat argument1 _output_ptr 0
+SIG strncat SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strncat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strncat SIGSEGV READ 0x0
+SIG strncat SIGSEGV READ 0x10000 CONTROLLED
+SIG strncat SIGSEGV READ 0x0
+SIG strncat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strncat SIGSEGV READ 0x80
+SIG strncat SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG strncat SIGSEGV READ 0x10
+TAG /usr/lib/libc.so.104.0 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncat SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strncat SIGSEGV READ 0x0
+SIG strncat SIGSEGV WRITE 0x6d000c00 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncat SIGSEGV READ 0x424242 CONTROLLED
+SIG strncat SIGSEGV READ 0x8000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncat SIGSEGV READ 0x0
+SIG strncat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strncat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strncat SIGSEGV READ 0x400
+TAG /usr/lib/libc.so.104.0 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncat SIGSEGV READ 0x0 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strncat argument1 _output_ptr 0
+SIG strncat SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strncat SIGSEGV READ 0x1000
+SIG strncat SIGSEGV READ 0x1
+TAG /usr/lib/libc.so.104.0 strncat argument2 _input_ptr 0
+SIG strncat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncat SIGSEGV READ 0x1 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strncat argument1 _output_ptr 0
+SIG strncat SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strncat SIGSEGV READ 0x10000 CONTROLLED
+SIG strncat SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x10
+SIG strncmp SIGSEGV READ 0x10
+SIG strncmp SIGSEGV READ 0x40 CONTROLLED
+SIG strncmp SIGSEGV READ 0x80 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x0
+SIG strncmp SIGSEGV READ 0xffff CONTROLLED
+TAG /usr/lib/libc.so.104.0 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x1
+SIG strncmp SIGSEGV READ 0x10
+TAG /usr/lib/libc.so.104.0 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x10
+TAG /usr/lib/libc.so.104.0 strncmp argument2 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncmp SIGSEGV READ 0xffff CONTROLLED
+SIG strncmp SIGSEGV READ 0x0
+SIG strncmp SIGSEGV READ 0x400
+SIG strncmp SIGSEGV READ 0x7fff CONTROLLED
+TAG /usr/lib/libc.so.104.0 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x0
+SIG strncmp SIGSEGV READ 0x1
+SIG strncmp SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strncmp SIGSEGV READ 0x0
+SIG strncmp SIGSEGV READ 0x1000
+TAG /usr/lib/libc.so.104.0 strncmp argument2 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncmp SIGSEGV READ 0x0
+SIG strncmp SIGSEGV READ 0x0
+SIG strncmp SIGSEGV READ 0x7f
+TAG /usr/lib/libc.so.104.0 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x3e8
+TAG /usr/lib/libc.so.104.0 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0xffff CONTROLLED
+SIG strncmp SIGSEGV READ 0x0
+SIG strncmp SIGSEGV READ 0x400
+SIG strncmp SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x1000
+SIG strncmp SIGSEGV READ 0x64
+SIG strncmp SIGSEGV READ 0x1
+SIG strncmp SIGSEGV READ 0x64
+SIG strncmp SIGSEGV READ 0x0
+SIG strncmp SIGSEGV READ 0x20
+SIG strncmp SIGSEGV READ 0x7fff CONTROLLED
+SIG strncmp SIGSEGV READ 0x7fff CONTROLLED
+SIG strncmp SIGSEGV READ 0x400
+SIG strncmp SIGSEGV READ 0x10000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x20 CONTROLLED
+SIG strncmp SIGSEGV READ 0x8000 CONTROLLED
+SIG strncmp SIGSEGV READ 0x1
+SIG strncmp SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /usr/lib/libc.so.104.0 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x80
+SIG strncpy SIGSEGV WRITE 0x1
+SIG strncpy SIGSEGV READ 0xffff CONTROLLED
+TAG /usr/lib/libc.so.104.0 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x10
+SIG strncpy SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /usr/lib/libc.so.104.0 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x8000 CONTROLLED
+SIG strncpy SIGSEGV READ 0x8000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x0
+SIG strncpy SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /usr/lib/libc.so.104.0 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x6d000c00 CONTROLLED
+SIG strncpy SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x0
+SIG strncpy SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x6e000f9c CONTROLLED
+TAG /usr/lib/libc.so.104.0 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0xffff CONTROLLED
+SIG strncpy SIGSEGV READ 0x0
+SIG strncpy SIGSEGV WRITE 0x0
+SIG strncpy SIGSEGV WRITE 0x400
+SIG strncpy SIGSEGV READ 0x0
+SIG strncpy SIGSEGV READ 0x10000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x7fffffff CONTROLLED
+SIG strncpy SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x80
+SIG strncpy SIGSEGV WRITE 0x8000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x7fff CONTROLLED
+TAG /usr/lib/libc.so.104.0 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x0
+SIG strncpy SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x0
+SIG strncpy SIGSEGV WRITE 0x1 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncpy SIGSEGV READ 0x1000
+TAG /usr/lib/libc.so.104.0 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x10
+SIG strncpy SIGSEGV WRITE 0x200 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x6d000c00 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strncpy SIGSEGV READ 0xffff CONTROLLED
+SIG strncpy SIGSEGV READ 0x8000 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x1000
+TAG /usr/lib/libc.so.104.0 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strncpy SIGSEGV READ 0x7fff CONTROLLED
+SIG strncpy SIGSEGV READ 0x0
+SIG strncpy SIGSEGV READ 0x20
+SIG strncpy SIGSEGV WRITE 0x0
+SIG strncpy SIGSEGV READ 0x10
+SIG strncpy SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncpy SIGSEGV READ 0x80
+TAG /usr/lib/libc.so.104.0 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncpy SIGSEGV READ 0x0
+SIG strncpy SIGSEGV WRITE 0x0
+SIG strncpy SIGSEGV READ 0x0
+SIG strncpy SIGSEGV WRITE 0x0
+TAG /usr/lib/libc.so.104.0 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x400
+SIG strnlen SIGSEGV READ 0x40
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x10000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x0
+SIG strnlen SIGSEGV READ 0x200
+SIG strnlen SIGSEGV READ 0x64
+TAG /usr/lib/libc.so.104.0 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x10000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x100
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x1
+SIG strnlen SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strnlen SIGSEGV READ 0x0
+SIG strnlen SIGSEGV READ 0x0
+SIG strnlen SIGSEGV READ 0xff CONTROLLED
+SIG strnlen SIGSEGV READ 0x0
+SIG strnlen SIGSEGV READ 0x1
+SIG strnlen SIGSEGV READ 0x0
+SIG strnlen SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x0
+SIG strnlen SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0xffff CONTROLLED
+SIG strnlen SIGSEGV READ 0x200
+SIG strnlen SIGSEGV READ 0x8000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x64 CONTROLLED
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x64 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x424242 CONTROLLED
+SIG strnlen SIGSEGV READ 0x400
+SIG strnlen SIGSEGV READ 0x40
+SIG strnlen SIGSEGV READ 0x0
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 strpbrk argument1 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x41414141 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x68001000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x68001000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x1 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x0
+SIG strpbrk SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 strpbrk argument1 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x41414141 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x400
+SIG strpbrk SIGSEGV READ 0x67001000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x0
+SIG strpbrk SIGSEGV READ 0x0
+SIG strpbrk SIGSEGV READ 0x0
+SIG strpbrk SIGSEGV READ 0x40
+SIG strpbrk SIGSEGV READ 0x68001000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x0
+SIG strpbrk SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x5ffff05 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strpbrk argument1 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x41414141 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x80
+TAG /usr/lib/libc.so.104.0 strpbrk argument1 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x41414141 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x7fff CONTROLLED
+TAG /usr/lib/libc.so.104.0 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x68001000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x1
+SIG strpbrk SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x0
+SIG strpbrk SIGSEGV READ 0xff
+SIG strpbrk SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 strpbrk argument1 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strpbrk argument1 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x41414141 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x10000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0xff
+SIG strpbrk SIGSEGV READ 0x0
+SIG strpbrk SIGSEGV READ 0x0 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x3e8 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x20
+SIG strpbrk SIGSEGV READ 0x67001000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x10000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x1
+SIG strpbrk SIGSEGV READ 0x68001000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x67001000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x64
+SIG strpbrk SIGSEGV READ 0x68001000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0xff
+TAG /usr/lib/libc.so.104.0 strpbrk argument1 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x41414141 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x1000
+SIG strpbrk SIGSEGV READ 0x0
+SIG strpbrk SIGSEGV READ 0x68001000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x67001000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x0
+SIG strpbrk SIGSEGV READ 0x10
+SIG strpbrk SIGSEGV READ 0x67001000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strpbrk argument1 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x41414141 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x7fff CONTROLLED
+SIG strpbrk SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strpbrk SIGSEGV READ 0x1
+TAG /usr/lib/libc.so.104.0 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /usr/lib/libc.so.104.0 strpbrk argument1 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x41414141 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x20
+TAG /usr/lib/libc.so.104.0 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strrchr SIGSEGV READ 0xff CONTROLLED
+SIG strrchr SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x10000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x1
+SIG strrchr SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG strrchr SIGSEGV READ 0x0
+SIG strrchr SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x0
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x1 CONTROLLED
+SIG strrchr SIGSEGV READ 0x10
+TAG /usr/lib/libc.so.104.0 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x0
+SIG strrchr SIGSEGV READ 0x0
+SIG strrchr SIGSEGV READ 0x1000
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x10000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x200
+SIG strrchr SIGSEGV READ 0x7f
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x0
+SIG strrchr SIGSEGV READ 0x0
+SIG strrchr SIGSEGV READ 0x20
+SIG strrchr SIGSEGV READ 0x7f
+SIG strrchr SIGSEGV READ 0x424242 CONTROLLED
+SIG strrchr SIGSEGV READ 0x0
+SIG strrchr SIGSEGV READ 0x20 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x0
+SIG strrchr SIGSEGV READ 0x8000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x0
+SIG strrchr SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strspn SIGSEGV READ 0x68001000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x1000
+TAG /usr/lib/libc.so.104.0 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strspn SIGSEGV READ 0x80
+TAG /usr/lib/libc.so.104.0 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strspn SIGSEGV READ 0x200
+SIG strspn SIGSEGV READ 0x200 CONTROLLED
+SIG strspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strspn SIGSEGV READ 0x40
+SIG strspn SIGSEGV READ 0x0
+SIG strspn SIGSEGV READ 0x80
+TAG /usr/lib/libc.so.104.0 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strspn SIGSEGV READ 0x20
+TAG /usr/lib/libc.so.104.0 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strspn SIGSEGV READ 0x100
+SIG strspn SIGSEGV READ 0x0
+SIG strspn SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strspn SIGSEGV READ 0x0
+SIG strspn SIGSEGV READ 0x0
+SIG strspn SIGSEGV READ 0x0
+SIG strspn SIGSEGV READ 0x68001000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x0
+SIG strspn SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strspn SIGSEGV READ 0x0
+SIG strspn SIGSEGV READ 0x0
+SIG strspn SIGSEGV READ 0x64
+SIG strspn SIGSEGV READ 0x40
+SIG strspn SIGSEGV READ 0x64
+TAG /usr/lib/libc.so.104.0 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strspn SIGSEGV READ 0x200
+SIG strspn SIGSEGV READ 0x424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG strspn SIGSEGV READ 0x7f
+SIG strspn SIGSEGV READ 0x40
+SIG strspn SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strspn SIGSEGV READ 0x0
+SIG strspn SIGSEGV READ 0x1000
+SIG strspn SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /usr/lib/libc.so.104.0 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strspn SIGSEGV READ 0x424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x1
+TAG /usr/lib/libc.so.104.0 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strspn SIGSEGV READ 0xff
+TAG /usr/lib/libc.so.104.0 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strstr SIGSEGV READ 0x0 CONTROLLED
+SIG strstr SIGSEGV READ 0x7f
+SIG strstr SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /usr/lib/libc.so.104.0 strstr argument1 _input_ptr 0
+SIG strstr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strstr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strstr SIGSEGV READ 0x64
+TAG /usr/lib/libc.so.104.0 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x80
+SIG strstr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242
+SIG strstr SIGSEGV READ 0x0
+SIG strstr SIGSEGV READ 0xffff CONTROLLED
+TAG /usr/lib/libc.so.104.0 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x200
+SIG strstr SIGSEGV READ 0x424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG strstr SIGSEGV READ 0xffff CONTROLLED
+SIG strstr SIGSEGV READ 0x7f
+TAG /usr/lib/libc.so.104.0 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x7f CONTROLLED
+TAG /usr/lib/libc.so.104.0 strstr argument1 _input_ptr 0
+SIG strstr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strstr SIGSEGV READ 0x0
+SIG strstr SIGSEGV READ 0x400
+TAG /usr/lib/libc.so.104.0 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x10
+SIG strstr SIGSEGV READ 0x10
+TAG /usr/lib/libc.so.104.0 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strstr SIGSEGV READ 0x20
+TAG /usr/lib/libc.so.104.0 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x64
+SIG strstr SIGSEGV READ 0x1
+SIG strstr SIGSEGV READ 0x0
+SIG strstr SIGSEGV READ 0x10000 CONTROLLED
+SIG strstr SIGSEGV READ 0x0 CONTROLLED
+SIG strstr SIGSEGV READ 0x1
+SIG strstr SIGSEGV READ 0x8000 CONTROLLED
+SIG strstr SIGSEGV READ 0x0
+SIG strstr SIGSEGV READ 0xff CONTROLLED
+SIG strstr SIGSEGV READ 0x0
+SIG strstr SIGSEGV READ 0x400
+SIG strstr SIGSEGV READ 0x0
+SIG strstr SIGSEGV READ 0x0
+SIG strstr SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strstr SIGSEGV READ 0xff
+SIG strstr SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strstr SIGSEGV READ 0x20
+TAG /usr/lib/libc.so.104.0 strstr argument1 _input_ptr 0
+SIG strstr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x62000c00 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtod SIGSEGV READ 0x20
+SIG strtod SIGSEGV READ 0x64
+SIG strtod SIGSEGV READ 0x7fff CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x42424242 CONTROLLED
+SIG strtod SIGSEGV READ 0x7fff CONTROLLED
+SIG strtod SIGSEGV WRITE 0x1
+SIG strtod SIGSEGV READ 0xff
+SIG strtod SIGSEGV WRITE 0xff
+SIG strtod SIGSEGV READ 0x0
+SIG strtod SIGSEGV WRITE 0x20
+TAG /usr/lib/libc.so.104.0 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x400
+TAG /usr/lib/libc.so.104.0 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV READ 0x80 CONTROLLED
+SIG strtod SIGSEGV READ 0x0
+SIG strtod SIGSEGV READ 0x3e8
+TAG /usr/lib/libc.so.104.0 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x7fff CONTROLLED
+SIG strtod SIGSEGV READ 0x10
+SIG strtod SIGSEGV READ 0x0
+SIG strtod SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV READ 0x0
+SIG strtod SIGSEGV WRITE 0x424242 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x40 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x7f
+SIG strtod SIGSEGV READ 0x400
+SIG strtod SIGSEGV WRITE 0x0
+SIG strtod SIGSEGV READ 0x80
+TAG /usr/lib/libc.so.104.0 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x42424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x62000c00 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x42424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x42424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x42424242 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x8000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x42424242 CONTROLLED
+SIG strtod SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x62000c00 CONTROLLED
+SIG strtod SIGSEGV READ 0x0
+SIG strtod SIGSEGV WRITE 0xffff CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x10000 CONTROLLED
+SIG strtod SIGSEGV READ 0x200 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x62000c00 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x68000000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV READ 0x0
+SIG strtod SIGSEGV READ 0x10
+TAG /usr/lib/libc.so.104.0 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV READ 0x0
+SIG strtod SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV READ 0x80
+SIG strtod SIGSEGV READ 0x7f
+TAG /usr/lib/libc.so.104.0 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x62000c00 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV READ 0x7f
+TAG /usr/lib/libc.so.104.0 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x42424242 CONTROLLED
+SIG strtod SIGSEGV READ 0x7fff CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x68001000 CONTROLLED
+SIG strtok SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strtok SIGSEGV READ 0x0
+SIG strtok SIGSEGV READ 0x1000
+TAG /usr/lib/libc.so.104.0 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242 CONTROLLED
+SIG strtok SIGSEGV READ 0x7f
+SIG strtok SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x7f
+TAG /usr/lib/libc.so.104.0 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x67001000 CONTROLLED
+SIG strtok SIGSEGV READ 0x64
+SIG strtok SIGSEGV READ 0x40
+TAG /usr/lib/libc.so.104.0 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x1
+SIG strtok SIGSEGV READ 0x0
+SIG strtok SIGSEGV READ 0x68001000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242 CONTROLLED
+SIG strtok SIGSEGV READ 0xffff CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242 CONTROLLED
+SIG strtok SIGSEGV READ 0x1
+TAG /usr/lib/libc.so.104.0 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242 CONTROLLED
+SIG strtok SIGSEGV READ 0x0
+SIG strtok SIGSEGV READ 0x100
+SIG strtok SIGSEGV READ 0x0
+TAG /usr/lib/libc.so.104.0 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x400
+SIG strtok SIGSEGV READ 0x7fff CONTROLLED
+SIG strtok SIGSEGV READ 0x1000 CONTROLLED
+SIG strtok SIGSEGV READ 0x1
+SIG strtok SIGSEGV READ 0x10
+SIG strtok SIGSEGV READ 0x1 CONTROLLED
+SIG strtok SIGSEGV READ 0x80
+SIG strtok SIGSEGV READ 0x40
+SIG strtok SIGSEGV READ 0x80
+TAG /usr/lib/libc.so.104.0 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x1
+SIG strtok SIGSEGV READ 0x0
+SIG strtok SIGSEGV READ 0x100
+SIG strtok SIGSEGV READ 0x7fff CONTROLLED
+SIG strtok SIGSEGV READ 0x1000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x67001000 CONTROLLED
+SIG strtok SIGSEGV READ 0x8000 CONTROLLED
+SIG strtok SIGSEGV READ 0x80
+SIG strtok SIGSEGV READ 0xffff CONTROLLED
+SIG strtok SIGSEGV READ 0x0
+SIG strtok SIGSEGV READ 0x0
+SIG strtok SIGSEGV READ 0x20
+SIG strtok SIGSEGV READ 0x40
+SIG strtok SIGSEGV READ 0x0
+SIG strtok SIGSEGV READ 0x68001000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242 CONTROLLED
+SIG strtok SIGSEGV READ 0x67001000 CONTROLLED
+SIG strtok SIGSEGV READ 0x0
+SIG strtok SIGSEGV READ 0x3e8
+TAG /usr/lib/libc.so.104.0 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x10
+SIG strtok SIGSEGV READ 0x0
+SIG strtok SIGSEGV READ 0x200
+TAG /usr/lib/libc.so.104.0 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x42424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x62000c00 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtol SIGSEGV WRITE 0x100 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtol SIGSEGV WRITE 0x200
+SIG strtol SIGSEGV WRITE 0x100
+TAG /usr/lib/libc.so.104.0 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x42424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x62000c00 CONTROLLED
+SIG strtol SIGSEGV WRITE 0x7f
+TAG /usr/lib/libc.so.104.0 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x68000000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x42424242 CONTROLLED
+SIG strtol SIGSEGV WRITE 0xff CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x42424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x42424242 CONTROLLED
+SIG strtol SIGSEGV WRITE 0xffff CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x42424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x42424242 CONTROLLED
+SIG strtol SIGSEGV WRITE 0xffff CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x68000000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x62000c00 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x68000000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x62000c00 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x62000c00 CONTROLLED
+SIG strtol SIGSEGV WRITE 0x1000
+TAG /usr/lib/libc.so.104.0 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x68000000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x62000c00 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x68000000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x62000c00 CONTROLLED
+SIG strtol SIGSEGV WRITE 0x0 CONTROLLED
+SIG strtol SIGSEGV WRITE 0x10
+SIG strtol SIGSEGV WRITE 0x7fffffff CONTROLLED
+SIG strtol SIGSEGV WRITE 0x424242 CONTROLLED
+SIG strtol SIGSEGV WRITE 0x0
+SIG strtol SIGSEGV WRITE 0x7fffffff CONTROLLED
+SIG strtol SIGSEGV WRITE 0x80
+TAG /usr/lib/libc.so.104.0 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x62000c00 CONTROLLED
+SIG strtol SIGSEGV WRITE 0x400
+TAG /usr/lib/libc.so.104.0 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtol SIGSEGV WRITE 0x0 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x62000c00 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x42424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x62000c00 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtol SIGSEGV WRITE 0x0
+SIG strtol SIGSEGV WRITE 0x7fff CONTROLLED
+SIG strtol SIGSEGV WRITE 0x200
+SIG strtol SIGSEGV WRITE 0x0
+SIG strtol SIGSEGV WRITE 0x7fff CONTROLLED
+SIG strtol SIGSEGV WRITE 0x20
+SIG strtol SIGSEGV WRITE 0xffff CONTROLLED
+SIG strtol SIGSEGV WRITE 0x7fffffff CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x42424242 CONTROLLED
+SIG strtol SIGSEGV WRITE 0xff
+TAG /usr/lib/libc.so.104.0 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x62000c00 CONTROLLED
+SIG strtol SIGSEGV WRITE 0x100
+TAG /usr/lib/libc.so.104.0 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x42424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x62000c00 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtoul SIGSEGV WRITE 0x10000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x42424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x68000000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x62000c00 CONTROLLED
+SIG strtoul SIGSEGV WRITE 0xff
+SIG strtoul SIGSEGV WRITE 0x8000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x68000000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtoul SIGSEGV WRITE 0x64 CONTROLLED
+SIG strtoul SIGSEGV READ 0x8000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtoul SIGSEGV WRITE 0x10000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x42424242 CONTROLLED
+SIG strtoul SIGSEGV WRITE 0x1
+SIG strtoul SIGSEGV WRITE 0x7fffffff CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x62000c00 CONTROLLED
+SIG strtoul SIGSEGV WRITE 0x40
+TAG /usr/lib/libc.so.104.0 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x68000000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x6d000c00 CONTROLLED
+SIG strtoul SIGSEGV WRITE 0x10000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtoul SIGSEGV WRITE 0xffff CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x68000000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x62000c00 CONTROLLED
+SIG strtoul SIGSEGV WRITE 0x64
+SIG strtoul SIGSEGV WRITE 0x20
+TAG /usr/lib/libc.so.104.0 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x42424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x62000c00 CONTROLLED
+SIG strtoul SIGSEGV WRITE 0x0
+SIG strtoul SIGSEGV WRITE 0x10
+SIG strtoul SIGSEGV READ 0x67001000 CONTROLLED
+SIG strtoul SIGSEGV WRITE 0xffff CONTROLLED
+SIG strtoul SIGSEGV WRITE 0x400 CONTROLLED
+SIG strtoul SIGSEGV WRITE 0x0
+TAG /usr/lib/libc.so.104.0 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x62000c00 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x68000000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x68000000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x42424242 CONTROLLED
+SIG strtoul SIGSEGV WRITE 0x64
+SIG strtoul SIGSEGV WRITE 0x7f CONTROLLED
+SIG strtoul SIGSEGV WRITE 0x1 CONTROLLED
+SIG strtoul SIGSEGV WRITE 0x5ffff05 CONTROLLED
+SIG strtoul SIGSEGV WRITE 0x0
+TAG /usr/lib/libc.so.104.0 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x42424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtoul SIGSEGV WRITE 0x10
+SIG strtoul SIGSEGV WRITE 0x0
+TAG /usr/lib/libc.so.104.0 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x0
+SIG strxfrm SIGSEGV READ 0x7f
+SIG strxfrm SIGSEGV READ 0x0
+SIG strxfrm SIGSEGV WRITE 0x0
+SIG strxfrm SIGSEGV WRITE 0x0
+SIG strxfrm SIGSEGV READ 0x20
+SIG strxfrm SIGSEGV READ 0x1
+SIG strxfrm SIGSEGV READ 0x1000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x8000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x200
+SIG strxfrm SIGSEGV WRITE 0x200
+SIG strxfrm SIGSEGV READ 0x0
+SIG strxfrm SIGSEGV READ 0x0
+SIG strxfrm SIGSEGV WRITE 0x200
+SIG strxfrm SIGSEGV WRITE 0x0
+SIG strxfrm SIGSEGV READ 0x1
+SIG strxfrm SIGSEGV WRITE 0x5ffff05 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x10000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x400
+SIG strxfrm SIGSEGV READ 0x7fff CONTROLLED
+TAG /usr/lib/libc.so.104.0 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242
+TAG /usr/lib/libc.so.104.0 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x0
+SIG strxfrm SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /usr/lib/libc.so.104.0 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x100
+TAG /usr/lib/libc.so.104.0 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x20
+TAG /usr/lib/libc.so.104.0 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x0
+SIG strxfrm SIGSEGV READ 0x40 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x1000 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x40
+SIG strxfrm SIGSEGV WRITE 0x5ffff05 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x80
+SIG strxfrm SIGSEGV READ 0x7fff CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x0
+SIG strxfrm SIGSEGV WRITE 0x0
+SIG strxfrm SIGSEGV WRITE 0x1
+SIG strxfrm SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0xff
+SIG strxfrm SIGSEGV WRITE 0x7f
+SIG strxfrm SIGSEGV WRITE 0x40
+TAG /usr/lib/libc.so.104.0 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x10000 CONTROLLED
+TAG /usr/lib/libc.so.104.0 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x0
+SIG strxfrm SIGSEGV READ 0x0
+SIG strxfrm SIGSEGV READ 0x7fffffff CONTROLLED

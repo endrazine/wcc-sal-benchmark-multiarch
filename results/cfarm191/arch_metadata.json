@@ -1,0 +1,16 @@
+{
+  "os": "Linux",
+  "architecture": "s390x",
+  "board": "cfarm191",
+  "kernel": "6.12.122+deb13-s390x",
+  "cpu_isa": "version = FF,  identification = 12DFD8,  machine = 3932",
+  "libc_type": "glibc",
+  "libc_path": "/lib/s390x-linux-gnu/libc.so.6",
+  "libc_version": "ldd (Debian GLIBC 2.41-12+deb13u6) 2.41",
+  "seed": 1234,
+  "iterations": 80,
+  "perfunc_cap_s": 112,
+  "wsh_timeout_s": 10,
+  "timestamp": "2026-12-20T01:57:20Z",
+  "page_size": "4096"
+}

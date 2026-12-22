@@ -1,0 +1,58 @@
+# Golden SAL ground truth for the benchmark corpus.
+# One row per *pointer* parameter (size_t/int params are NOT listed, so a tag
+# on them -- e.g. memmove arg3 -- scores as a false positive).
+# modes: in=_In_ (read), out=_Out_ (write), "in,out"=_Inout_ (read+write).
+#
+# func<TAB>arg<TAB>modes<TAB>note
+atof	1	in	nptr
+atoi	1	in	nptr
+atol	1	in	nptr
+bcmp	1	in	s1
+bcmp	2	in	s2
+index	1	in	s
+rindex	1	in	s
+memchr	1	in	s
+memcmp	1	in	s1
+memcmp	2	in	s2
+memcpy	1	out	dest
+memcpy	2	in	src
+memmove	1	out	dest
+memmove	2	in	src
+memset	1	out	s
+strcat	1	in,out	dest (read to find NUL, then written)
+strcat	2	in	src
+strchr	1	in	s
+strcmp	1	in	s1
+strcmp	2	in	s2
+strcoll	1	in	s1
+strcoll	2	in	s2
+strcpy	1	out	dest
+strcpy	2	in	src
+strcspn	1	in	s
+strcspn	2	in	reject
+strdup	1	in	s
+strlen	1	in	s
+strncat	1	in,out	dest (read to find NUL, then written)
+strncat	2	in	src
+strncmp	1	in	s1
+strncmp	2	in	s2
+strncpy	1	out	dest
+strncpy	2	in	src
+strnlen	1	in	s
+strpbrk	1	in	s
+strpbrk	2	in	accept
+strrchr	1	in	s
+strspn	1	in	s
+strspn	2	in	accept
+strstr	1	in	haystack
+strstr	2	in	needle
+strtod	1	in	nptr
+strtod	2	out	endptr
+strtok	1	in,out	str (NUL-terminated in place)
+strtok	2	in	delim
+strtol	1	in	nptr
+strtol	2	out	endptr
+strtoul	1	in	nptr
+strtoul	2	out	endptr
+strxfrm	1	out	dest
+strxfrm	2	in	src

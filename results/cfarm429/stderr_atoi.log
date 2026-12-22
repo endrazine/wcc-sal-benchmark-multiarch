@@ -1,0 +1,156 @@
+[!] /proc/23751/maps: no Linux-format maps (No such file or directory); map() unavailable, SAL unaffected
+ERROR: Not supported (91)
+
+[1;32m[SIGSEGV]	Read	0x41414141  pc=0xd191fef20[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	0x1  pc=0xd191fef20[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x41414141  pc=0xd191fef20[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	0x64  pc=0xd191fef20[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x8000  pc=0xd191fef20[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	0x20  pc=0xd191fef20[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x40  pc=0xd191fef20[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0xff  pc=0xd191fef20[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x20  pc=0xd191fef20[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x41414141  pc=0xd191fef20[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	0x20  pc=0xd191fef20[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x100  pc=0xd191fef20[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x100  pc=0xd191fef20[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x8000  pc=0xd191fef20[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	0x41414141  pc=0xd191fef20[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	0x7fffffff  pc=0xd191fef20[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	0xfffffffffa0000fa  pc=0xd191fef20[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x1  pc=0xd191fef20[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x41414141  pc=0xd191fef20[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	0x0  pc=0xd191fef20[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	0xff  pc=0xd191fef20[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0xffffffffffffffff  pc=0xd191fef20[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0xff  pc=0xd191fef20[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x20  pc=0xd191fef20[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x10  pc=0xd191fef20[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x1  pc=0xd191fef20[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x64  pc=0xd191fef20[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0xffff  pc=0xd191fef20[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	0x80  pc=0xd191fef20[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x41414141  pc=0xd191fef20[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	0x10  pc=0xd191fef20[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x41414141  pc=0xd191fef20[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	0x41414141  pc=0xd191fef20[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)

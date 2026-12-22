@@ -1,0 +1,2062 @@
+TAG /lib/loongarch64-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x1
+TAG /lib/loongarch64-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x100 CONTROLLED
+SIG atof SIGSEGV READ 0x1000
+SIG atof SIGSEGV READ 0x0
+SIG atof SIGSEGV READ 0x0
+SIG atof SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x100
+SIG atof SIGSEGV READ 0x0
+SIG atof SIGSEGV READ 0x0 CONTROLLED
+SIG atof SIGSEGV READ 0x7f
+SIG atof SIGSEGV READ 0x20
+TAG /lib/loongarch64-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0xff
+SIG atof SIGSEGV READ 0x1
+TAG /lib/loongarch64-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x10
+SIG atof SIGSEGV READ 0x0
+SIG atof SIGSEGV READ 0x100
+SIG atof SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0xff
+SIG atof SIGSEGV READ 0x1
+SIG atof SIGSEGV READ 0x64
+SIG atof SIGSEGV READ 0x7fffffff CONTROLLED
+SIG atof SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x200
+TAG /lib/loongarch64-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x100
+TAG /lib/loongarch64-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x7fff CONTROLLED
+SIG atof SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x1
+TAG /lib/loongarch64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x100 CONTROLLED
+SIG atoi SIGSEGV READ 0x1000
+SIG atoi SIGSEGV READ 0x0
+SIG atoi SIGSEGV READ 0x0
+SIG atoi SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x100
+SIG atoi SIGSEGV READ 0x0
+SIG atoi SIGSEGV READ 0x0 CONTROLLED
+SIG atoi SIGSEGV READ 0x7f
+SIG atoi SIGSEGV READ 0x20
+TAG /lib/loongarch64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0xff
+SIG atoi SIGSEGV READ 0x1
+TAG /lib/loongarch64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x10
+SIG atoi SIGSEGV READ 0x0
+SIG atoi SIGSEGV READ 0x100
+SIG atoi SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0xff
+SIG atoi SIGSEGV READ 0x1
+SIG atoi SIGSEGV READ 0x64
+SIG atoi SIGSEGV READ 0x7fffffff CONTROLLED
+SIG atoi SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x200
+TAG /lib/loongarch64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x100
+TAG /lib/loongarch64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x7fff CONTROLLED
+SIG atoi SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x1
+TAG /lib/loongarch64-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x100 CONTROLLED
+SIG atol SIGSEGV READ 0x1000
+SIG atol SIGSEGV READ 0x0
+SIG atol SIGSEGV READ 0x0
+SIG atol SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x100
+SIG atol SIGSEGV READ 0x0
+SIG atol SIGSEGV READ 0x0 CONTROLLED
+SIG atol SIGSEGV READ 0x7f
+SIG atol SIGSEGV READ 0x20
+TAG /lib/loongarch64-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0xff
+SIG atol SIGSEGV READ 0x1
+TAG /lib/loongarch64-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x10
+SIG atol SIGSEGV READ 0x0
+SIG atol SIGSEGV READ 0x100
+SIG atol SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0xff
+SIG atol SIGSEGV READ 0x1
+SIG atol SIGSEGV READ 0x64
+SIG atol SIGSEGV READ 0x7fffffff CONTROLLED
+SIG atol SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x200
+TAG /lib/loongarch64-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x100
+TAG /lib/loongarch64-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x7fff CONTROLLED
+SIG atol SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x1
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x100 CONTROLLED
+SIG memcmp SIGSEGV READ 0x1000
+SIG memcmp SIGSEGV READ 0x0
+SIG memcmp SIGSEGV READ 0x0
+SIG memcmp SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x64
+SIG memcmp SIGSEGV READ 0x100
+SIG memcmp SIGSEGV READ 0x0
+SIG memcmp SIGSEGV READ 0x0 CONTROLLED
+SIG memcmp SIGSEGV READ 0x7f
+SIG memcmp SIGSEGV READ 0x20
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0xff
+SIG memcmp SIGSEGV READ 0x1
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x7fffffff CONTROLLED
+SIG memcmp SIGSEGV READ 0x100
+SIG memcmp SIGSEGV READ 0x1
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x10
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x0
+SIG memcmp SIGSEGV READ 0x200
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x100
+SIG memcmp SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0xff
+SIG memcmp SIGSEGV READ 0x1
+SIG memcmp SIGSEGV READ 0x64
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x7fffffff CONTROLLED
+SIG memcmp SIGSEGV READ 0x7fff CONTROLLED
+SIG memcmp SIGSEGV READ 0x424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x10
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x200
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x100
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x3e8
+SIG memcmp SIGSEGV READ 0x0
+SIG memcmp SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x7fff CONTROLLED
+SIG memcmp SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x67004000 CONTROLLED
+SIG strchr SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x100 CONTROLLED
+SIG strchr SIGSEGV READ 0x1000
+SIG strchr SIGSEGV READ 0x0
+SIG strchr SIGSEGV READ 0x0
+SIG strchr SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x100
+SIG strchr SIGSEGV READ 0x67004000 CONTROLLED
+SIG strchr SIGSEGV READ 0x67004000 CONTROLLED
+SIG strchr SIGSEGV READ 0x0
+SIG strchr SIGSEGV READ 0x0 CONTROLLED
+SIG strchr SIGSEGV READ 0x60
+SIG strchr SIGSEGV READ 0x20
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x67004000 CONTROLLED
+SIG strchr SIGSEGV READ 0x67004000 CONTROLLED
+SIG strchr SIGSEGV READ 0xe0
+SIG strchr SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x67004000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x0
+SIG strchr SIGSEGV READ 0x0
+SIG strchr SIGSEGV READ 0x67004000 CONTROLLED
+SIG strchr SIGSEGV READ 0x67004000 CONTROLLED
+SIG strchr SIGSEGV READ 0x100
+SIG strchr SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0xe0
+SIG strchr SIGSEGV READ 0x0
+SIG strchr SIGSEGV READ 0x60
+SIG strchr SIGSEGV READ 0x7fffffe0 CONTROLLED
+SIG strchr SIGSEGV READ 0x67004000 CONTROLLED
+SIG strchr SIGSEGV READ 0x7fe0 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x67004000 CONTROLLED
+SIG strchr SIGSEGV READ 0x200
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x100
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x67004000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x7fe0 CONTROLLED
+SIG strchr SIGSEGV READ 0x7fffffe0 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67004000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0x100 CONTROLLED
+SIG strrchr SIGSEGV READ 0x1000
+SIG strrchr SIGSEGV READ 0x0
+SIG strrchr SIGSEGV READ 0x0
+SIG strrchr SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0x100
+SIG strrchr SIGSEGV READ 0x67004000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67004000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x0
+SIG strrchr SIGSEGV READ 0x0 CONTROLLED
+SIG strrchr SIGSEGV READ 0x40
+SIG strrchr SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67004000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67004000 CONTROLLED
+SIG strrchr SIGSEGV READ 0xc0
+SIG strrchr SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67004000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0x0
+SIG strrchr SIGSEGV READ 0x0
+SIG strrchr SIGSEGV READ 0x67004000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67004000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x100
+SIG strrchr SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0xc0
+SIG strrchr SIGSEGV READ 0x0
+SIG strrchr SIGSEGV READ 0x40
+SIG strrchr SIGSEGV READ 0x7fffffc0 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67004000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x7fc0 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67004000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x200
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0x100
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67004000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0x7fc0 CONTROLLED
+SIG strrchr SIGSEGV READ 0x7fffffc0 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memchr argument1 _input_ptr -1
+SIG memchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG memchr SIGSEGV READ 0x67004000 CONTROLLED
+SIG memchr SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memchr argument1 _input_ptr -1
+SIG memchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG memchr SIGSEGV READ 0x61004000 CONTROLLED
+SIG memchr SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memchr argument1 _input_ptr -1
+SIG memchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG memchr SIGSEGV READ 0x100 CONTROLLED
+SIG memchr SIGSEGV READ 0x1000
+SIG memchr SIGSEGV READ 0x0
+SIG memchr SIGSEGV READ 0x0
+SIG memchr SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memchr argument1 _input_ptr -1
+SIG memchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG memchr SIGSEGV READ 0x100
+SIG memchr SIGSEGV READ 0x67004000 CONTROLLED
+SIG memchr SIGSEGV READ 0x67004000 CONTROLLED
+SIG memchr SIGSEGV READ 0x0
+SIG memchr SIGSEGV READ 0x0 CONTROLLED
+SIG memchr SIGSEGV READ 0x40
+SIG memchr SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memchr argument1 _input_ptr -1
+SIG memchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG memchr SIGSEGV READ 0x67004000 CONTROLLED
+SIG memchr SIGSEGV READ 0x67004000 CONTROLLED
+SIG memchr SIGSEGV READ 0xc0
+SIG memchr SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memchr argument1 _input_ptr -1
+SIG memchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG memchr SIGSEGV READ 0x67004000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memchr argument1 _input_ptr -1
+SIG memchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG memchr SIGSEGV READ 0x0
+SIG memchr SIGSEGV READ 0x67004000 CONTROLLED
+SIG memchr SIGSEGV READ 0x100
+SIG memchr SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memchr argument1 _input_ptr -1
+SIG memchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG memchr SIGSEGV READ 0xc0
+SIG memchr SIGSEGV READ 0x0
+SIG memchr SIGSEGV READ 0x40
+SIG memchr SIGSEGV READ 0x61004000 CONTROLLED
+SIG memchr SIGSEGV READ 0x7fffffc0 CONTROLLED
+SIG memchr SIGSEGV READ 0x67004000 CONTROLLED
+SIG memchr SIGSEGV READ 0x7fc0 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memchr argument1 _input_ptr -1
+SIG memchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG memchr SIGSEGV READ 0x67004000 CONTROLLED
+SIG memchr SIGSEGV READ 0x200
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memchr argument1 _input_ptr -1
+SIG memchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG memchr SIGSEGV READ 0x100
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memchr argument1 _input_ptr -1
+SIG memchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG memchr SIGSEGV READ 0x61004000 CONTROLLED
+SIG memchr SIGSEGV READ 0x67004000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memchr argument1 _input_ptr -1
+SIG memchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG memchr SIGSEGV READ 0x7fc0 CONTROLLED
+SIG memchr SIGSEGV READ 0x7fffffc0 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x1
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x100 CONTROLLED
+SIG memcmp SIGSEGV READ 0x1000
+SIG memcmp SIGSEGV READ 0x0
+SIG memcmp SIGSEGV READ 0x0
+SIG memcmp SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x64
+SIG memcmp SIGSEGV READ 0x100
+SIG memcmp SIGSEGV READ 0x0
+SIG memcmp SIGSEGV READ 0x0 CONTROLLED
+SIG memcmp SIGSEGV READ 0x7f
+SIG memcmp SIGSEGV READ 0x20
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0xff
+SIG memcmp SIGSEGV READ 0x1
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x7fffffff CONTROLLED
+SIG memcmp SIGSEGV READ 0x100
+SIG memcmp SIGSEGV READ 0x1
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x10
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x0
+SIG memcmp SIGSEGV READ 0x200
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x100
+SIG memcmp SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0xff
+SIG memcmp SIGSEGV READ 0x1
+SIG memcmp SIGSEGV READ 0x64
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x7fffffff CONTROLLED
+SIG memcmp SIGSEGV READ 0x7fff CONTROLLED
+SIG memcmp SIGSEGV READ 0x424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x10
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x200
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x100
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x3e8
+SIG memcmp SIGSEGV READ 0x0
+SIG memcmp SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x7fff CONTROLLED
+SIG memcmp SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcpy SIGSEGV READ 0xc50077e0
+SIG memcpy SIGSEGV READ 0xd0ffffe0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 32
+SIG memcpy SIGSEGV WRITE 0x61003c20 CONTROLLED
+SIG memcpy SIGSEGV READ 0x5555cf62a58b
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcpy SIGSEGV WRITE 0x10000 CONTROLLED
+SIG memcpy SIGSEGV READ 0x5555f51f6248
+SIG memcpy SIGSEGV READ 0x5555f53a6b88
+SIG memcpy SIGSEGV WRITE 0x120 CONTROLLED
+SIG memcpy SIGSEGV READ 0xd0ffffe0
+SIG memcpy SIGSEGV WRITE 0x0
+SIG memcpy SIGSEGV READ 0x10000 CONTROLLED
+SIG memcpy SIGSEGV READ 0x64
+SIG memcpy SIGSEGV READ 0x5555cf62317b
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcpy SIGSEGV READ 0x64
+SIG memcpy SIGSEGV WRITE 0x120
+SIG memcpy SIGSEGV READ 0x62013be0 CONTROLLED
+SIG memcpy SIGSEGV READ 0x5555cf62a58b
+SIG memcpy SIGSEGV READ 0x5555f41f51c8
+SIG memcpy SIGSEGV READ 0xd0ffffe0
+SIG memcpy SIGSEGV READ 0x0
+SIG memcpy SIGSEGV READ 0x5555ef1f2a38
+SIG memcpy SIGSEGV READ 0x5555ef3abe98
+SIG memcpy SIGSEGV READ 0xc50077e0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcpy SIGSEGV READ 0x5555cf622fdb
+SIG memcpy SIGSEGV READ 0x5555f53a7488
+SIG memcpy SIGSEGV READ 0x0
+SIG memcpy SIGSEGV READ 0x5555cf548e9b
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcpy SIGSEGV READ 0x5555f41f51c8
+SIG memcpy SIGSEGV READ 0x7fffffff CONTROLLED
+SIG memcpy SIGSEGV READ 0xb0437f23
+SIG memcpy SIGSEGV READ 0x100
+SIG memcpy SIGSEGV READ 0x1
+SIG memcpy SIGSEGV READ 0xcb003be0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 31
+SIG memcpy SIGSEGV WRITE 0x41414160 CONTROLLED
+SIG memcpy SIGSEGV READ 0x5555ee1f8dc8
+SIG memcpy SIGSEGV READ 0xd0ffffe0
+SIG memcpy SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcpy SIGSEGV READ 0x0
+SIG memcpy SIGSEGV READ 0x200
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcpy SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcpy SIGSEGV READ 0xcb003be0
+SIG memcpy SIGSEGV READ 0x5555ee1f8dc8
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcpy SIGSEGV WRITE 0x7fffffff CONTROLLED
+SIG memcpy SIGSEGV READ 0x7fff CONTROLLED
+SIG memcpy SIGSEGV READ 0x424242 CONTROLLED
+SIG memcpy SIGSEGV READ 0x5555cf62a58b
+SIG memcpy SIGSEGV READ 0x1 CONTROLLED
+SIG memcpy SIGSEGV READ 0x10
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcpy SIGSEGV READ 0x7fffffff CONTROLLED
+SIG memcpy SIGSEGV READ 0x5555ee1f2898
+SIG memcpy SIGSEGV READ 0x1
+SIG memcpy SIGSEGV READ 0x7f CONTROLLED
+SIG memcpy SIGSEGV READ 0x3e8
+SIG memcpy SIGSEGV READ 0x0
+SIG memcpy SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memmove argument2 _input_ptr 0
+SIG memmove SIGSEGV READ 0x42424242 CONTROLLED
+SIG memmove SIGSEGV READ 0xc50077e0
+SIG memmove SIGSEGV READ 0xd0ffffe0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memmove argument1 _output_ptr 32
+SIG memmove SIGSEGV WRITE 0x61003c20 CONTROLLED
+SIG memmove SIGSEGV READ 0x5555b027c4ab
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memmove argument2 _input_ptr 0
+SIG memmove SIGSEGV READ 0x42424242 CONTROLLED
+SIG memmove SIGSEGV WRITE 0x10000 CONTROLLED
+SIG memmove SIGSEGV READ 0x5555d5e48168
+SIG memmove SIGSEGV READ 0x5555d5cce918
+SIG memmove SIGSEGV WRITE 0x120 CONTROLLED
+SIG memmove SIGSEGV READ 0xd0ffffe0
+SIG memmove SIGSEGV WRITE 0x0
+SIG memmove SIGSEGV READ 0x10000 CONTROLLED
+SIG memmove SIGSEGV READ 0x64
+SIG memmove SIGSEGV READ 0x5555b027abdb
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memmove argument2 _input_ptr 0
+SIG memmove SIGSEGV READ 0x42424242 CONTROLLED
+SIG memmove SIGSEGV READ 0x64
+SIG memmove SIGSEGV WRITE 0xc0
+SIG memmove SIGSEGV READ 0x62013be0 CONTROLLED
+SIG memmove SIGSEGV READ 0x5555b027c4ab
+SIG memmove SIGSEGV READ 0x5555d4e4eda8
+SIG memmove SIGSEGV READ 0xd0ffffe0
+SIG memmove SIGSEGV READ 0x0
+SIG memmove SIGSEGV READ 0x5555cfe4a498
+SIG memmove SIGSEGV READ 0x5555cfcd2ab8
+SIG memmove SIGSEGV READ 0xc50077e0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memmove argument2 _input_ptr 0
+SIG memmove SIGSEGV READ 0x42424242 CONTROLLED
+SIG memmove SIGSEGV READ 0x5555b027aa3b
+SIG memmove SIGSEGV READ 0x5555d5cd0778
+SIG memmove SIGSEGV READ 0x0
+SIG memmove SIGSEGV READ 0x5555afe80e9b
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memmove argument2 _input_ptr 0
+SIG memmove SIGSEGV READ 0x42424242 CONTROLLED
+SIG memmove SIGSEGV READ 0x5555d4e4eda8
+SIG memmove SIGSEGV READ 0x7fffffff CONTROLLED
+SIG memmove SIGSEGV READ 0xb0437f23
+SIG memmove SIGSEGV READ 0x100
+SIG memmove SIGSEGV READ 0x1
+SIG memmove SIGSEGV READ 0xcb003be0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memmove argument1 _output_ptr 31
+SIG memmove SIGSEGV WRITE 0x41414160 CONTROLLED
+SIG memmove SIGSEGV READ 0x5555cee529a8
+SIG memmove SIGSEGV READ 0xd0ffffe0
+SIG memmove SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memmove argument2 _input_ptr 0
+SIG memmove SIGSEGV READ 0x42424242 CONTROLLED
+SIG memmove SIGSEGV READ 0x0
+SIG memmove SIGSEGV READ 0x200
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memmove argument2 _input_ptr 0
+SIG memmove SIGSEGV READ 0x42424242 CONTROLLED
+SIG memmove SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memmove argument2 _input_ptr 0
+SIG memmove SIGSEGV READ 0x42424242 CONTROLLED
+SIG memmove SIGSEGV READ 0xcb003be0
+SIG memmove SIGSEGV READ 0x5555cee529a8
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memmove argument2 _input_ptr 0
+SIG memmove SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memmove argument2 _input_ptr 0
+SIG memmove SIGSEGV READ 0x42424242 CONTROLLED
+SIG memmove SIGSEGV WRITE 0x7fffffff CONTROLLED
+SIG memmove SIGSEGV READ 0x7fff CONTROLLED
+SIG memmove SIGSEGV READ 0x424242 CONTROLLED
+SIG memmove SIGSEGV READ 0x5555b027c4ab
+SIG memmove SIGSEGV READ 0x1 CONTROLLED
+SIG memmove SIGSEGV READ 0x10
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memmove argument2 _input_ptr 0
+SIG memmove SIGSEGV READ 0x42424242 CONTROLLED
+SIG memmove SIGSEGV READ 0x7fffffff CONTROLLED
+SIG memmove SIGSEGV READ 0x5555cee4a2f8
+SIG memmove SIGSEGV READ 0x1
+SIG memmove SIGSEGV READ 0x7f CONTROLLED
+SIG memmove SIGSEGV READ 0x3e8
+SIG memmove SIGSEGV READ 0x0
+SIG memmove SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x61003c00 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x61003c00 CONTROLLED
+SIG memset SIGSEGV WRITE 0x1
+TAG /lib/loongarch64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcat argument1 _input_ptr -1
+SIG strcat SIGSEGV READ 0x41414140 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcat argument1 _output_ptr 0
+SIG strcat SIGSEGV WRITE 0x61003c00 CONTROLLED
+SIG strcat SIGSEGV READ 0x67004000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcat argument1 _output_ptr 0
+SIG strcat SIGSEGV WRITE 0x61003c00 CONTROLLED
+SIG strcat SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcat argument1 _input_ptr -1
+SIG strcat SIGSEGV READ 0x41414140 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcat argument1 _output_ptr 0
+SIG strcat SIGSEGV WRITE 0x61003c00 CONTROLLED
+SIG strcat SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcat argument1 _input_ptr -1
+SIG strcat SIGSEGV READ 0x41414140 CONTROLLED
+SIG strcat SIGSEGV READ 0x100 CONTROLLED
+SIG strcat SIGSEGV READ 0x1000
+SIG strcat SIGSEGV READ 0x0
+SIG strcat SIGSEGV READ 0x0
+SIG strcat SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcat argument1 _input_ptr -1
+SIG strcat SIGSEGV READ 0x41414140 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcat argument2 _input_ptr 0
+SIG strcat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcat SIGSEGV READ 0x64
+SIG strcat SIGSEGV READ 0x100
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcat argument1 _output_ptr 0
+SIG strcat SIGSEGV WRITE 0x61003c00 CONTROLLED
+SIG strcat SIGSEGV READ 0x67004000 CONTROLLED
+SIG strcat SIGSEGV READ 0x67004000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcat argument1 _output_ptr 0
+SIG strcat SIGSEGV WRITE 0x6d003c00 CONTROLLED
+SIG strcat SIGSEGV READ 0x0
+SIG strcat SIGSEGV READ 0x0 CONTROLLED
+SIG strcat SIGSEGV READ 0x60
+SIG strcat SIGSEGV READ 0x20
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcat argument1 _input_ptr -1
+SIG strcat SIGSEGV READ 0x41414140 CONTROLLED
+SIG strcat SIGSEGV READ 0x67004000 CONTROLLED
+SIG strcat SIGSEGV READ 0x67004000 CONTROLLED
+SIG strcat SIGSEGV READ 0xe0
+SIG strcat SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcat argument1 _input_ptr -1
+SIG strcat SIGSEGV READ 0x41414140 CONTROLLED
+SIG strcat SIGSEGV READ 0x7fffffe0 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x67004000 CONTROLLED
+SIG strchr SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x100 CONTROLLED
+SIG strchr SIGSEGV READ 0x1000
+SIG strchr SIGSEGV READ 0x0
+SIG strchr SIGSEGV READ 0x0
+SIG strchr SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x100
+SIG strchr SIGSEGV READ 0x67004000 CONTROLLED
+SIG strchr SIGSEGV READ 0x67004000 CONTROLLED
+SIG strchr SIGSEGV READ 0x0
+SIG strchr SIGSEGV READ 0x0 CONTROLLED
+SIG strchr SIGSEGV READ 0x60
+SIG strchr SIGSEGV READ 0x20
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x67004000 CONTROLLED
+SIG strchr SIGSEGV READ 0x67004000 CONTROLLED
+SIG strchr SIGSEGV READ 0xe0
+SIG strchr SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x67004000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x0
+SIG strchr SIGSEGV READ 0x0
+SIG strchr SIGSEGV READ 0x67004000 CONTROLLED
+SIG strchr SIGSEGV READ 0x67004000 CONTROLLED
+SIG strchr SIGSEGV READ 0x100
+SIG strchr SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0xe0
+SIG strchr SIGSEGV READ 0x0
+SIG strchr SIGSEGV READ 0x60
+SIG strchr SIGSEGV READ 0x7fffffe0 CONTROLLED
+SIG strchr SIGSEGV READ 0x67004000 CONTROLLED
+SIG strchr SIGSEGV READ 0x7fe0 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x67004000 CONTROLLED
+SIG strchr SIGSEGV READ 0x200
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x100
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x67004000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x7fe0 CONTROLLED
+SIG strchr SIGSEGV READ 0x7fffffe0 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcmp argument1 _input_ptr -1
+SIG strcmp SIGSEGV READ 0x41414140 CONTROLLED
+SIG strcmp SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcmp argument1 _input_ptr -1
+SIG strcmp SIGSEGV READ 0x41414140 CONTROLLED
+SIG strcmp SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcmp argument1 _input_ptr -1
+SIG strcmp SIGSEGV READ 0x41414140 CONTROLLED
+SIG strcmp SIGSEGV READ 0x100 CONTROLLED
+SIG strcmp SIGSEGV READ 0x1000
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x10000 CONTROLLED
+SIG strcmp SIGSEGV READ 0x60
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcmp argument1 _input_ptr -1
+SIG strcmp SIGSEGV READ 0x41414140 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcmp argument2 _input_ptr -2
+SIG strcmp SIGSEGV READ 0x42424240 CONTROLLED
+SIG strcmp SIGSEGV READ 0x60
+SIG strcmp SIGSEGV READ 0x100
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x0 CONTROLLED
+SIG strcmp SIGSEGV READ 0x70
+SIG strcmp SIGSEGV READ 0x20
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcmp argument1 _input_ptr -1
+SIG strcmp SIGSEGV READ 0x41414140 CONTROLLED
+SIG strcmp SIGSEGV READ 0xf0
+SIG strcmp SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcmp argument1 _input_ptr -1
+SIG strcmp SIGSEGV READ 0x41414140 CONTROLLED
+SIG strcmp SIGSEGV READ 0x7ffffff0 CONTROLLED
+SIG strcmp SIGSEGV READ 0x100
+SIG strcmp SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcmp argument1 _input_ptr -1
+SIG strcmp SIGSEGV READ 0x41414140 CONTROLLED
+SIG strcmp SIGSEGV READ 0x10
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcmp argument2 _input_ptr -2
+SIG strcmp SIGSEGV READ 0x42424240 CONTROLLED
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x200
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcmp argument2 _input_ptr -2
+SIG strcmp SIGSEGV READ 0x42424240 CONTROLLED
+SIG strcmp SIGSEGV READ 0x100
+SIG strcmp SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcmp argument1 _input_ptr -1
+SIG strcmp SIGSEGV READ 0x41414140 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcmp argument2 _input_ptr -2
+SIG strcmp SIGSEGV READ 0x42424240 CONTROLLED
+SIG strcmp SIGSEGV READ 0xf0
+SIG strcmp SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcmp argument2 _input_ptr -2
+SIG strcmp SIGSEGV READ 0x42424240 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcmp argument2 _input_ptr -2
+SIG strcmp SIGSEGV READ 0x42424240 CONTROLLED
+SIG strcmp SIGSEGV READ 0x7ffffff0 CONTROLLED
+SIG strcmp SIGSEGV READ 0x7ff0 CONTROLLED
+SIG strcmp SIGSEGV READ 0x424240 CONTROLLED
+SIG strcmp SIGSEGV READ 0x7ff0 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcmp argument1 _input_ptr -1
+SIG strcmp SIGSEGV READ 0x41414140 CONTROLLED
+SIG strcmp SIGSEGV READ 0x10
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcmp argument2 _input_ptr -2
+SIG strcmp SIGSEGV READ 0x42424240 CONTROLLED
+SIG strcmp SIGSEGV READ 0x200
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcmp argument1 _input_ptr -1
+SIG strcmp SIGSEGV READ 0x41414140 CONTROLLED
+SIG strcmp SIGSEGV READ 0x100
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcmp argument1 _input_ptr -1
+SIG strcmp SIGSEGV READ 0x41414140 CONTROLLED
+SIG strcmp SIGSEGV READ 0x3e0
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcmp argument1 _input_ptr -1
+SIG strcmp SIGSEGV READ 0x41414140 CONTROLLED
+SIG strcmp SIGSEGV READ 0x7ff0 CONTROLLED
+SIG strcmp SIGSEGV READ 0x10
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcoll argument1 _input_ptr -1
+SIG strcoll SIGSEGV READ 0x41414140 CONTROLLED
+SIG strcoll SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcoll argument1 _input_ptr -1
+SIG strcoll SIGSEGV READ 0x41414140 CONTROLLED
+SIG strcoll SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcoll argument1 _input_ptr -1
+SIG strcoll SIGSEGV READ 0x41414140 CONTROLLED
+SIG strcoll SIGSEGV READ 0x100 CONTROLLED
+SIG strcoll SIGSEGV READ 0x1000
+SIG strcoll SIGSEGV READ 0x0
+SIG strcoll SIGSEGV READ 0x10000 CONTROLLED
+SIG strcoll SIGSEGV READ 0x60
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcoll argument1 _input_ptr -1
+SIG strcoll SIGSEGV READ 0x41414140 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcoll argument2 _input_ptr -2
+SIG strcoll SIGSEGV READ 0x42424240 CONTROLLED
+SIG strcoll SIGSEGV READ 0x60
+SIG strcoll SIGSEGV READ 0x100
+SIG strcoll SIGSEGV READ 0x0
+SIG strcoll SIGSEGV READ 0x0 CONTROLLED
+SIG strcoll SIGSEGV READ 0x70
+SIG strcoll SIGSEGV READ 0x20
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcoll argument1 _input_ptr -1
+SIG strcoll SIGSEGV READ 0x41414140 CONTROLLED
+SIG strcoll SIGSEGV READ 0xf0
+SIG strcoll SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcoll argument1 _input_ptr -1
+SIG strcoll SIGSEGV READ 0x41414140 CONTROLLED
+SIG strcoll SIGSEGV READ 0x7ffffff0 CONTROLLED
+SIG strcoll SIGSEGV READ 0x100
+SIG strcoll SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcoll argument1 _input_ptr -1
+SIG strcoll SIGSEGV READ 0x41414140 CONTROLLED
+SIG strcoll SIGSEGV READ 0x10
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcoll argument2 _input_ptr -2
+SIG strcoll SIGSEGV READ 0x42424240 CONTROLLED
+SIG strcoll SIGSEGV READ 0x0
+SIG strcoll SIGSEGV READ 0x0
+SIG strcoll SIGSEGV READ 0x200
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcoll argument2 _input_ptr -2
+SIG strcoll SIGSEGV READ 0x42424240 CONTROLLED
+SIG strcoll SIGSEGV READ 0x100
+SIG strcoll SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcoll argument1 _input_ptr -1
+SIG strcoll SIGSEGV READ 0x41414140 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcoll argument2 _input_ptr -2
+SIG strcoll SIGSEGV READ 0x42424240 CONTROLLED
+SIG strcoll SIGSEGV READ 0xf0
+SIG strcoll SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcoll argument2 _input_ptr -2
+SIG strcoll SIGSEGV READ 0x42424240 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcoll argument2 _input_ptr -2
+SIG strcoll SIGSEGV READ 0x42424240 CONTROLLED
+SIG strcoll SIGSEGV READ 0x7ffffff0 CONTROLLED
+SIG strcoll SIGSEGV READ 0x7ff0 CONTROLLED
+SIG strcoll SIGSEGV READ 0x424240 CONTROLLED
+SIG strcoll SIGSEGV READ 0x7ff0 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcoll argument1 _input_ptr -1
+SIG strcoll SIGSEGV READ 0x41414140 CONTROLLED
+SIG strcoll SIGSEGV READ 0x10
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcoll argument2 _input_ptr -2
+SIG strcoll SIGSEGV READ 0x42424240 CONTROLLED
+SIG strcoll SIGSEGV READ 0x200
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcoll argument1 _input_ptr -1
+SIG strcoll SIGSEGV READ 0x41414140 CONTROLLED
+SIG strcoll SIGSEGV READ 0x100
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcoll argument1 _input_ptr -1
+SIG strcoll SIGSEGV READ 0x41414140 CONTROLLED
+SIG strcoll SIGSEGV READ 0x3e0
+SIG strcoll SIGSEGV READ 0x0
+SIG strcoll SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcoll argument1 _input_ptr -1
+SIG strcoll SIGSEGV READ 0x41414140 CONTROLLED
+SIG strcoll SIGSEGV READ 0x7ff0 CONTROLLED
+SIG strcoll SIGSEGV READ 0x10
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x61003c00 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x61003c00 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x1
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x61003c00 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x10000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x100 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x1000
+SIG strcpy SIGSEGV WRITE 0x0
+SIG strcpy SIGSEGV READ 0x10000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x64
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcpy SIGSEGV READ 0x64
+SIG strcpy SIGSEGV WRITE 0x100
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x61003c00 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x6d003c00 CONTROLLED
+SIG strcpy SIGSEGV READ 0x0
+SIG strcpy SIGSEGV WRITE 0x0 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x7f
+SIG strcpy SIGSEGV WRITE 0x20
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x0
+SIG strcpy SIGSEGV WRITE 0x1
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcpy SIGSEGV READ 0x7fffffe0 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x68004000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x1
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcspn SIGSEGV READ 0x100 CONTROLLED
+SIG strcspn SIGSEGV READ 0x68004000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x0
+SIG strcspn SIGSEGV READ 0x10000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x64
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x64
+SIG strcspn SIGSEGV READ 0x100
+SIG strcspn SIGSEGV READ 0x67004000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x68004000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x68004000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x0
+SIG strcspn SIGSEGV READ 0x0 CONTROLLED
+SIG strcspn SIGSEGV READ 0x7f
+SIG strcspn SIGSEGV READ 0x20
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x67004000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x67004000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x0
+SIG strcspn SIGSEGV READ 0x1
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x68004000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strcspn SIGSEGV READ 0x68004000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x100
+SIG strcspn SIGSEGV READ 0x1
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcspn SIGSEGV READ 0x68004000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x68004000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x0
+SIG strcspn SIGSEGV READ 0x67004000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x200
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x100
+SIG strcspn SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcspn argument1 _input_ptr -1
+SIG strcspn SIGSEGV READ 0x41414140 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x68004000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x1
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strcspn SIGSEGV READ 0x7fff CONTROLLED
+SIG strcspn SIGSEGV READ 0x424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x7fff CONTROLLED
+SIG strcspn SIGSEGV READ 0x1 CONTROLLED
+SIG strcspn SIGSEGV READ 0x10
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strcspn argument1 _input_ptr -1
+SIG strcspn SIGSEGV READ 0x41414140 CONTROLLED
+SIG strcspn SIGSEGV READ 0x1
+SIG strcspn SIGSEGV READ 0x7f CONTROLLED
+SIG strcspn SIGSEGV READ 0x3e8
+SIG strcspn SIGSEGV READ 0x0
+SIG strcspn SIGSEGV READ 0x0
+SIG strcspn SIGSEGV READ 0x68004000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x7fff CONTROLLED
+SIG strcspn SIGSEGV READ 0x10
+TAG /lib/loongarch64-linux-gnu/libc.so.6 __strdup argument1 _input_ptr -1
+SIG __strdup SIGSEGV READ 0x41414140 CONTROLLED
+SIG __strdup SIGSEGV READ 0x67004000 CONTROLLED
+SIG __strdup SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 __strdup argument1 _input_ptr -1
+SIG __strdup SIGSEGV READ 0x41414140 CONTROLLED
+SIG __strdup SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 __strdup argument1 _input_ptr -1
+SIG __strdup SIGSEGV READ 0x41414140 CONTROLLED
+SIG __strdup SIGSEGV READ 0x100 CONTROLLED
+SIG __strdup SIGSEGV READ 0x1000
+SIG __strdup SIGSEGV READ 0x0
+SIG __strdup SIGSEGV READ 0x0
+SIG __strdup SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 __strdup argument1 _input_ptr -1
+SIG __strdup SIGSEGV READ 0x41414140 CONTROLLED
+SIG __strdup SIGSEGV READ 0x100
+SIG __strdup SIGSEGV READ 0x67004000 CONTROLLED
+SIG __strdup SIGSEGV READ 0x67004000 CONTROLLED
+SIG __strdup SIGSEGV READ 0x0
+SIG __strdup SIGSEGV READ 0x0 CONTROLLED
+SIG __strdup SIGSEGV READ 0x60
+SIG __strdup SIGSEGV READ 0x20
+TAG /lib/loongarch64-linux-gnu/libc.so.6 __strdup argument1 _input_ptr -1
+SIG __strdup SIGSEGV READ 0x41414140 CONTROLLED
+SIG __strdup SIGSEGV READ 0x67004000 CONTROLLED
+SIG __strdup SIGSEGV READ 0x67004000 CONTROLLED
+SIG __strdup SIGSEGV READ 0xe0
+SIG __strdup SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 __strdup argument1 _input_ptr -1
+SIG __strdup SIGSEGV READ 0x41414140 CONTROLLED
+SIG __strdup SIGSEGV READ 0x67004000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 __strdup argument1 _input_ptr -1
+SIG __strdup SIGSEGV READ 0x41414140 CONTROLLED
+SIG __strdup SIGSEGV READ 0x0
+SIG __strdup SIGSEGV READ 0x0
+SIG __strdup SIGSEGV READ 0x67004000 CONTROLLED
+SIG __strdup SIGSEGV READ 0x67004000 CONTROLLED
+SIG __strdup SIGSEGV READ 0x100
+SIG __strdup SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 __strdup argument1 _input_ptr -1
+SIG __strdup SIGSEGV READ 0x41414140 CONTROLLED
+SIG __strdup SIGSEGV READ 0xe0
+SIG __strdup SIGSEGV READ 0x0
+SIG __strdup SIGSEGV READ 0x60
+SIG __strdup SIGSEGV READ 0x7fffffe0 CONTROLLED
+SIG __strdup SIGSEGV READ 0x67004000 CONTROLLED
+SIG __strdup SIGSEGV READ 0x7fe0 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 __strdup argument1 _input_ptr -1
+SIG __strdup SIGSEGV READ 0x41414140 CONTROLLED
+SIG __strdup SIGSEGV READ 0x67004000 CONTROLLED
+SIG __strdup SIGSEGV READ 0x200
+TAG /lib/loongarch64-linux-gnu/libc.so.6 __strdup argument1 _input_ptr -1
+SIG __strdup SIGSEGV READ 0x41414140 CONTROLLED
+SIG __strdup SIGSEGV READ 0x100
+TAG /lib/loongarch64-linux-gnu/libc.so.6 __strdup argument1 _input_ptr -1
+SIG __strdup SIGSEGV READ 0x41414140 CONTROLLED
+SIG __strdup SIGSEGV READ 0x67004000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 __strdup argument1 _input_ptr -1
+SIG __strdup SIGSEGV READ 0x41414140 CONTROLLED
+SIG __strdup SIGSEGV READ 0x7fe0 CONTROLLED
+SIG __strdup SIGSEGV READ 0x7fffffe0 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strlen argument1 _input_ptr -1
+SIG strlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strlen SIGSEGV READ 0x67004000 CONTROLLED
+SIG strlen SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strlen argument1 _input_ptr -1
+SIG strlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strlen SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strlen argument1 _input_ptr -1
+SIG strlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strlen SIGSEGV READ 0x100 CONTROLLED
+SIG strlen SIGSEGV READ 0x1000
+SIG strlen SIGSEGV READ 0x0
+SIG strlen SIGSEGV READ 0x0
+SIG strlen SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strlen argument1 _input_ptr -1
+SIG strlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strlen SIGSEGV READ 0x100
+SIG strlen SIGSEGV READ 0x67004000 CONTROLLED
+SIG strlen SIGSEGV READ 0x67004000 CONTROLLED
+SIG strlen SIGSEGV READ 0x0
+SIG strlen SIGSEGV READ 0x0 CONTROLLED
+SIG strlen SIGSEGV READ 0x60
+SIG strlen SIGSEGV READ 0x20
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strlen argument1 _input_ptr -1
+SIG strlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strlen SIGSEGV READ 0x67004000 CONTROLLED
+SIG strlen SIGSEGV READ 0x67004000 CONTROLLED
+SIG strlen SIGSEGV READ 0xe0
+SIG strlen SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strlen argument1 _input_ptr -1
+SIG strlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strlen SIGSEGV READ 0x67004000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strlen argument1 _input_ptr -1
+SIG strlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strlen SIGSEGV READ 0x0
+SIG strlen SIGSEGV READ 0x0
+SIG strlen SIGSEGV READ 0x67004000 CONTROLLED
+SIG strlen SIGSEGV READ 0x67004000 CONTROLLED
+SIG strlen SIGSEGV READ 0x100
+SIG strlen SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strlen argument1 _input_ptr -1
+SIG strlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strlen SIGSEGV READ 0xe0
+SIG strlen SIGSEGV READ 0x0
+SIG strlen SIGSEGV READ 0x60
+SIG strlen SIGSEGV READ 0x7fffffe0 CONTROLLED
+SIG strlen SIGSEGV READ 0x67004000 CONTROLLED
+SIG strlen SIGSEGV READ 0x7fe0 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strlen argument1 _input_ptr -1
+SIG strlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strlen SIGSEGV READ 0x67004000 CONTROLLED
+SIG strlen SIGSEGV READ 0x200
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strlen argument1 _input_ptr -1
+SIG strlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strlen SIGSEGV READ 0x100
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strlen argument1 _input_ptr -1
+SIG strlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strlen SIGSEGV READ 0x67004000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strlen argument1 _input_ptr -1
+SIG strlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strlen SIGSEGV READ 0x7fe0 CONTROLLED
+SIG strlen SIGSEGV READ 0x7fffffe0 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncat argument1 _input_ptr -1
+SIG strncat SIGSEGV READ 0x41414140 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncat argument1 _output_ptr 0
+SIG strncat SIGSEGV WRITE 0x61003c00 CONTROLLED
+SIG strncat SIGSEGV READ 0x67004000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncat argument1 _output_ptr 33
+SIG strncat SIGSEGV WRITE 0x61003c21 CONTROLLED
+SIG strncat SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncat argument1 _input_ptr -1
+SIG strncat SIGSEGV READ 0x41414140 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncat argument1 _output_ptr 33
+SIG strncat SIGSEGV WRITE 0x61003c21 CONTROLLED
+SIG strncat SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncat argument1 _input_ptr -1
+SIG strncat SIGSEGV READ 0x41414140 CONTROLLED
+SIG strncat SIGSEGV READ 0x100 CONTROLLED
+SIG strncat SIGSEGV READ 0x1000
+SIG strncat SIGSEGV READ 0x0
+SIG strncat SIGSEGV READ 0x0
+SIG strncat SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncat argument1 _input_ptr -1
+SIG strncat SIGSEGV READ 0x41414140 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncat argument2 _input_ptr -2
+SIG strncat SIGSEGV READ 0x42424240 CONTROLLED
+SIG strncat SIGSEGV READ 0x40
+SIG strncat SIGSEGV READ 0x100
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncat argument1 _output_ptr 0
+SIG strncat SIGSEGV WRITE 0x61003c00 CONTROLLED
+SIG strncat SIGSEGV READ 0x67004000 CONTROLLED
+SIG strncat SIGSEGV READ 0x67004000 CONTROLLED
+SIG strncat SIGSEGV READ 0x68004000 CONTROLLED
+SIG strncat SIGSEGV READ 0x0
+SIG strncat SIGSEGV READ 0x0 CONTROLLED
+SIG strncat SIGSEGV READ 0x60
+SIG strncat SIGSEGV READ 0x20
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncat argument1 _input_ptr -1
+SIG strncat SIGSEGV READ 0x41414140 CONTROLLED
+SIG strncat SIGSEGV READ 0x67004000 CONTROLLED
+SIG strncat SIGSEGV READ 0x67004000 CONTROLLED
+SIG strncat SIGSEGV READ 0xe0
+SIG strncat SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncat argument1 _input_ptr -1
+SIG strncat SIGSEGV READ 0x41414140 CONTROLLED
+SIG strncat SIGSEGV READ 0x68004000 CONTROLLED
+SIG strncat SIGSEGV READ 0x7fffffc0 CONTROLLED
+SIG strncat SIGSEGV READ 0x100
+SIG strncat SIGSEGV READ 0x67004000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncat argument1 _input_ptr -1
+SIG strncat SIGSEGV READ 0x41414140 CONTROLLED
+SIG strncat SIGSEGV READ 0x68004000 CONTROLLED
+SIG strncat SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncat argument2 _input_ptr -2
+SIG strncat SIGSEGV READ 0x42424240 CONTROLLED
+SIG strncat SIGSEGV READ 0x0
+SIG strncat SIGSEGV READ 0x0
+SIG strncat SIGSEGV READ 0x67004000 CONTROLLED
+SIG strncat SIGSEGV READ 0x200
+SIG strncat SIGSEGV READ 0x67004000 CONTROLLED
+SIG strncat SIGSEGV READ 0x100
+SIG strncat SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncat argument1 _input_ptr -1
+SIG strncat SIGSEGV READ 0x41414140 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncat argument2 _input_ptr -2
+SIG strncat SIGSEGV READ 0x42424240 CONTROLLED
+SIG strncat SIGSEGV READ 0xe0
+SIG strncat SIGSEGV READ 0x0
+SIG strncat SIGSEGV READ 0x60
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncat argument2 _input_ptr -2
+SIG strncat SIGSEGV READ 0x42424240 CONTROLLED
+SIG strncat SIGSEGV READ 0x7fffffe0 CONTROLLED
+SIG strncat SIGSEGV READ 0x7fc0 CONTROLLED
+SIG strncat SIGSEGV READ 0x67004000 CONTROLLED
+SIG strncat SIGSEGV READ 0x7fe0 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncat argument1 _input_ptr -1
+SIG strncat SIGSEGV READ 0x41414140 CONTROLLED
+SIG strncat SIGSEGV READ 0x0
+SIG strncat SIGSEGV READ 0x67004000 CONTROLLED
+SIG strncat SIGSEGV READ 0x200
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncat argument1 _input_ptr -1
+SIG strncat SIGSEGV READ 0x41414140 CONTROLLED
+SIG strncat SIGSEGV READ 0x100
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncat argument1 _input_ptr -1
+SIG strncat SIGSEGV READ 0x41414140 CONTROLLED
+SIG strncat SIGSEGV READ 0x3c0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncat argument1 _output_ptr 11
+SIG strncat SIGSEGV WRITE 0x61003c0b CONTROLLED
+SIG strncat SIGSEGV READ 0x67004000 CONTROLLED
+SIG strncat SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncat argument1 _input_ptr -1
+SIG strncat SIGSEGV READ 0x41414140 CONTROLLED
+SIG strncat SIGSEGV READ 0x7fe0 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncat argument1 _output_ptr 20
+SIG strncat SIGSEGV WRITE 0x6d003c14 CONTROLLED
+SIG strncat SIGSEGV READ 0x7fffffe0 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncmp argument2 _input_ptr -2
+SIG strncmp SIGSEGV READ 0x42424240 CONTROLLED
+SIG strncmp SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncmp argument2 _input_ptr -2
+SIG strncmp SIGSEGV READ 0x42424240 CONTROLLED
+SIG strncmp SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncmp argument1 _input_ptr -1
+SIG strncmp SIGSEGV READ 0x41414140 CONTROLLED
+SIG strncmp SIGSEGV READ 0x100 CONTROLLED
+SIG strncmp SIGSEGV READ 0x1000
+SIG strncmp SIGSEGV READ 0x0
+SIG strncmp SIGSEGV READ 0x0
+SIG strncmp SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncmp argument1 _input_ptr -1
+SIG strncmp SIGSEGV READ 0x41414140 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncmp argument2 _input_ptr -2
+SIG strncmp SIGSEGV READ 0x42424240 CONTROLLED
+SIG strncmp SIGSEGV READ 0x60
+SIG strncmp SIGSEGV READ 0x100
+SIG strncmp SIGSEGV READ 0x0
+SIG strncmp SIGSEGV READ 0x0 CONTROLLED
+SIG strncmp SIGSEGV READ 0x70
+SIG strncmp SIGSEGV READ 0x20
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncmp argument2 _input_ptr -2
+SIG strncmp SIGSEGV READ 0x42424240 CONTROLLED
+SIG strncmp SIGSEGV READ 0xf0
+SIG strncmp SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncmp argument2 _input_ptr -2
+SIG strncmp SIGSEGV READ 0x42424240 CONTROLLED
+SIG strncmp SIGSEGV READ 0x7ffffff0 CONTROLLED
+SIG strncmp SIGSEGV READ 0x100
+SIG strncmp SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncmp argument1 _input_ptr -1
+SIG strncmp SIGSEGV READ 0x41414140 CONTROLLED
+SIG strncmp SIGSEGV READ 0x10
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncmp argument2 _input_ptr -2
+SIG strncmp SIGSEGV READ 0x42424240 CONTROLLED
+SIG strncmp SIGSEGV READ 0x0
+SIG strncmp SIGSEGV READ 0x200
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncmp argument2 _input_ptr -2
+SIG strncmp SIGSEGV READ 0x42424240 CONTROLLED
+SIG strncmp SIGSEGV READ 0x100
+SIG strncmp SIGSEGV READ 0x7ffffff0 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncmp argument1 _input_ptr -1
+SIG strncmp SIGSEGV READ 0x41414140 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncmp argument2 _input_ptr -2
+SIG strncmp SIGSEGV READ 0x42424240 CONTROLLED
+SIG strncmp SIGSEGV READ 0xf0
+SIG strncmp SIGSEGV READ 0x0
+SIG strncmp SIGSEGV READ 0x60
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncmp argument2 _input_ptr -2
+SIG strncmp SIGSEGV READ 0x42424240 CONTROLLED
+SIG strncmp SIGSEGV READ 0x7ffffff0 CONTROLLED
+SIG strncmp SIGSEGV READ 0x7ff0 CONTROLLED
+SIG strncmp SIGSEGV READ 0x424240 CONTROLLED
+SIG strncmp SIGSEGV READ 0x7ff0 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncmp argument1 _input_ptr -1
+SIG strncmp SIGSEGV READ 0x41414140 CONTROLLED
+SIG strncmp SIGSEGV READ 0x10
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncmp argument2 _input_ptr -2
+SIG strncmp SIGSEGV READ 0x42424240 CONTROLLED
+SIG strncmp SIGSEGV READ 0x7ffffff0 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncmp argument1 _input_ptr -1
+SIG strncmp SIGSEGV READ 0x41414140 CONTROLLED
+SIG strncmp SIGSEGV READ 0x0
+SIG strncmp SIGSEGV READ 0x70 CONTROLLED
+SIG strncmp SIGSEGV READ 0x3e0
+SIG strncmp SIGSEGV READ 0x0
+SIG strncmp SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncmp argument1 _input_ptr -1
+SIG strncmp SIGSEGV READ 0x41414140 CONTROLLED
+SIG strncmp SIGSEGV READ 0x7ff0 CONTROLLED
+SIG strncmp SIGSEGV READ 0x7ffffff0 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncpy argument2 _input_ptr -2
+SIG strncpy SIGSEGV READ 0x42424240 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x61003c00 CONTROLLED
+SIG strncpy SIGSEGV READ 0x68004000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 33
+SIG strncpy SIGSEGV WRITE 0x61003c21 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x22
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncpy argument2 _input_ptr -2
+SIG strncpy SIGSEGV READ 0x42424240 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 33
+SIG strncpy SIGSEGV WRITE 0x61003c21 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x10000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 33
+SIG strncpy SIGSEGV WRITE 0x41414162 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x106 CONTROLLED
+SIG strncpy SIGSEGV READ 0x68004000 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x0 CONTROLLED
+SIG strncpy SIGSEGV READ 0x10000 CONTROLLED
+SIG strncpy SIGSEGV READ 0x40
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 5
+SIG strncpy SIGSEGV WRITE 0x41414146 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncpy argument2 _input_ptr -2
+SIG strncpy SIGSEGV READ 0x42424240 CONTROLLED
+SIG strncpy SIGSEGV READ 0x40
+SIG strncpy SIGSEGV WRITE 0x106
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x61003c00 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 33
+SIG strncpy SIGSEGV WRITE 0x67000021 CONTROLLED
+SIG strncpy SIGSEGV READ 0x68004000 CONTROLLED
+SIG strncpy SIGSEGV READ 0x68004000 CONTROLLED
+SIG strncpy SIGSEGV READ 0x0
+SIG strncpy SIGSEGV WRITE 0x0 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x95
+SIG strncpy SIGSEGV WRITE 0x20
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncpy argument2 _input_ptr -2
+SIG strncpy SIGSEGV READ 0x42424240 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 11
+SIG strncpy SIGSEGV WRITE 0x6700000b CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 11
+SIG strncpy SIGSEGV WRITE 0x6700000b CONTROLLED
+SIG strncpy SIGSEGV READ 0x0
+SIG strncpy SIGSEGV WRITE 0x87
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncpy argument2 _input_ptr -2
+SIG strncpy SIGSEGV READ 0x42424240 CONTROLLED
+SIG strncpy SIGSEGV READ 0x68004000 CONTROLLED
+SIG strncpy SIGSEGV READ 0x7fffffc0 CONTROLLED
+SIG strncpy SIGSEGV READ 0x100
+SIG strncpy SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 5
+SIG strncpy SIGSEGV WRITE 0x41414146 CONTROLLED
+SIG strncpy SIGSEGV READ 0x68004000 CONTROLLED
+SIG strncpy SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncpy argument2 _input_ptr -2
+SIG strncpy SIGSEGV READ 0x42424240 CONTROLLED
+SIG strncpy SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 33
+SIG strncpy SIGSEGV WRITE 0x67000021 CONTROLLED
+SIG strncpy SIGSEGV READ 0x200
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncpy argument2 _input_ptr -2
+SIG strncpy SIGSEGV READ 0x42424240 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x121
+SIG strncpy SIGSEGV READ 0x7fffffc0 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncpy argument2 _input_ptr -2
+SIG strncpy SIGSEGV READ 0x42424240 CONTROLLED
+SIG strncpy SIGSEGV READ 0x68004000 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x22
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncpy argument2 _input_ptr -2
+SIG strncpy SIGSEGV READ 0x42424240 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncpy argument2 _input_ptr -2
+SIG strncpy SIGSEGV READ 0x42424240 CONTROLLED
+SIG strncpy SIGSEGV 8 0x80000006 CONTROLLED
+SIG strncpy SIGSEGV READ 0x7fc0 CONTROLLED
+SIG strncpy SIGSEGV READ 0x424240 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x8020 CONTROLLED
+SIG strncpy SIGSEGV READ 0x0
+SIG strncpy SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncpy argument2 _input_ptr -2
+SIG strncpy SIGSEGV READ 0x42424240 CONTROLLED
+SIG strncpy SIGSEGV READ 0x7fffffc0 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strncpy SIGSEGV READ 0x0
+SIG strncpy SIGSEGV READ 0x40 CONTROLLED
+SIG strncpy SIGSEGV READ 0x3c0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 11
+SIG strncpy SIGSEGV WRITE 0x61003c0b CONTROLLED
+SIG strncpy SIGSEGV READ 0x0
+SIG strncpy SIGSEGV READ 0x0
+SIG strncpy SIGSEGV READ 0x68004000 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x800a CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 20
+SIG strncpy SIGSEGV WRITE 0x6d003c14 CONTROLLED
+SIG strncpy SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strnlen argument1 _input_ptr -1
+SIG strnlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strnlen SIGSEGV READ 0x67004000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strnlen argument1 _input_ptr -1
+SIG strnlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strnlen SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strnlen argument1 _input_ptr -1
+SIG strnlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strnlen SIGSEGV READ 0x100 CONTROLLED
+SIG strnlen SIGSEGV READ 0x1000
+SIG strnlen SIGSEGV READ 0x0
+SIG strnlen SIGSEGV READ 0x0
+SIG strnlen SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strnlen argument1 _input_ptr -1
+SIG strnlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strnlen SIGSEGV READ 0x100
+SIG strnlen SIGSEGV READ 0x67004000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x67004000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x0 CONTROLLED
+SIG strnlen SIGSEGV READ 0x40
+SIG strnlen SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strnlen argument1 _input_ptr -1
+SIG strnlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strnlen SIGSEGV READ 0x67004000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x67004000 CONTROLLED
+SIG strnlen SIGSEGV READ 0xc0
+SIG strnlen SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strnlen argument1 _input_ptr -1
+SIG strnlen SIGSEGV READ 0x41414140 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strnlen argument1 _input_ptr -1
+SIG strnlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strnlen SIGSEGV READ 0x0
+SIG strnlen SIGSEGV READ 0x0
+SIG strnlen SIGSEGV READ 0x67004000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x67004000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x100
+SIG strnlen SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strnlen argument1 _input_ptr -1
+SIG strnlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strnlen SIGSEGV READ 0xc0
+SIG strnlen SIGSEGV READ 0x0
+SIG strnlen SIGSEGV READ 0x40
+SIG strnlen SIGSEGV READ 0x7fffffc0 CONTROLLED
+SIG strnlen SIGSEGV READ 0x67004000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x7fc0 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strnlen argument1 _input_ptr -1
+SIG strnlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strnlen SIGSEGV READ 0x67004000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x200
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strnlen argument1 _input_ptr -1
+SIG strnlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strnlen SIGSEGV READ 0x100
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strnlen argument1 _input_ptr -1
+SIG strnlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strnlen SIGSEGV READ 0x67004000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strnlen argument1 _input_ptr -1
+SIG strnlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strnlen SIGSEGV READ 0x7fc0 CONTROLLED
+SIG strnlen SIGSEGV READ 0x7fffffc0 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x68004000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x1
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strpbrk argument1 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x41414141 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x100 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x68004000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x0
+SIG strpbrk SIGSEGV READ 0x10000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x64
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strpbrk argument1 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x64
+SIG strpbrk SIGSEGV READ 0x100
+SIG strpbrk SIGSEGV READ 0x67004000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x68004000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x68004000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x0
+SIG strpbrk SIGSEGV READ 0x0 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x7f
+SIG strpbrk SIGSEGV READ 0x20
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x67004000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x67004000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x0
+SIG strpbrk SIGSEGV READ 0x1
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x68004000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strpbrk SIGSEGV READ 0x68004000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x100
+SIG strpbrk SIGSEGV READ 0x1
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strpbrk argument1 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x41414141 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x68004000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x68004000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x0
+SIG strpbrk SIGSEGV READ 0x67004000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x200
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x100
+SIG strpbrk SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strpbrk argument1 _input_ptr -1
+SIG strpbrk SIGSEGV READ 0x41414140 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x68004000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x1
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strpbrk SIGSEGV READ 0x7fff CONTROLLED
+SIG strpbrk SIGSEGV READ 0x424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x7fff CONTROLLED
+SIG strpbrk SIGSEGV READ 0x1 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x10
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strpbrk argument1 _input_ptr -1
+SIG strpbrk SIGSEGV READ 0x41414140 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x1
+SIG strpbrk SIGSEGV READ 0x7f CONTROLLED
+SIG strpbrk SIGSEGV READ 0x3e8
+SIG strpbrk SIGSEGV READ 0x0
+SIG strpbrk SIGSEGV READ 0x0
+SIG strpbrk SIGSEGV READ 0x68004000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x7fff CONTROLLED
+SIG strpbrk SIGSEGV READ 0x10
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67004000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0x100 CONTROLLED
+SIG strrchr SIGSEGV READ 0x1000
+SIG strrchr SIGSEGV READ 0x0
+SIG strrchr SIGSEGV READ 0x0
+SIG strrchr SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0x100
+SIG strrchr SIGSEGV READ 0x67004000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67004000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x0
+SIG strrchr SIGSEGV READ 0x0 CONTROLLED
+SIG strrchr SIGSEGV READ 0x40
+SIG strrchr SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67004000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67004000 CONTROLLED
+SIG strrchr SIGSEGV READ 0xc0
+SIG strrchr SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67004000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0x0
+SIG strrchr SIGSEGV READ 0x0
+SIG strrchr SIGSEGV READ 0x67004000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67004000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x100
+SIG strrchr SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0xc0
+SIG strrchr SIGSEGV READ 0x0
+SIG strrchr SIGSEGV READ 0x40
+SIG strrchr SIGSEGV READ 0x7fffffc0 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67004000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x7fc0 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67004000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x200
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0x100
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67004000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0x7fc0 CONTROLLED
+SIG strrchr SIGSEGV READ 0x7fffffc0 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x68004000 CONTROLLED
+SIG strspn SIGSEGV READ 0x1
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strspn SIGSEGV READ 0x100 CONTROLLED
+SIG strspn SIGSEGV READ 0x68004000 CONTROLLED
+SIG strspn SIGSEGV READ 0x0
+SIG strspn SIGSEGV READ 0x10000 CONTROLLED
+SIG strspn SIGSEGV READ 0x64
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x64
+SIG strspn SIGSEGV READ 0x100
+SIG strspn SIGSEGV READ 0x68004000 CONTROLLED
+SIG strspn SIGSEGV READ 0x68004000 CONTROLLED
+SIG strspn SIGSEGV READ 0x0
+SIG strspn SIGSEGV READ 0x0 CONTROLLED
+SIG strspn SIGSEGV READ 0x7f
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x0
+SIG strspn SIGSEGV READ 0x1
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x68004000 CONTROLLED
+SIG strspn SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strspn SIGSEGV READ 0x68004000 CONTROLLED
+SIG strspn SIGSEGV READ 0x100
+SIG strspn SIGSEGV READ 0x1
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strspn SIGSEGV READ 0x68004000 CONTROLLED
+SIG strspn SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x68004000 CONTROLLED
+SIG strspn SIGSEGV READ 0x0
+SIG strspn SIGSEGV READ 0x200
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x100
+SIG strspn SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x68004000 CONTROLLED
+SIG strspn SIGSEGV READ 0x1
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strspn SIGSEGV READ 0x7fff CONTROLLED
+SIG strspn SIGSEGV READ 0x424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x7fff CONTROLLED
+SIG strspn SIGSEGV READ 0x1 CONTROLLED
+SIG strspn SIGSEGV READ 0x10
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strspn SIGSEGV READ 0x1
+SIG strspn SIGSEGV READ 0x7f CONTROLLED
+SIG strspn SIGSEGV READ 0x3e8
+SIG strspn SIGSEGV READ 0x0
+SIG strspn SIGSEGV READ 0x0
+SIG strspn SIGSEGV READ 0x68004000 CONTROLLED
+SIG strspn SIGSEGV READ 0x7fff CONTROLLED
+SIG strspn SIGSEGV READ 0x10
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x67004000 CONTROLLED
+SIG strstr SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strstr argument1 _input_ptr -1
+SIG strstr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strstr SIGSEGV READ 0x100 CONTROLLED
+SIG strstr SIGSEGV READ 0x1000
+SIG strstr SIGSEGV READ 0x0
+SIG strstr SIGSEGV READ 0x10000 CONTROLLED
+SIG strstr SIGSEGV READ 0x64
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strstr argument1 _input_ptr -1
+SIG strstr SIGSEGV READ 0x41414140 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x64
+SIG strstr SIGSEGV READ 0x100
+SIG strstr SIGSEGV READ 0x67004000 CONTROLLED
+SIG strstr SIGSEGV READ 0x67004000 CONTROLLED
+SIG strstr SIGSEGV READ 0x0
+SIG strstr SIGSEGV READ 0x0 CONTROLLED
+SIG strstr SIGSEGV READ 0x60
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x67004000 CONTROLLED
+SIG strstr SIGSEGV READ 0x67004000 CONTROLLED
+SIG strstr SIGSEGV READ 0x0
+SIG strstr SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strstr SIGSEGV READ 0x100
+SIG strstr SIGSEGV READ 0x1
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strstr argument1 _input_ptr -1
+SIG strstr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strstr SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x0
+SIG strstr SIGSEGV READ 0x0
+SIG strstr SIGSEGV READ 0x67004000 CONTROLLED
+SIG strstr SIGSEGV READ 0x200
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x100
+SIG strstr SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0xe0
+SIG strstr SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x7fffffe0 CONTROLLED
+SIG strstr SIGSEGV READ 0x7fff CONTROLLED
+SIG strstr SIGSEGV READ 0x424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x7fe0 CONTROLLED
+SIG strstr SIGSEGV READ 0x1 CONTROLLED
+SIG strstr SIGSEGV READ 0x10
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strstr SIGSEGV READ 0x1
+SIG strstr SIGSEGV READ 0x7f CONTROLLED
+SIG strstr SIGSEGV READ 0x3e8
+SIG strstr SIGSEGV READ 0x0
+SIG strstr SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strstr argument1 _input_ptr -1
+SIG strstr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strstr SIGSEGV READ 0x7fe0 CONTROLLED
+SIG strstr SIGSEGV READ 0x10
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV 8 0x62003c00 CONTROLLED
+SIG strtod SIGSEGV 8 0x68000000 CONTROLLED
+SIG strtod SIGSEGV READ 0x1
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV READ 0x100 CONTROLLED
+SIG strtod SIGSEGV 8 0x62003c00 CONTROLLED
+SIG strtod SIGSEGV READ 0x1000
+SIG strtod SIGSEGV READ 0x0
+SIG strtod SIGSEGV READ 0x0
+SIG strtod SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV 8 0x42424242 CONTROLLED
+SIG strtod SIGSEGV 8 0x64
+SIG strtod SIGSEGV 8 0x62003c00 CONTROLLED
+SIG strtod SIGSEGV READ 0x100
+SIG strtod SIGSEGV 8 0x62003c00 CONTROLLED
+SIG strtod SIGSEGV 8 0x68000000 CONTROLLED
+SIG strtod SIGSEGV 8 0x68000000 CONTROLLED
+SIG strtod SIGSEGV READ 0x0
+SIG strtod SIGSEGV READ 0x0 CONTROLLED
+SIG strtod SIGSEGV READ 0x7f
+SIG strtod SIGSEGV READ 0x20
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV READ 0xff
+SIG strtod SIGSEGV READ 0x1
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV 8 0x68000000 CONTROLLED
+SIG strtod SIGSEGV 8 0x7fffffff CONTROLLED
+SIG strtod SIGSEGV 8 0x6d003c00 CONTROLLED
+SIG strtod SIGSEGV 8 0x68000000 CONTROLLED
+SIG strtod SIGSEGV 8 0x100
+SIG strtod SIGSEGV 8 0x1
+SIG strtod SIGSEGV 8 0x62003c00 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV 8 0x62003c00 CONTROLLED
+SIG strtod SIGSEGV 8 0x68000000 CONTROLLED
+SIG strtod SIGSEGV READ 0x10
+SIG strtod SIGSEGV 8 0x42424242 CONTROLLED
+SIG strtod SIGSEGV READ 0x0
+SIG strtod SIGSEGV 8 0x0
+SIG strtod SIGSEGV 8 0x200
+SIG strtod SIGSEGV 8 0x42424242 CONTROLLED
+SIG strtod SIGSEGV READ 0x100
+SIG strtod SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV 8 0x42424242 CONTROLLED
+SIG strtod SIGSEGV READ 0xff
+SIG strtod SIGSEGV 8 0x62003c00 CONTROLLED
+SIG strtod SIGSEGV READ 0x1
+SIG strtod SIGSEGV READ 0x64
+SIG strtod SIGSEGV 8 0x42424242 CONTROLLED
+SIG strtod SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strtod SIGSEGV 8 0x7fff CONTROLLED
+SIG strtod SIGSEGV 8 0x424242 CONTROLLED
+SIG strtod SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV 8 0x10
+SIG strtod SIGSEGV 8 0x42424242 CONTROLLED
+SIG strtod SIGSEGV READ 0x200
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV READ 0x100
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV 8 0x3e8
+SIG strtod SIGSEGV 8 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV READ 0x7fff CONTROLLED
+SIG strtod SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x68004000 CONTROLLED
+SIG strtok SIGSEGV READ 0x1
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x100 CONTROLLED
+SIG strtok SIGSEGV READ 0x1000
+SIG strtok SIGSEGV READ 0x0
+SIG strtok SIGSEGV READ 0x0
+SIG strtok SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242 CONTROLLED
+SIG strtok SIGSEGV READ 0x64
+SIG strtok SIGSEGV READ 0x100
+SIG strtok SIGSEGV READ 0x67004000 CONTROLLED
+SIG strtok SIGSEGV READ 0x68004000 CONTROLLED
+SIG strtok SIGSEGV READ 0x0
+SIG strtok SIGSEGV READ 0x0 CONTROLLED
+SIG strtok SIGSEGV READ 0x7f
+SIG strtok SIGSEGV READ 0x20
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x67004000 CONTROLLED
+SIG strtok SIGSEGV READ 0x67004000 CONTROLLED
+SIG strtok SIGSEGV READ 0xff
+SIG strtok SIGSEGV READ 0x1
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x68004000 CONTROLLED
+SIG strtok SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strtok SIGSEGV READ 0x68004000 CONTROLLED
+SIG strtok SIGSEGV READ 0x100
+SIG strtok SIGSEGV READ 0x1
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x68004000 CONTROLLED
+SIG strtok SIGSEGV READ 0x10
+SIG strtok SIGSEGV READ 0x0
+SIG strtok SIGSEGV READ 0x0
+SIG strtok SIGSEGV READ 0x67004000 CONTROLLED
+SIG strtok SIGSEGV READ 0x200
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242 CONTROLLED
+SIG strtok SIGSEGV READ 0x100
+SIG strtok SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242 CONTROLLED
+SIG strtok SIGSEGV READ 0xff
+SIG strtok SIGSEGV READ 0x1
+SIG strtok SIGSEGV READ 0x64
+SIG strtok SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strtok SIGSEGV READ 0x7fff CONTROLLED
+SIG strtok SIGSEGV READ 0x424242 CONTROLLED
+SIG strtok SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x10
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242 CONTROLLED
+SIG strtok SIGSEGV READ 0x200
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x100
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x3e8
+SIG strtok SIGSEGV READ 0x0
+SIG strtok SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x7fff CONTROLLED
+SIG strtok SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strtol SIGSEGV 8 0x42424242 CONTROLLED
+SIG strtol SIGSEGV READ 0x0
+SIG strtol SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strtoul SIGSEGV 8 0x42424242 CONTROLLED
+SIG strtoul SIGSEGV READ 0x0
+SIG strtoul SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr -2
+SIG strxfrm SIGSEGV READ 0x42424240 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x61003c00 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x68004000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x61003c00 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x1
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr -2
+SIG strxfrm SIGSEGV READ 0x42424240 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x61003c00 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x10000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x100 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x68004000 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x0
+SIG strxfrm SIGSEGV READ 0x10000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x60
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr -2
+SIG strxfrm SIGSEGV READ 0x42424240 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x60
+SIG strxfrm SIGSEGV WRITE 0x100
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x61003c00 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x68004000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x68004000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x0
+SIG strxfrm SIGSEGV WRITE 0x0 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x7f
+SIG strxfrm SIGSEGV WRITE 0x20
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr -2
+SIG strxfrm SIGSEGV READ 0x42424240 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x0
+SIG strxfrm SIGSEGV WRITE 0x20
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr -2
+SIG strxfrm SIGSEGV READ 0x42424240 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x68004000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x7fffffe0 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x68004000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x100
+SIG strxfrm SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x68004000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr -2
+SIG strxfrm SIGSEGV READ 0x42424240 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x68004000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x200
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr -2
+SIG strxfrm SIGSEGV READ 0x42424240 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x100
+SIG strxfrm SIGSEGV READ 0x7fffffe0 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr -2
+SIG strxfrm SIGSEGV READ 0x42424240 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x68004000 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x1
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr -2
+SIG strxfrm SIGSEGV READ 0x42424240 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr -2
+SIG strxfrm SIGSEGV READ 0x42424240 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x7fffffff CONTROLLED
+SIG strxfrm SIGSEGV READ 0x7fe0 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x424240 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x7fff CONTROLLED
+SIG strxfrm SIGSEGV READ 0x0
+SIG strxfrm SIGSEGV READ 0x0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr -2
+SIG strxfrm SIGSEGV READ 0x42424240 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x7fffffe0 CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x0
+SIG strxfrm SIGSEGV READ 0x60 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x3e0
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x61003c00 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x0
+SIG strxfrm SIGSEGV READ 0x0
+SIG strxfrm SIGSEGV READ 0x68004000 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x7fff CONTROLLED
+TAG /lib/loongarch64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x6d003c00 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x0

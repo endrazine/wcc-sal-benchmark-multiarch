@@ -1,0 +1,3 @@
+_memmove(0x61001c00, 0x62001c00, 0x63001c00, 0x64001c00, 0x65001c00, 0x66001c00) -- SIGSEGV invalid WRITE at address 0x61001c00 [CONTROLLED]
+_memmove(0x67000000, 0x68000000, 0x69000000, 0x6a000000, 0x6b000000, 0x6c000000) -- SIGSEGV invalid WRITE at address 0x67000000 [CONTROLLED]
+_memmove(0x7fff, 0x100be1c38, 0x100bdf3b8, 0xffffffffffffffff, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x6c000000) -- SIGSEGV invalid WRITE at address 0x7fff [CONTROLLED]

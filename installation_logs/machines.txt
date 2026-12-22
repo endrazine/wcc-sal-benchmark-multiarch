@@ -1,0 +1,30 @@
+Host	   Arch		  OS    		  Port	    Builds      Procedural debugging       Faulty pointer R/W/X determination          SAL benchmark
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+cfarm13    amd64	  Debian 11.11 bullseye	  22	    ok		ok				ok					ok
+cfarm14	   amd64	  Debian 12.15 bookworm   22	    ok		ok				ok					ok
+cfarm26	   i386	          Debian 13 trixie	  22	    ok		ok				ok					ok
+cfarm29	   ppc64le	  Debian 13 trixie	  22	    ok		ok				ok					ok
+cfarm436   ppc64 BE       Debian 14 forky	  22	    ok		ok				ok					ok
+cfarm95	   riscv64	  Debian 13 trixie	  22	    ok		ok				ok					ok
+cfarm30	   aarch64	  Ubuntu 26.10 stingray   22	    ok		ok				ok					ok
+cfarm191   zArch	  Debian 13.8 trixie	  22	    ok		ok				ok					ok
+cfarm202   sparc64	  Debian 14 forky	  22	    ok		ok				ok					ok
+cfarm230   mips64 BE	  Debian 10 buster	  22	    ok		ok				ok					ok
+cfarm400   loongarch64	  Debian 13 trixie	  25465	    ok		ok				ok					ok
+cfarm27    i386       	  Alpine/musl     	  22	    ok		ok				ok					ok
+cfarm437   ppc64le    	  Alpine/musl     	  22437	    ok		ok				ok					ok
+cfarm94    riscv64    	  Alpine/musl     	  22	    ok		ok				ok					ok
+cfarm430   amd64      	  FreeBSD 16.0    	  22430	    ok		ok				ok					ok
+cfarm220   amd64      	  OpenBSD 8.0     	  22	    ok		ok				ok					ok
+cfarm152   amd64      	  DragonFly 6.4   	  22	    ok		ok				ok					-
+cfarm427   aarch64    	  FreeBSD 16.0    	  22427	    ok		ok				ok					ok
+cfarm429   aarch64    	  OpenBSD 8.0     	  22429	    ok		ok				ok					ok
+cfarm428   aarch64    	  NetBSD 10.1     	  22428	    ok		ok				ok					ok
+cfarm231   mips64 BE  	  OpenBSD 7.8     	  22	    ok		ok				ok					ok
+cfarm439   powerpc64le    FreeBSD 16.0    	  22439	    ok		ok				ok					ok
+cfarm440   powerpc64 BE   FreeBSD 16.0 		  22440     ok		ok				ok					ok
+cfarm431   amd64      	  GNU/Hurd        	  22431	    ok		ok				ok					-
+cfarm432   i386       	  GNU/Hurd        	  22432	    ok		ok				ok					-
+cfarm240   Morello    	  CheriBSD        	  22        ok		ok				ok					ok
+cfarm215   i386  	  Solaris 11.4    	  22	    ok		ok				ok					ok
+cfarm216   sparc64    	  Solaris 11.4    	  22	    ok		ok				ok					ok

@@ -1,0 +1,167 @@
+atof(0x5ffff05, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x400, 0x10000, 0x8000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x5ffff05
+atof(0x8000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x100, 0x6b4dd2e7ed38, 0x66000c00) -- SIGSEGV invalid READ at address 0x8000
+atoi(0x5ffff05, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x400, 0x10000, 0x8000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x5ffff05
+atoi(0x8000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x100, 0x22e4ba87ed38, 0x66000c00) -- SIGSEGV invalid READ at address 0x8000
+atol(0x41414141, 0xfffffffffa0000fa, "/tmp/", 0x10, 0x6b000000, 0x6d000c00) -- SIGSEGV invalid READ at address 0x41414141
+atol(0x5ffff05, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x400, 0x10000, 0x8000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x5ffff05
+atol(0x8000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x100, 0xceb3827ed38, 0x66000c00) -- SIGSEGV invalid READ at address 0x8000
+atol(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x6a000000, 0x40, 0x8000) -- SIGSEGV invalid READ at address 0x41414141
+atol(0x41414141, 0x68000000, 0xffff, 0x424242, 0x7fff, "%h%h%h%h%h%h%h%s%s%s%s") -- SIGSEGV invalid READ at address 0x41414141
+atol(0x41414141, 0x6e000f9c, 0xffffffffffff8000, 0x6a000000, 0x3e8, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414141
+atol(0x41414141, 0x400, 0x63000c00, "/bin/ls", 0x65000c00, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414141
+atol(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x63000c00, "/dddddddddddddddddddddddddddddddd", 0x10000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414141
+bcmp(0x41414141, 0xfffffffffa0000fa, "/tmp/", 0x10, 0x6b000000, 0x6d000c00) -- SIGSEGV invalid READ at address 0x41414141
+bcmp(0x5ffff05, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x400, 0x10000, 0x8000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x5ffff05
+bcmp(0x8000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x100, 0x24f0a667ed38, 0x66000c00) -- SIGSEGV invalid READ at address 0x8000
+bcmp(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x6a000000, 0x40, 0x8000) -- SIGSEGV invalid READ at address 0x41414141
+bcmp(0x41414141, 0x68000000, 0xffff, 0x424242, 0x7fff, "%h%h%h%h%h%h%h%s%s%s%s") -- SIGSEGV invalid READ at address 0x41414141
+bcmp(0x41414141, 0x6e000f9c, 0xffffffffffff8000, 0x6a000000, 0x3e8, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414141
+bcmp(0x41414141, 0x400, 0x63000c00, "/bin/ls", 0x65000c00, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414141
+bcmp(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x63000c00, "/dddddddddddddddddddddddddddddddd", 0x10000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414141
+bcmp("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x7fff, 0x69000000, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x66000c00) -- SIGSEGV invalid READ at address 0x7fff
+bcmp(0x424242, 0x0, "%n%n%n%n%n%n%n%n", "/dddddddddddddddddddddddddddddddd", "/tmp/out.txt", 0x40) -- SIGSEGV invalid READ
+strchr(0x1, 0xffffffffffffffff, "/cccccccccccccccccccccccccccccccc", 0x64000c00, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ
+strchr(0x41414141, 0xfffffffffa0000fa, "/tmp/", 0x10, 0x6b000000, 0x6d000c00) -- SIGSEGV invalid READ at address 0x41414140
+strchr(0x5ffff05, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x400, 0x10000, 0x8000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x5ffff00
+strchr(0x8000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x100, 0x106ee7e7ed38, 0x66000c00) -- SIGSEGV invalid READ at address 0x8000
+strchr(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x6a000000, 0x40, 0x8000) -- SIGSEGV invalid READ at address 0x41414140
+strchr(0x41414141, 0x68000000, 0xffff, 0x424242, 0x7fff, "%h%h%h%h%h%h%h%s%s%s%s") -- SIGSEGV invalid READ at address 0x41414140
+strchr(0x41414141, 0x6e000f9c, 0xffffffffffff8000, 0x6a000000, 0x3e8, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414140
+strchr(0x41414141, 0x400, 0x63000c00, "/bin/ls", 0x65000c00, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414140
+strchr(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x63000c00, "/dddddddddddddddddddddddddddddddd", 0x10000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414140
+strchr(0x10, 0xff, 0xfffffffffa0000fa, "/dddddddddddddddddddddddddddddddd", 0x6b000000, 0x1000) -- SIGSEGV invalid READ
+strrchr(0x1, 0xffffffffffffffff, "/cccccccccccccccccccccccccccccccc", 0x64000c00, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ
+strrchr(0x41414141, 0xfffffffffa0000fa, "/tmp/", 0x10, 0x6b000000, 0x6d000c00) -- SIGSEGV invalid READ at address 0x41414140
+strrchr(0x5ffff05, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x400, 0x10000, 0x8000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x5ffff00
+strrchr(0x8000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x100, 0x6a324d67ed38, 0x66000c00) -- SIGSEGV invalid READ at address 0x8000
+strrchr(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x6a000000, 0x40, 0x8000) -- SIGSEGV invalid READ at address 0x41414140
+strrchr(0x41414141, 0x68000000, 0xffff, 0x424242, 0x7fff, "%h%h%h%h%h%h%h%s%s%s%s") -- SIGSEGV invalid READ at address 0x41414140
+strrchr(0x41414141, 0x6e000f9c, 0xffffffffffff8000, 0x6a000000, 0x3e8, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414140
+strrchr(0x41414141, 0x400, 0x63000c00, "/bin/ls", 0x65000c00, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414140
+strrchr(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x63000c00, "/dddddddddddddddddddddddddddddddd", 0x10000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414140
+strrchr(0x10, 0xff, 0xfffffffffa0000fa, "/dddddddddddddddddddddddddddddddd", 0x6b000000, 0x1000) -- SIGSEGV invalid READ
+memchr(0x1, 0xffffffffffffffff, "/cccccccccccccccccccccccccccccccc", 0x64000c00, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ
+memchr(0x5ffff05, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x400, 0x10000, 0x8000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x5ffff00
+memchr(0x8000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x100, 0x2391e0a7ed38, 0x66000c00) -- SIGSEGV invalid READ at address 0x8000
+memchr(0x10, 0xff, 0xfffffffffa0000fa, "/dddddddddddddddddddddddddddddddd", 0x6b000000, 0x1000) -- SIGSEGV invalid READ
+memcmp(0x41414141, 0xfffffffffa0000fa, "/tmp/", 0x10, 0x6b000000, 0x6d000c00) -- SIGSEGV invalid READ at address 0x41414141
+memcmp(0x5ffff05, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x400, 0x10000, 0x8000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x5ffff05
+memcmp(0x8000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x100, 0x1e8ed187ed38, 0x66000c00) -- SIGSEGV invalid READ at address 0x8000
+memcmp(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x6a000000, 0x40, 0x8000) -- SIGSEGV invalid READ at address 0x41414141
+memcmp(0x41414141, 0x68000000, 0xffff, 0x424242, 0x7fff, "%h%h%h%h%h%h%h%s%s%s%s") -- SIGSEGV invalid READ at address 0x41414141
+memcmp(0x41414141, 0x6e000f9c, 0xffffffffffff8000, 0x6a000000, 0x3e8, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414141
+memcmp(0x41414141, 0x400, 0x63000c00, "/bin/ls", 0x65000c00, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414141
+memcmp(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x63000c00, "/dddddddddddddddddddddddddddddddd", 0x10000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414141
+memcmp("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x7fff, 0x69000000, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x66000c00) -- SIGSEGV invalid READ at address 0x7fff
+memcmp(0x424242, 0x0, "%n%n%n%n%n%n%n%n", "/dddddddddddddddddddddddddddddddd", "/tmp/out.txt", 0x40) -- SIGSEGV invalid READ
+memcpy("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x6d000c00, "/cccccccccccccccccccccccccccccccc", 0x64000c00, "/etc/shadow", 0x1) -- SIGSEGV invalid READ at address 0x6e81f8d8d888
+memcpy("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x68000000, "/bin/sh", 0x7fffffff, 0x424242, 0x66000c00) -- SIGSEGV invalid READ at address 0x6e81f3d91e68
+memcpy("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x6d000c00, "/cccccccccccccccccccccccccccccccc", 0x64000c00, "/etc/shadow", 0x1) -- SIGSEGV invalid READ at address 0x6cf477939dc8
+memcpy("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x68000000, "/bin/sh", 0x7fffffff, 0x424242, 0x66000c00) -- SIGSEGV invalid READ at address 0x6cf47350be08
+strcat(0x1, 0xffffffffffffffff, "/cccccccccccccccccccccccccccccccc", 0x64000c00, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ
+strcat(0x5ffff05, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x400, 0x10000, 0x8000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x5ffff00
+strcat(0x8000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x100, 0x6d521407ed38, 0x66000c00) -- SIGSEGV invalid READ at address 0x8000
+strcat("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x7fff, 0x69000000, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x66000c00) -- SIGSEGV invalid READ at address 0x7ff0
+strcat(0x424242, 0x0, "%n%n%n%n%n%n%n%n", "/dddddddddddddddddddddddddddddddd", "/tmp/out.txt", 0x40) -- SIGSEGV invalid READ
+strchr(0x1, 0xffffffffffffffff, "/cccccccccccccccccccccccccccccccc", 0x64000c00, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ
+strchr(0x5ffff05, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x400, 0x10000, 0x8000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x5ffff00
+strchr(0x8000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x100, 0x3e14cbc7ed38, 0x66000c00) -- SIGSEGV invalid READ at address 0x8000
+strchr(0x10, 0xff, 0xfffffffffa0000fa, "/dddddddddddddddddddddddddddddddd", 0x6b000000, 0x1000) -- SIGSEGV invalid READ
+strcmp(0x1, 0xffffffffffffffff, "/cccccccccccccccccccccccccccccccc", 0x64000c00, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ
+strcmp(0x5ffff05, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x400, 0x10000, 0x8000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x5ffff05
+strcmp(0x8000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x100, 0xdc06667ed38, 0x66000c00) -- SIGSEGV invalid READ at address 0x8000
+strcmp("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x7fff, 0x69000000, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x66000c00) -- SIGSEGV invalid READ at address 0x7ff0
+strcmp(0x424242, 0x0, "%n%n%n%n%n%n%n%n", "/dddddddddddddddddddddddddddddddd", "/tmp/out.txt", 0x40) -- SIGSEGV invalid READ
+strcoll(0x1, 0xffffffffffffffff, "/cccccccccccccccccccccccccccccccc", 0x64000c00, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ
+strcoll(0x5ffff05, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x400, 0x10000, 0x8000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x5ffff05
+strcoll(0x8000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x100, 0x5ae2d0e7ed38, 0x66000c00) -- SIGSEGV invalid READ at address 0x8000
+strcoll("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x7fff, 0x69000000, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x66000c00) -- SIGSEGV invalid READ at address 0x7ff0
+strcoll(0x424242, 0x0, "%n%n%n%n%n%n%n%n", "/dddddddddddddddddddddddddddddddd", "/tmp/out.txt", 0x40) -- SIGSEGV invalid READ
+strcpy(0xffffffffffff7fff, 0x7fff, "/tmp/", 0x20, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x7ff0
+strcpy(0x3e8, 0x7fff, "/cccccccccccccccccccccccccccccccc", 0x6a000000, 0x65000c00, 0xfffffffffa0000fa) -- SIGSEGV invalid READ at address 0x7ff0
+strcpy("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x7fff, 0x69000000, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x66000c00) -- SIGSEGV invalid READ at address 0x7ff0
+strcpy(0x424242, 0x0, "%n%n%n%n%n%n%n%n", "/dddddddddddddddddddddddddddddddd", "/tmp/out.txt", 0x40) -- SIGSEGV invalid READ
+strcspn(0x5ffff05, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x400, 0x10000, 0x8000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x5ffff05
+strcspn(0x8000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x100, 0x40347d27ed38, 0x66000c00) -- SIGSEGV invalid READ at address 0x8000
+strcspn(0xffffffffffff7fff, 0x7fff, "/tmp/", 0x20, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x7fff
+strcspn(0x3e8, 0x7fff, "/cccccccccccccccccccccccccccccccc", 0x6a000000, 0x65000c00, 0xfffffffffa0000fa) -- SIGSEGV invalid READ at address 0x7fff
+strcspn("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x7fff, 0x69000000, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x66000c00) -- SIGSEGV invalid READ at address 0x7fff
+strcspn(0x424242, 0x0, "%n%n%n%n%n%n%n%n", "/dddddddddddddddddddddddddddddddd", "/tmp/out.txt", 0x40) -- SIGSEGV invalid READ
+strdup(0x1, 0xffffffffffffffff, "/cccccccccccccccccccccccccccccccc", 0x64000c00, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ
+strdup(0x5ffff05, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x400, 0x10000, 0x8000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x5ffff00
+strdup(0x8000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x100, 0x3d15f007ed38, 0x66000c00) -- SIGSEGV invalid READ at address 0x8000
+strlen(0x1, 0xffffffffffffffff, "/cccccccccccccccccccccccccccccccc", 0x64000c00, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ
+strlen(0x5ffff05, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x400, 0x10000, 0x8000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x5ffff00
+strlen(0x8000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x100, 0x5959dd27ed38, 0x66000c00) -- SIGSEGV invalid READ at address 0x8000
+strncat(0x1, 0xffffffffffffffff, "/cccccccccccccccccccccccccccccccc", 0x64000c00, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ
+strncat(0x5ffff05, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x400, 0x10000, 0x8000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x5ffff00
+strncat(0x8000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x100, 0x34135ac7ed38, 0x66000c00) -- SIGSEGV invalid READ at address 0x8000
+strncat("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x7fff, 0x69000000, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x66000c00) -- SIGSEGV invalid READ at address 0x7ff0
+strncat(0x424242, 0x0, "%n%n%n%n%n%n%n%n", "/dddddddddddddddddddddddddddddddd", "/tmp/out.txt", 0x40) -- SIGSEGV invalid READ
+strncmp(0x1, 0xffffffffffffffff, "/cccccccccccccccccccccccccccccccc", 0x64000c00, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ
+strncmp(0x41414141, 0xfffffffffa0000fa, "/tmp/", 0x10, 0x6b000000, 0x6d000c00) -- SIGSEGV invalid READ at address 0x41414141
+strncmp(0x5ffff05, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x400, 0x10000, 0x8000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x5ffff05
+strncmp(0x8000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x100, 0x33ce3947ed38, 0x66000c00) -- SIGSEGV invalid READ at address 0x8000
+strncmp(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x6a000000, 0x40, 0x8000) -- SIGSEGV invalid READ at address 0x41414141
+strncmp(0x41414141, 0x68000000, 0xffff, 0x424242, 0x7fff, "%h%h%h%h%h%h%h%s%s%s%s") -- SIGSEGV invalid READ at address 0x41414141
+strncmp(0x41414141, 0x6e000f9c, 0xffffffffffff8000, 0x6a000000, 0x3e8, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414141
+strncmp(0x41414141, 0x400, 0x63000c00, "/bin/ls", 0x65000c00, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414141
+strncmp(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x63000c00, "/dddddddddddddddddddddddddddddddd", 0x10000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414141
+strncmp("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x7fff, 0x69000000, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x66000c00) -- SIGSEGV invalid READ at address 0x7ff0
+strncmp(0x424242, 0x0, "%n%n%n%n%n%n%n%n", "/dddddddddddddddddddddddddddddddd", "/tmp/out.txt", 0x40) -- SIGSEGV invalid READ
+strncpy(0xffffffffffff7fff, 0x7fff, "/tmp/", 0x20, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x7fff
+strncpy(0x3e8, 0x7fff, "/cccccccccccccccccccccccccccccccc", 0x6a000000, 0x65000c00, 0xfffffffffa0000fa) -- SIGSEGV invalid READ at address 0x7fff
+strncpy("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x7fff, 0x69000000, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x66000c00) -- SIGSEGV invalid READ at address 0x7fff
+strncpy(0x424242, 0x0, "%n%n%n%n%n%n%n%n", "/dddddddddddddddddddddddddddddddd", "/tmp/out.txt", 0x40) -- SIGSEGV invalid READ
+strnlen(0x1, 0xffffffffffffffff, "/cccccccccccccccccccccccccccccccc", 0x64000c00, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ
+strnlen(0x41414141, 0xfffffffffa0000fa, "/tmp/", 0x10, 0x6b000000, 0x6d000c00) -- SIGSEGV invalid READ at address 0x41414140
+strnlen(0x5ffff05, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x400, 0x10000, 0x8000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x5ffff00
+strnlen(0x8000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x100, 0x66cb3e27ed38, 0x66000c00) -- SIGSEGV invalid READ at address 0x8000
+strnlen(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x6a000000, 0x40, 0x8000) -- SIGSEGV invalid READ at address 0x41414140
+strnlen(0x41414141, 0x68000000, 0xffff, 0x424242, 0x7fff, "%h%h%h%h%h%h%h%s%s%s%s") -- SIGSEGV invalid READ at address 0x41414140
+strnlen(0x41414141, 0x6e000f9c, 0xffffffffffff8000, 0x6a000000, 0x3e8, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414140
+strnlen(0x41414141, 0x400, 0x63000c00, "/bin/ls", 0x65000c00, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414140
+strnlen(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x63000c00, "/dddddddddddddddddddddddddddddddd", 0x10000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414140
+strpbrk(0x5ffff05, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x400, 0x10000, 0x8000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x5ffff05
+strpbrk(0x8000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x100, 0x5587fce7ed38, 0x66000c00) -- SIGSEGV invalid READ at address 0x8000
+strpbrk(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x6a000000, 0x40, 0x8000) -- SIGSEGV invalid READ at address 0x41414141
+strpbrk(0x41414141, 0x6e000f9c, 0xffffffffffff8000, 0x6a000000, 0x3e8, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414141
+strpbrk(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x63000c00, "/dddddddddddddddddddddddddddddddd", 0x10000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414141
+strpbrk(0xffffffffffff7fff, 0x7fff, "/tmp/", 0x20, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x7fff
+strpbrk(0x3e8, 0x7fff, "/cccccccccccccccccccccccccccccccc", 0x6a000000, 0x65000c00, 0xfffffffffa0000fa) -- SIGSEGV invalid READ at address 0x7fff
+strpbrk("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x7fff, 0x69000000, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x66000c00) -- SIGSEGV invalid READ at address 0x7fff
+strpbrk(0x424242, 0x0, "%n%n%n%n%n%n%n%n", "/dddddddddddddddddddddddddddddddd", "/tmp/out.txt", 0x40) -- SIGSEGV invalid READ
+strrchr(0x1, 0xffffffffffffffff, "/cccccccccccccccccccccccccccccccc", 0x64000c00, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ
+strrchr(0x5ffff05, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x400, 0x10000, 0x8000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x5ffff00
+strrchr(0x8000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x100, 0x3657ace7ed38, 0x66000c00) -- SIGSEGV invalid READ at address 0x8000
+strrchr(0x10, 0xff, 0xfffffffffa0000fa, "/dddddddddddddddddddddddddddddddd", 0x6b000000, 0x1000) -- SIGSEGV invalid READ
+strspn(0x5ffff05, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x400, 0x10000, 0x8000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x5ffff05
+strspn(0x8000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x100, 0x52ffc627ed38, 0x66000c00) -- SIGSEGV invalid READ at address 0x8000
+strspn(0xffffffffffff7fff, 0x7fff, "/tmp/", 0x20, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x7fff
+strspn(0x3e8, 0x7fff, "/cccccccccccccccccccccccccccccccc", 0x6a000000, 0x65000c00, 0xfffffffffa0000fa) -- SIGSEGV invalid READ at address 0x7fff
+strspn("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x7fff, 0x69000000, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x66000c00) -- SIGSEGV invalid READ at address 0x7fff
+strspn(0x424242, 0x0, "%n%n%n%n%n%n%n%n", "/dddddddddddddddddddddddddddddddd", "/tmp/out.txt", 0x40) -- SIGSEGV invalid READ
+strstr(0x5ffff05, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x400, 0x10000, 0x8000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x5ffff00
+strstr(0x8000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x100, 0x42b25187ed38, 0x66000c00) -- SIGSEGV invalid READ at address 0x8000
+strstr(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x6a000000, 0x40, 0x8000) -- SIGSEGV invalid READ at address 0x41414140
+strstr(0x41414141, 0x68000000, 0xffff, 0x424242, 0x7fff, "%h%h%h%h%h%h%h%s%s%s%s") -- SIGSEGV invalid READ at address 0x41414140
+strstr(0x41414141, 0x6e000f9c, 0xffffffffffff8000, 0x6a000000, 0x3e8, 0x6c000000) -- SIGSEGV invalid READ at address 0x41414140
+strstr(0x41414141, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x63000c00, "/dddddddddddddddddddddddddddddddd", 0x10000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x41414140
+strstr(0xffffffffffff7fff, 0x7fff, "/tmp/", 0x20, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x7fff
+strstr(0x3e8, 0x7fff, "/cccccccccccccccccccccccccccccccc", 0x6a000000, 0x65000c00, 0xfffffffffa0000fa) -- SIGSEGV invalid READ at address 0x7fff
+strstr("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x7fff, 0x69000000, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x66000c00) -- SIGSEGV invalid READ at address 0x7fff
+strstr(0x424242, 0x0, "%n%n%n%n%n%n%n%n", "/dddddddddddddddddddddddddddddddd", "/tmp/out.txt", 0x40) -- SIGSEGV invalid READ
+strtod(0x5ffff05, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x400, 0x10000, 0x8000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x5ffff05
+strtod(0x8000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x100, 0x1b935c7ed38, 0x66000c00) -- SIGSEGV invalid READ at address 0x8000
+strtok(0x5ffff05, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x400, 0x10000, 0x8000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x5ffff05
+strtok(0x8000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x100, 0x5aec24c7ed38, 0x66000c00) -- SIGSEGV invalid READ at address 0x8000
+strtok("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x7fff, 0x69000000, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x66000c00) -- SIGSEGV invalid READ at address 0x7fff
+strtok(0x424242, 0x0, "%n%n%n%n%n%n%n%n", "/dddddddddddddddddddddddddddddddd", "/tmp/out.txt", 0x40) -- SIGSEGV invalid READ
+strtol(0x5ffff05, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x400, 0x10000, 0x8000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x5ffff05
+strtol(0x8000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x100, 0x48968267ed38, 0x66000c00) -- SIGSEGV invalid READ at address 0x8000
+strtoul(0x5ffff05, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", 0x400, 0x10000, 0x8000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid READ at address 0x5ffff05
+strtoul(0x8000, "/bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "/cccccccccccccccccccccccccccccccc", 0x100, 0x1569eae7ed38, 0x66000c00) -- SIGSEGV invalid READ at address 0x8000
+strxfrm(0xffffffffffff7fff, 0x7fff, "/tmp/", 0x20, 0x6b000000, 0x6c000000) -- SIGSEGV invalid READ at address 0x7fff
+strxfrm(0x3e8, 0x7fff, "/cccccccccccccccccccccccccccccccc", 0x6a000000, 0x65000c00, 0xfffffffffa0000fa) -- SIGSEGV invalid READ at address 0x7fff
+strxfrm("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x7fff, 0x69000000, 0x6a000000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x66000c00) -- SIGSEGV invalid READ at address 0x7fff
+strxfrm(0x424242, 0x0, "%n%n%n%n%n%n%n%n", "/dddddddddddddddddddddddddddddddd", "/tmp/out.txt", 0x40) -- SIGSEGV invalid READ

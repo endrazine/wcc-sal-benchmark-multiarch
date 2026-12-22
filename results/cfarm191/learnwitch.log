@@ -1,0 +1,2428 @@
+TAG /lib/s390x-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x100 CONTROLLED
+SIG atof SIGSEGV READ 0x1000
+SIG atof SIGSEGV READ 0x0
+SIG atof SIGSEGV READ 0x0
+SIG atof SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x100
+SIG atof SIGSEGV READ 0x0
+SIG atof SIGSEGV READ 0x0 CONTROLLED
+SIG atof SIGSEGV READ 0x7f
+SIG atof SIGSEGV READ 0x20
+TAG /lib/s390x-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0xff
+SIG atof SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x10
+SIG atof SIGSEGV READ 0x0
+SIG atof SIGSEGV READ 0x100
+SIG atof SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0xff
+SIG atof SIGSEGV READ 0x1
+SIG atof SIGSEGV READ 0x64
+SIG atof SIGSEGV READ 0x7fffffff CONTROLLED
+SIG atof SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x200
+TAG /lib/s390x-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x100
+TAG /lib/s390x-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x7fff CONTROLLED
+SIG atof SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x100 CONTROLLED
+SIG atoi SIGSEGV READ 0x1000
+SIG atoi SIGSEGV READ 0x0
+SIG atoi SIGSEGV READ 0x0
+SIG atoi SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x100
+SIG atoi SIGSEGV READ 0x0
+SIG atoi SIGSEGV READ 0x0 CONTROLLED
+SIG atoi SIGSEGV READ 0x7f
+SIG atoi SIGSEGV READ 0x20
+TAG /lib/s390x-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0xff
+SIG atoi SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x10
+SIG atoi SIGSEGV READ 0x0
+SIG atoi SIGSEGV READ 0x100
+SIG atoi SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0xff
+SIG atoi SIGSEGV READ 0x1
+SIG atoi SIGSEGV READ 0x64
+SIG atoi SIGSEGV READ 0x7fffffff CONTROLLED
+SIG atoi SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x200
+TAG /lib/s390x-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x100
+TAG /lib/s390x-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x7fff CONTROLLED
+SIG atoi SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x100 CONTROLLED
+SIG atol SIGSEGV READ 0x1000
+SIG atol SIGSEGV READ 0x0
+SIG atol SIGSEGV READ 0x0
+SIG atol SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x100
+SIG atol SIGSEGV READ 0x0
+SIG atol SIGSEGV READ 0x0 CONTROLLED
+SIG atol SIGSEGV READ 0x7f
+SIG atol SIGSEGV READ 0x20
+TAG /lib/s390x-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0xff
+SIG atol SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x10
+SIG atol SIGSEGV READ 0x0
+SIG atol SIGSEGV READ 0x100
+SIG atol SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0xff
+SIG atol SIGSEGV READ 0x1
+SIG atol SIGSEGV READ 0x64
+SIG atol SIGSEGV READ 0x7fffffff CONTROLLED
+SIG atol SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x200
+TAG /lib/s390x-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x100
+TAG /lib/s390x-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x7fff CONTROLLED
+SIG atol SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x100 CONTROLLED
+SIG memcmp SIGSEGV READ 0x1000
+SIG memcmp SIGSEGV READ 0x0
+SIG memcmp SIGSEGV READ 0x0
+SIG memcmp SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x64
+SIG memcmp SIGSEGV READ 0x100
+SIG memcmp SIGSEGV READ 0x0
+SIG memcmp SIGSEGV READ 0x0 CONTROLLED
+SIG memcmp SIGSEGV READ 0x7f
+SIG memcmp SIGSEGV READ 0x20
+TAG /lib/s390x-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0xff
+SIG memcmp SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x7fffffff CONTROLLED
+SIG memcmp SIGSEGV READ 0x100
+SIG memcmp SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x10
+TAG /lib/s390x-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x0
+SIG memcmp SIGSEGV READ 0x200
+TAG /lib/s390x-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x100
+SIG memcmp SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0xff
+SIG memcmp SIGSEGV READ 0x1
+SIG memcmp SIGSEGV READ 0x64
+TAG /lib/s390x-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x7fffffff CONTROLLED
+SIG memcmp SIGSEGV READ 0x7fff CONTROLLED
+SIG memcmp SIGSEGV READ 0x424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x10
+TAG /lib/s390x-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x200
+TAG /lib/s390x-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x3e8
+SIG memcmp SIGSEGV READ 0x0
+SIG memcmp SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x7fff CONTROLLED
+SIG memcmp SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strchr argument1 _input_ptr 4096
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strchr SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x100 CONTROLLED
+SIG strchr SIGSEGV READ 0x1000
+SIG strchr SIGSEGV READ 0x0
+SIG strchr SIGSEGV READ 0x0
+SIG strchr SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x100
+TAG /lib/s390x-linux-gnu/libc.so.6 strchr argument1 _input_ptr 4096
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strchr argument1 _input_ptr 4096
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strchr SIGSEGV READ 0x0
+SIG strchr SIGSEGV READ 0x0 CONTROLLED
+SIG strchr SIGSEGV READ 0x7f
+SIG strchr SIGSEGV READ 0x20
+TAG /lib/s390x-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strchr argument1 _input_ptr 4096
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strchr argument1 _input_ptr 4096
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strchr SIGSEGV READ 0xff
+SIG strchr SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strchr argument1 _input_ptr 4096
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x10
+SIG strchr SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strchr argument1 _input_ptr 4096
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strchr argument1 _input_ptr 4096
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strchr SIGSEGV READ 0x100
+SIG strchr SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0xff
+SIG strchr SIGSEGV READ 0x1
+SIG strchr SIGSEGV READ 0x64
+SIG strchr SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strchr argument1 _input_ptr 4096
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strchr SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strchr argument1 _input_ptr 4096
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strchr SIGSEGV READ 0x200
+TAG /lib/s390x-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x100
+TAG /lib/s390x-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strchr argument1 _input_ptr 4096
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x7fff CONTROLLED
+SIG strchr SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 4096
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x100 CONTROLLED
+SIG strrchr SIGSEGV READ 0x1000
+SIG strrchr SIGSEGV READ 0x0
+SIG strrchr SIGSEGV READ 0x0
+SIG strrchr SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x100
+TAG /lib/s390x-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 4096
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 4096
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x0
+SIG strrchr SIGSEGV READ 0x0 CONTROLLED
+SIG strrchr SIGSEGV READ 0x7f
+SIG strrchr SIGSEGV READ 0x20
+TAG /lib/s390x-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 4096
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 4096
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strrchr SIGSEGV READ 0xff
+SIG strrchr SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 4096
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x10
+SIG strrchr SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 4096
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 4096
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x100
+SIG strrchr SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0xff
+SIG strrchr SIGSEGV READ 0x1
+SIG strrchr SIGSEGV READ 0x64
+SIG strrchr SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 4096
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 4096
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x200
+TAG /lib/s390x-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x100
+TAG /lib/s390x-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 4096
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x7fff CONTROLLED
+SIG strrchr SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memchr argument1 _input_ptr 4096
+SIG memchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG memchr SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memchr argument1 _input_ptr 1024
+SIG memchr SIGSEGV READ 0x61001000 CONTROLLED
+SIG memchr SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV READ 0x100 CONTROLLED
+SIG memchr SIGSEGV READ 0x1000
+SIG memchr SIGSEGV READ 0x0
+SIG memchr SIGSEGV READ 0x0
+SIG memchr SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV READ 0x100
+TAG /lib/s390x-linux-gnu/libc.so.6 memchr argument1 _input_ptr 4096
+SIG memchr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memchr argument1 _input_ptr 4096
+SIG memchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG memchr SIGSEGV READ 0x0
+SIG memchr SIGSEGV READ 0x0 CONTROLLED
+SIG memchr SIGSEGV READ 0x7f
+SIG memchr SIGSEGV READ 0x20
+TAG /lib/s390x-linux-gnu/libc.so.6 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memchr argument1 _input_ptr 4096
+SIG memchr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memchr argument1 _input_ptr 4096
+SIG memchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG memchr SIGSEGV READ 0xff
+SIG memchr SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memchr argument1 _input_ptr 4096
+SIG memchr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV READ 0x10
+TAG /lib/s390x-linux-gnu/libc.so.6 memchr argument1 _input_ptr 4096
+SIG memchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG memchr SIGSEGV READ 0x100
+SIG memchr SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV READ 0xff
+SIG memchr SIGSEGV READ 0x1
+SIG memchr SIGSEGV READ 0x64
+TAG /lib/s390x-linux-gnu/libc.so.6 memchr argument1 _input_ptr 1024
+SIG memchr SIGSEGV READ 0x61001000 CONTROLLED
+SIG memchr SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memchr argument1 _input_ptr 4096
+SIG memchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG memchr SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memchr argument1 _input_ptr 4096
+SIG memchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG memchr SIGSEGV READ 0x200
+TAG /lib/s390x-linux-gnu/libc.so.6 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV READ 0x100
+TAG /lib/s390x-linux-gnu/libc.so.6 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memchr argument1 _input_ptr 1024
+SIG memchr SIGSEGV READ 0x61001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memchr argument1 _input_ptr 4096
+SIG memchr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV READ 0x7fff CONTROLLED
+SIG memchr SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x100 CONTROLLED
+SIG memcmp SIGSEGV READ 0x1000
+SIG memcmp SIGSEGV READ 0x0
+SIG memcmp SIGSEGV READ 0x0
+SIG memcmp SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x64
+SIG memcmp SIGSEGV READ 0x100
+SIG memcmp SIGSEGV READ 0x0
+SIG memcmp SIGSEGV READ 0x0 CONTROLLED
+SIG memcmp SIGSEGV READ 0x7f
+SIG memcmp SIGSEGV READ 0x20
+TAG /lib/s390x-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0xff
+SIG memcmp SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x7fffffff CONTROLLED
+SIG memcmp SIGSEGV READ 0x100
+SIG memcmp SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x10
+TAG /lib/s390x-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x0
+SIG memcmp SIGSEGV READ 0x200
+TAG /lib/s390x-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x100
+SIG memcmp SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0xff
+SIG memcmp SIGSEGV READ 0x1
+SIG memcmp SIGSEGV READ 0x64
+TAG /lib/s390x-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x7fffffff CONTROLLED
+SIG memcmp SIGSEGV READ 0x7fff CONTROLLED
+SIG memcmp SIGSEGV READ 0x424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x10
+TAG /lib/s390x-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x200
+TAG /lib/s390x-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x3e8
+SIG memcmp SIGSEGV READ 0x0
+SIG memcmp SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x7fff CONTROLLED
+SIG memcmp SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 3518
+SIG memcpy SIGSEGV READ 0x42425000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG memcpy SIGSEGV WRITE 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 3518
+SIG memcpy SIGSEGV READ 0x42425000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG memcpy SIGSEGV WRITE 0x10000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memcpy SIGSEGV WRITE 0x100 CONTROLLED
+SIG memcpy SIGSEGV WRITE 0x1000
+SIG memcpy SIGSEGV WRITE 0x0
+SIG memcpy SIGSEGV READ 0x10000 CONTROLLED
+SIG memcpy SIGSEGV READ 0x64
+TAG /lib/s390x-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcpy SIGSEGV READ 0x64
+SIG memcpy SIGSEGV WRITE 0x100
+TAG /lib/s390x-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x6d000c00 CONTROLLED
+SIG memcpy SIGSEGV READ 0x0
+SIG memcpy SIGSEGV WRITE 0x0 CONTROLLED
+SIG memcpy SIGSEGV WRITE 0x7f
+TAG /lib/s390x-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 1024
+SIG memcpy SIGSEGV READ 0x62001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 3518
+SIG memcpy SIGSEGV READ 0x42425000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memcpy SIGSEGV READ 0x0
+SIG memcpy SIGSEGV WRITE 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 3518
+SIG memcpy SIGSEGV READ 0x42425000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 4096
+TAG /lib/s390x-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 4096
+SIG memcpy SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 1024
+SIG memcpy SIGSEGV READ 0x6d001000 CONTROLLED
+SIG memcpy SIGSEGV READ 0x100
+SIG memcpy SIGSEGV READ 0x1000
+TAG /lib/s390x-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 1024
+SIG memcpy SIGSEGV READ 0x62001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 1024
+SIG memcpy SIGSEGV READ 0x62001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 4096
+SIG memcpy SIGSEGV READ 0x68001000 CONTROLLED
+SIG memcpy SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcpy SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memcpy SIGSEGV READ 0x200
+TAG /lib/s390x-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcpy SIGSEGV WRITE 0x100
+SIG memcpy SIGSEGV READ 0x80000000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcpy SIGSEGV WRITE 0xff
+TAG /lib/s390x-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 1024
+SIG memcpy SIGSEGV READ 0x62001000 CONTROLLED
+SIG memcpy SIGSEGV WRITE 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 3518
+SIG memcpy SIGSEGV READ 0x42425000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcpy SIGSEGV WRITE 0x7fffffff CONTROLLED
+SIG memcpy SIGSEGV READ 0x7fff CONTROLLED
+SIG memcpy SIGSEGV READ 0x425000 CONTROLLED
+SIG memcpy SIGSEGV WRITE 0x7fff CONTROLLED
+SIG memcpy SIGSEGV READ 0x1 CONTROLLED
+SIG memcpy SIGSEGV READ 0x10
+TAG /lib/s390x-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 3518
+SIG memcpy SIGSEGV READ 0x42425000 CONTROLLED
+SIG memcpy SIGSEGV READ 0x80000000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 1024
+SIG memcpy SIGSEGV READ 0x62001000 CONTROLLED
+SIG memcpy SIGSEGV WRITE 0x100
+SIG memcpy SIGSEGV READ 0x7f CONTROLLED
+SIG memcpy SIGSEGV READ 0x3e8
+TAG /lib/s390x-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG memcpy SIGSEGV READ 0x0
+SIG memcpy SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memcpy SIGSEGV WRITE 0x7fff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x6d000c00 CONTROLLED
+SIG memcpy SIGSEGV READ 0x10
+TAG /lib/s390x-linux-gnu/libc.so.6 memmove argument2 _input_ptr 3518
+SIG memmove SIGSEGV READ 0x42425000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG memmove SIGSEGV 8 0x5543ebe6000
+TAG /lib/s390x-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memmove SIGSEGV 8 0x5543ebe6000
+TAG /lib/s390x-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG memmove SIGSEGV WRITE 0x1
+SIG memmove SIGSEGV 8 0x4241c000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG memmove SIGSEGV WRITE 0x10000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memmove SIGSEGV WRITE 0x100 CONTROLLED
+SIG memmove SIGSEGV WRITE 0x1000
+SIG memmove SIGSEGV WRITE 0x0
+SIG memmove SIGSEGV READ 0x10000 CONTROLLED
+SIG memmove SIGSEGV READ 0x64
+TAG /lib/s390x-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memmove argument2 _input_ptr 0
+SIG memmove SIGSEGV READ 0x42424242 CONTROLLED
+SIG memmove SIGSEGV 8 0x5543ebe0000
+SIG memmove SIGSEGV 8 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memmove SIGSEGV 8 0xd0fff000
+SIG memmove SIGSEGV READ 0x0
+SIG memmove SIGSEGV WRITE 0x0 CONTROLLED
+SIG memmove SIGSEGV WRITE 0x7f
+TAG /lib/s390x-linux-gnu/libc.so.6 memmove argument2 _input_ptr 1024
+SIG memmove SIGSEGV READ 0x62001000 CONTROLLED
+SIG memmove SIGSEGV 8 0x42424000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memmove SIGSEGV 8 0x7fff7000 CONTROLLED
+SIG memmove SIGSEGV WRITE 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 memmove argument2 _input_ptr 3518
+SIG memmove SIGSEGV READ 0x42425000 CONTROLLED
+SIG memmove SIGSEGV 8 0x2aa875f6000
+SIG memmove SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memmove argument2 _input_ptr 1024
+SIG memmove SIGSEGV READ 0x6d001000 CONTROLLED
+SIG memmove SIGSEGV 8 0x5543ebe6000
+SIG memmove SIGSEGV READ 0x1000
+TAG /lib/s390x-linux-gnu/libc.so.6 memmove argument2 _input_ptr 1024
+SIG memmove SIGSEGV READ 0x62001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memmove SIGSEGV 8 0x2aa815f7000
+TAG /lib/s390x-linux-gnu/libc.so.6 memmove argument2 _input_ptr 4096
+SIG memmove SIGSEGV READ 0x68001000 CONTROLLED
+SIG memmove SIGSEGV 8 0x2a99f5f4000
+TAG /lib/s390x-linux-gnu/libc.so.6 memmove argument2 _input_ptr 0
+SIG memmove SIGSEGV READ 0x42424242 CONTROLLED
+SIG memmove SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memmove SIGSEGV 8 0x5543ebe0000
+TAG /lib/s390x-linux-gnu/libc.so.6 memmove argument2 _input_ptr 0
+SIG memmove SIGSEGV READ 0x42424242 CONTROLLED
+SIG memmove SIGSEGV WRITE 0x100
+SIG memmove SIGSEGV READ 0x80000000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memmove SIGSEGV 8 0x2aa61a15000
+SIG memmove SIGSEGV WRITE 0xff
+SIG memmove SIGSEGV 8 0x2aa815f7000
+SIG memmove SIGSEGV WRITE 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 memmove argument2 _input_ptr 3518
+SIG memmove SIGSEGV READ 0x42425000 CONTROLLED
+SIG memmove SIGSEGV 8 0x2aa61a0e000
+SIG memmove SIGSEGV WRITE 0x7fffffff CONTROLLED
+SIG memmove SIGSEGV READ 0x7fff CONTROLLED
+SIG memmove SIGSEGV 8 0x2aa865f6000
+SIG memmove SIGSEGV WRITE 0x7fff CONTROLLED
+SIG memmove SIGSEGV READ 0x1 CONTROLLED
+SIG memmove SIGSEGV 8 0x0
+SIG memmove SIGSEGV 8 0x2aa61a14000
+SIG memmove SIGSEGV READ 0x80000000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memmove argument2 _input_ptr 1024
+SIG memmove SIGSEGV READ 0x62001000 CONTROLLED
+SIG memmove SIGSEGV WRITE 0x100
+SIG memmove SIGSEGV 8 0x43434000 CONTROLLED
+SIG memmove SIGSEGV 8 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG memmove SIGSEGV 8 0x2aa865f6000
+SIG memmove SIGSEGV 8 0x5543ebe1000
+TAG /lib/s390x-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memmove SIGSEGV WRITE 0x7fff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x6d000c00 CONTROLLED
+SIG memmove SIGSEGV 8 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG memset SIGSEGV WRITE 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG memset SIGSEGV WRITE 0x10000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memset SIGSEGV WRITE 0x100 CONTROLLED
+SIG memset SIGSEGV WRITE 0x1000
+SIG memset SIGSEGV WRITE 0x0
+SIG memset SIGSEGV WRITE 0x0
+SIG memset SIGSEGV WRITE 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memset SIGSEGV WRITE 0x100
+TAG /lib/s390x-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6d000c00 CONTROLLED
+SIG memset SIGSEGV WRITE 0x0
+SIG memset SIGSEGV WRITE 0x0 CONTROLLED
+SIG memset SIGSEGV WRITE 0x7f
+SIG memset SIGSEGV WRITE 0x20
+TAG /lib/s390x-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memset SIGSEGV WRITE 0xff
+SIG memset SIGSEGV WRITE 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memset SIGSEGV WRITE 0x10
+TAG /lib/s390x-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memset SIGSEGV WRITE 0x100
+SIG memset SIGSEGV WRITE 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memset SIGSEGV WRITE 0xff
+SIG memset SIGSEGV WRITE 0x1
+SIG memset SIGSEGV WRITE 0x64
+TAG /lib/s390x-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG memset SIGSEGV WRITE 0x7fffffff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memset SIGSEGV WRITE 0x7fff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memset SIGSEGV WRITE 0x200
+TAG /lib/s390x-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memset SIGSEGV WRITE 0x100
+TAG /lib/s390x-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memset SIGSEGV WRITE 0x7fff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6d000c00 CONTROLLED
+SIG memset SIGSEGV WRITE 0x7fffffff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcat argument1 _output_ptr 0
+SIG strcat SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcat argument1 _input_ptr 4096
+SIG strcat SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcat argument1 _output_ptr 0
+SIG strcat SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strcat SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcat argument1 _output_ptr 0
+SIG strcat SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strcat SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcat SIGSEGV READ 0x100 CONTROLLED
+SIG strcat SIGSEGV READ 0x1000
+SIG strcat SIGSEGV READ 0x0
+SIG strcat SIGSEGV READ 0x0
+SIG strcat SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcat argument2 _input_ptr 0
+SIG strcat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcat SIGSEGV READ 0x64
+SIG strcat SIGSEGV READ 0x100
+TAG /lib/s390x-linux-gnu/libc.so.6 strcat argument1 _output_ptr 0
+SIG strcat SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcat argument1 _input_ptr 4096
+SIG strcat SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcat argument1 _input_ptr 4096
+SIG strcat SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcat argument1 _output_ptr 0
+SIG strcat SIGSEGV WRITE 0x6d000c00 CONTROLLED
+SIG strcat SIGSEGV READ 0x0
+SIG strcat SIGSEGV READ 0x0 CONTROLLED
+SIG strcat SIGSEGV READ 0x7f
+SIG strcat SIGSEGV READ 0x20
+TAG /lib/s390x-linux-gnu/libc.so.6 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcat argument1 _input_ptr 4096
+SIG strcat SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcat argument1 _input_ptr 4096
+SIG strcat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strcat SIGSEGV READ 0xff
+SIG strcat SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcat argument2 _input_ptr 4096
+TAG /lib/s390x-linux-gnu/libc.so.6 strcat argument2 _input_ptr 4096
+SIG strcat SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcat argument2 _input_ptr 4096
+TAG /lib/s390x-linux-gnu/libc.so.6 strcat argument2 _input_ptr 4096
+SIG strcat SIGSEGV READ 0x100
+TAG /lib/s390x-linux-gnu/libc.so.6 strcat argument1 _input_ptr 4096
+SIG strcat SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcat argument2 _input_ptr 4096
+SIG strcat SIGSEGV READ 0x68001000 CONTROLLED
+SIG strcat SIGSEGV READ 0x10
+TAG /lib/s390x-linux-gnu/libc.so.6 strcat argument2 _input_ptr 0
+SIG strcat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcat SIGSEGV READ 0x0
+SIG strcat SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strcat argument1 _input_ptr 4096
+SIG strcat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strcat SIGSEGV READ 0x200
+TAG /lib/s390x-linux-gnu/libc.so.6 strcat argument1 _input_ptr 4096
+SIG strcat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strcat SIGSEGV READ 0x100
+SIG strcat SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcat argument2 _input_ptr 0
+SIG strcat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcat SIGSEGV READ 0xff
+SIG strcat SIGSEGV READ 0x1
+SIG strcat SIGSEGV READ 0x64
+TAG /lib/s390x-linux-gnu/libc.so.6 strcat argument2 _input_ptr 0
+SIG strcat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcat SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strcat SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcat argument1 _input_ptr 4096
+SIG strcat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strcat SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcat SIGSEGV READ 0x10
+TAG /lib/s390x-linux-gnu/libc.so.6 strcat argument1 _input_ptr 4096
+SIG strcat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strcat SIGSEGV READ 0x200
+TAG /lib/s390x-linux-gnu/libc.so.6 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcat SIGSEGV READ 0x100
+TAG /lib/s390x-linux-gnu/libc.so.6 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcat SIGSEGV READ 0x3e8
+TAG /lib/s390x-linux-gnu/libc.so.6 strcat argument1 _output_ptr 0
+SIG strcat SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcat argument1 _input_ptr 4096
+SIG strcat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strcat SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcat SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcat argument1 _output_ptr 0
+SIG strcat SIGSEGV WRITE 0x6d000c00 CONTROLLED
+SIG strcat SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strchr argument1 _input_ptr 4096
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strchr SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x100 CONTROLLED
+SIG strchr SIGSEGV READ 0x1000
+SIG strchr SIGSEGV READ 0x0
+SIG strchr SIGSEGV READ 0x0
+SIG strchr SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x100
+TAG /lib/s390x-linux-gnu/libc.so.6 strchr argument1 _input_ptr 4096
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strchr argument1 _input_ptr 4096
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strchr SIGSEGV READ 0x0
+SIG strchr SIGSEGV READ 0x0 CONTROLLED
+SIG strchr SIGSEGV READ 0x7f
+SIG strchr SIGSEGV READ 0x20
+TAG /lib/s390x-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strchr argument1 _input_ptr 4096
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strchr argument1 _input_ptr 4096
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strchr SIGSEGV READ 0xff
+SIG strchr SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strchr argument1 _input_ptr 4096
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x10
+SIG strchr SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strchr argument1 _input_ptr 4096
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strchr argument1 _input_ptr 4096
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strchr SIGSEGV READ 0x100
+SIG strchr SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0xff
+SIG strchr SIGSEGV READ 0x1
+SIG strchr SIGSEGV READ 0x64
+SIG strchr SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strchr argument1 _input_ptr 4096
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strchr SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strchr argument1 _input_ptr 4096
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strchr SIGSEGV READ 0x200
+TAG /lib/s390x-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x100
+TAG /lib/s390x-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strchr argument1 _input_ptr 4096
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x7fff CONTROLLED
+SIG strchr SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x100 CONTROLLED
+SIG strcmp SIGSEGV READ 0x1000
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcmp argument2 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcmp SIGSEGV READ 0x64
+SIG strcmp SIGSEGV READ 0x100
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x0 CONTROLLED
+SIG strcmp SIGSEGV READ 0x7f
+SIG strcmp SIGSEGV READ 0x20
+TAG /lib/s390x-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0xff
+SIG strcmp SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strcmp SIGSEGV READ 0x100
+SIG strcmp SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x10
+TAG /lib/s390x-linux-gnu/libc.so.6 strcmp argument2 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x200
+TAG /lib/s390x-linux-gnu/libc.so.6 strcmp argument2 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcmp SIGSEGV READ 0x100
+SIG strcmp SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcmp argument2 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcmp SIGSEGV READ 0xff
+SIG strcmp SIGSEGV READ 0x1
+SIG strcmp SIGSEGV READ 0x64
+TAG /lib/s390x-linux-gnu/libc.so.6 strcmp argument2 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcmp SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strcmp SIGSEGV READ 0x7fff CONTROLLED
+SIG strcmp SIGSEGV READ 0x424242 CONTROLLED
+SIG strcmp SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x10
+TAG /lib/s390x-linux-gnu/libc.so.6 strcmp argument2 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcmp SIGSEGV READ 0x200
+TAG /lib/s390x-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x100
+TAG /lib/s390x-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x3e8
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x7fff CONTROLLED
+SIG strcmp SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strcoll SIGSEGV 8 0x42424000 CONTROLLED
+SIG strcoll SIGSEGV 8 0x0
+SIG strcoll SIGSEGV 8 0x42424000 CONTROLLED
+SIG strcoll SIGSEGV 8 0x10000 CONTROLLED
+SIG strcoll SIGSEGV 8 0x41414000 CONTROLLED
+SIG strcoll SIGSEGV 8 0x0
+SIG strcoll SIGSEGV 8 0x1000
+SIG strcoll SIGSEGV 8 0x0
+SIG strcoll SIGSEGV 8 0x10000 CONTROLLED
+SIG strcoll SIGSEGV 8 0x0
+SIG strcoll SIGSEGV 8 0x41414000 CONTROLLED
+SIG strcoll SIGSEGV 8 0x42424000 CONTROLLED
+SIG strcoll SIGSEGV 8 0x0
+SIG strcoll SIGSEGV 8 0x0
+SIG strcoll SIGSEGV 8 0x0
+SIG strcoll SIGSEGV 8 0x0 CONTROLLED
+SIG strcoll SIGSEGV 8 0x0
+SIG strcoll SIGSEGV 8 0x0
+SIG strcoll SIGSEGV 8 0x42424000 CONTROLLED
+SIG strcoll SIGSEGV 8 0x0
+SIG strcoll SIGSEGV 8 0x0
+SIG strcoll SIGSEGV 8 0x42424000 CONTROLLED
+SIG strcoll SIGSEGV 8 0x7ffff000 CONTROLLED
+SIG strcoll SIGSEGV 8 0x0
+SIG strcoll SIGSEGV 8 0x0
+SIG strcoll SIGSEGV 8 0x41414000 CONTROLLED
+SIG strcoll SIGSEGV 8 0x0
+SIG strcoll SIGSEGV 8 0x42424000 CONTROLLED
+SIG strcoll SIGSEGV 8 0x0
+SIG strcoll SIGSEGV 8 0x0
+SIG strcoll SIGSEGV 8 0x0
+SIG strcoll SIGSEGV 8 0x42424000 CONTROLLED
+SIG strcoll SIGSEGV 8 0x0
+SIG strcoll SIGSEGV 8 0x7ffff000 CONTROLLED
+SIG strcoll SIGSEGV 8 0x41414000 CONTROLLED
+SIG strcoll SIGSEGV 8 0x42424000 CONTROLLED
+SIG strcoll SIGSEGV 8 0x0
+SIG strcoll SIGSEGV 8 0x0
+SIG strcoll SIGSEGV 8 0x42424000 CONTROLLED
+SIG strcoll SIGSEGV 8 0x42424000 CONTROLLED
+SIG strcoll SIGSEGV 8 0x7ffff000 CONTROLLED
+SIG strcoll SIGSEGV 8 0x7000 CONTROLLED
+SIG strcoll SIGSEGV 8 0x424000 CONTROLLED
+SIG strcoll SIGSEGV 8 0x7000 CONTROLLED
+SIG strcoll SIGSEGV 8 0x0
+SIG strcoll SIGSEGV 8 0x0
+SIG strcoll SIGSEGV 8 0x42424000 CONTROLLED
+SIG strcoll SIGSEGV 8 0x7ffff000 CONTROLLED
+SIG strcoll SIGSEGV 8 0x41414000 CONTROLLED
+SIG strcoll SIGSEGV 8 0x0
+SIG strcoll SIGSEGV 8 0x0
+SIG strcoll SIGSEGV 8 0x0
+SIG strcoll SIGSEGV 8 0x0
+SIG strcoll SIGSEGV 8 0x0
+SIG strcoll SIGSEGV 8 0x41414000 CONTROLLED
+SIG strcoll SIGSEGV 8 0x7000 CONTROLLED
+SIG strcoll SIGSEGV 8 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x10000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x100 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x1000
+SIG strcpy SIGSEGV WRITE 0x0
+SIG strcpy SIGSEGV READ 0x10000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x64
+TAG /lib/s390x-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcpy SIGSEGV READ 0x64
+SIG strcpy SIGSEGV WRITE 0x100
+TAG /lib/s390x-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x6d000c00 CONTROLLED
+SIG strcpy SIGSEGV READ 0x0
+SIG strcpy SIGSEGV WRITE 0x0 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x7f
+SIG strcpy SIGSEGV WRITE 0x20
+TAG /lib/s390x-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x0
+SIG strcpy SIGSEGV WRITE 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 4096
+TAG /lib/s390x-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 4096
+SIG strcpy SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 4096
+TAG /lib/s390x-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 4096
+SIG strcpy SIGSEGV READ 0x100
+SIG strcpy SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 4096
+SIG strcpy SIGSEGV READ 0x68001000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x0
+SIG strcpy SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x200
+TAG /lib/s390x-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x100
+SIG strcpy SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0xff
+SIG strcpy SIGSEGV WRITE 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x7fffffff CONTROLLED
+SIG strcpy SIGSEGV READ 0x7fff CONTROLLED
+SIG strcpy SIGSEGV READ 0x424242 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x7fff CONTROLLED
+SIG strcpy SIGSEGV READ 0x1 CONTROLLED
+SIG strcpy SIGSEGV READ 0x10
+TAG /lib/s390x-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcpy SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strcpy SIGSEGV READ 0x1
+SIG strcpy SIGSEGV READ 0x7f CONTROLLED
+SIG strcpy SIGSEGV READ 0x3e8
+TAG /lib/s390x-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strcpy SIGSEGV READ 0x0
+SIG strcpy SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x7fff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x6d000c00 CONTROLLED
+SIG strcpy SIGSEGV READ 0x10
+TAG /lib/s390x-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 4096
+SIG strcspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcspn SIGSEGV READ 0x100 CONTROLLED
+SIG strcspn SIGSEGV READ 0x1000
+SIG strcspn SIGSEGV READ 0x0
+SIG strcspn SIGSEGV READ 0x10000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x64
+TAG /lib/s390x-linux-gnu/libc.so.6 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x64
+SIG strcspn SIGSEGV READ 0x100
+TAG /lib/s390x-linux-gnu/libc.so.6 strcspn argument1 _input_ptr 4096
+SIG strcspn SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 4096
+SIG strcspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x0
+SIG strcspn SIGSEGV READ 0x0 CONTROLLED
+SIG strcspn SIGSEGV READ 0x7f
+SIG strcspn SIGSEGV READ 0x20
+TAG /lib/s390x-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcspn argument1 _input_ptr 4096
+SIG strcspn SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcspn argument1 _input_ptr 4096
+SIG strcspn SIGSEGV READ 0x67001000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x0
+SIG strcspn SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 4096
+SIG strcspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 4096
+SIG strcspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x100
+SIG strcspn SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 4096
+SIG strcspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x0
+SIG strcspn SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strcspn argument1 _input_ptr 4096
+SIG strcspn SIGSEGV READ 0x67001000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x200
+TAG /lib/s390x-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x100
+SIG strcspn SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0xff
+SIG strcspn SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strcspn SIGSEGV READ 0x7fff CONTROLLED
+SIG strcspn SIGSEGV READ 0x424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x7fff CONTROLLED
+SIG strcspn SIGSEGV READ 0x1 CONTROLLED
+SIG strcspn SIGSEGV READ 0x10
+TAG /lib/s390x-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcspn SIGSEGV READ 0x1
+SIG strcspn SIGSEGV READ 0x7f CONTROLLED
+SIG strcspn SIGSEGV READ 0x3e8
+SIG strcspn SIGSEGV READ 0x0
+SIG strcspn SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcspn SIGSEGV READ 0x7fff CONTROLLED
+SIG strcspn SIGSEGV READ 0x10
+SIG __strdup SIGSEGV 8 0x41414000 CONTROLLED
+SIG __strdup SIGSEGV 8 0x67001000 CONTROLLED
+SIG __strdup SIGSEGV 8 0x0
+SIG __strdup SIGSEGV 8 0x41414000 CONTROLLED
+SIG __strdup SIGSEGV 8 0x10000 CONTROLLED
+SIG __strdup SIGSEGV 8 0x41414000 CONTROLLED
+SIG __strdup SIGSEGV 8 0x0
+SIG __strdup SIGSEGV 8 0x1000
+SIG __strdup SIGSEGV 8 0x0
+SIG __strdup SIGSEGV 8 0x0
+SIG __strdup SIGSEGV 8 0x0
+SIG __strdup SIGSEGV 8 0x41414000 CONTROLLED
+SIG __strdup SIGSEGV 8 0x0
+SIG __strdup SIGSEGV 8 0x67001000 CONTROLLED
+SIG __strdup SIGSEGV 8 0x67001000 CONTROLLED
+SIG __strdup SIGSEGV 8 0x0
+SIG __strdup SIGSEGV 8 0x0 CONTROLLED
+SIG __strdup SIGSEGV 8 0x0
+SIG __strdup SIGSEGV 8 0x0
+SIG __strdup SIGSEGV 8 0x41414000 CONTROLLED
+SIG __strdup SIGSEGV 8 0x67001000 CONTROLLED
+SIG __strdup SIGSEGV 8 0x67001000 CONTROLLED
+SIG __strdup SIGSEGV 8 0x0
+SIG __strdup SIGSEGV 8 0x0
+SIG __strdup SIGSEGV 8 0x41414000 CONTROLLED
+SIG __strdup SIGSEGV 8 0x67001000 CONTROLLED
+SIG __strdup SIGSEGV 8 0x41414000 CONTROLLED
+SIG __strdup SIGSEGV 8 0x0
+SIG __strdup SIGSEGV 8 0x0
+SIG __strdup SIGSEGV 8 0x67001000 CONTROLLED
+SIG __strdup SIGSEGV 8 0x67001000 CONTROLLED
+SIG __strdup SIGSEGV 8 0x0
+SIG __strdup SIGSEGV 8 0x0
+SIG __strdup SIGSEGV 8 0x41414000 CONTROLLED
+SIG __strdup SIGSEGV 8 0x0
+SIG __strdup SIGSEGV 8 0x0
+SIG __strdup SIGSEGV 8 0x0
+SIG __strdup SIGSEGV 8 0x7ffff000 CONTROLLED
+SIG __strdup SIGSEGV 8 0x67001000 CONTROLLED
+SIG __strdup SIGSEGV 8 0x7000 CONTROLLED
+SIG __strdup SIGSEGV 8 0x41414000 CONTROLLED
+SIG __strdup SIGSEGV 8 0x67001000 CONTROLLED
+SIG __strdup SIGSEGV 8 0x0
+SIG __strdup SIGSEGV 8 0x41414000 CONTROLLED
+SIG __strdup SIGSEGV 8 0x0
+SIG __strdup SIGSEGV 8 0x41414000 CONTROLLED
+SIG __strdup SIGSEGV 8 0x67001000 CONTROLLED
+SIG __strdup SIGSEGV 8 0x41414000 CONTROLLED
+SIG __strdup SIGSEGV 8 0x7000 CONTROLLED
+SIG __strdup SIGSEGV 8 0x7ffff000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strlen argument1 _input_ptr 4096
+SIG strlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strlen SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x100 CONTROLLED
+SIG strlen SIGSEGV READ 0x1000
+SIG strlen SIGSEGV READ 0x0
+SIG strlen SIGSEGV READ 0x0
+SIG strlen SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x100
+TAG /lib/s390x-linux-gnu/libc.so.6 strlen argument1 _input_ptr 4096
+SIG strlen SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strlen argument1 _input_ptr 4096
+SIG strlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strlen SIGSEGV READ 0x0
+SIG strlen SIGSEGV READ 0x0 CONTROLLED
+SIG strlen SIGSEGV READ 0x7f
+SIG strlen SIGSEGV READ 0x20
+TAG /lib/s390x-linux-gnu/libc.so.6 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strlen argument1 _input_ptr 4096
+SIG strlen SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strlen argument1 _input_ptr 4096
+SIG strlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strlen SIGSEGV READ 0xff
+SIG strlen SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strlen argument1 _input_ptr 4096
+SIG strlen SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x10
+SIG strlen SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strlen argument1 _input_ptr 4096
+SIG strlen SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strlen argument1 _input_ptr 4096
+SIG strlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strlen SIGSEGV READ 0x100
+SIG strlen SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0xff
+SIG strlen SIGSEGV READ 0x1
+SIG strlen SIGSEGV READ 0x64
+SIG strlen SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strlen argument1 _input_ptr 4096
+SIG strlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strlen SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strlen argument1 _input_ptr 4096
+SIG strlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strlen SIGSEGV READ 0x200
+TAG /lib/s390x-linux-gnu/libc.so.6 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x100
+TAG /lib/s390x-linux-gnu/libc.so.6 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strlen argument1 _input_ptr 4096
+SIG strlen SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x7fff CONTROLLED
+SIG strlen SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strncat argument1 _output_ptr 0
+SIG strncat SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strncat argument1 _input_ptr 4096
+SIG strncat SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strncat argument1 _output_ptr 0
+SIG strncat SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strncat SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strncat argument1 _output_ptr 0
+SIG strncat SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strncat SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncat SIGSEGV READ 0x100 CONTROLLED
+SIG strncat SIGSEGV READ 0x1000
+SIG strncat SIGSEGV READ 0x0
+SIG strncat SIGSEGV READ 0x0
+SIG strncat SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strncat argument2 _input_ptr 0
+SIG strncat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncat SIGSEGV READ 0x64
+SIG strncat SIGSEGV READ 0x100
+TAG /lib/s390x-linux-gnu/libc.so.6 strncat argument1 _output_ptr 0
+SIG strncat SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strncat argument1 _input_ptr 4096
+SIG strncat SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strncat argument1 _input_ptr 4096
+SIG strncat SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strncat argument1 _output_ptr 0
+SIG strncat SIGSEGV WRITE 0x6d000c00 CONTROLLED
+SIG strncat SIGSEGV READ 0x0
+SIG strncat SIGSEGV READ 0x0 CONTROLLED
+SIG strncat SIGSEGV READ 0x7f
+SIG strncat SIGSEGV READ 0x20
+TAG /lib/s390x-linux-gnu/libc.so.6 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strncat argument1 _input_ptr 4096
+SIG strncat SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strncat argument1 _input_ptr 4096
+SIG strncat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strncat SIGSEGV READ 0xff
+SIG strncat SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strncat argument2 _input_ptr 4096
+TAG /lib/s390x-linux-gnu/libc.so.6 strncat argument2 _input_ptr 4096
+SIG strncat SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strncat SIGSEGV READ 0x100
+TAG /lib/s390x-linux-gnu/libc.so.6 strncat argument1 _input_ptr 4096
+SIG strncat SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strncat argument2 _input_ptr 4096
+SIG strncat SIGSEGV READ 0x68001000 CONTROLLED
+SIG strncat SIGSEGV READ 0x10
+TAG /lib/s390x-linux-gnu/libc.so.6 strncat argument2 _input_ptr 0
+SIG strncat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncat SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strncat argument1 _input_ptr 4096
+SIG strncat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strncat SIGSEGV READ 0x200
+TAG /lib/s390x-linux-gnu/libc.so.6 strncat argument1 _input_ptr 4096
+SIG strncat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strncat SIGSEGV READ 0x100
+SIG strncat SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strncat argument2 _input_ptr 0
+SIG strncat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncat SIGSEGV READ 0xff
+SIG strncat SIGSEGV READ 0x1
+SIG strncat SIGSEGV READ 0x64
+TAG /lib/s390x-linux-gnu/libc.so.6 strncat argument2 _input_ptr 0
+SIG strncat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncat SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strncat SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strncat argument1 _input_ptr 4096
+SIG strncat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strncat SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncat SIGSEGV READ 0x10
+TAG /lib/s390x-linux-gnu/libc.so.6 strncat argument1 _input_ptr 4096
+SIG strncat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strncat SIGSEGV READ 0x200
+TAG /lib/s390x-linux-gnu/libc.so.6 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncat SIGSEGV READ 0x100
+TAG /lib/s390x-linux-gnu/libc.so.6 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncat SIGSEGV READ 0x3e8
+TAG /lib/s390x-linux-gnu/libc.so.6 strncat argument1 _output_ptr 0
+SIG strncat SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strncat argument1 _input_ptr 4096
+SIG strncat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strncat SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncat SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strncat argument1 _output_ptr 0
+SIG strncat SIGSEGV WRITE 0x6d000c00 CONTROLLED
+SIG strncat SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x100 CONTROLLED
+SIG strncmp SIGSEGV READ 0x1000
+SIG strncmp SIGSEGV READ 0x0
+SIG strncmp SIGSEGV READ 0x0
+SIG strncmp SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strncmp argument2 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncmp SIGSEGV READ 0x64
+SIG strncmp SIGSEGV READ 0x100
+SIG strncmp SIGSEGV READ 0x0
+SIG strncmp SIGSEGV READ 0x0 CONTROLLED
+SIG strncmp SIGSEGV READ 0x7f
+SIG strncmp SIGSEGV READ 0x20
+TAG /lib/s390x-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0xff
+SIG strncmp SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strncmp SIGSEGV READ 0x100
+SIG strncmp SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x10
+TAG /lib/s390x-linux-gnu/libc.so.6 strncmp argument2 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncmp SIGSEGV READ 0x0
+SIG strncmp SIGSEGV READ 0x200
+TAG /lib/s390x-linux-gnu/libc.so.6 strncmp argument2 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncmp SIGSEGV READ 0x100
+SIG strncmp SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strncmp argument2 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncmp SIGSEGV READ 0xff
+SIG strncmp SIGSEGV READ 0x1
+SIG strncmp SIGSEGV READ 0x64
+TAG /lib/s390x-linux-gnu/libc.so.6 strncmp argument2 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncmp SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strncmp SIGSEGV READ 0x7fff CONTROLLED
+SIG strncmp SIGSEGV READ 0x424242 CONTROLLED
+SIG strncmp SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x10
+TAG /lib/s390x-linux-gnu/libc.so.6 strncmp argument2 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncmp SIGSEGV READ 0x200
+TAG /lib/s390x-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x100
+TAG /lib/s390x-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x3e8
+SIG strncmp SIGSEGV READ 0x0
+SIG strncmp SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x7fff CONTROLLED
+SIG strncmp SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x10000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x100 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x1000
+SIG strncpy SIGSEGV WRITE 0x0
+SIG strncpy SIGSEGV READ 0x10000 CONTROLLED
+SIG strncpy SIGSEGV READ 0x64
+TAG /lib/s390x-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncpy SIGSEGV READ 0x64
+SIG strncpy SIGSEGV WRITE 0x100
+TAG /lib/s390x-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x6d000c00 CONTROLLED
+SIG strncpy SIGSEGV READ 0x0
+SIG strncpy SIGSEGV WRITE 0x0 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x7f
+SIG strncpy SIGSEGV WRITE 0x20
+TAG /lib/s390x-linux-gnu/libc.so.6 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strncpy SIGSEGV READ 0x0
+SIG strncpy SIGSEGV WRITE 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strncpy argument2 _input_ptr 4096
+TAG /lib/s390x-linux-gnu/libc.so.6 strncpy argument2 _input_ptr 4096
+SIG strncpy SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strncpy SIGSEGV READ 0x100
+SIG strncpy SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strncpy argument2 _input_ptr 4096
+SIG strncpy SIGSEGV READ 0x68001000 CONTROLLED
+SIG strncpy SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncpy SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strncpy SIGSEGV READ 0x200
+TAG /lib/s390x-linux-gnu/libc.so.6 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x100
+SIG strncpy SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0xff
+SIG strncpy SIGSEGV WRITE 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x7fffffff CONTROLLED
+SIG strncpy SIGSEGV READ 0x7fff CONTROLLED
+SIG strncpy SIGSEGV READ 0x424242 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x7fff CONTROLLED
+SIG strncpy SIGSEGV READ 0x1 CONTROLLED
+SIG strncpy SIGSEGV READ 0x10
+TAG /lib/s390x-linux-gnu/libc.so.6 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncpy SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strncpy SIGSEGV READ 0x1
+SIG strncpy SIGSEGV READ 0x7f CONTROLLED
+SIG strncpy SIGSEGV READ 0x3e8
+TAG /lib/s390x-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strncpy SIGSEGV READ 0x0
+SIG strncpy SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x7fff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x6d000c00 CONTROLLED
+SIG strncpy SIGSEGV READ 0x10
+TAG /lib/s390x-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 4096
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x100 CONTROLLED
+SIG strnlen SIGSEGV READ 0x1000
+SIG strnlen SIGSEGV READ 0x0
+SIG strnlen SIGSEGV READ 0x0
+SIG strnlen SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x100
+TAG /lib/s390x-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 4096
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 4096
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x0 CONTROLLED
+SIG strnlen SIGSEGV READ 0x7f
+SIG strnlen SIGSEGV READ 0x20
+TAG /lib/s390x-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 4096
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 4096
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strnlen SIGSEGV READ 0xff
+SIG strnlen SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x10
+SIG strnlen SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 4096
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 4096
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x100
+SIG strnlen SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0xff
+SIG strnlen SIGSEGV READ 0x1
+SIG strnlen SIGSEGV READ 0x64
+SIG strnlen SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 4096
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 4096
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x200
+TAG /lib/s390x-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x100
+TAG /lib/s390x-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 4096
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x7fff CONTROLLED
+SIG strnlen SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 4096
+SIG strpbrk SIGSEGV READ 0x68001000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strpbrk argument1 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x41414141 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x1000
+SIG strpbrk SIGSEGV READ 0x0
+SIG strpbrk SIGSEGV READ 0x10000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x64
+TAG /lib/s390x-linux-gnu/libc.so.6 strpbrk argument1 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x64
+TAG /lib/s390x-linux-gnu/libc.so.6 strpbrk argument1 _input_ptr 4096
+SIG strpbrk SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 4096
+SIG strpbrk SIGSEGV READ 0x68001000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x0
+SIG strpbrk SIGSEGV READ 0x0 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x7f
+TAG /lib/s390x-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strpbrk argument1 _input_ptr 4096
+SIG strpbrk SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strpbrk argument1 _input_ptr 4096
+SIG strpbrk SIGSEGV READ 0x67001000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x0
+SIG strpbrk SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 4096
+SIG strpbrk SIGSEGV READ 0x68001000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 4096
+SIG strpbrk SIGSEGV READ 0x68001000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x100
+SIG strpbrk SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strpbrk argument1 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 4096
+SIG strpbrk SIGSEGV READ 0x68001000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x0
+SIG strpbrk SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strpbrk argument1 _input_ptr 4096
+SIG strpbrk SIGSEGV READ 0x67001000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x200
+TAG /lib/s390x-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x100
+SIG strpbrk SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0xff
+SIG strpbrk SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strpbrk SIGSEGV READ 0x7fff CONTROLLED
+SIG strpbrk SIGSEGV READ 0x424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x7fff CONTROLLED
+SIG strpbrk SIGSEGV READ 0x1 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x10
+TAG /lib/s390x-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strpbrk SIGSEGV READ 0x1
+SIG strpbrk SIGSEGV READ 0x7f CONTROLLED
+SIG strpbrk SIGSEGV READ 0x3e8
+SIG strpbrk SIGSEGV READ 0x0
+SIG strpbrk SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strpbrk argument1 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x41414141 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x7fff CONTROLLED
+SIG strpbrk SIGSEGV READ 0x10
+TAG /lib/s390x-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 4096
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x100 CONTROLLED
+SIG strrchr SIGSEGV READ 0x1000
+SIG strrchr SIGSEGV READ 0x0
+SIG strrchr SIGSEGV READ 0x0
+SIG strrchr SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x100
+TAG /lib/s390x-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 4096
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 4096
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x0
+SIG strrchr SIGSEGV READ 0x0 CONTROLLED
+SIG strrchr SIGSEGV READ 0x7f
+SIG strrchr SIGSEGV READ 0x20
+TAG /lib/s390x-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 4096
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 4096
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strrchr SIGSEGV READ 0xff
+SIG strrchr SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 4096
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x10
+SIG strrchr SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 4096
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 4096
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x100
+SIG strrchr SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0xff
+SIG strrchr SIGSEGV READ 0x1
+SIG strrchr SIGSEGV READ 0x64
+SIG strrchr SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 4096
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 4096
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x200
+TAG /lib/s390x-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x100
+TAG /lib/s390x-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 4096
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x7fff CONTROLLED
+SIG strrchr SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strspn argument2 _input_ptr 4096
+SIG strspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strspn SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strspn SIGSEGV READ 0x100 CONTROLLED
+SIG strspn SIGSEGV READ 0x1000
+SIG strspn SIGSEGV READ 0x0
+SIG strspn SIGSEGV READ 0x10000 CONTROLLED
+SIG strspn SIGSEGV READ 0x64
+TAG /lib/s390x-linux-gnu/libc.so.6 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x64
+SIG strspn SIGSEGV READ 0x100
+TAG /lib/s390x-linux-gnu/libc.so.6 strspn argument2 _input_ptr 4096
+SIG strspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strspn SIGSEGV READ 0x0
+SIG strspn SIGSEGV READ 0x0 CONTROLLED
+SIG strspn SIGSEGV READ 0x7f
+SIG strspn SIGSEGV READ 0x20
+TAG /lib/s390x-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x0
+SIG strspn SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strspn argument2 _input_ptr 4096
+SIG strspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strspn SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strspn argument2 _input_ptr 4096
+SIG strspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strspn SIGSEGV READ 0x100
+SIG strspn SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strspn argument2 _input_ptr 4096
+SIG strspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strspn SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x0
+SIG strspn SIGSEGV READ 0x0
+SIG strspn SIGSEGV READ 0x200
+TAG /lib/s390x-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x100
+SIG strspn SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0xff
+SIG strspn SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strspn SIGSEGV READ 0x7fff CONTROLLED
+SIG strspn SIGSEGV READ 0x424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x7fff CONTROLLED
+SIG strspn SIGSEGV READ 0x1 CONTROLLED
+SIG strspn SIGSEGV READ 0x10
+TAG /lib/s390x-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strspn SIGSEGV READ 0x1
+SIG strspn SIGSEGV READ 0x7f CONTROLLED
+SIG strspn SIGSEGV READ 0x3e8
+SIG strspn SIGSEGV READ 0x0
+SIG strspn SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strspn SIGSEGV READ 0x7fff CONTROLLED
+SIG strspn SIGSEGV READ 0x10
+TAG /lib/s390x-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strstr argument1 _input_ptr 4096
+SIG strstr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strstr SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strstr argument1 _input_ptr 0
+SIG strstr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strstr SIGSEGV READ 0x1000
+SIG strstr SIGSEGV READ 0x0
+SIG strstr SIGSEGV READ 0x10000 CONTROLLED
+SIG strstr SIGSEGV READ 0x64
+TAG /lib/s390x-linux-gnu/libc.so.6 strstr argument1 _input_ptr 0
+SIG strstr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x64
+TAG /lib/s390x-linux-gnu/libc.so.6 strstr argument1 _input_ptr 4096
+SIG strstr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strstr argument1 _input_ptr 4096
+SIG strstr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strstr SIGSEGV READ 0x0
+SIG strstr SIGSEGV READ 0x0 CONTROLLED
+SIG strstr SIGSEGV READ 0x7f
+TAG /lib/s390x-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strstr argument1 _input_ptr 4096
+SIG strstr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strstr argument1 _input_ptr 4096
+SIG strstr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strstr SIGSEGV READ 0x0
+SIG strstr SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strstr SIGSEGV READ 0x100
+SIG strstr SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strstr argument1 _input_ptr 0
+SIG strstr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strstr SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x0
+SIG strstr SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strstr argument1 _input_ptr 4096
+SIG strstr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strstr SIGSEGV READ 0x200
+TAG /lib/s390x-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x100
+SIG strstr SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0xff
+SIG strstr SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strstr SIGSEGV READ 0x7fff CONTROLLED
+SIG strstr SIGSEGV READ 0x424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x7fff CONTROLLED
+SIG strstr SIGSEGV READ 0x1 CONTROLLED
+SIG strstr SIGSEGV READ 0x10
+TAG /lib/s390x-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strstr SIGSEGV READ 0x1
+SIG strstr SIGSEGV READ 0x7f CONTROLLED
+SIG strstr SIGSEGV READ 0x3e8
+SIG strstr SIGSEGV READ 0x0
+SIG strstr SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strstr argument1 _input_ptr 0
+SIG strstr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strstr SIGSEGV READ 0x7fff CONTROLLED
+SIG strstr SIGSEGV READ 0x10
+TAG /lib/s390x-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x62000c00 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtod SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV READ 0x100 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x62000c00 CONTROLLED
+SIG strtod SIGSEGV READ 0x1000
+SIG strtod SIGSEGV READ 0x0
+SIG strtod SIGSEGV READ 0x0
+SIG strtod SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x42424242 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x64
+TAG /lib/s390x-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x62000c00 CONTROLLED
+SIG strtod SIGSEGV READ 0x100
+TAG /lib/s390x-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x62000c00 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x68000000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtod SIGSEGV READ 0x0
+SIG strtod SIGSEGV READ 0x0 CONTROLLED
+SIG strtod SIGSEGV READ 0x7f
+SIG strtod SIGSEGV READ 0x20
+TAG /lib/s390x-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV READ 0xff
+SIG strtod SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x7fffffff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x6d000c00 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x100
+SIG strtod SIGSEGV WRITE 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x62000c00 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x62000c00 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtod SIGSEGV READ 0x10
+TAG /lib/s390x-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x42424242 CONTROLLED
+SIG strtod SIGSEGV READ 0x0
+SIG strtod SIGSEGV WRITE 0x0
+SIG strtod SIGSEGV WRITE 0x200
+TAG /lib/s390x-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x42424242 CONTROLLED
+SIG strtod SIGSEGV READ 0x100
+SIG strtod SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x42424242 CONTROLLED
+SIG strtod SIGSEGV READ 0xff
+TAG /lib/s390x-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x62000c00 CONTROLLED
+SIG strtod SIGSEGV READ 0x1
+SIG strtod SIGSEGV READ 0x64
+TAG /lib/s390x-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x42424242 CONTROLLED
+SIG strtod SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strtod SIGSEGV WRITE 0x7fff CONTROLLED
+SIG strtod SIGSEGV WRITE 0x424242 CONTROLLED
+SIG strtod SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x10
+TAG /lib/s390x-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x42424242 CONTROLLED
+SIG strtod SIGSEGV READ 0x200
+TAG /lib/s390x-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV READ 0x100
+TAG /lib/s390x-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x3e8
+SIG strtod SIGSEGV WRITE 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV READ 0x7fff CONTROLLED
+SIG strtod SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strtok argument2 _input_ptr 4096
+SIG strtok SIGSEGV READ 0x68001000 CONTROLLED
+SIG strtok SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x100 CONTROLLED
+SIG strtok SIGSEGV READ 0x1000
+SIG strtok SIGSEGV READ 0x0
+SIG strtok SIGSEGV READ 0x0
+SIG strtok SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242 CONTROLLED
+SIG strtok SIGSEGV READ 0x64
+SIG strtok SIGSEGV READ 0x100
+TAG /lib/s390x-linux-gnu/libc.so.6 strtok argument1 _input_ptr 4096
+SIG strtok SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strtok argument2 _input_ptr 4096
+SIG strtok SIGSEGV READ 0x68001000 CONTROLLED
+SIG strtok SIGSEGV READ 0x0
+SIG strtok SIGSEGV READ 0x0 CONTROLLED
+SIG strtok SIGSEGV READ 0x7f
+SIG strtok SIGSEGV READ 0x20
+TAG /lib/s390x-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strtok argument1 _input_ptr 4096
+SIG strtok SIGSEGV READ 0x67001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strtok argument1 _input_ptr 4096
+SIG strtok SIGSEGV READ 0x67001000 CONTROLLED
+SIG strtok SIGSEGV READ 0xff
+SIG strtok SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strtok argument2 _input_ptr 4096
+SIG strtok SIGSEGV READ 0x68001000 CONTROLLED
+SIG strtok SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strtok argument2 _input_ptr 4096
+SIG strtok SIGSEGV READ 0x68001000 CONTROLLED
+SIG strtok SIGSEGV READ 0x100
+SIG strtok SIGSEGV READ 0x1
+TAG /lib/s390x-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strtok argument2 _input_ptr 4096
+SIG strtok SIGSEGV READ 0x68001000 CONTROLLED
+SIG strtok SIGSEGV READ 0x10
+SIG strtok SIGSEGV READ 0x0
+SIG strtok SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strtok argument1 _input_ptr 4096
+SIG strtok SIGSEGV READ 0x67001000 CONTROLLED
+SIG strtok SIGSEGV READ 0x200
+TAG /lib/s390x-linux-gnu/libc.so.6 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242 CONTROLLED
+SIG strtok SIGSEGV READ 0x100
+SIG strtok SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242 CONTROLLED
+SIG strtok SIGSEGV READ 0xff
+SIG strtok SIGSEGV READ 0x1
+SIG strtok SIGSEGV READ 0x64
+SIG strtok SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strtok SIGSEGV READ 0x7fff CONTROLLED
+SIG strtok SIGSEGV READ 0x424242 CONTROLLED
+SIG strtok SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x10
+TAG /lib/s390x-linux-gnu/libc.so.6 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242 CONTROLLED
+SIG strtok SIGSEGV READ 0x200
+TAG /lib/s390x-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x100
+TAG /lib/s390x-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x3e8
+SIG strtok SIGSEGV READ 0x0
+SIG strtok SIGSEGV READ 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x7fff CONTROLLED
+SIG strtok SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x42424242 CONTROLLED
+SIG strtol SIGSEGV READ 0x0
+SIG strtol SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x42424242 CONTROLLED
+SIG strtoul SIGSEGV READ 0x0
+SIG strtoul SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strxfrm SIGSEGV 8 0x42424000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strxfrm SIGSEGV 8 0x68001000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x1
+SIG strxfrm SIGSEGV 8 0x42424000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x10000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x100 CONTROLLED
+SIG strxfrm SIGSEGV 8 0x68001000 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x0
+SIG strxfrm SIGSEGV 8 0x10000 CONTROLLED
+SIG strxfrm SIGSEGV 8 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strxfrm SIGSEGV 8 0x42424000 CONTROLLED
+SIG strxfrm SIGSEGV 8 0x0
+SIG strxfrm SIGSEGV WRITE 0x100
+TAG /lib/s390x-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strxfrm SIGSEGV 8 0x68001000 CONTROLLED
+SIG strxfrm SIGSEGV 8 0x68001000 CONTROLLED
+SIG strxfrm SIGSEGV 8 0x0
+SIG strxfrm SIGSEGV WRITE 0x0 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x7f
+SIG strxfrm SIGSEGV WRITE 0x20
+SIG strxfrm SIGSEGV 8 0x42424000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strxfrm SIGSEGV 8 0x0
+SIG strxfrm SIGSEGV WRITE 0x1
+SIG strxfrm SIGSEGV 8 0x42424000 CONTROLLED
+SIG strxfrm SIGSEGV 8 0x68001000 CONTROLLED
+SIG strxfrm SIGSEGV 8 0x7ffff000 CONTROLLED
+SIG strxfrm SIGSEGV 8 0x68001000 CONTROLLED
+SIG strxfrm SIGSEGV 8 0x0
+SIG strxfrm SIGSEGV 8 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strxfrm SIGSEGV 8 0x68001000 CONTROLLED
+SIG strxfrm SIGSEGV 8 0x0
+SIG strxfrm SIGSEGV 8 0x42424000 CONTROLLED
+SIG strxfrm SIGSEGV 8 0x68001000 CONTROLLED
+SIG strxfrm SIGSEGV 8 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strxfrm SIGSEGV 8 0x0
+SIG strxfrm SIGSEGV 8 0x42424000 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x100
+SIG strxfrm SIGSEGV 8 0x7ffff000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strxfrm SIGSEGV 8 0x42424000 CONTROLLED
+SIG strxfrm SIGSEGV 8 0x68001000 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x1
+SIG strxfrm SIGSEGV 8 0x42424000 CONTROLLED
+SIG strxfrm SIGSEGV 8 0x42424000 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x7fffffff CONTROLLED
+SIG strxfrm SIGSEGV 8 0x7000 CONTROLLED
+SIG strxfrm SIGSEGV 8 0x424000 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x7fff CONTROLLED
+SIG strxfrm SIGSEGV 8 0x0
+SIG strxfrm SIGSEGV 8 0x0
+SIG strxfrm SIGSEGV 8 0x42424000 CONTROLLED
+SIG strxfrm SIGSEGV 8 0x7ffff000 CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strxfrm SIGSEGV 8 0x0
+SIG strxfrm SIGSEGV 8 0x0
+SIG strxfrm SIGSEGV 8 0x0
+TAG /lib/s390x-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strxfrm SIGSEGV 8 0x0
+SIG strxfrm SIGSEGV 8 0x0
+SIG strxfrm SIGSEGV 8 0x68001000 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x7fff CONTROLLED
+TAG /lib/s390x-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x6d000c00 CONTROLLED
+SIG strxfrm SIGSEGV 8 0x0

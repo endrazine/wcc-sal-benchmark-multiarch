@@ -1,0 +1,25 @@
+	0x2ac966e258    /home/endrazine/wcc-env/wcc/bin/wsh(+0x51258)
+	0x2ac965f9fc    /home/endrazine/wcc-env/wcc/bin/wsh(+0x429fc)
+	0x2ac965fa5e    /home/endrazine/wcc-env/wcc/bin/wsh(+0x42a5e)
+	0x2ac965c3b6    /home/endrazine/wcc-env/wcc/bin/wsh(+0x3f3b6)
+	0x2ac965eb86    /home/endrazine/wcc-env/wcc/bin/wsh(+0x41b86)
+	0x2ac9660148    /home/endrazine/wcc-env/wcc/bin/wsh(+0x43148)
+	0x2ac965c470    /home/endrazine/wcc-env/wcc/bin/wsh(lua_pcallk+0xb0)
+	0x2ac9678544    /home/endrazine/wcc-env/wcc/bin/wsh(+0x5b544)
+	0x2ac965f6f8    /home/endrazine/wcc-env/wcc/bin/wsh(+0x426f8)
+[1;34m
+[SIGALRM]	Timeout[0m
+[1;34m
+[SIGALRM]	Timeout[0m
+[1;34m
+[SIGALRM]	Timeout[0m
+[1;34m
+[SIGALRM]	Timeout[0m
+[1;34m
+[SIGALRM]	Timeout[0m
+[1;34m
+[SIGALRM]	Timeout[0m
+[1;34m
+[SIGALRM]	Timeout[0m
+[1;34m
+[SIGALRM]	Timeout[0m

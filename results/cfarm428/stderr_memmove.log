@@ -1,0 +1,413 @@
+ERROR: Permission denied (13)
+
+[1;32m[SIGSEGV]	Read	0x42424242  pc=0xfab5a7c650a0[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+
+[1;33m[SIGSEGV]	Write	0x61000c00  pc=0xfab5a7c650ec[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0xfab5a67b0000  pc=0xfab5a7c651fc[1;34m  (address not mapped to object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x74700 pc 0x20010c690 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x74700 pc 0x20010c690 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x67000000  pc=0xfab5a7c650ec[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0xfab5a67b0000  pc=0xfab5a7c651fc[1;34m  (address not mapped to object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x74700 pc 0x20010c690 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x74700 pc 0x20010c690 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x7fff  pc=0xfab5a7c650a4[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+ERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+
+[1;33m[SIGSEGV]	Write	0xfab5a7a51ff0  pc=0xfab5a7c64d70[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x7d pc 0x20013e504 (in libcall post-processing, not attributed to the call)
+ERROR: State not recoverable (98)
+ERROR: Cannot allocate memory (12)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x7d pc 0x20013e504 (in libcall post-processing, not attributed to the call)
+ERROR: State not recoverable (98)
+ERROR: Bad address (14)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x657a5f6f745f6479 pc 0x20013e504 (in libcall post-processing, not attributed to the call)
+ERROR: State not recoverable (98)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0x210  pc=0xfab5a7c64f70[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x42424242  pc=0xfab5a7c650e8[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+
+[1;32m[SIGSEGV]	Read	0xfab5e83f534a  pc=0xfab5a7c64b74[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+ERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+
+[1;33m[SIGSEGV]	Write	0x1000  pc=0xfab5a7c650ec[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0xffffffffffff7fff  pc=0xfab5a7c650e8[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0xffffffff80000000  pc=0xfab5a7c654c0[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0xfab5a67b0000  pc=0xfab5a7c651fc[1;34m  (address not mapped to object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x74700 pc 0x20010c690 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x74700 pc 0x20010c690 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;32m[SIGSEGV]	Read	0xfab60dfe25b8  pc=0xfab5a7c64b74[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+
+[1;32m[SIGSEGV]	Read	0x43434343  pc=0xfab5a7c64b2c[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+ERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+
+[1;32m[SIGSEGV]	Read	0xffffffffffff7fff  pc=0xfab5a7c650d0[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x42424242  pc=0xfab5a7c650a0[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+
+[1;33m[SIGSEGV]	Write	0x61000c00  pc=0xfab5a7c650ec[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0x67000000  pc=0xfab5a7c650ec[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0xffffffff80000000  pc=0xfab5a7c650d0[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0xfab5a7ad2000  pc=0xfab5a7c650e8[1;34m  (address not mapped to object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0xc9000000d1 pc 0x20013e504 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0xc9000000d1 pc 0x20013e504 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;32m[SIGSEGV]	Read	0x42424242  pc=0xfab5a7c650a0[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+ERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+
+[1;32m[SIGSEGV]	Read	0xfab60dfd1108  pc=0xfab5a7c64b74[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+ERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+
+[1;33m[SIGSEGV]	Write	0x20  pc=0xfab5a7c650ec[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x7fff  pc=0xfab5a7c650e8[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+
+[1;32m[SIGSEGV]	Read	0xffffffffffffff80  pc=0xfab5a7c650a0[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x7f  pc=0xfab5a7c650a4[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x42424242  pc=0xfab5a7c650e8[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+
+[1;32m[SIGSEGV]	Read	0x42848482  pc=0xfab5a7c64b3c[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+
+[1;33m[SIGSEGV]	Write	0xfab5a67b0000  pc=0xfab5a7c651fc[1;34m  (address not mapped to object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x38004400300040b pc 0x20013e504 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x38004400300040b pc 0x20013e504 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;32m[SIGSEGV]	Read	0x42424242  pc=0xfab5a7c650e8[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+
+[1;32m[SIGSEGV]	Read	0xffffffffffffffff  pc=0xfab5a7c650e8[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x10000  pc=0xfab5a7c650ec[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+
+[1;32m[SIGSEGV]	Read	0xfab60efd1210  pc=0xfab5a7c64b5c[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+
+[1;32m[SIGSEGV]	Read	0xef  pc=0xfab5a7c64f4c[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0xa5424e32  pc=0xfab5a7c64b74[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+
+[1;32m[SIGSEGV]	Read	0x42424242  pc=0xfab5a7c650c0[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+ERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+
+[1;32m[SIGSEGV]	Read	0xfab5e83f5359  pc=0xfab5a7c64b2c[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+
+[1;33m[SIGSEGV]	Write	0x61000c00  pc=0xfab5a7c650ec[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+
+[1;32m[SIGSEGV]	Read	0x458  pc=0xfab5a7c64f08[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x6e000f9c  pc=0xfab5a7c650c4[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0x41414141  pc=0xfab5a7c650a4[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+
+[1;33m[SIGSEGV]	Write	0x1f56b4bfa22e0  pc=0xfab5a7c64b78[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0x67000000  pc=0xfab5a7c650ec[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+
+[1;32m[SIGSEGV]	Read	0x1f56b4bfa1ee0  pc=0xfab5a7c64b74[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0x100  pc=0xfab5a7c650e8[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0xa5424e32  pc=0xfab5a7c64b74[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+
+[1;33m[SIGSEGV]	Write	0x630000f8  pc=0xfab5a7c64b40[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+
+[1;33m[SIGSEGV]	Write	0x61000c00  pc=0xfab5a7c650ec[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+
+[1;32m[SIGSEGV]	Read	0xfab5e940555a  pc=0xfab5a7c64b2c[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+
+[1;32m[SIGSEGV]	Read	0x7fffffff  pc=0xfab5a7c650e8[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+ERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+
+[1;32m[SIGSEGV]	Read	0x42424242  pc=0xfab5a7c650a0[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+
+[1;32m[SIGSEGV]	Read	0xfab612fd1d08  pc=0xfab5a7c64b74[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+
+[1;33m[SIGSEGV]	Write	0xfab5a67b0000  pc=0xfab5a7c651fc[1;34m  (address not mapped to object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x18003400100030b pc 0x20013e504 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x18003400100030b pc 0x20013e504 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;32m[SIGSEGV]	Read	0x42424242  pc=0xfab5a7c650c0[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+
+[1;32m[SIGSEGV]	Read	0xfab5e83f5012  pc=0xfab5a7c64b5c[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+
+[1;33m[SIGSEGV]	Write	0x10000  pc=0xfab5a7c652f8[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+ERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+
+[1;33m[SIGSEGV]	Write	0x61000c00  pc=0xfab5a7c650ec[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+ERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+
+[1;33m[SIGSEGV]	Write	0xfab5a5fbcff0  pc=0xfab5a7c64c00[1;34m  (address not mapped to object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0xf00000fab5a5fbed pc 0x20013e504 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0xf00000fab5a5fbed pc 0x20013e504 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0xffffffffffff80ef  pc=0xfab5a7c64e88[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x41414141  pc=0xfab5a7c65058[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+
+[1;33m[SIGSEGV]	Write	0xfab608fe3460  pc=0xfab5a7c64b60[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+
+[1;32m[SIGSEGV]	Read	0x7f  pc=0xfab5a7c650e8[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x41414141  pc=0xfab5a7c650a4[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+ERROR: Bad address (14)
+
+[1;33m[SIGSEGV]	Write	0x1f56b4bfa22e0  pc=0xfab5a7c64b78[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0xfffffffffa0000fa  pc=0xfab5a7c650e8[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0xfab607fd1d10  pc=0xfab5a7c64b5c[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+ERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+
+[1;32m[SIGSEGV]	Read	0x85858584  pc=0xfab5a7c64b2c[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+
+[1;33m[SIGSEGV]	Write	0xfab5a67b0000  pc=0xfab5a7c651fc[1;34m  (address not mapped to object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x38004400300040b pc 0x20013e504 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x38004400300040b pc 0x20013e504 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;32m[SIGSEGV]	Read	0x42424242  pc=0xfab5a7c64a98[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+
+[1;33m[SIGSEGV]	Write	0x67000000  pc=0xfab5a7c650ec[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+
+[1;32m[SIGSEGV]	Read	0xffffffffffff8000  pc=0xfab5a7c650d0[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x42424242  pc=0xfab5a7c64a98[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+
+[1;33m[SIGSEGV]	Write	0xfab5a67b0000  pc=0xfab5a7c651fc[1;34m  (address not mapped to object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x74700 pc 0x20010c690 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x74700 pc 0x20010c690 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;32m[SIGSEGV]	Read	0x5ffff05  pc=0xfab5a7c650a0[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+
+[1;33m[SIGSEGV]	Write	0x64  pc=0xfab5a7c650c4[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x85858583  pc=0xfab5a7c64b3c[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+ERROR: Bad address (14)
+
+[1;33m[SIGSEGV]	Write	0xfab5e73e5258  pc=0xfab5a7c64b30[1;34m  (address not mapped to object)
+[0mERROR: Bad address (14)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+
+[1;33m[SIGSEGV]	Write	0x200  pc=0xfab5a7c650ec[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x1f56b4da35d00  pc=0xfab5a7c64b78[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0xfab5e9411fe9  pc=0xfab5a7c64b3c[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+ERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+
+[1;32m[SIGSEGV]	Read	0x43434343  pc=0xfab5a7c64b2c[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Bad address (14)
+ERROR: Bad address (14)

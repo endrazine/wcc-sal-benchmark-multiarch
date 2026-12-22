@@ -1,0 +1,2258 @@
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x1
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x10000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x100 CONTROLLED
+SIG atof SIGSEGV READ 0x1000
+SIG atof SIGSEGV 8 0x0
+SIG atof SIGSEGV 8 0x0
+SIG atof SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x100
+SIG atof SIGSEGV 8 0x0
+SIG atof SIGSEGV 8 0x0 CONTROLLED
+SIG atof SIGSEGV READ 0x7f
+SIG atof SIGSEGV READ 0x20
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0xff
+SIG atof SIGSEGV READ 0x1
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x10
+SIG atof SIGSEGV 8 0x0
+SIG atof SIGSEGV READ 0x100
+SIG atof SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0xff
+SIG atof SIGSEGV READ 0x1
+SIG atof SIGSEGV READ 0x64
+SIG atof SIGSEGV READ 0x7fffffff CONTROLLED
+SIG atof SIGSEGV READ 0x7fff CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x200
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x100
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x7fff CONTROLLED
+SIG atof SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x1
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x10000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x100 CONTROLLED
+SIG atoi SIGSEGV READ 0x1000
+SIG atoi SIGSEGV 8 0x0
+SIG atoi SIGSEGV 8 0x0
+SIG atoi SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x100
+SIG atoi SIGSEGV 8 0x0
+SIG atoi SIGSEGV 8 0x0 CONTROLLED
+SIG atoi SIGSEGV READ 0x7f
+SIG atoi SIGSEGV READ 0x20
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0xff
+SIG atoi SIGSEGV READ 0x1
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x10
+SIG atoi SIGSEGV 8 0x0
+SIG atoi SIGSEGV READ 0x100
+SIG atoi SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0xff
+SIG atoi SIGSEGV READ 0x1
+SIG atoi SIGSEGV READ 0x64
+SIG atoi SIGSEGV READ 0x7fffffff CONTROLLED
+SIG atoi SIGSEGV READ 0x7fff CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x200
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x100
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x7fff CONTROLLED
+SIG atoi SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x1
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x10000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x100 CONTROLLED
+SIG atol SIGSEGV READ 0x1000
+SIG atol SIGSEGV 8 0x0
+SIG atol SIGSEGV 8 0x0
+SIG atol SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x100
+SIG atol SIGSEGV 8 0x0
+SIG atol SIGSEGV 8 0x0 CONTROLLED
+SIG atol SIGSEGV READ 0x7f
+SIG atol SIGSEGV READ 0x20
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0xff
+SIG atol SIGSEGV READ 0x1
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x10
+SIG atol SIGSEGV 8 0x0
+SIG atol SIGSEGV READ 0x100
+SIG atol SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0xff
+SIG atol SIGSEGV READ 0x1
+SIG atol SIGSEGV READ 0x64
+SIG atol SIGSEGV READ 0x7fffffff CONTROLLED
+SIG atol SIGSEGV READ 0x7fff CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x200
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x100
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x7fff CONTROLLED
+SIG atol SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 __memcmpeq argument2 _input_ptr 0
+SIG __memcmpeq SIGSEGV READ 0x42424242 CONTROLLED
+SIG __memcmpeq SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 __memcmpeq argument2 _input_ptr 0
+SIG __memcmpeq SIGSEGV READ 0x42424242 CONTROLLED
+SIG __memcmpeq SIGSEGV READ 0x10000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 __memcmpeq argument1 _input_ptr -1
+SIG __memcmpeq SIGSEGV READ 0x41414140 CONTROLLED
+SIG __memcmpeq SIGSEGV READ 0x100 CONTROLLED
+SIG __memcmpeq SIGSEGV READ 0x1000
+SIG __memcmpeq SIGSEGV 8 0x0
+SIG __memcmpeq SIGSEGV 8 0x0
+SIG __memcmpeq SIGSEGV READ 0x64
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 __memcmpeq argument1 _input_ptr -1
+SIG __memcmpeq SIGSEGV READ 0x41414140 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 __memcmpeq argument2 _input_ptr 0
+SIG __memcmpeq SIGSEGV READ 0x42424242 CONTROLLED
+SIG __memcmpeq SIGSEGV READ 0x64
+SIG __memcmpeq SIGSEGV READ 0x100
+SIG __memcmpeq SIGSEGV 8 0x0
+SIG __memcmpeq SIGSEGV 8 0x0 CONTROLLED
+SIG __memcmpeq SIGSEGV READ 0x78
+SIG __memcmpeq SIGSEGV READ 0x20
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 __memcmpeq argument2 _input_ptr 0
+SIG __memcmpeq SIGSEGV READ 0x42424242 CONTROLLED
+SIG __memcmpeq SIGSEGV 8 0x0
+SIG __memcmpeq SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 __memcmpeq argument2 _input_ptr 0
+SIG __memcmpeq SIGSEGV READ 0x42424242 CONTROLLED
+SIG __memcmpeq SIGSEGV READ 0x7fffffff CONTROLLED
+SIG __memcmpeq SIGSEGV READ 0x100
+SIG __memcmpeq SIGSEGV READ 0x1
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 __memcmpeq argument1 _input_ptr -1
+SIG __memcmpeq SIGSEGV READ 0x41414140 CONTROLLED
+SIG __memcmpeq SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 __memcmpeq argument2 _input_ptr 0
+SIG __memcmpeq SIGSEGV READ 0x42424242 CONTROLLED
+SIG __memcmpeq SIGSEGV 8 0x0
+SIG __memcmpeq SIGSEGV READ 0x200
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 __memcmpeq argument2 _input_ptr 0
+SIG __memcmpeq SIGSEGV READ 0x42424242 CONTROLLED
+SIG __memcmpeq SIGSEGV READ 0x100
+SIG __memcmpeq SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 __memcmpeq argument1 _input_ptr -1
+SIG __memcmpeq SIGSEGV READ 0x41414140 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 __memcmpeq argument2 _input_ptr 0
+SIG __memcmpeq SIGSEGV READ 0x42424242 CONTROLLED
+SIG __memcmpeq SIGSEGV READ 0xf8
+SIG __memcmpeq SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 __memcmpeq argument2 _input_ptr 0
+SIG __memcmpeq SIGSEGV READ 0x42424242 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 __memcmpeq argument2 _input_ptr 0
+SIG __memcmpeq SIGSEGV READ 0x42424242 CONTROLLED
+SIG __memcmpeq SIGSEGV READ 0x7ffffff8 CONTROLLED
+SIG __memcmpeq SIGSEGV READ 0x7fff CONTROLLED
+SIG __memcmpeq SIGSEGV READ 0x424242 CONTROLLED
+SIG __memcmpeq SIGSEGV READ 0x7ff8 CONTROLLED
+SIG __memcmpeq SIGSEGV READ 0x1 CONTROLLED
+SIG __memcmpeq SIGSEGV READ 0x10
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 __memcmpeq argument2 _input_ptr 0
+SIG __memcmpeq SIGSEGV READ 0x42424242 CONTROLLED
+SIG __memcmpeq SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 __memcmpeq argument1 _input_ptr -1
+SIG __memcmpeq SIGSEGV READ 0x41414140 CONTROLLED
+SIG __memcmpeq SIGSEGV READ 0x1
+SIG __memcmpeq SIGSEGV READ 0x7f CONTROLLED
+SIG __memcmpeq SIGSEGV READ 0x3e8
+SIG __memcmpeq SIGSEGV 8 0x0
+SIG __memcmpeq SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 __memcmpeq argument1 _input_ptr -1
+SIG __memcmpeq SIGSEGV READ 0x41414140 CONTROLLED
+SIG __memcmpeq SIGSEGV READ 0x7ff8 CONTROLLED
+SIG __memcmpeq SIGSEGV READ 0x7ffffff8 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strchr SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x10000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x100 CONTROLLED
+SIG strchr SIGSEGV READ 0x1000
+SIG strchr SIGSEGV 8 0x0
+SIG strchr SIGSEGV 8 0x0
+SIG strchr SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x100
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strchr SIGSEGV 8 0x0
+SIG strchr SIGSEGV 8 0x0 CONTROLLED
+SIG strchr SIGSEGV READ 0x78
+SIG strchr SIGSEGV READ 0x20
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strchr SIGSEGV READ 0xf8
+SIG strchr SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x10
+SIG strchr SIGSEGV 8 0x0
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strchr SIGSEGV READ 0x100
+SIG strchr SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0xf8
+SIG strchr SIGSEGV READ 0x0
+SIG strchr SIGSEGV READ 0x60
+SIG strchr SIGSEGV READ 0x7ffffff8 CONTROLLED
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strchr SIGSEGV READ 0x7ff8 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strchr SIGSEGV READ 0x200
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x100
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x7ff8 CONTROLLED
+SIG strchr SIGSEGV READ 0x7ffffff8 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0x10000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0x100 CONTROLLED
+SIG strrchr SIGSEGV READ 0x1000
+SIG strrchr SIGSEGV 8 0x0
+SIG strrchr SIGSEGV 8 0x0
+SIG strrchr SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0x100
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strrchr SIGSEGV 8 0x0
+SIG strrchr SIGSEGV 8 0x0 CONTROLLED
+SIG strrchr SIGSEGV READ 0x78
+SIG strrchr SIGSEGV READ 0x20
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strrchr SIGSEGV READ 0xf8
+SIG strrchr SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0x10
+SIG strrchr SIGSEGV 8 0x0
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x100
+SIG strrchr SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0xf8
+SIG strrchr SIGSEGV READ 0x0
+SIG strrchr SIGSEGV READ 0x60
+SIG strrchr SIGSEGV READ 0x7ffffff8 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x7ff8 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x200
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0x100
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0x7ff8 CONTROLLED
+SIG strrchr SIGSEGV READ 0x7ffffff8 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memchr argument1 _input_ptr -1
+SIG memchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG memchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG memchr SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memchr argument1 _input_ptr -1
+SIG memchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG memchr SIGSEGV READ 0x61001000 CONTROLLED
+SIG memchr SIGSEGV READ 0x10000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memchr argument1 _input_ptr -1
+SIG memchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG memchr SIGSEGV READ 0x100 CONTROLLED
+SIG memchr SIGSEGV READ 0x1000
+SIG memchr SIGSEGV 8 0x0
+SIG memchr SIGSEGV 8 0x0
+SIG memchr SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memchr argument1 _input_ptr -1
+SIG memchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG memchr SIGSEGV READ 0x100
+SIG memchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG memchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG memchr SIGSEGV 8 0x0
+SIG memchr SIGSEGV 8 0x0 CONTROLLED
+SIG memchr SIGSEGV READ 0x78
+SIG memchr SIGSEGV READ 0x20
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memchr argument1 _input_ptr -1
+SIG memchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG memchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG memchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG memchr SIGSEGV READ 0xf8
+SIG memchr SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memchr argument1 _input_ptr -1
+SIG memchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG memchr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memchr argument1 _input_ptr -1
+SIG memchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG memchr SIGSEGV READ 0x10
+SIG memchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG memchr SIGSEGV READ 0x100
+SIG memchr SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memchr argument1 _input_ptr -1
+SIG memchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG memchr SIGSEGV READ 0xf8
+SIG memchr SIGSEGV READ 0x0
+SIG memchr SIGSEGV READ 0x60
+SIG memchr SIGSEGV READ 0x61001000 CONTROLLED
+SIG memchr SIGSEGV READ 0x7ffffff8 CONTROLLED
+SIG memchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG memchr SIGSEGV READ 0x7ff8 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memchr argument1 _input_ptr -1
+SIG memchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG memchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG memchr SIGSEGV READ 0x200
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memchr argument1 _input_ptr -1
+SIG memchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG memchr SIGSEGV READ 0x100
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memchr argument1 _input_ptr -1
+SIG memchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG memchr SIGSEGV READ 0x61001000 CONTROLLED
+SIG memchr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memchr argument1 _input_ptr -1
+SIG memchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG memchr SIGSEGV READ 0x7ff8 CONTROLLED
+SIG memchr SIGSEGV READ 0x7ffffff8 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memcmp argument2 _input_ptr -2
+SIG memcmp SIGSEGV READ 0x42424240 CONTROLLED
+SIG memcmp SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memcmp argument2 _input_ptr -2
+SIG memcmp SIGSEGV READ 0x42424240 CONTROLLED
+SIG memcmp SIGSEGV READ 0x10000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memcmp argument1 _input_ptr -1
+SIG memcmp SIGSEGV READ 0x41414140 CONTROLLED
+SIG memcmp SIGSEGV READ 0x100 CONTROLLED
+SIG memcmp SIGSEGV READ 0x1000
+SIG memcmp SIGSEGV 8 0x0
+SIG memcmp SIGSEGV 8 0x0
+SIG memcmp SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memcmp argument1 _input_ptr -1
+SIG memcmp SIGSEGV READ 0x41414140 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memcmp argument2 _input_ptr -2
+SIG memcmp SIGSEGV READ 0x42424240 CONTROLLED
+SIG memcmp SIGSEGV READ 0x60
+SIG memcmp SIGSEGV READ 0x100
+SIG memcmp SIGSEGV 8 0x0
+SIG memcmp SIGSEGV 8 0x0 CONTROLLED
+SIG memcmp SIGSEGV READ 0x78
+SIG memcmp SIGSEGV READ 0x20
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memcmp argument2 _input_ptr -2
+SIG memcmp SIGSEGV READ 0x42424240 CONTROLLED
+SIG memcmp SIGSEGV READ 0xf8
+SIG memcmp SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memcmp argument2 _input_ptr -2
+SIG memcmp SIGSEGV READ 0x42424240 CONTROLLED
+SIG memcmp SIGSEGV READ 0x7ffffff8 CONTROLLED
+SIG memcmp SIGSEGV READ 0x100
+SIG memcmp SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memcmp argument1 _input_ptr -1
+SIG memcmp SIGSEGV READ 0x41414140 CONTROLLED
+SIG memcmp SIGSEGV READ 0x10
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memcmp argument2 _input_ptr -2
+SIG memcmp SIGSEGV READ 0x42424240 CONTROLLED
+SIG memcmp SIGSEGV 8 0x0
+SIG memcmp SIGSEGV READ 0x200
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memcmp argument2 _input_ptr -2
+SIG memcmp SIGSEGV READ 0x42424240 CONTROLLED
+SIG memcmp SIGSEGV READ 0x100
+SIG memcmp SIGSEGV READ 0x7ffffff8 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memcmp argument1 _input_ptr -1
+SIG memcmp SIGSEGV READ 0x41414140 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memcmp argument2 _input_ptr -2
+SIG memcmp SIGSEGV READ 0x42424240 CONTROLLED
+SIG memcmp SIGSEGV READ 0xf8
+SIG memcmp SIGSEGV READ 0x0
+SIG memcmp SIGSEGV READ 0x60
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memcmp argument2 _input_ptr -2
+SIG memcmp SIGSEGV READ 0x42424240 CONTROLLED
+SIG memcmp SIGSEGV READ 0x7ffffff8 CONTROLLED
+SIG memcmp SIGSEGV READ 0x7ff8 CONTROLLED
+SIG memcmp SIGSEGV READ 0x424240 CONTROLLED
+SIG memcmp SIGSEGV READ 0x7ff8 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memcmp argument1 _input_ptr -1
+SIG memcmp SIGSEGV READ 0x41414140 CONTROLLED
+SIG memcmp SIGSEGV READ 0x10
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memcmp argument2 _input_ptr -2
+SIG memcmp SIGSEGV READ 0x42424240 CONTROLLED
+SIG memcmp SIGSEGV READ 0x7ffffff8 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memcmp argument1 _input_ptr -1
+SIG memcmp SIGSEGV READ 0x41414140 CONTROLLED
+SIG memcmp SIGSEGV READ 0x0
+SIG memcmp SIGSEGV READ 0x78 CONTROLLED
+SIG memcmp SIGSEGV READ 0x3e8
+SIG memcmp SIGSEGV 8 0x0
+SIG memcmp SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memcmp argument1 _input_ptr -1
+SIG memcmp SIGSEGV READ 0x41414140 CONTROLLED
+SIG memcmp SIGSEGV READ 0x7ff8 CONTROLLED
+SIG memcmp SIGSEGV READ 0x7ffffff8 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG memcpy SIGSEGV WRITE 0x1
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG memcpy SIGSEGV WRITE 0x10000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memcpy SIGSEGV WRITE 0x100 CONTROLLED
+SIG memcpy SIGSEGV WRITE 0x1000
+SIG memcpy SIGSEGV 8 0x0
+SIG memcpy SIGSEGV READ 0x10000 CONTROLLED
+SIG memcpy SIGSEGV READ 0x64
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcpy SIGSEGV READ 0x64
+SIG memcpy SIGSEGV WRITE 0x100
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x6d000c00 CONTROLLED
+SIG memcpy SIGSEGV READ 0x0
+SIG memcpy SIGSEGV 8 0x0 CONTROLLED
+SIG memcpy SIGSEGV WRITE 0x7f
+SIG memcpy SIGSEGV WRITE 0x20
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memcpy SIGSEGV 8 0x0
+SIG memcpy SIGSEGV WRITE 0x1
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcpy SIGSEGV READ 0x7fffffff CONTROLLED
+SIG memcpy SIGSEGV READ 0x6d001000 CONTROLLED
+SIG memcpy SIGSEGV READ 0x100
+SIG memcpy SIGSEGV READ 0x0
+SIG memcpy SIGSEGV READ 0x62001000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memmove argument2 _input_ptr 0
+SIG memmove SIGSEGV READ 0x42424242 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG memmove SIGSEGV WRITE 0x1
+SIG memmove SIGSEGV READ 0x4241c240 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG memmove SIGSEGV WRITE 0x10000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memmove SIGSEGV READ 0x1c6ed9650
+SIG memmove SIGSEGV WRITE 0x100 CONTROLLED
+SIG memmove SIGSEGV WRITE 0x1000
+SIG memmove SIGSEGV 8 0x0
+SIG memmove SIGSEGV READ 0x10000 CONTROLLED
+SIG memmove SIGSEGV READ 0x64
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memmove argument2 _input_ptr 0
+SIG memmove SIGSEGV READ 0x42424242 CONTROLLED
+SIG memmove SIGSEGV READ 0x64
+SIG memmove SIGSEGV WRITE 0xfe
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memmove SIGSEGV READ 0xd0fffff0
+SIG memmove SIGSEGV READ 0x0
+SIG memmove SIGSEGV 8 0x0 CONTROLLED
+SIG memmove SIGSEGV WRITE 0x7f
+SIG memmove SIGSEGV WRITE 0x20
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memmove argument2 _input_ptr -129
+SIG memmove SIGSEGV READ 0x424241c1 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memmove SIGSEGV READ 0x7fff7ffc CONTROLLED
+SIG memmove SIGSEGV WRITE 0x1
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memmove argument2 _input_ptr 0
+SIG memmove SIGSEGV READ 0x42424242 CONTROLLED
+SIG memmove SIGSEGV READ 0x1c5ede550
+SIG memmove SIGSEGV READ 0x7fffffff CONTROLLED
+SIG memmove SIGSEGV READ 0x6d001000 CONTROLLED
+SIG memmove SIGSEGV WRITE 0x2bbdbc310
+SIG memmove SIGSEGV READ 0x0
+SIG memmove SIGSEGV READ 0x62001000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memmove SIGSEGV READ 0x1bfedf150
+SIG memmove SIGSEGV READ 0xddeda060
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memmove argument2 _input_ptr -2
+SIG memmove SIGSEGV READ 0x42424240 CONTROLLED
+SIG memmove SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memmove SIGSEGV READ 0x200
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memmove argument2 _input_ptr -2
+SIG memmove SIGSEGV READ 0x42424240 CONTROLLED
+SIG memmove SIGSEGV WRITE 0x100
+SIG memmove SIGSEGV READ 0x7ffffff0 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memmove SIGSEGV READ 0x1a02fb760
+SIG memmove SIGSEGV WRITE 0xff
+SIG memmove SIGSEGV READ 0x1bfedf150
+SIG memmove SIGSEGV WRITE 0x1
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memmove argument2 _input_ptr 0
+SIG memmove SIGSEGV READ 0x42424242 CONTROLLED
+SIG memmove SIGSEGV READ 0x1a02fb792
+SIG memmove SIGSEGV WRITE 0x7fffffff CONTROLLED
+SIG memmove SIGSEGV READ 0x7fff CONTROLLED
+SIG memmove SIGSEGV WRITE 0x1c4ede550
+SIG memmove SIGSEGV WRITE 0x7fff CONTROLLED
+SIG memmove SIGSEGV READ 0x1 CONTROLLED
+SIG memmove SIGSEGV 8 0x0
+SIG memmove SIGSEGV READ 0x1a02fb732
+SIG memmove SIGSEGV READ 0x7ffffff0 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memmove SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memmove argument3 _input_ptr 123
+SIG memmove SIGSEGV READ 0x434343be CONTROLLED
+SIG memmove SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG memmove SIGSEGV WRITE 0x1c4ede550
+SIG memmove SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memmove SIGSEGV WRITE 0x7fff CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x6d000c00 CONTROLLED
+SIG memmove SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG memset SIGSEGV WRITE 0x1
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG memset SIGSEGV WRITE 0x10000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memset SIGSEGV WRITE 0x100 CONTROLLED
+SIG memset SIGSEGV WRITE 0x1000
+SIG memset SIGSEGV 8 0x0
+SIG memset SIGSEGV 8 0x0
+SIG memset SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memset SIGSEGV WRITE 0x100
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6d000c00 CONTROLLED
+SIG memset SIGSEGV 8 0x0
+SIG memset SIGSEGV 8 0x0 CONTROLLED
+SIG memset SIGSEGV WRITE 0x7f
+SIG memset SIGSEGV WRITE 0x20
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memset SIGSEGV WRITE 0xff
+SIG memset SIGSEGV WRITE 0x1
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memset SIGSEGV WRITE 0x10
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memset SIGSEGV WRITE 0x100
+SIG memset SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memset SIGSEGV WRITE 0xff
+SIG memset SIGSEGV WRITE 0x1
+SIG memset SIGSEGV WRITE 0x64
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG memset SIGSEGV WRITE 0x7fffffff CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memset SIGSEGV WRITE 0x7fff CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memset SIGSEGV WRITE 0x200
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memset SIGSEGV WRITE 0x100
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memset SIGSEGV WRITE 0x7fff CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6d000c00 CONTROLLED
+SIG memset SIGSEGV WRITE 0x7fffffff CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcat argument1 _input_ptr -1
+SIG strcat SIGSEGV READ 0x41414140 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcat argument1 _output_ptr 0
+SIG strcat SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strcat SIGSEGV READ 0x67001000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcat argument1 _output_ptr 0
+SIG strcat SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strcat SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcat argument1 _input_ptr -1
+SIG strcat SIGSEGV READ 0x41414140 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcat argument1 _output_ptr 0
+SIG strcat SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strcat SIGSEGV READ 0x10000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcat argument1 _input_ptr -1
+SIG strcat SIGSEGV READ 0x41414140 CONTROLLED
+SIG strcat SIGSEGV READ 0x100 CONTROLLED
+SIG strcat SIGSEGV READ 0x1000
+SIG strcat SIGSEGV 8 0x0
+SIG strcat SIGSEGV 8 0x0
+SIG strcat SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcat argument1 _input_ptr -1
+SIG strcat SIGSEGV READ 0x41414140 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcat argument2 _input_ptr 0
+SIG strcat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcat SIGSEGV READ 0x64
+SIG strcat SIGSEGV READ 0x100
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcat argument1 _output_ptr 0
+SIG strcat SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strcat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strcat SIGSEGV READ 0x67001000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcat argument1 _output_ptr 0
+SIG strcat SIGSEGV WRITE 0x6d000c00 CONTROLLED
+SIG strcat SIGSEGV 8 0x0
+SIG strcat SIGSEGV 8 0x0 CONTROLLED
+SIG strcat SIGSEGV READ 0x78
+SIG strcat SIGSEGV READ 0x20
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcat argument1 _input_ptr -1
+SIG strcat SIGSEGV READ 0x41414140 CONTROLLED
+SIG strcat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strcat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strcat SIGSEGV READ 0xf8
+SIG strcat SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcat argument1 _input_ptr -1
+SIG strcat SIGSEGV READ 0x41414140 CONTROLLED
+SIG strcat SIGSEGV READ 0x7ffffff8 CONTROLLED
+SIG strcat SIGSEGV READ 0x100
+SIG strcat SIGSEGV READ 0x67001000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcat argument1 _input_ptr -1
+SIG strcat SIGSEGV READ 0x41414140 CONTROLLED
+SIG strcat SIGSEGV READ 0x10
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcat argument2 _input_ptr 0
+SIG strcat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcat SIGSEGV 8 0x0
+SIG strcat SIGSEGV 8 0x0
+SIG strcat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strcat SIGSEGV READ 0x200
+SIG strcat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strcat SIGSEGV READ 0x100
+SIG strcat SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcat argument1 _input_ptr -1
+SIG strcat SIGSEGV READ 0x41414140 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcat argument2 _input_ptr 0
+SIG strcat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcat SIGSEGV READ 0xf8
+SIG strcat SIGSEGV READ 0x0
+SIG strcat SIGSEGV READ 0x60
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcat argument2 _input_ptr 0
+SIG strcat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcat SIGSEGV READ 0x7ffffff8 CONTROLLED
+SIG strcat SIGSEGV READ 0x7ff8 CONTROLLED
+SIG strcat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strcat SIGSEGV READ 0x7ff8 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcat argument1 _input_ptr -1
+SIG strcat SIGSEGV READ 0x41414140 CONTROLLED
+SIG strcat SIGSEGV READ 0x10
+SIG strcat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strcat SIGSEGV READ 0x200
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcat argument1 _input_ptr -1
+SIG strcat SIGSEGV READ 0x41414140 CONTROLLED
+SIG strcat SIGSEGV READ 0x100
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcat argument1 _input_ptr -1
+SIG strcat SIGSEGV READ 0x41414140 CONTROLLED
+SIG strcat SIGSEGV READ 0x3e8
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcat argument1 _output_ptr 0
+SIG strcat SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strcat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strcat SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcat argument1 _input_ptr -1
+SIG strcat SIGSEGV READ 0x41414140 CONTROLLED
+SIG strcat SIGSEGV READ 0x7ff8 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcat argument1 _output_ptr 0
+SIG strcat SIGSEGV WRITE 0x6d000c00 CONTROLLED
+SIG strcat SIGSEGV READ 0x7ffffff8 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strchr SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x10000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x100 CONTROLLED
+SIG strchr SIGSEGV READ 0x1000
+SIG strchr SIGSEGV 8 0x0
+SIG strchr SIGSEGV 8 0x0
+SIG strchr SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x100
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strchr SIGSEGV 8 0x0
+SIG strchr SIGSEGV 8 0x0 CONTROLLED
+SIG strchr SIGSEGV READ 0x78
+SIG strchr SIGSEGV READ 0x20
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strchr SIGSEGV READ 0xf8
+SIG strchr SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x10
+SIG strchr SIGSEGV 8 0x0
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strchr SIGSEGV READ 0x100
+SIG strchr SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0xf8
+SIG strchr SIGSEGV READ 0x0
+SIG strchr SIGSEGV READ 0x60
+SIG strchr SIGSEGV READ 0x7ffffff8 CONTROLLED
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strchr SIGSEGV READ 0x7ff8 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strchr SIGSEGV READ 0x200
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x100
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x7ff8 CONTROLLED
+SIG strchr SIGSEGV READ 0x7ffffff8 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x1
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x10000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x100 CONTROLLED
+SIG strcmp SIGSEGV READ 0x1000
+SIG strcmp SIGSEGV 8 0x0
+SIG strcmp SIGSEGV 8 0x0
+SIG strcmp SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcmp argument2 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcmp SIGSEGV READ 0x64
+SIG strcmp SIGSEGV READ 0x100
+SIG strcmp SIGSEGV 8 0x0
+SIG strcmp SIGSEGV 8 0x0 CONTROLLED
+SIG strcmp SIGSEGV READ 0x7f
+SIG strcmp SIGSEGV READ 0x20
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0xff
+SIG strcmp SIGSEGV READ 0x1
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strcmp SIGSEGV READ 0x100
+SIG strcmp SIGSEGV READ 0x1
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x10
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcmp argument2 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcmp SIGSEGV 8 0x0
+SIG strcmp SIGSEGV 8 0x0
+SIG strcmp SIGSEGV READ 0x200
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcmp argument2 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcmp SIGSEGV READ 0x100
+SIG strcmp SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcmp argument2 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcmp SIGSEGV READ 0xff
+SIG strcmp SIGSEGV READ 0x1
+SIG strcmp SIGSEGV READ 0x64
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcmp argument2 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcmp SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strcmp SIGSEGV READ 0x7fff CONTROLLED
+SIG strcmp SIGSEGV READ 0x424242 CONTROLLED
+SIG strcmp SIGSEGV READ 0x7fff CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x10
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcmp argument2 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcmp SIGSEGV READ 0x200
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x100
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x3e8
+SIG strcmp SIGSEGV 8 0x0
+SIG strcmp SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x7fff CONTROLLED
+SIG strcmp SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x1
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x10000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x100 CONTROLLED
+SIG strcoll SIGSEGV READ 0x1000
+SIG strcoll SIGSEGV 8 0x0
+SIG strcoll SIGSEGV 8 0x0
+SIG strcoll SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcoll argument2 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcoll SIGSEGV READ 0x64
+SIG strcoll SIGSEGV READ 0x100
+SIG strcoll SIGSEGV 8 0x0
+SIG strcoll SIGSEGV 8 0x0 CONTROLLED
+SIG strcoll SIGSEGV READ 0x7f
+SIG strcoll SIGSEGV READ 0x20
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0xff
+SIG strcoll SIGSEGV READ 0x1
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strcoll SIGSEGV READ 0x100
+SIG strcoll SIGSEGV READ 0x1
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x10
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcoll argument2 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcoll SIGSEGV 8 0x0
+SIG strcoll SIGSEGV 8 0x0
+SIG strcoll SIGSEGV READ 0x200
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcoll argument2 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcoll SIGSEGV READ 0x100
+SIG strcoll SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcoll argument2 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcoll SIGSEGV READ 0xff
+SIG strcoll SIGSEGV READ 0x1
+SIG strcoll SIGSEGV READ 0x64
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcoll argument2 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcoll SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strcoll SIGSEGV READ 0x7fff CONTROLLED
+SIG strcoll SIGSEGV READ 0x424242 CONTROLLED
+SIG strcoll SIGSEGV READ 0x7fff CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x10
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcoll argument2 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcoll SIGSEGV READ 0x200
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x100
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x3e8
+SIG strcoll SIGSEGV 8 0x0
+SIG strcoll SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x7fff CONTROLLED
+SIG strcoll SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x1
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x10000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x100 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x1000
+SIG strcpy SIGSEGV 8 0x0
+SIG strcpy SIGSEGV READ 0x10000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x64
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcpy SIGSEGV READ 0x64
+SIG strcpy SIGSEGV WRITE 0x100
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x6d000c00 CONTROLLED
+SIG strcpy SIGSEGV READ 0x0
+SIG strcpy SIGSEGV 8 0x0 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x7f
+SIG strcpy SIGSEGV WRITE 0x20
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strcpy SIGSEGV 8 0x0
+SIG strcpy SIGSEGV WRITE 0x1
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcpy SIGSEGV READ 0x7ffffff8 CONTROLLED
+SIG strcpy SIGSEGV READ 0x100
+SIG strcpy SIGSEGV READ 0x1
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strcpy SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcpy SIGSEGV 8 0x0
+SIG strcpy SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x200
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x100
+SIG strcpy SIGSEGV READ 0x7ffffff8 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0xff
+SIG strcpy SIGSEGV WRITE 0x1
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x7fffffff CONTROLLED
+SIG strcpy SIGSEGV READ 0x7ff8 CONTROLLED
+SIG strcpy SIGSEGV READ 0x424242 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x7fff CONTROLLED
+SIG strcpy SIGSEGV READ 0x1 CONTROLLED
+SIG strcpy SIGSEGV READ 0x10
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcpy SIGSEGV READ 0x7ffffff8 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strcpy SIGSEGV READ 0x1
+SIG strcpy SIGSEGV READ 0x7f CONTROLLED
+SIG strcpy SIGSEGV READ 0x3e8
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strcpy SIGSEGV 8 0x0
+SIG strcpy SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x7fff CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x6d000c00 CONTROLLED
+SIG strcpy SIGSEGV READ 0x10
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x10000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcspn argument1 _input_ptr -1
+SIG strcspn SIGSEGV READ 0x41414140 CONTROLLED
+SIG strcspn SIGSEGV READ 0x100 CONTROLLED
+SIG strcspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strcspn SIGSEGV 8 0x0
+SIG strcspn SIGSEGV READ 0x10000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x64
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcspn argument1 _input_ptr -1
+SIG strcspn SIGSEGV READ 0x41414140 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x64
+SIG strcspn SIGSEGV READ 0x100
+SIG strcspn SIGSEGV READ 0x67001000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x0
+SIG strcspn SIGSEGV 8 0x0 CONTROLLED
+SIG strcspn SIGSEGV READ 0x70
+SIG strcspn SIGSEGV READ 0x20
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x67001000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x67001000 CONTROLLED
+SIG strcspn SIGSEGV 8 0x0
+SIG strcspn SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strcspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x100
+SIG strcspn SIGSEGV READ 0x1
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcspn argument1 _input_ptr -1
+SIG strcspn SIGSEGV READ 0x41414140 CONTROLLED
+SIG strcspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strcspn SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strcspn SIGSEGV 8 0x0
+SIG strcspn SIGSEGV READ 0x67001000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x200
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x100
+SIG strcspn SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcspn argument1 _input_ptr -1
+SIG strcspn SIGSEGV READ 0x41414140 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x7ffffff0 CONTROLLED
+SIG strcspn SIGSEGV READ 0x7fff CONTROLLED
+SIG strcspn SIGSEGV READ 0x424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x7ff0 CONTROLLED
+SIG strcspn SIGSEGV READ 0x1 CONTROLLED
+SIG strcspn SIGSEGV READ 0x10
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strcspn argument1 _input_ptr -1
+SIG strcspn SIGSEGV READ 0x41414140 CONTROLLED
+SIG strcspn SIGSEGV READ 0x1
+SIG strcspn SIGSEGV READ 0x7f CONTROLLED
+SIG strcspn SIGSEGV READ 0x3e8
+SIG strcspn SIGSEGV 8 0x0
+SIG strcspn SIGSEGV READ 0x0
+SIG strcspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x7ff0 CONTROLLED
+SIG strcspn SIGSEGV READ 0x10
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 __strdup argument1 _input_ptr -1
+SIG __strdup SIGSEGV READ 0x41414140 CONTROLLED
+SIG __strdup SIGSEGV READ 0x67001000 CONTROLLED
+SIG __strdup SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 __strdup argument1 _input_ptr -1
+SIG __strdup SIGSEGV READ 0x41414140 CONTROLLED
+SIG __strdup SIGSEGV READ 0x10000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 __strdup argument1 _input_ptr -1
+SIG __strdup SIGSEGV READ 0x41414140 CONTROLLED
+SIG __strdup SIGSEGV READ 0x100 CONTROLLED
+SIG __strdup SIGSEGV READ 0x1000
+SIG __strdup SIGSEGV 8 0x0
+SIG __strdup SIGSEGV 8 0x0
+SIG __strdup SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 __strdup argument1 _input_ptr -1
+SIG __strdup SIGSEGV READ 0x41414140 CONTROLLED
+SIG __strdup SIGSEGV READ 0x100
+SIG __strdup SIGSEGV READ 0x67001000 CONTROLLED
+SIG __strdup SIGSEGV READ 0x67001000 CONTROLLED
+SIG __strdup SIGSEGV 8 0x0
+SIG __strdup SIGSEGV 8 0x0 CONTROLLED
+SIG __strdup SIGSEGV READ 0x78
+SIG __strdup SIGSEGV READ 0x20
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 __strdup argument1 _input_ptr -1
+SIG __strdup SIGSEGV READ 0x41414140 CONTROLLED
+SIG __strdup SIGSEGV READ 0x67001000 CONTROLLED
+SIG __strdup SIGSEGV READ 0x67001000 CONTROLLED
+SIG __strdup SIGSEGV READ 0xf8
+SIG __strdup SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 __strdup argument1 _input_ptr -1
+SIG __strdup SIGSEGV READ 0x41414140 CONTROLLED
+SIG __strdup SIGSEGV READ 0x67001000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 __strdup argument1 _input_ptr -1
+SIG __strdup SIGSEGV READ 0x41414140 CONTROLLED
+SIG __strdup SIGSEGV READ 0x10
+SIG __strdup SIGSEGV 8 0x0
+SIG __strdup SIGSEGV READ 0x67001000 CONTROLLED
+SIG __strdup SIGSEGV READ 0x67001000 CONTROLLED
+SIG __strdup SIGSEGV READ 0x100
+SIG __strdup SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 __strdup argument1 _input_ptr -1
+SIG __strdup SIGSEGV READ 0x41414140 CONTROLLED
+SIG __strdup SIGSEGV READ 0xf8
+SIG __strdup SIGSEGV READ 0x0
+SIG __strdup SIGSEGV READ 0x60
+SIG __strdup SIGSEGV READ 0x7ffffff8 CONTROLLED
+SIG __strdup SIGSEGV READ 0x67001000 CONTROLLED
+SIG __strdup SIGSEGV READ 0x7ff8 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 __strdup argument1 _input_ptr -1
+SIG __strdup SIGSEGV READ 0x41414140 CONTROLLED
+SIG __strdup SIGSEGV READ 0x67001000 CONTROLLED
+SIG __strdup SIGSEGV READ 0x200
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 __strdup argument1 _input_ptr -1
+SIG __strdup SIGSEGV READ 0x41414140 CONTROLLED
+SIG __strdup SIGSEGV READ 0x100
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 __strdup argument1 _input_ptr -1
+SIG __strdup SIGSEGV READ 0x41414140 CONTROLLED
+SIG __strdup SIGSEGV READ 0x67001000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 __strdup argument1 _input_ptr -1
+SIG __strdup SIGSEGV READ 0x41414140 CONTROLLED
+SIG __strdup SIGSEGV READ 0x7ff8 CONTROLLED
+SIG __strdup SIGSEGV READ 0x7ffffff8 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strlen argument1 _input_ptr -1
+SIG strlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strlen SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strlen argument1 _input_ptr -1
+SIG strlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strlen SIGSEGV READ 0x10000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strlen argument1 _input_ptr -1
+SIG strlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strlen SIGSEGV READ 0x100 CONTROLLED
+SIG strlen SIGSEGV READ 0x1000
+SIG strlen SIGSEGV 8 0x0
+SIG strlen SIGSEGV 8 0x0
+SIG strlen SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strlen argument1 _input_ptr -1
+SIG strlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strlen SIGSEGV READ 0x100
+SIG strlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strlen SIGSEGV 8 0x0
+SIG strlen SIGSEGV 8 0x0 CONTROLLED
+SIG strlen SIGSEGV READ 0x78
+SIG strlen SIGSEGV READ 0x20
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strlen argument1 _input_ptr -1
+SIG strlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strlen SIGSEGV READ 0xf8
+SIG strlen SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strlen argument1 _input_ptr -1
+SIG strlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strlen SIGSEGV READ 0x67001000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strlen argument1 _input_ptr -1
+SIG strlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strlen SIGSEGV READ 0x10
+SIG strlen SIGSEGV 8 0x0
+SIG strlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strlen SIGSEGV READ 0x100
+SIG strlen SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strlen argument1 _input_ptr -1
+SIG strlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strlen SIGSEGV READ 0xf8
+SIG strlen SIGSEGV READ 0x0
+SIG strlen SIGSEGV READ 0x60
+SIG strlen SIGSEGV READ 0x7ffffff8 CONTROLLED
+SIG strlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strlen SIGSEGV READ 0x7ff8 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strlen argument1 _input_ptr -1
+SIG strlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strlen SIGSEGV READ 0x200
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strlen argument1 _input_ptr -1
+SIG strlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strlen SIGSEGV READ 0x100
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strlen argument1 _input_ptr -1
+SIG strlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strlen SIGSEGV READ 0x67001000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strlen argument1 _input_ptr -1
+SIG strlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strlen SIGSEGV READ 0x7ff8 CONTROLLED
+SIG strlen SIGSEGV READ 0x7ffffff8 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncat argument1 _input_ptr -1
+SIG strncat SIGSEGV READ 0x41414140 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncat argument1 _output_ptr 0
+SIG strncat SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strncat SIGSEGV READ 0x67001000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncat argument1 _output_ptr 33
+SIG strncat SIGSEGV WRITE 0x61000c21 CONTROLLED
+SIG strncat SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncat argument1 _input_ptr -1
+SIG strncat SIGSEGV READ 0x41414140 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncat argument1 _output_ptr 33
+SIG strncat SIGSEGV WRITE 0x61000c21 CONTROLLED
+SIG strncat SIGSEGV READ 0x10000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncat argument1 _input_ptr -1
+SIG strncat SIGSEGV READ 0x41414140 CONTROLLED
+SIG strncat SIGSEGV READ 0x100 CONTROLLED
+SIG strncat SIGSEGV READ 0x1000
+SIG strncat SIGSEGV 8 0x0
+SIG strncat SIGSEGV 8 0x0
+SIG strncat SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncat argument1 _input_ptr -1
+SIG strncat SIGSEGV READ 0x41414140 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncat argument2 _input_ptr -2
+SIG strncat SIGSEGV READ 0x42424240 CONTROLLED
+SIG strncat SIGSEGV READ 0x64
+SIG strncat SIGSEGV READ 0x100
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncat argument1 _output_ptr 0
+SIG strncat SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strncat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strncat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strncat SIGSEGV READ 0x68001000 CONTROLLED
+SIG strncat SIGSEGV 8 0x0
+SIG strncat SIGSEGV 8 0x0 CONTROLLED
+SIG strncat SIGSEGV READ 0x78
+SIG strncat SIGSEGV READ 0x20
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncat argument1 _input_ptr -1
+SIG strncat SIGSEGV READ 0x41414140 CONTROLLED
+SIG strncat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strncat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strncat SIGSEGV READ 0xf8
+SIG strncat SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncat argument1 _input_ptr -1
+SIG strncat SIGSEGV READ 0x41414140 CONTROLLED
+SIG strncat SIGSEGV READ 0x68001000 CONTROLLED
+SIG strncat SIGSEGV READ 0x7ffffff8 CONTROLLED
+SIG strncat SIGSEGV READ 0x100
+SIG strncat SIGSEGV READ 0x67001000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncat argument1 _input_ptr -1
+SIG strncat SIGSEGV READ 0x41414140 CONTROLLED
+SIG strncat SIGSEGV READ 0x68001000 CONTROLLED
+SIG strncat SIGSEGV READ 0x10
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncat argument2 _input_ptr 0
+SIG strncat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncat SIGSEGV 8 0x0
+SIG strncat SIGSEGV 8 0x0
+SIG strncat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strncat SIGSEGV READ 0x200
+SIG strncat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strncat SIGSEGV READ 0x100
+SIG strncat SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncat argument1 _input_ptr -1
+SIG strncat SIGSEGV READ 0x41414140 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncat argument2 _input_ptr 0
+SIG strncat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncat SIGSEGV READ 0xf8
+SIG strncat SIGSEGV READ 0x0
+SIG strncat SIGSEGV READ 0x60
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncat argument2 _input_ptr 0
+SIG strncat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncat SIGSEGV READ 0x7ffffff8 CONTROLLED
+SIG strncat SIGSEGV READ 0x7ff8 CONTROLLED
+SIG strncat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strncat SIGSEGV READ 0x7ff8 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncat argument1 _input_ptr -1
+SIG strncat SIGSEGV READ 0x41414140 CONTROLLED
+SIG strncat SIGSEGV READ 0x10
+SIG strncat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strncat SIGSEGV READ 0x200
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncat argument1 _input_ptr -1
+SIG strncat SIGSEGV READ 0x41414140 CONTROLLED
+SIG strncat SIGSEGV READ 0x100
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncat argument1 _input_ptr -1
+SIG strncat SIGSEGV READ 0x41414140 CONTROLLED
+SIG strncat SIGSEGV READ 0x3e8
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncat argument1 _output_ptr 11
+SIG strncat SIGSEGV WRITE 0x61000c0b CONTROLLED
+SIG strncat SIGSEGV READ 0x67001000 CONTROLLED
+SIG strncat SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncat argument1 _input_ptr -1
+SIG strncat SIGSEGV READ 0x41414140 CONTROLLED
+SIG strncat SIGSEGV READ 0x7ff8 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncat argument1 _output_ptr 20
+SIG strncat SIGSEGV WRITE 0x6d000c14 CONTROLLED
+SIG strncat SIGSEGV READ 0x7ffffff8 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x1
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x10000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x100 CONTROLLED
+SIG strncmp SIGSEGV READ 0x1000
+SIG strncmp SIGSEGV 8 0x0
+SIG strncmp SIGSEGV 8 0x0
+SIG strncmp SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncmp argument2 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncmp SIGSEGV READ 0x64
+SIG strncmp SIGSEGV READ 0x100
+SIG strncmp SIGSEGV 8 0x0
+SIG strncmp SIGSEGV 8 0x0 CONTROLLED
+SIG strncmp SIGSEGV READ 0x7f
+SIG strncmp SIGSEGV READ 0x20
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0xff
+SIG strncmp SIGSEGV READ 0x1
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strncmp SIGSEGV READ 0x100
+SIG strncmp SIGSEGV READ 0x1
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x10
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncmp argument2 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncmp SIGSEGV 8 0x0
+SIG strncmp SIGSEGV READ 0x200
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncmp argument2 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncmp SIGSEGV READ 0x100
+SIG strncmp SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncmp argument2 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncmp SIGSEGV READ 0xff
+SIG strncmp SIGSEGV READ 0x1
+SIG strncmp SIGSEGV READ 0x64
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncmp argument2 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncmp SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strncmp SIGSEGV READ 0x7fff CONTROLLED
+SIG strncmp SIGSEGV READ 0x424242 CONTROLLED
+SIG strncmp SIGSEGV READ 0x7fff CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x10
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncmp argument2 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncmp SIGSEGV READ 0x200
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x100
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x3e8
+SIG strncmp SIGSEGV 8 0x0
+SIG strncmp SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x7fff CONTROLLED
+SIG strncmp SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x1
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x10000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x100 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x1000
+SIG strncpy SIGSEGV 8 0x0
+SIG strncpy SIGSEGV READ 0x10000 CONTROLLED
+SIG strncpy SIGSEGV READ 0x64
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncpy SIGSEGV READ 0x64
+SIG strncpy SIGSEGV WRITE 0x100
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x6d000c00 CONTROLLED
+SIG strncpy SIGSEGV READ 0x0
+SIG strncpy SIGSEGV 8 0x0 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x7f
+SIG strncpy SIGSEGV WRITE 0x20
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strncpy SIGSEGV 8 0x0
+SIG strncpy SIGSEGV WRITE 0x1
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncpy SIGSEGV READ 0x7ffffff0 CONTROLLED
+SIG strncpy SIGSEGV READ 0x100
+SIG strncpy SIGSEGV READ 0x1
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strncpy SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncpy SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strncpy SIGSEGV READ 0x200
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x100
+SIG strncpy SIGSEGV READ 0x7ffffff0 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0xff
+SIG strncpy SIGSEGV WRITE 0x1
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x7fffffff CONTROLLED
+SIG strncpy SIGSEGV READ 0x7ff0 CONTROLLED
+SIG strncpy SIGSEGV READ 0x424242 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x7fff CONTROLLED
+SIG strncpy SIGSEGV READ 0x1 CONTROLLED
+SIG strncpy SIGSEGV READ 0x10
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncpy SIGSEGV READ 0x7ffffff0 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strncpy SIGSEGV READ 0x1
+SIG strncpy SIGSEGV READ 0x7f CONTROLLED
+SIG strncpy SIGSEGV READ 0x3e8
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strncpy SIGSEGV 8 0x0
+SIG strncpy SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x7fff CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x6d000c00 CONTROLLED
+SIG strncpy SIGSEGV READ 0x10
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x1
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x10000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x100 CONTROLLED
+SIG strnlen SIGSEGV READ 0x1000
+SIG strnlen SIGSEGV 8 0x0
+SIG strnlen SIGSEGV 8 0x0
+SIG strnlen SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x100
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strnlen SIGSEGV 8 0x0 CONTROLLED
+SIG strnlen SIGSEGV READ 0x7f
+SIG strnlen SIGSEGV READ 0x20
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strnlen SIGSEGV READ 0xff
+SIG strnlen SIGSEGV READ 0x1
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x10
+SIG strnlen SIGSEGV 8 0x0
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x100
+SIG strnlen SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0xff
+SIG strnlen SIGSEGV READ 0x1
+SIG strnlen SIGSEGV READ 0x64
+SIG strnlen SIGSEGV READ 0x7ffffff8 CONTROLLED
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x7ff8 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strnlen argument1 _input_ptr -1
+SIG strnlen SIGSEGV READ 0x41414140 CONTROLLED
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x200
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x100
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x67001000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x7ff8 CONTROLLED
+SIG strnlen SIGSEGV READ 0x7ffffff8 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x68001000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x10000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strpbrk argument1 _input_ptr -1
+SIG strpbrk SIGSEGV READ 0x41414140 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x100 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x68001000 CONTROLLED
+SIG strpbrk SIGSEGV 8 0x0
+SIG strpbrk SIGSEGV READ 0x10000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x64
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strpbrk argument1 _input_ptr -1
+SIG strpbrk SIGSEGV READ 0x41414140 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x64
+SIG strpbrk SIGSEGV READ 0x100
+SIG strpbrk SIGSEGV READ 0x67001000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x68001000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x68001000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x0
+SIG strpbrk SIGSEGV 8 0x0 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x70
+SIG strpbrk SIGSEGV READ 0x20
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x67001000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x67001000 CONTROLLED
+SIG strpbrk SIGSEGV 8 0x0
+SIG strpbrk SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x68001000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strpbrk SIGSEGV READ 0x68001000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x100
+SIG strpbrk SIGSEGV READ 0x1
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strpbrk argument1 _input_ptr -1
+SIG strpbrk SIGSEGV READ 0x41414140 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x68001000 CONTROLLED
+SIG strpbrk SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x68001000 CONTROLLED
+SIG strpbrk SIGSEGV 8 0x0
+SIG strpbrk SIGSEGV READ 0x67001000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x200
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x100
+SIG strpbrk SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strpbrk argument1 _input_ptr -1
+SIG strpbrk SIGSEGV READ 0x41414140 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x68001000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x7ffffff0 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x7fff CONTROLLED
+SIG strpbrk SIGSEGV READ 0x424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x7ff0 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x1 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x10
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strpbrk argument1 _input_ptr -1
+SIG strpbrk SIGSEGV READ 0x41414140 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x1
+SIG strpbrk SIGSEGV READ 0x7f CONTROLLED
+SIG strpbrk SIGSEGV READ 0x3e8
+SIG strpbrk SIGSEGV 8 0x0
+SIG strpbrk SIGSEGV READ 0x0
+SIG strpbrk SIGSEGV READ 0x68001000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x7ff0 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x10
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0x10000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0x100 CONTROLLED
+SIG strrchr SIGSEGV READ 0x1000
+SIG strrchr SIGSEGV 8 0x0
+SIG strrchr SIGSEGV 8 0x0
+SIG strrchr SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0x100
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strrchr SIGSEGV 8 0x0
+SIG strrchr SIGSEGV 8 0x0 CONTROLLED
+SIG strrchr SIGSEGV READ 0x78
+SIG strrchr SIGSEGV READ 0x20
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strrchr SIGSEGV READ 0xf8
+SIG strrchr SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0x10
+SIG strrchr SIGSEGV 8 0x0
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x100
+SIG strrchr SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0xf8
+SIG strrchr SIGSEGV READ 0x0
+SIG strrchr SIGSEGV READ 0x60
+SIG strrchr SIGSEGV READ 0x7ffffff8 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x7ff8 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x200
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0x100
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67001000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -1
+SIG strrchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strrchr SIGSEGV READ 0x7ff8 CONTROLLED
+SIG strrchr SIGSEGV READ 0x7ffffff8 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strspn SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x10000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strspn argument1 _input_ptr -1
+SIG strspn SIGSEGV READ 0x41414140 CONTROLLED
+SIG strspn SIGSEGV READ 0x100 CONTROLLED
+SIG strspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strspn SIGSEGV 8 0x0
+SIG strspn SIGSEGV READ 0x10000 CONTROLLED
+SIG strspn SIGSEGV READ 0x64
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strspn argument1 _input_ptr -1
+SIG strspn SIGSEGV READ 0x41414140 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x64
+SIG strspn SIGSEGV READ 0x100
+SIG strspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strspn SIGSEGV READ 0x0
+SIG strspn SIGSEGV 8 0x0 CONTROLLED
+SIG strspn SIGSEGV READ 0x70
+SIG strspn SIGSEGV READ 0x20
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV 8 0x0
+SIG strspn SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strspn SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strspn SIGSEGV READ 0x100
+SIG strspn SIGSEGV READ 0x1
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strspn argument1 _input_ptr -1
+SIG strspn SIGSEGV READ 0x41414140 CONTROLLED
+SIG strspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strspn SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strspn SIGSEGV 8 0x0
+SIG strspn SIGSEGV READ 0x200
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x100
+SIG strspn SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strspn argument1 _input_ptr -1
+SIG strspn SIGSEGV READ 0x41414140 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strspn SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x7ffffff0 CONTROLLED
+SIG strspn SIGSEGV READ 0x7fff CONTROLLED
+SIG strspn SIGSEGV READ 0x424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x7ff0 CONTROLLED
+SIG strspn SIGSEGV READ 0x1 CONTROLLED
+SIG strspn SIGSEGV READ 0x10
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strspn argument1 _input_ptr -1
+SIG strspn SIGSEGV READ 0x41414140 CONTROLLED
+SIG strspn SIGSEGV READ 0x1
+SIG strspn SIGSEGV READ 0x7f CONTROLLED
+SIG strspn SIGSEGV READ 0x3e8
+SIG strspn SIGSEGV 8 0x0
+SIG strspn SIGSEGV READ 0x0
+SIG strspn SIGSEGV READ 0x68001000 CONTROLLED
+SIG strspn SIGSEGV READ 0x7ff0 CONTROLLED
+SIG strspn SIGSEGV READ 0x10
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strstr SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x10000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strstr argument1 _input_ptr -1
+SIG strstr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strstr SIGSEGV READ 0x1000
+SIG strstr SIGSEGV 8 0x0
+SIG strstr SIGSEGV READ 0x10000 CONTROLLED
+SIG strstr SIGSEGV READ 0x64
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strstr argument1 _input_ptr -1
+SIG strstr SIGSEGV READ 0x41414140 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x64
+SIG strstr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strstr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strstr SIGSEGV READ 0x0
+SIG strstr SIGSEGV 8 0x0 CONTROLLED
+SIG strstr SIGSEGV READ 0x78
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strstr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strstr SIGSEGV 8 0x0
+SIG strstr SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strstr SIGSEGV READ 0x100
+SIG strstr SIGSEGV READ 0x1
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strstr argument1 _input_ptr -1
+SIG strstr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strstr SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV 8 0x0
+SIG strstr SIGSEGV 8 0x0
+SIG strstr SIGSEGV READ 0x67001000 CONTROLLED
+SIG strstr SIGSEGV READ 0x200
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x100
+SIG strstr SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0xf8
+SIG strstr SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x7ffffff8 CONTROLLED
+SIG strstr SIGSEGV READ 0x7fff CONTROLLED
+SIG strstr SIGSEGV READ 0x424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x7ff8 CONTROLLED
+SIG strstr SIGSEGV READ 0x1 CONTROLLED
+SIG strstr SIGSEGV READ 0x10
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strstr SIGSEGV READ 0x1
+SIG strstr SIGSEGV READ 0x7f CONTROLLED
+SIG strstr SIGSEGV READ 0x3e8
+SIG strstr SIGSEGV 8 0x0
+SIG strstr SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strstr argument1 _input_ptr -1
+SIG strstr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strstr SIGSEGV READ 0x7ff8 CONTROLLED
+SIG strstr SIGSEGV READ 0x10
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x62000c00 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtod SIGSEGV READ 0x1
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV READ 0x10000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV READ 0x100 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x62000c00 CONTROLLED
+SIG strtod SIGSEGV READ 0x1000
+SIG strtod SIGSEGV 8 0x0
+SIG strtod SIGSEGV 8 0x0
+SIG strtod SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x42424242 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x64
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x62000c00 CONTROLLED
+SIG strtod SIGSEGV READ 0x100
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x62000c00 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x68000000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtod SIGSEGV 8 0x0
+SIG strtod SIGSEGV 8 0x0 CONTROLLED
+SIG strtod SIGSEGV READ 0x7f
+SIG strtod SIGSEGV READ 0x20
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV READ 0xff
+SIG strtod SIGSEGV READ 0x1
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x7fffffff CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x6d000c00 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x100
+SIG strtod SIGSEGV WRITE 0x1
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x62000c00 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x62000c00 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtod SIGSEGV READ 0x10
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x42424242 CONTROLLED
+SIG strtod SIGSEGV 8 0x0
+SIG strtod SIGSEGV 8 0x0
+SIG strtod SIGSEGV WRITE 0x200
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x42424242 CONTROLLED
+SIG strtod SIGSEGV READ 0x100
+SIG strtod SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x42424242 CONTROLLED
+SIG strtod SIGSEGV READ 0xff
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x62000c00 CONTROLLED
+SIG strtod SIGSEGV READ 0x1
+SIG strtod SIGSEGV READ 0x64
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x42424242 CONTROLLED
+SIG strtod SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strtod SIGSEGV WRITE 0x7fff CONTROLLED
+SIG strtod SIGSEGV WRITE 0x424242 CONTROLLED
+SIG strtod SIGSEGV READ 0x7fff CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x10
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x42424242 CONTROLLED
+SIG strtod SIGSEGV READ 0x200
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV READ 0x100
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x3e8
+SIG strtod SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV READ 0x7fff CONTROLLED
+SIG strtod SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x68001000 CONTROLLED
+SIG strtok SIGSEGV READ 0x1
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x10000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x100 CONTROLLED
+SIG strtok SIGSEGV READ 0x1000
+SIG strtok SIGSEGV 8 0x0
+SIG strtok SIGSEGV 8 0x0
+SIG strtok SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242 CONTROLLED
+SIG strtok SIGSEGV READ 0x64
+SIG strtok SIGSEGV READ 0x100
+SIG strtok SIGSEGV READ 0x67001000 CONTROLLED
+SIG strtok SIGSEGV READ 0x68001000 CONTROLLED
+SIG strtok SIGSEGV 8 0x0
+SIG strtok SIGSEGV 8 0x0 CONTROLLED
+SIG strtok SIGSEGV READ 0x7f
+SIG strtok SIGSEGV READ 0x20
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x67001000 CONTROLLED
+SIG strtok SIGSEGV READ 0x67001000 CONTROLLED
+SIG strtok SIGSEGV READ 0xff
+SIG strtok SIGSEGV READ 0x1
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x68001000 CONTROLLED
+SIG strtok SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strtok SIGSEGV READ 0x68001000 CONTROLLED
+SIG strtok SIGSEGV READ 0x100
+SIG strtok SIGSEGV READ 0x1
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x68001000 CONTROLLED
+SIG strtok SIGSEGV READ 0x10
+SIG strtok SIGSEGV 8 0x0
+SIG strtok SIGSEGV 8 0x0
+SIG strtok SIGSEGV READ 0x67001000 CONTROLLED
+SIG strtok SIGSEGV READ 0x200
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242 CONTROLLED
+SIG strtok SIGSEGV READ 0x100
+SIG strtok SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242 CONTROLLED
+SIG strtok SIGSEGV READ 0xff
+SIG strtok SIGSEGV READ 0x1
+SIG strtok SIGSEGV READ 0x64
+SIG strtok SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strtok SIGSEGV READ 0x7fff CONTROLLED
+SIG strtok SIGSEGV READ 0x424242 CONTROLLED
+SIG strtok SIGSEGV READ 0x7fff CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x10
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242 CONTROLLED
+SIG strtok SIGSEGV READ 0x200
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x100
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x3e8
+SIG strtok SIGSEGV 8 0x0
+SIG strtok SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x7fff CONTROLLED
+SIG strtok SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x42424242 CONTROLLED
+SIG strtol SIGSEGV 8 0x0
+SIG strtol SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x42424242 CONTROLLED
+SIG strtoul SIGSEGV 8 0x0
+SIG strtoul SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr -2
+SIG strxfrm SIGSEGV READ 0x42424240 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x68001000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x1
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr -2
+SIG strxfrm SIGSEGV READ 0x42424240 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x10000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x100 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x68001000 CONTROLLED
+SIG strxfrm SIGSEGV 8 0x0
+SIG strxfrm SIGSEGV READ 0x10000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x60
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr -2
+SIG strxfrm SIGSEGV READ 0x42424240 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x60
+SIG strxfrm SIGSEGV WRITE 0x100
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x61000c00 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x68001000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x68001000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x0
+SIG strxfrm SIGSEGV 8 0x0 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x7f
+SIG strxfrm SIGSEGV WRITE 0x20
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr -2
+SIG strxfrm SIGSEGV READ 0x42424240 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strxfrm SIGSEGV 8 0x0
+SIG strxfrm SIGSEGV WRITE 0x1
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr -2
+SIG strxfrm SIGSEGV READ 0x42424240 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x68001000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x7ffffff8 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x68001000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x100
+SIG strxfrm SIGSEGV READ 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x68001000 CONTROLLED
+SIG strxfrm SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr -2
+SIG strxfrm SIGSEGV READ 0x42424240 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x68001000 CONTROLLED
+SIG strxfrm SIGSEGV 8 0x0
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x200
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr -2
+SIG strxfrm SIGSEGV READ 0x42424240 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x100
+SIG strxfrm SIGSEGV READ 0x7ffffff8 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr -2
+SIG strxfrm SIGSEGV READ 0x42424240 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x68001000 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x1
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr -2
+SIG strxfrm SIGSEGV READ 0x42424240 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr -2
+SIG strxfrm SIGSEGV READ 0x42424240 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x7fffffff CONTROLLED
+SIG strxfrm SIGSEGV READ 0x7ff8 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x424240 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x7fff CONTROLLED
+SIG strxfrm SIGSEGV READ 0x0
+SIG strxfrm SIGSEGV READ 0x10
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr -2
+SIG strxfrm SIGSEGV READ 0x42424240 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x7ffffff8 CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x0
+SIG strxfrm SIGSEGV READ 0x78 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x3e8
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x61000c00 CONTROLLED
+SIG strxfrm SIGSEGV 8 0x0
+SIG strxfrm SIGSEGV READ 0x0
+SIG strxfrm SIGSEGV READ 0x68001000 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x7fff CONTROLLED
+TAG /usr/lib/powerpc64-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x6d000c00 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x10

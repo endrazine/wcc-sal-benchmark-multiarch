@@ -1,0 +1,109 @@
+=== wsh SAL annotation benchmark (arm64 / OpenBSD / bsd) ===
+Date: Sat Dec 19 16:32:10 UTC 2026
+OS: OpenBSD
+Architecture: arm64
+Board: cfarm429
+Kernel: 8.0
+CPU: ARM Neoverse N1 r3p1
+libc: bsd /usr/lib/libc.so.104.0 -- OpenBSD libc (libc.so.104.0)
+Budget: 1h total, 112s per function (hard cap)
+Trials per function: 80 (seed 1234)
+Per-call timeout (WSH_TIMEOUT): 10s
+
+=== Results ===
+Total benchmark time: 3585s
+Total TAG entries:    510
+Total SIG records:    1766
+Unique functions:     30
+_input_ptr (read):    330
+_output_ptr (write):  180
+_exec_ptr (exec):     0
+
+Per-function breakdown:
+---
+  atof  argument1  _input_ptr
+  atoi  argument1  _input_ptr
+  atol  argument1  _input_ptr
+  bcmp  argument1  _input_ptr
+  bcmp  argument2  _input_ptr
+  memchr  argument1  _input_ptr
+  memcmp  argument1  _input_ptr
+  memcmp  argument2  _input_ptr
+  memcpy  argument1  _output_ptr
+  memcpy  argument2  _input_ptr
+  memmove  argument1  _output_ptr
+  memmove  argument2  _input_ptr
+  memmove  argument3  _input_ptr
+  memset  argument1  _output_ptr
+  strcat  argument1  _input_ptr
+  strcat  argument1  _output_ptr
+  strcat  argument2  _input_ptr
+  strchr  argument1  _input_ptr
+  strcmp  argument1  _input_ptr
+  strcmp  argument2  _input_ptr
+  strcoll  argument1  _input_ptr
+  strcoll  argument2  _input_ptr
+  strcpy  argument1  _output_ptr
+  strcpy  argument2  _input_ptr
+  strcspn  argument1  _input_ptr
+  strcspn  argument2  _input_ptr
+  strdup  argument1  _input_ptr
+  strlen  argument1  _input_ptr
+  strncat  argument1  _input_ptr
+  strncat  argument1  _output_ptr
+  strncat  argument2  _input_ptr
+  strncmp  argument1  _input_ptr
+  strncmp  argument2  _input_ptr
+  strncpy  argument1  _output_ptr
+  strncpy  argument2  _input_ptr
+  strnlen  argument1  _input_ptr
+  strpbrk  argument1  _input_ptr
+  strpbrk  argument2  _input_ptr
+  strrchr  argument1  _input_ptr
+  strspn  argument1  _input_ptr
+  strspn  argument2  _input_ptr
+  strstr  argument1  _input_ptr
+  strstr  argument2  _input_ptr
+  strtod  argument1  _input_ptr
+  strtod  argument2  _output_ptr
+  strtok  argument1  _input_ptr
+  strtok  argument2  _input_ptr
+  strtol  argument2  _output_ptr
+  strtoul  argument2  _output_ptr
+  strxfrm  argument1  _output_ptr
+  strxfrm  argument2  _input_ptr
+
+PASS: Both read and write faults detected -- signal handler is working!
+/home/endrazine/wcc-sal-benchmark-multiarch/sal_bench/stderr_atof.log
+/home/endrazine/wcc-sal-benchmark-multiarch/sal_bench/stderr_atoi.log
+/home/endrazine/wcc-sal-benchmark-multiarch/sal_bench/stderr_atol.log
+/home/endrazine/wcc-sal-benchmark-multiarch/sal_bench/stderr_bcmp.log
+/home/endrazine/wcc-sal-benchmark-multiarch/sal_bench/stderr_index.log
+/home/endrazine/wcc-sal-benchmark-multiarch/sal_bench/stderr_memchr.log
+/home/endrazine/wcc-sal-benchmark-multiarch/sal_bench/stderr_memcmp.log
+/home/endrazine/wcc-sal-benchmark-multiarch/sal_bench/stderr_memcpy.log
+/home/endrazine/wcc-sal-benchmark-multiarch/sal_bench/stderr_memmove.log
+/home/endrazine/wcc-sal-benchmark-multiarch/sal_bench/stderr_memset.log
+/home/endrazine/wcc-sal-benchmark-multiarch/sal_bench/stderr_rindex.log
+/home/endrazine/wcc-sal-benchmark-multiarch/sal_bench/stderr_strcat.log
+/home/endrazine/wcc-sal-benchmark-multiarch/sal_bench/stderr_strchr.log
+/home/endrazine/wcc-sal-benchmark-multiarch/sal_bench/stderr_strcmp.log
+/home/endrazine/wcc-sal-benchmark-multiarch/sal_bench/stderr_strcoll.log
+/home/endrazine/wcc-sal-benchmark-multiarch/sal_bench/stderr_strcpy.log
+/home/endrazine/wcc-sal-benchmark-multiarch/sal_bench/stderr_strcspn.log
+/home/endrazine/wcc-sal-benchmark-multiarch/sal_bench/stderr_strdup.log
+/home/endrazine/wcc-sal-benchmark-multiarch/sal_bench/stderr_strlen.log
+/home/endrazine/wcc-sal-benchmark-multiarch/sal_bench/stderr_strncat.log
+/home/endrazine/wcc-sal-benchmark-multiarch/sal_bench/stderr_strncmp.log
+/home/endrazine/wcc-sal-benchmark-multiarch/sal_bench/stderr_strncpy.log
+/home/endrazine/wcc-sal-benchmark-multiarch/sal_bench/stderr_strnlen.log
+/home/endrazine/wcc-sal-benchmark-multiarch/sal_bench/stderr_strpbrk.log
+/home/endrazine/wcc-sal-benchmark-multiarch/sal_bench/stderr_strrchr.log
+/home/endrazine/wcc-sal-benchmark-multiarch/sal_bench/stderr_strspn.log
+/home/endrazine/wcc-sal-benchmark-multiarch/sal_bench/stderr_strstr.log
+/home/endrazine/wcc-sal-benchmark-multiarch/sal_bench/stderr_strtod.log
+/home/endrazine/wcc-sal-benchmark-multiarch/sal_bench/stderr_strtok.log
+/home/endrazine/wcc-sal-benchmark-multiarch/sal_bench/stderr_strtol.log
+/home/endrazine/wcc-sal-benchmark-multiarch/sal_bench/stderr_strtoul.log
+/home/endrazine/wcc-sal-benchmark-multiarch/sal_bench/stderr_strxfrm.log
+NOTE: per-function stderr captured in stderr_*.log

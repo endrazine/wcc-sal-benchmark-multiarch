@@ -1,0 +1,39 @@
+# Campaign host list for run_campaign.sh  (copy to hosts.txt and edit).
+# Format:  <label>   <ssh-target>                 [remote-dir]
+# - label      : column name in the matrix (also passed as BOARD=)
+# - ssh-target : user@host as you'd type to ssh
+# - remote-dir : optional; defaults to wcc-sal-benchmark-multiarch
+#
+# Only hosts where wsh is already built (via wcc-installer, at ~/wcc-env/wsh)
+# will run. Run sequentially: ./run_campaign.sh
+#
+cfarm13  endrazine@cfarm13.cfarm.net
+cfarm14  endrazine@cfarm14.cfarm.net
+cfarm152  endrazine@cfarm152.cfarm.net
+cfarm191  endrazine@cfarm191.cfarm.net
+cfarm202  endrazine@cfarm202.cfarm.net
+cfarm220  endrazine@cfarm220.cfarm.net
+cfarm230  endrazine@cfarm230.cfarm.net
+cfarm231  endrazine@cfarm231.cfarm.net
+cfarm26  endrazine@cfarm26.cfarm.net
+cfarm27  endrazine@cfarm27.cfarm.net
+cfarm29  endrazine@cfarm29.cfarm.net
+cfarm30  endrazine@cfarm30.cfarm.net
+cfarm400  endrazine@cfarm400.cfarm.net
+cfarm427  endrazine@cfarm427.cfarm.net
+cfarm428  endrazine@cfarm428.cfarm.net
+cfarm429  endrazine@cfarm429.cfarm.net
+cfarm430  endrazine@cfarm430.cfarm.net
+cfarm436  endrazine@cfarm436.cfarm.net
+cfarm437  endrazine@cfarm437.cfarm.net
+cfarm439  endrazine@cfarm439.cfarm.net
+cfarm440  endrazine@cfarm440.cfarm.net
+cfarm94  endrazine@cfarm94.cfarm.net
+cfarm95  endrazine@cfarm95.cfarm.net
+cfarm431 endrazine@cfarm431.cfarm.net
+cfarm432 endrazine@cfarm432.cfarm.net
+cfarm240 endrazine@cfarm240.cfarm.net
+cfarm215 endrazine@cfarm215.cfarm.net
+cfarm216 endrazine@cfarm216.cfarm.net
+
+

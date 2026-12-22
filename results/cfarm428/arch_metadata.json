@@ -1,0 +1,16 @@
+{
+  "os": "NetBSD",
+  "architecture": "evbarm",
+  "board": "cfarm428",
+  "kernel": "10.1",
+  "cpu_isa": "pmull sha1 sha2 crc32 atomics fphp asimdhp asimdrdm lrcpc dcpop asimddp ssbs",
+  "libc_type": "bsd",
+  "libc_path": "/usr/lib/libc.so",
+  "libc_version": "NetBSD libc (libc.so)",
+  "seed": 1234,
+  "iterations": 80,
+  "perfunc_cap_s": 112,
+  "wsh_timeout_s": 10,
+  "timestamp": "2026-12-19T15:21:10Z",
+  "page_size": "4096"
+}

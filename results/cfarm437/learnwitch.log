@@ -1,0 +1,2243 @@
+TAG /lib/ld-musl-powerpc64le.so.1 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x10000 CONTROLLED
+SIG atof SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x20
+SIG atof SIGSEGV READ 0x20
+TAG /lib/ld-musl-powerpc64le.so.1 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x20
+SIG atof SIGSEGV 8 0x0
+SIG atof SIGSEGV READ 0x20 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x3e8
+SIG atof SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x200
+TAG /lib/ld-musl-powerpc64le.so.1 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG atof SIGSEGV READ 0xffff CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x424242 CONTROLLED
+SIG atof SIGSEGV READ 0x100
+TAG /lib/ld-musl-powerpc64le.so.1 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x10000 CONTROLLED
+SIG atoi SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x20
+SIG atoi SIGSEGV READ 0x20
+TAG /lib/ld-musl-powerpc64le.so.1 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x20
+SIG atoi SIGSEGV 8 0x0
+SIG atoi SIGSEGV READ 0x20 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x3e8
+SIG atoi SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x200
+TAG /lib/ld-musl-powerpc64le.so.1 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG atoi SIGSEGV READ 0xffff CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x424242 CONTROLLED
+SIG atoi SIGSEGV READ 0x100
+TAG /lib/ld-musl-powerpc64le.so.1 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x10000 CONTROLLED
+SIG atol SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x20
+SIG atol SIGSEGV READ 0x20
+TAG /lib/ld-musl-powerpc64le.so.1 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x20
+SIG atol SIGSEGV 8 0x0
+SIG atol SIGSEGV READ 0x20 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x3e8
+SIG atol SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x200
+TAG /lib/ld-musl-powerpc64le.so.1 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG atol SIGSEGV READ 0xffff CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x424242 CONTROLLED
+SIG atol SIGSEGV READ 0x100
+TAG /lib/ld-musl-powerpc64le.so.1 bcmp argument1 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG bcmp SIGSEGV READ 0x10 CONTROLLED
+SIG bcmp SIGSEGV READ 0xffff CONTROLLED
+SIG bcmp SIGSEGV READ 0x424242 CONTROLLED
+SIG bcmp SIGSEGV READ 0x200
+SIG bcmp SIGSEGV READ 0x1
+SIG bcmp SIGSEGV READ 0x8000 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 bcmp argument1 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG bcmp SIGSEGV READ 0x10000 CONTROLLED
+SIG bcmp SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 bcmp argument1 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG bcmp SIGSEGV READ 0x64
+SIG bcmp SIGSEGV READ 0x10000 CONTROLLED
+SIG bcmp SIGSEGV READ 0x10000 CONTROLLED
+SIG bcmp SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 bcmp argument1 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG bcmp SIGSEGV READ 0x20
+TAG /lib/ld-musl-powerpc64le.so.1 bcmp argument2 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG bcmp SIGSEGV READ 0x20
+SIG bcmp SIGSEGV READ 0x80
+SIG bcmp SIGSEGV READ 0x400
+TAG /lib/ld-musl-powerpc64le.so.1 bcmp argument1 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG bcmp SIGSEGV READ 0x20
+SIG bcmp SIGSEGV 8 0x0
+SIG bcmp SIGSEGV READ 0x20 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 bcmp argument1 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG bcmp SIGSEGV READ 0x10
+SIG bcmp SIGSEGV READ 0x3e8
+SIG bcmp SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 bcmp argument1 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG bcmp SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 bcmp argument1 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 bcmp argument1 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG bcmp SIGSEGV READ 0x1 CONTROLLED
+SIG bcmp SIGSEGV READ 0x8000 CONTROLLED
+SIG bcmp SIGSEGV READ 0x424242 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 bcmp argument2 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG bcmp SIGSEGV 8 0x0
+SIG bcmp SIGSEGV 8 0x0
+SIG bcmp SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 bcmp argument1 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG bcmp SIGSEGV READ 0x8000 CONTROLLED
+SIG bcmp SIGSEGV READ 0xff
+SIG bcmp SIGSEGV READ 0x200
+TAG /lib/ld-musl-powerpc64le.so.1 bcmp argument1 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG bcmp SIGSEGV READ 0x424242 CONTROLLED
+SIG bcmp SIGSEGV READ 0xffff CONTROLLED
+SIG bcmp SIGSEGV READ 0x1000
+SIG bcmp SIGSEGV READ 0x400
+SIG bcmp SIGSEGV READ 0x424242 CONTROLLED
+SIG bcmp SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG bcmp SIGSEGV READ 0x3e8 CONTROLLED
+SIG bcmp SIGSEGV READ 0xffff CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 bcmp argument1 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG bcmp SIGSEGV READ 0x64
+SIG bcmp SIGSEGV READ 0x424242 CONTROLLED
+SIG bcmp SIGSEGV READ 0x100
+SIG bcmp SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 index argument1 _input_ptr 0
+SIG index SIGSEGV READ 0x41414141 CONTROLLED
+SIG index SIGSEGV READ 0x67010000
+SIG index SIGSEGV READ 0x67010000
+SIG index SIGSEGV READ 0x67010000
+TAG /lib/ld-musl-powerpc64le.so.1 index argument1 _input_ptr 0
+SIG index SIGSEGV READ 0x41414141 CONTROLLED
+SIG index SIGSEGV READ 0x10000 CONTROLLED
+SIG index SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 index argument1 _input_ptr 0
+SIG index SIGSEGV READ 0x41414141 CONTROLLED
+SIG index SIGSEGV READ 0x67010000
+SIG index SIGSEGV READ 0x67010000
+SIG index SIGSEGV READ 0x67010000
+SIG index SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 index argument1 _input_ptr 0
+SIG index SIGSEGV READ 0x41414141 CONTROLLED
+SIG index SIGSEGV READ 0x20
+SIG index SIGSEGV READ 0x20
+SIG index SIGSEGV READ 0x67010000
+TAG /lib/ld-musl-powerpc64le.so.1 index argument1 _input_ptr 0
+SIG index SIGSEGV READ 0x41414141 CONTROLLED
+SIG index SIGSEGV READ 0x20
+SIG index SIGSEGV 8 0x0
+SIG index SIGSEGV READ 0x20 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 index argument1 _input_ptr 0
+SIG index SIGSEGV READ 0x41414141 CONTROLLED
+SIG index SIGSEGV READ 0x3e8
+SIG index SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 index argument1 _input_ptr 0
+SIG index SIGSEGV READ 0x41414141 CONTROLLED
+SIG index SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 index argument1 _input_ptr 0
+SIG index SIGSEGV READ 0x41414141 CONTROLLED
+SIG index SIGSEGV READ 0x67010000
+TAG /lib/ld-musl-powerpc64le.so.1 index argument1 _input_ptr 0
+SIG index SIGSEGV READ 0x41414141 CONTROLLED
+SIG index SIGSEGV READ 0x67010000
+SIG index SIGSEGV READ 0x67010000
+SIG index SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 index argument1 _input_ptr 0
+SIG index SIGSEGV READ 0x41414141 CONTROLLED
+SIG index SIGSEGV READ 0x67010000
+SIG index SIGSEGV READ 0x67010000
+SIG index SIGSEGV READ 0x200
+TAG /lib/ld-musl-powerpc64le.so.1 index argument1 _input_ptr 0
+SIG index SIGSEGV READ 0x41414141 CONTROLLED
+SIG index SIGSEGV READ 0x67010000
+SIG index SIGSEGV READ 0x67010000
+SIG index SIGSEGV READ 0x67010000
+SIG index SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG index SIGSEGV READ 0xffff CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 index argument1 _input_ptr 0
+SIG index SIGSEGV READ 0x41414141 CONTROLLED
+SIG index SIGSEGV READ 0x67010000
+SIG index SIGSEGV READ 0x424242 CONTROLLED
+SIG index SIGSEGV READ 0x100
+TAG /lib/ld-musl-powerpc64le.so.1 rindex argument1 _input_ptr 0
+SIG rindex SIGSEGV READ 0x41414141 CONTROLLED
+SIG rindex SIGSEGV READ 0x67010000
+SIG rindex SIGSEGV READ 0x67010000
+SIG rindex SIGSEGV READ 0x67010000
+TAG /lib/ld-musl-powerpc64le.so.1 rindex argument1 _input_ptr 0
+SIG rindex SIGSEGV READ 0x41414141 CONTROLLED
+SIG rindex SIGSEGV READ 0x10000 CONTROLLED
+SIG rindex SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 rindex argument1 _input_ptr 0
+SIG rindex SIGSEGV READ 0x41414141 CONTROLLED
+SIG rindex SIGSEGV READ 0x67010000
+SIG rindex SIGSEGV READ 0x67010000
+SIG rindex SIGSEGV READ 0x67010000
+SIG rindex SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 rindex argument1 _input_ptr 0
+SIG rindex SIGSEGV READ 0x41414141 CONTROLLED
+SIG rindex SIGSEGV READ 0x20
+SIG rindex SIGSEGV READ 0x20
+SIG rindex SIGSEGV READ 0x67010000
+TAG /lib/ld-musl-powerpc64le.so.1 rindex argument1 _input_ptr 0
+SIG rindex SIGSEGV READ 0x41414141 CONTROLLED
+SIG rindex SIGSEGV READ 0x20
+SIG rindex SIGSEGV 8 0x0
+SIG rindex SIGSEGV READ 0x20 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 rindex argument1 _input_ptr 0
+SIG rindex SIGSEGV READ 0x41414141 CONTROLLED
+SIG rindex SIGSEGV READ 0x3e8
+SIG rindex SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 rindex argument1 _input_ptr 0
+SIG rindex SIGSEGV READ 0x41414141 CONTROLLED
+SIG rindex SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 rindex argument1 _input_ptr 0
+SIG rindex SIGSEGV READ 0x41414141 CONTROLLED
+SIG rindex SIGSEGV READ 0x67010000
+TAG /lib/ld-musl-powerpc64le.so.1 rindex argument1 _input_ptr 0
+SIG rindex SIGSEGV READ 0x41414141 CONTROLLED
+SIG rindex SIGSEGV READ 0x67010000
+SIG rindex SIGSEGV READ 0x67010000
+SIG rindex SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 rindex argument1 _input_ptr 0
+SIG rindex SIGSEGV READ 0x41414141 CONTROLLED
+SIG rindex SIGSEGV READ 0x67010000
+SIG rindex SIGSEGV READ 0x67010000
+SIG rindex SIGSEGV READ 0x200
+TAG /lib/ld-musl-powerpc64le.so.1 rindex argument1 _input_ptr 0
+SIG rindex SIGSEGV READ 0x41414141 CONTROLLED
+SIG rindex SIGSEGV READ 0x67010000
+SIG rindex SIGSEGV READ 0x67010000
+SIG rindex SIGSEGV READ 0x67010000
+SIG rindex SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG rindex SIGSEGV READ 0xffff CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 rindex argument1 _input_ptr 0
+SIG rindex SIGSEGV READ 0x41414141 CONTROLLED
+SIG rindex SIGSEGV READ 0x67010000
+SIG rindex SIGSEGV READ 0x424242 CONTROLLED
+SIG rindex SIGSEGV READ 0x100
+TAG /lib/ld-musl-powerpc64le.so.1 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV READ 0x67010000
+SIG memchr SIGSEGV READ 0x67010000
+SIG memchr SIGSEGV READ 0x67010000
+TAG /lib/ld-musl-powerpc64le.so.1 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV READ 0x10000 CONTROLLED
+SIG memchr SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV READ 0x67010000
+SIG memchr SIGSEGV READ 0x67010000
+SIG memchr SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV READ 0x20
+SIG memchr SIGSEGV READ 0x20
+SIG memchr SIGSEGV READ 0x61010000 CONTROLLED
+SIG memchr SIGSEGV READ 0x67010000
+TAG /lib/ld-musl-powerpc64le.so.1 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV READ 0x20
+SIG memchr SIGSEGV 8 0x0
+SIG memchr SIGSEGV READ 0x20 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV READ 0x3e8
+SIG memchr SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV READ 0x67010000
+SIG memchr SIGSEGV READ 0x61010000 CONTROLLED
+SIG memchr SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV READ 0x67010000
+SIG memchr SIGSEGV READ 0x67010000
+SIG memchr SIGSEGV READ 0x200
+TAG /lib/ld-musl-powerpc64le.so.1 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV READ 0x67010000
+SIG memchr SIGSEGV READ 0x61010000 CONTROLLED
+SIG memchr SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG memchr SIGSEGV READ 0xffff CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV READ 0x67010000
+SIG memchr SIGSEGV READ 0x424242 CONTROLLED
+SIG memchr SIGSEGV READ 0x100
+TAG /lib/ld-musl-powerpc64le.so.1 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x10 CONTROLLED
+SIG memcmp SIGSEGV READ 0xffff CONTROLLED
+SIG memcmp SIGSEGV READ 0x424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x200
+SIG memcmp SIGSEGV READ 0x1
+SIG memcmp SIGSEGV READ 0x8000 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x10000 CONTROLLED
+SIG memcmp SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x64
+SIG memcmp SIGSEGV READ 0x10000 CONTROLLED
+SIG memcmp SIGSEGV READ 0x10000 CONTROLLED
+SIG memcmp SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x20
+TAG /lib/ld-musl-powerpc64le.so.1 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x20
+SIG memcmp SIGSEGV READ 0x80
+SIG memcmp SIGSEGV READ 0x400
+TAG /lib/ld-musl-powerpc64le.so.1 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x20
+SIG memcmp SIGSEGV 8 0x0
+SIG memcmp SIGSEGV READ 0x20 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x10
+SIG memcmp SIGSEGV READ 0x3e8
+SIG memcmp SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x1 CONTROLLED
+SIG memcmp SIGSEGV READ 0x8000 CONTROLLED
+SIG memcmp SIGSEGV READ 0x424242 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV 8 0x0
+SIG memcmp SIGSEGV 8 0x0
+SIG memcmp SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x8000 CONTROLLED
+SIG memcmp SIGSEGV READ 0xff
+SIG memcmp SIGSEGV READ 0x200
+TAG /lib/ld-musl-powerpc64le.so.1 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0xffff CONTROLLED
+SIG memcmp SIGSEGV READ 0x1000
+SIG memcmp SIGSEGV READ 0x400
+SIG memcmp SIGSEGV READ 0x424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG memcmp SIGSEGV READ 0x3e8 CONTROLLED
+SIG memcmp SIGSEGV READ 0xffff CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x64
+SIG memcmp SIGSEGV READ 0x424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x100
+SIG memcmp SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x6100fc00 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memcpy SIGSEGV READ 0x20 CONTROLLED
+SIG memcpy SIGSEGV READ 0xffff CONTROLLED
+SIG memcpy SIGSEGV READ 0x424242 CONTROLLED
+SIG memcpy SIGSEGV READ 0x210
+SIG memcpy SIGSEGV READ 0x1
+SIG memcpy SIGSEGV READ 0x8000 CONTROLLED
+SIG memcpy SIGSEGV READ 0xff CONTROLLED
+SIG memcpy SIGSEGV 8 0x0 CONTROLLED
+SIG memcpy SIGSEGV READ 0x3e8
+SIG memcpy SIGSEGV 8 0x0
+SIG memcpy SIGSEGV READ 0x64
+TAG /lib/ld-musl-powerpc64le.so.1 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memcpy SIGSEGV READ 0x10010 CONTROLLED
+SIG memcpy SIGSEGV READ 0x10010 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memcpy SIGSEGV 8 0x0
+SIG memcpy SIGSEGV READ 0xff CONTROLLED
+SIG memcpy SIGSEGV READ 0xff
+TAG /lib/ld-musl-powerpc64le.so.1 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcpy SIGSEGV WRITE 0x20
+SIG memcpy SIGSEGV READ 0x90
+TAG /lib/ld-musl-powerpc64le.so.1 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memcpy SIGSEGV READ 0x410
+TAG /lib/ld-musl-powerpc64le.so.1 memcpy argument1 _output_ptr 2
+SIG memcpy SIGSEGV WRITE 0x41414143 CONTROLLED
+SIG memcpy SIGSEGV WRITE 0x20
+SIG memcpy SIGSEGV 8 0x0
+SIG memcpy SIGSEGV WRITE 0x20 CONTROLLED
+SIG memcpy SIGSEGV READ 0x200
+SIG memcpy SIGSEGV READ 0x20
+TAG /lib/ld-musl-powerpc64le.so.1 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcpy SIGSEGV READ 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 memcpy argument1 _output_ptr 2
+SIG memcpy SIGSEGV WRITE 0x41414143 CONTROLLED
+SIG memcpy SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memcpy SIGSEGV WRITE 0x7fff8ba00000 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 memcpy argument1 _output_ptr 2
+SIG memcpy SIGSEGV WRITE 0x41414143 CONTROLLED
+SIG memcpy SIGSEGV READ 0x1 CONTROLLED
+SIG memcpy SIGSEGV READ 0x8010 CONTROLLED
+SIG memcpy SIGSEGV READ 0x424242 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x6100fc00 CONTROLLED
+SIG memcpy SIGSEGV 8 0x0
+SIG memcpy SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 memmove argument2 _input_ptr 0
+SIG memmove SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x6100fc00 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memmove SIGSEGV READ 0x20 CONTROLLED
+SIG memmove SIGSEGV READ 0xffff CONTROLLED
+SIG memmove SIGSEGV READ 0x7fffb9564979
+SIG memmove SIGSEGV READ 0x210
+SIG memmove SIGSEGV READ 0x80001c1502f0
+SIG memmove SIGSEGV WRITE 0xcfffffff
+SIG memmove SIGSEGV 8 0x0
+SIG memmove SIGSEGV READ 0xff CONTROLLED
+SIG memmove SIGSEGV 8 0x0 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 memmove argument3 _input_ptr 999
+SIG memmove SIGSEGV READ 0x4343472a CONTROLLED
+SIG memmove SIGSEGV 8 0x0
+SIG memmove SIGSEGV READ 0x64
+SIG memmove SIGSEGV READ 0xa5443f42
+SIG memmove SIGSEGV WRITE 0xffff72287288
+SIG memmove SIGSEGV WRITE 0x80001f5b2230
+TAG /lib/ld-musl-powerpc64le.so.1 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memmove SIGSEGV 8 0x0
+SIG memmove SIGSEGV READ 0xff CONTROLLED
+SIG memmove SIGSEGV READ 0xff
+TAG /lib/ld-musl-powerpc64le.so.1 memmove argument2 _input_ptr 0
+SIG memmove SIGSEGV READ 0x42424242 CONTROLLED
+SIG memmove SIGSEGV WRITE 0x20
+SIG memmove SIGSEGV READ 0x90
+SIG memmove SIGSEGV READ 0xc501f7f8
+SIG memmove SIGSEGV WRITE 0xffff722852d8
+TAG /lib/ld-musl-powerpc64le.so.1 memmove argument1 _output_ptr 2
+SIG memmove SIGSEGV WRITE 0x41414143 CONTROLLED
+SIG memmove SIGSEGV WRITE 0x20
+SIG memmove SIGSEGV 8 0x0
+SIG memmove SIGSEGV WRITE 0x20 CONTROLLED
+SIG memmove SIGSEGV WRITE 0x7ffffa557ac8
+SIG memmove SIGSEGV READ 0x20
+TAG /lib/ld-musl-powerpc64le.so.1 memmove argument2 _input_ptr 0
+SIG memmove SIGSEGV READ 0x42424242 CONTROLLED
+SIG memmove SIGSEGV READ 0xffff CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memmove SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 memmove argument2 _input_ptr 0
+SIG memmove SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memmove SIGSEGV READ 0x68010010
+TAG /lib/ld-musl-powerpc64le.so.1 memmove argument1 _output_ptr 2
+SIG memmove SIGSEGV WRITE 0x41414143 CONTROLLED
+SIG memmove SIGSEGV READ 0x1 CONTROLLED
+SIG memmove SIGSEGV READ 0x6d017bf8 CONTROLLED
+SIG memmove SIGSEGV READ 0x7fffb9567bc9
+SIG memmove SIGSEGV READ 0x7ffffb567bc9
+TAG /lib/ld-musl-powerpc64le.so.1 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x6100fc00 CONTROLLED
+SIG memmove SIGSEGV 8 0x0
+SIG memmove SIGSEGV 8 0x0
+SIG memmove SIGSEGV READ 0xffff716f5c48
+SIG memmove SIGSEGV READ 0xffff7224e548
+SIG memmove SIGSEGV READ 0x5c00fcf9
+SIG memmove SIGSEGV READ 0x30
+TAG /lib/ld-musl-powerpc64le.so.1 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memmove SIGSEGV READ 0x80001b153580
+SIG memmove SIGSEGV WRITE 0xffff72287288
+SIG memmove SIGSEGV WRITE 0x800020141957
+SIG memmove SIGSEGV READ 0x7e
+TAG /lib/ld-musl-powerpc64le.so.1 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memmove SIGSEGV READ 0x424242 CONTROLLED
+SIG memmove SIGSEGV READ 0xffff CONTROLLED
+SIG memmove SIGSEGV READ 0x1000
+SIG memmove SIGSEGV WRITE 0x800020143980
+TAG /lib/ld-musl-powerpc64le.so.1 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6100fc00 CONTROLLED
+SIG memset SIGSEGV WRITE 0xffff5222728f
+TAG /lib/ld-musl-powerpc64le.so.1 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memset SIGSEGV WRITE 0xffff5222728f
+SIG memset SIGSEGV WRITE 0x7fffa9537b49
+SIG memset SIGSEGV WRITE 0x7fffec547c4a
+TAG /lib/ld-musl-powerpc64le.so.1 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memset SIGSEGV WRITE 0xffff5164627f
+TAG /lib/ld-musl-powerpc64le.so.1 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6100fc00 CONTROLLED
+SIG memset SIGSEGV WRITE 0x80000c123507
+TAG /lib/ld-musl-powerpc64le.so.1 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memset SIGSEGV WRITE 0x7fffa2531e81
+TAG /lib/ld-musl-powerpc64le.so.1 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memset SIGSEGV WRITE 0x10000 CONTROLLED
+SIG memset SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memset SIGSEGV WRITE 0xffff5222728f
+TAG /lib/ld-musl-powerpc64le.so.1 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memset SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memset SIGSEGV WRITE 0x20
+TAG /lib/ld-musl-powerpc64le.so.1 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6100fc00 CONTROLLED
+SIG memset SIGSEGV WRITE 0x20
+TAG /lib/ld-musl-powerpc64le.so.1 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6100fc00 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memset SIGSEGV WRITE 0xffff522252df
+TAG /lib/ld-musl-powerpc64le.so.1 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memset SIGSEGV WRITE 0xffff5222728f
+SIG memset SIGSEGV WRITE 0x20
+SIG memset SIGSEGV 8 0x0
+SIG memset SIGSEGV WRITE 0x20 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memset SIGSEGV WRITE 0x3e8
+SIG memset SIGSEGV WRITE 0x7fff CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memset SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memset SIGSEGV WRITE 0x7fffeb9aef3a
+TAG /lib/ld-musl-powerpc64le.so.1 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memset SIGSEGV WRITE 0xffff5222728f
+SIG memset SIGSEGV WRITE 0xffff5164624f
+TAG /lib/ld-musl-powerpc64le.so.1 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6100fc00 CONTROLLED
+SIG memset SIGSEGV WRITE 0x7fffa9537b49
+SIG memset SIGSEGV WRITE 0x7fffec547c4a
+SIG memset SIGSEGV WRITE 0xffff5222728f
+SIG memset SIGSEGV WRITE 0xffff5222728f
+SIG memset SIGSEGV WRITE 0x7fffa3113a01
+SIG memset SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memset SIGSEGV WRITE 0xffff5222728f
+SIG memset SIGSEGV WRITE 0xffff5222728f
+TAG /lib/ld-musl-powerpc64le.so.1 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memset SIGSEGV WRITE 0x200
+TAG /lib/ld-musl-powerpc64le.so.1 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memset SIGSEGV WRITE 0x7fffeb966b7a
+SIG memset SIGSEGV WRITE 0x80000c123507
+TAG /lib/ld-musl-powerpc64le.so.1 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strcat argument1 _output_ptr 0
+SIG strcat SIGSEGV WRITE 0x6100fc00 CONTROLLED
+SIG strcat SIGSEGV READ 0x67010000
+SIG strcat SIGSEGV READ 0x10 CONTROLLED
+SIG strcat SIGSEGV READ 0xffff CONTROLLED
+SIG strcat SIGSEGV READ 0x67010000
+SIG strcat SIGSEGV READ 0x200
+SIG strcat SIGSEGV READ 0x67010000
+SIG strcat SIGSEGV READ 0x8000 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcat SIGSEGV READ 0x10000 CONTROLLED
+SIG strcat SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcat SIGSEGV READ 0x64
+SIG strcat SIGSEGV READ 0x67010000
+SIG strcat SIGSEGV READ 0x10000 CONTROLLED
+SIG strcat SIGSEGV READ 0x67010000
+SIG strcat SIGSEGV READ 0x67010000
+SIG strcat SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcat SIGSEGV READ 0x20
+TAG /lib/ld-musl-powerpc64le.so.1 strcat argument2 _input_ptr 0
+SIG strcat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcat SIGSEGV READ 0x20
+SIG strcat SIGSEGV READ 0x80
+SIG strcat SIGSEGV READ 0x67010000
+SIG strcat SIGSEGV READ 0x400
+TAG /lib/ld-musl-powerpc64le.so.1 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcat SIGSEGV READ 0x20
+SIG strcat SIGSEGV 8 0x0
+SIG strcat SIGSEGV READ 0x20 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcat SIGSEGV READ 0x10
+SIG strcat SIGSEGV READ 0x3e8
+SIG strcat SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcat SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcat SIGSEGV READ 0x67010000
+TAG /lib/ld-musl-powerpc64le.so.1 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcat SIGSEGV READ 0x67010000
+SIG strcat SIGSEGV READ 0x67010000
+SIG strcat SIGSEGV READ 0x424242 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strcat argument2 _input_ptr 0
+SIG strcat SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strcat argument1 _output_ptr 0
+SIG strcat SIGSEGV WRITE 0x6100fc00 CONTROLLED
+SIG strcat SIGSEGV 8 0x0
+SIG strcat SIGSEGV 8 0x0
+SIG strcat SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcat SIGSEGV READ 0x67010000
+SIG strcat SIGSEGV READ 0x8000 CONTROLLED
+SIG strcat SIGSEGV READ 0x67010000
+SIG strcat SIGSEGV READ 0x200
+TAG /lib/ld-musl-powerpc64le.so.1 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcat SIGSEGV READ 0x67010000
+SIG strcat SIGSEGV READ 0x424242 CONTROLLED
+SIG strcat SIGSEGV READ 0xffff CONTROLLED
+SIG strcat SIGSEGV READ 0x67010000
+SIG strcat SIGSEGV READ 0x67010000
+SIG strcat SIGSEGV READ 0x424242 CONTROLLED
+SIG strcat SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG strcat SIGSEGV READ 0x3e8 CONTROLLED
+SIG strcat SIGSEGV READ 0xffff CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcat SIGSEGV READ 0x67010000
+SIG strcat SIGSEGV READ 0x64
+SIG strcat SIGSEGV READ 0x424242 CONTROLLED
+SIG strcat SIGSEGV READ 0x100
+SIG strcat SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x67010000
+SIG strchr SIGSEGV READ 0x67010000
+SIG strchr SIGSEGV READ 0x67010000
+TAG /lib/ld-musl-powerpc64le.so.1 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x10000 CONTROLLED
+SIG strchr SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x67010000
+SIG strchr SIGSEGV READ 0x67010000
+SIG strchr SIGSEGV READ 0x67010000
+SIG strchr SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x20
+SIG strchr SIGSEGV READ 0x20
+SIG strchr SIGSEGV READ 0x67010000
+TAG /lib/ld-musl-powerpc64le.so.1 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x20
+SIG strchr SIGSEGV 8 0x0
+SIG strchr SIGSEGV READ 0x20 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x3e8
+SIG strchr SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x67010000
+TAG /lib/ld-musl-powerpc64le.so.1 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x67010000
+SIG strchr SIGSEGV READ 0x67010000
+SIG strchr SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x67010000
+SIG strchr SIGSEGV READ 0x67010000
+SIG strchr SIGSEGV READ 0x200
+TAG /lib/ld-musl-powerpc64le.so.1 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x67010000
+SIG strchr SIGSEGV READ 0x67010000
+SIG strchr SIGSEGV READ 0x67010000
+SIG strchr SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG strchr SIGSEGV READ 0xffff CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x67010000
+SIG strchr SIGSEGV READ 0x424242 CONTROLLED
+SIG strchr SIGSEGV READ 0x100
+TAG /lib/ld-musl-powerpc64le.so.1 strcmp argument2 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcmp SIGSEGV READ 0x10 CONTROLLED
+SIG strcmp SIGSEGV READ 0xffff CONTROLLED
+SIG strcmp SIGSEGV READ 0x424242 CONTROLLED
+SIG strcmp SIGSEGV READ 0x200
+SIG strcmp SIGSEGV READ 0x1
+SIG strcmp SIGSEGV READ 0x8000 CONTROLLED
+SIG strcmp SIGSEGV READ 0xff CONTROLLED
+SIG strcmp SIGSEGV 8 0x0 CONTROLLED
+SIG strcmp SIGSEGV READ 0x3e8
+SIG strcmp SIGSEGV 8 0x0
+SIG strcmp SIGSEGV READ 0x64
+SIG strcmp SIGSEGV READ 0x10000 CONTROLLED
+SIG strcmp SIGSEGV READ 0x10000 CONTROLLED
+SIG strcmp SIGSEGV 8 0x0
+SIG strcmp SIGSEGV READ 0xff CONTROLLED
+SIG strcmp SIGSEGV READ 0xff
+TAG /lib/ld-musl-powerpc64le.so.1 strcmp argument2 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcmp SIGSEGV READ 0x20
+SIG strcmp SIGSEGV READ 0x80
+SIG strcmp SIGSEGV READ 0x400
+TAG /lib/ld-musl-powerpc64le.so.1 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x20
+SIG strcmp SIGSEGV 8 0x0
+SIG strcmp SIGSEGV READ 0x20 CONTROLLED
+SIG strcmp SIGSEGV READ 0x200
+SIG strcmp SIGSEGV READ 0x10
+TAG /lib/ld-musl-powerpc64le.so.1 strcmp argument2 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcmp SIGSEGV READ 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strcmp argument2 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x1 CONTROLLED
+SIG strcmp SIGSEGV READ 0x8000 CONTROLLED
+SIG strcmp SIGSEGV READ 0x424242 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strcmp argument2 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcmp SIGSEGV 8 0x0
+SIG strcmp SIGSEGV 8 0x0
+SIG strcmp SIGSEGV READ 0x20
+TAG /lib/ld-musl-powerpc64le.so.1 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x8000 CONTROLLED
+SIG strcmp SIGSEGV READ 0xff
+SIG strcmp SIGSEGV READ 0xff
+TAG /lib/ld-musl-powerpc64le.so.1 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x424242 CONTROLLED
+SIG strcmp SIGSEGV READ 0xffff CONTROLLED
+SIG strcmp SIGSEGV READ 0x1000
+SIG strcmp SIGSEGV READ 0x400
+SIG strcmp SIGSEGV READ 0x424242 CONTROLLED
+SIG strcmp SIGSEGV 8 0x0
+SIG strcmp SIGSEGV READ 0x3e8 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strcmp argument2 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcmp SIGSEGV READ 0x400
+SIG strcmp SIGSEGV READ 0x64
+SIG strcmp SIGSEGV READ 0x40
+SIG strcmp SIGSEGV READ 0x100
+SIG strcmp SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strcoll argument2 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcoll SIGSEGV READ 0x10 CONTROLLED
+SIG strcoll SIGSEGV READ 0xffff CONTROLLED
+SIG strcoll SIGSEGV READ 0x424242 CONTROLLED
+SIG strcoll SIGSEGV READ 0x200
+SIG strcoll SIGSEGV READ 0x1
+SIG strcoll SIGSEGV READ 0x8000 CONTROLLED
+SIG strcoll SIGSEGV READ 0xff CONTROLLED
+SIG strcoll SIGSEGV 8 0x0 CONTROLLED
+SIG strcoll SIGSEGV READ 0x3e8
+SIG strcoll SIGSEGV 8 0x0
+SIG strcoll SIGSEGV READ 0x64
+SIG strcoll SIGSEGV READ 0x10000 CONTROLLED
+SIG strcoll SIGSEGV READ 0x10000 CONTROLLED
+SIG strcoll SIGSEGV 8 0x0
+SIG strcoll SIGSEGV READ 0xff CONTROLLED
+SIG strcoll SIGSEGV READ 0xff
+TAG /lib/ld-musl-powerpc64le.so.1 strcoll argument2 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcoll SIGSEGV READ 0x20
+SIG strcoll SIGSEGV READ 0x80
+SIG strcoll SIGSEGV READ 0x400
+TAG /lib/ld-musl-powerpc64le.so.1 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x20
+SIG strcoll SIGSEGV 8 0x0
+SIG strcoll SIGSEGV READ 0x20 CONTROLLED
+SIG strcoll SIGSEGV READ 0x200
+SIG strcoll SIGSEGV READ 0x10
+TAG /lib/ld-musl-powerpc64le.so.1 strcoll argument2 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcoll SIGSEGV READ 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strcoll argument2 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x1 CONTROLLED
+SIG strcoll SIGSEGV READ 0x8000 CONTROLLED
+SIG strcoll SIGSEGV READ 0x424242 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strcoll argument2 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcoll SIGSEGV 8 0x0
+SIG strcoll SIGSEGV 8 0x0
+SIG strcoll SIGSEGV READ 0x20
+TAG /lib/ld-musl-powerpc64le.so.1 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x8000 CONTROLLED
+SIG strcoll SIGSEGV READ 0xff
+SIG strcoll SIGSEGV READ 0xff
+TAG /lib/ld-musl-powerpc64le.so.1 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x424242 CONTROLLED
+SIG strcoll SIGSEGV READ 0xffff CONTROLLED
+SIG strcoll SIGSEGV READ 0x1000
+SIG strcoll SIGSEGV READ 0x400
+SIG strcoll SIGSEGV READ 0x424242 CONTROLLED
+SIG strcoll SIGSEGV 8 0x0
+SIG strcoll SIGSEGV READ 0x3e8 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strcoll argument2 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcoll SIGSEGV READ 0x400
+SIG strcoll SIGSEGV READ 0x64
+SIG strcoll SIGSEGV READ 0x40
+SIG strcoll SIGSEGV READ 0x100
+SIG strcoll SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x6100fc00 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x10 CONTROLLED
+SIG strcpy SIGSEGV READ 0xffff CONTROLLED
+SIG strcpy SIGSEGV READ 0x424242 CONTROLLED
+SIG strcpy SIGSEGV READ 0x200
+SIG strcpy SIGSEGV READ 0x1
+SIG strcpy SIGSEGV READ 0x8000 CONTROLLED
+SIG strcpy SIGSEGV READ 0xff CONTROLLED
+SIG strcpy SIGSEGV 8 0x0 CONTROLLED
+SIG strcpy SIGSEGV READ 0x3e8
+SIG strcpy SIGSEGV 8 0x0
+SIG strcpy SIGSEGV READ 0x64
+TAG /lib/ld-musl-powerpc64le.so.1 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x10000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strcpy SIGSEGV 8 0x0
+SIG strcpy SIGSEGV READ 0xff CONTROLLED
+SIG strcpy SIGSEGV READ 0xff
+TAG /lib/ld-musl-powerpc64le.so.1 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x20
+SIG strcpy SIGSEGV READ 0x80
+TAG /lib/ld-musl-powerpc64le.so.1 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x400
+TAG /lib/ld-musl-powerpc64le.so.1 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x20
+SIG strcpy SIGSEGV 8 0x0
+SIG strcpy SIGSEGV WRITE 0x20 CONTROLLED
+SIG strcpy SIGSEGV READ 0x200
+SIG strcpy SIGSEGV READ 0x10
+TAG /lib/ld-musl-powerpc64le.so.1 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcpy SIGSEGV READ 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strcpy SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strcpy SIGSEGV READ 0x1 CONTROLLED
+SIG strcpy SIGSEGV READ 0x8000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x424242 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x6100fc00 CONTROLLED
+SIG strcpy SIGSEGV 8 0x0
+SIG strcpy SIGSEGV 8 0x0
+SIG strcpy SIGSEGV READ 0x20
+TAG /lib/ld-musl-powerpc64le.so.1 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x8000 CONTROLLED
+SIG strcpy SIGSEGV READ 0xff
+SIG strcpy SIGSEGV READ 0xff
+TAG /lib/ld-musl-powerpc64le.so.1 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x424242 CONTROLLED
+SIG strcpy SIGSEGV READ 0xffff CONTROLLED
+SIG strcpy SIGSEGV READ 0x1000
+SIG strcpy SIGSEGV READ 0x400
+SIG strcpy SIGSEGV READ 0x424242 CONTROLLED
+SIG strcpy SIGSEGV 8 0x0
+SIG strcpy SIGSEGV READ 0x3e8 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcpy SIGSEGV READ 0x400
+TAG /lib/ld-musl-powerpc64le.so.1 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x64
+SIG strcpy SIGSEGV READ 0x40
+SIG strcpy SIGSEGV WRITE 0x100
+SIG strcpy SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x68010000
+SIG strcspn SIGSEGV READ 0x10 CONTROLLED
+SIG strcspn SIGSEGV READ 0xffff CONTROLLED
+SIG strcspn SIGSEGV READ 0x424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x200
+SIG strcspn SIGSEGV READ 0x1
+SIG strcspn SIGSEGV READ 0x8000 CONTROLLED
+SIG strcspn SIGSEGV READ 0xff CONTROLLED
+SIG strcspn SIGSEGV 8 0x0 CONTROLLED
+SIG strcspn SIGSEGV READ 0x3e8
+SIG strcspn SIGSEGV 8 0x0
+SIG strcspn SIGSEGV READ 0x64
+SIG strcspn SIGSEGV READ 0x67010000
+SIG strcspn SIGSEGV READ 0x10000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x10000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x67010000
+SIG strcspn SIGSEGV 8 0x0
+SIG strcspn SIGSEGV READ 0xff CONTROLLED
+SIG strcspn SIGSEGV READ 0xff
+TAG /lib/ld-musl-powerpc64le.so.1 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x20
+SIG strcspn SIGSEGV READ 0x80
+SIG strcspn SIGSEGV READ 0x67010000
+SIG strcspn SIGSEGV READ 0x400
+TAG /lib/ld-musl-powerpc64le.so.1 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcspn SIGSEGV READ 0x20
+SIG strcspn SIGSEGV 8 0x0
+SIG strcspn SIGSEGV READ 0x20 CONTROLLED
+SIG strcspn SIGSEGV READ 0x200
+SIG strcspn SIGSEGV READ 0x10
+TAG /lib/ld-musl-powerpc64le.so.1 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcspn SIGSEGV READ 0x68010000
+TAG /lib/ld-musl-powerpc64le.so.1 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x67010000
+SIG strcspn SIGSEGV READ 0x68010000
+TAG /lib/ld-musl-powerpc64le.so.1 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcspn SIGSEGV READ 0x1 CONTROLLED
+SIG strcspn SIGSEGV READ 0x8000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x424242 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV 8 0x0
+SIG strcspn SIGSEGV 8 0x0
+SIG strcspn SIGSEGV READ 0x20
+TAG /lib/ld-musl-powerpc64le.so.1 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcspn SIGSEGV READ 0x67010000
+SIG strcspn SIGSEGV READ 0x8000 CONTROLLED
+SIG strcspn SIGSEGV READ 0xff
+SIG strcspn SIGSEGV READ 0xff
+TAG /lib/ld-musl-powerpc64le.so.1 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcspn SIGSEGV READ 0x67010000
+SIG strcspn SIGSEGV READ 0x424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0xffff CONTROLLED
+SIG strcspn SIGSEGV READ 0x1000
+SIG strcspn SIGSEGV READ 0x400
+SIG strcspn SIGSEGV READ 0x68010000
+SIG strcspn SIGSEGV READ 0x68010000
+SIG strcspn SIGSEGV READ 0x68010000
+SIG strcspn SIGSEGV READ 0x424242 CONTROLLED
+SIG strcspn SIGSEGV 8 0x0
+SIG strcspn SIGSEGV READ 0x3e8 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x400
+SIG strcspn SIGSEGV READ 0x67010000
+SIG strcspn SIGSEGV READ 0x64
+SIG strcspn SIGSEGV READ 0x40
+SIG strcspn SIGSEGV READ 0x100
+SIG strcspn SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strdup argument1 _input_ptr 0
+SIG strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG strdup SIGSEGV READ 0x67010000
+SIG strdup SIGSEGV READ 0x67010000
+SIG strdup SIGSEGV READ 0x67010000
+TAG /lib/ld-musl-powerpc64le.so.1 strdup argument1 _input_ptr 0
+SIG strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG strdup SIGSEGV READ 0x10000 CONTROLLED
+SIG strdup SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strdup argument1 _input_ptr 0
+SIG strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG strdup SIGSEGV READ 0x67010000
+SIG strdup SIGSEGV READ 0x67010000
+SIG strdup SIGSEGV READ 0x67010000
+SIG strdup SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strdup argument1 _input_ptr 0
+SIG strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG strdup SIGSEGV READ 0x20
+SIG strdup SIGSEGV READ 0x20
+SIG strdup SIGSEGV READ 0x67010000
+TAG /lib/ld-musl-powerpc64le.so.1 strdup argument1 _input_ptr 0
+SIG strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG strdup SIGSEGV READ 0x20
+SIG strdup SIGSEGV 8 0x0
+SIG strdup SIGSEGV READ 0x20 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strdup argument1 _input_ptr 0
+SIG strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG strdup SIGSEGV READ 0x3e8
+SIG strdup SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strdup argument1 _input_ptr 0
+SIG strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG strdup SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strdup argument1 _input_ptr 0
+SIG strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG strdup SIGSEGV READ 0x67010000
+TAG /lib/ld-musl-powerpc64le.so.1 strdup argument1 _input_ptr 0
+SIG strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG strdup SIGSEGV READ 0x67010000
+SIG strdup SIGSEGV READ 0x67010000
+SIG strdup SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strdup argument1 _input_ptr 0
+SIG strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG strdup SIGSEGV READ 0x67010000
+SIG strdup SIGSEGV READ 0x67010000
+SIG strdup SIGSEGV READ 0x200
+TAG /lib/ld-musl-powerpc64le.so.1 strdup argument1 _input_ptr 0
+SIG strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG strdup SIGSEGV READ 0x67010000
+SIG strdup SIGSEGV READ 0x67010000
+SIG strdup SIGSEGV READ 0x67010000
+SIG strdup SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG strdup SIGSEGV READ 0xffff CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strdup argument1 _input_ptr 0
+SIG strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG strdup SIGSEGV READ 0x67010000
+SIG strdup SIGSEGV READ 0x424242 CONTROLLED
+SIG strdup SIGSEGV READ 0x100
+TAG /lib/ld-musl-powerpc64le.so.1 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x67010000
+SIG strlen SIGSEGV READ 0x67010000
+SIG strlen SIGSEGV READ 0x67010000
+TAG /lib/ld-musl-powerpc64le.so.1 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x10000 CONTROLLED
+SIG strlen SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x67010000
+SIG strlen SIGSEGV READ 0x67010000
+SIG strlen SIGSEGV READ 0x67010000
+SIG strlen SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x20
+SIG strlen SIGSEGV READ 0x20
+SIG strlen SIGSEGV READ 0x67010000
+TAG /lib/ld-musl-powerpc64le.so.1 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x20
+SIG strlen SIGSEGV 8 0x0
+SIG strlen SIGSEGV READ 0x20 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x3e8
+SIG strlen SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x67010000
+TAG /lib/ld-musl-powerpc64le.so.1 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x67010000
+SIG strlen SIGSEGV READ 0x67010000
+SIG strlen SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x67010000
+SIG strlen SIGSEGV READ 0x67010000
+SIG strlen SIGSEGV READ 0x200
+TAG /lib/ld-musl-powerpc64le.so.1 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x67010000
+SIG strlen SIGSEGV READ 0x67010000
+SIG strlen SIGSEGV READ 0x67010000
+SIG strlen SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG strlen SIGSEGV READ 0xffff CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x67010000
+SIG strlen SIGSEGV READ 0x424242 CONTROLLED
+SIG strlen SIGSEGV READ 0x100
+TAG /lib/ld-musl-powerpc64le.so.1 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strncat argument1 _output_ptr 0
+SIG strncat SIGSEGV WRITE 0x6100fc00 CONTROLLED
+SIG strncat SIGSEGV READ 0x67010000
+SIG strncat SIGSEGV READ 0x10 CONTROLLED
+SIG strncat SIGSEGV READ 0xffff CONTROLLED
+SIG strncat SIGSEGV READ 0x67010000
+SIG strncat SIGSEGV READ 0x200
+SIG strncat SIGSEGV READ 0x67010000
+SIG strncat SIGSEGV READ 0x8000 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncat SIGSEGV READ 0x10000 CONTROLLED
+SIG strncat SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncat SIGSEGV READ 0x64
+SIG strncat SIGSEGV READ 0x67010000
+SIG strncat SIGSEGV READ 0x10000 CONTROLLED
+SIG strncat SIGSEGV READ 0x67010000
+SIG strncat SIGSEGV READ 0x67010000
+SIG strncat SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncat SIGSEGV READ 0x20
+TAG /lib/ld-musl-powerpc64le.so.1 strncat argument2 _input_ptr 0
+SIG strncat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncat SIGSEGV READ 0x20
+SIG strncat SIGSEGV READ 0x80
+SIG strncat SIGSEGV READ 0x67010000
+SIG strncat SIGSEGV READ 0x400
+TAG /lib/ld-musl-powerpc64le.so.1 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncat SIGSEGV READ 0x20
+SIG strncat SIGSEGV 8 0x0
+SIG strncat SIGSEGV READ 0x20 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncat SIGSEGV READ 0x10
+SIG strncat SIGSEGV READ 0x3e8
+SIG strncat SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncat SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncat SIGSEGV READ 0x67010000
+SIG strncat SIGSEGV WRITE 0x7fff87c00000 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncat SIGSEGV READ 0x67010000
+SIG strncat SIGSEGV READ 0x67010000
+SIG strncat SIGSEGV READ 0x424242 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strncat argument2 _input_ptr 0
+SIG strncat SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strncat argument1 _output_ptr 0
+SIG strncat SIGSEGV WRITE 0x6100fc00 CONTROLLED
+SIG strncat SIGSEGV 8 0x0
+SIG strncat SIGSEGV 8 0x0
+SIG strncat SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncat SIGSEGV READ 0x67010000
+SIG strncat SIGSEGV READ 0x8000 CONTROLLED
+SIG strncat SIGSEGV READ 0x67010000
+SIG strncat SIGSEGV READ 0x200
+TAG /lib/ld-musl-powerpc64le.so.1 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncat SIGSEGV READ 0x67010000
+SIG strncat SIGSEGV READ 0x424242 CONTROLLED
+SIG strncat SIGSEGV READ 0xffff CONTROLLED
+SIG strncat SIGSEGV READ 0x67010000
+SIG strncat SIGSEGV READ 0x67010000
+SIG strncat SIGSEGV READ 0x424242 CONTROLLED
+SIG strncat SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG strncat SIGSEGV READ 0x3e8 CONTROLLED
+SIG strncat SIGSEGV READ 0xffff CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncat SIGSEGV READ 0x67010000
+SIG strncat SIGSEGV READ 0x64
+SIG strncat SIGSEGV READ 0x424242 CONTROLLED
+SIG strncat SIGSEGV READ 0x100
+SIG strncat SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x10 CONTROLLED
+SIG strncmp SIGSEGV READ 0xffff CONTROLLED
+SIG strncmp SIGSEGV READ 0x424242 CONTROLLED
+SIG strncmp SIGSEGV READ 0x200
+SIG strncmp SIGSEGV READ 0x1
+SIG strncmp SIGSEGV READ 0x8000 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x10000 CONTROLLED
+SIG strncmp SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x64
+SIG strncmp SIGSEGV READ 0x10000 CONTROLLED
+SIG strncmp SIGSEGV READ 0x10000 CONTROLLED
+SIG strncmp SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x20
+TAG /lib/ld-musl-powerpc64le.so.1 strncmp argument2 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncmp SIGSEGV READ 0x20
+SIG strncmp SIGSEGV READ 0x80
+SIG strncmp SIGSEGV READ 0x400
+TAG /lib/ld-musl-powerpc64le.so.1 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x20
+SIG strncmp SIGSEGV 8 0x0
+SIG strncmp SIGSEGV READ 0x20 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x10
+SIG strncmp SIGSEGV READ 0x3e8
+SIG strncmp SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x1 CONTROLLED
+SIG strncmp SIGSEGV READ 0x8000 CONTROLLED
+SIG strncmp SIGSEGV READ 0x424242 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strncmp argument2 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncmp SIGSEGV 8 0x0
+SIG strncmp SIGSEGV 8 0x0
+SIG strncmp SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x8000 CONTROLLED
+SIG strncmp SIGSEGV READ 0xff
+SIG strncmp SIGSEGV READ 0x200
+TAG /lib/ld-musl-powerpc64le.so.1 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x424242 CONTROLLED
+SIG strncmp SIGSEGV READ 0xffff CONTROLLED
+SIG strncmp SIGSEGV READ 0x1000
+SIG strncmp SIGSEGV READ 0x400
+SIG strncmp SIGSEGV READ 0x424242 CONTROLLED
+SIG strncmp SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG strncmp SIGSEGV READ 0x3e8 CONTROLLED
+SIG strncmp SIGSEGV READ 0xffff CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x64
+SIG strncmp SIGSEGV READ 0x424242 CONTROLLED
+SIG strncmp SIGSEGV READ 0x100
+SIG strncmp SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x6100fc00 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0xffff0c1e728f
+TAG /lib/ld-musl-powerpc64le.so.1 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0xffff0c1e728f
+SIG strncpy SIGSEGV READ 0x10 CONTROLLED
+SIG strncpy SIGSEGV READ 0xffff CONTROLLED
+SIG strncpy SIGSEGV READ 0x424242 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0xffff0b685bef
+SIG strncpy SIGSEGV READ 0x200
+SIG strncpy SIGSEGV WRITE 0x7fffe9103507
+SIG strncpy SIGSEGV READ 0x1
+SIG strncpy SIGSEGV READ 0x8000 CONTROLLED
+SIG strncpy SIGSEGV READ 0xff CONTROLLED
+SIG strncpy SIGSEGV 8 0x0 CONTROLLED
+SIG strncpy SIGSEGV READ 0x3e8
+SIG strncpy SIGSEGV 8 0x0
+SIG strncpy SIGSEGV READ 0x64
+TAG /lib/ld-musl-powerpc64le.so.1 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strncpy SIGSEGV READ 0x10000 CONTROLLED
+SIG strncpy SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strncpy SIGSEGV 8 0x0
+SIG strncpy SIGSEGV READ 0xff CONTROLLED
+SIG strncpy SIGSEGV READ 0xff
+TAG /lib/ld-musl-powerpc64le.so.1 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x20
+SIG strncpy SIGSEGV READ 0x80
+TAG /lib/ld-musl-powerpc64le.so.1 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strncpy SIGSEGV READ 0x400
+TAG /lib/ld-musl-powerpc64le.so.1 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0xffff0c1e728f
+SIG strncpy SIGSEGV WRITE 0x20
+SIG strncpy SIGSEGV 8 0x0
+SIG strncpy SIGSEGV WRITE 0x20 CONTROLLED
+SIG strncpy SIGSEGV READ 0x200
+SIG strncpy SIGSEGV READ 0x10
+TAG /lib/ld-musl-powerpc64le.so.1 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncpy SIGSEGV READ 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strncpy SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strncpy SIGSEGV READ 0x68010000
+TAG /lib/ld-musl-powerpc64le.so.1 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strncpy SIGSEGV READ 0x1 CONTROLLED
+SIG strncpy SIGSEGV READ 0x8000 CONTROLLED
+SIG strncpy SIGSEGV READ 0x424242 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x6100fc00 CONTROLLED
+SIG strncpy SIGSEGV 8 0x0
+SIG strncpy SIGSEGV 8 0x0
+SIG strncpy SIGSEGV WRITE 0xffff0c1e728f
+SIG strncpy SIGSEGV WRITE 0xffff0c1e728f
+SIG strncpy SIGSEGV WRITE 0x7fff800f3a01
+SIG strncpy SIGSEGV READ 0x20
+TAG /lib/ld-musl-powerpc64le.so.1 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0xffff0c1e728f
+SIG strncpy SIGSEGV READ 0x8000 CONTROLLED
+SIG strncpy SIGSEGV READ 0xff
+SIG strncpy SIGSEGV READ 0xff
+TAG /lib/ld-musl-powerpc64le.so.1 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strncpy SIGSEGV READ 0x424242 CONTROLLED
+SIG strncpy SIGSEGV READ 0xffff CONTROLLED
+SIG strncpy SIGSEGV READ 0x1000
+SIG strncpy SIGSEGV READ 0x400
+TAG /lib/ld-musl-powerpc64le.so.1 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x67010000
+SIG strnlen SIGSEGV READ 0x67010000
+TAG /lib/ld-musl-powerpc64le.so.1 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x10000 CONTROLLED
+SIG strnlen SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x67010000
+SIG strnlen SIGSEGV READ 0x67010000
+SIG strnlen SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x20
+SIG strnlen SIGSEGV READ 0x20
+SIG strnlen SIGSEGV READ 0x67010000
+TAG /lib/ld-musl-powerpc64le.so.1 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x20
+SIG strnlen SIGSEGV 8 0x0
+SIG strnlen SIGSEGV READ 0x20 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x3e8
+TAG /lib/ld-musl-powerpc64le.so.1 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x67010000
+TAG /lib/ld-musl-powerpc64le.so.1 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x67010000
+SIG strnlen SIGSEGV READ 0x200
+TAG /lib/ld-musl-powerpc64le.so.1 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x67010000
+SIG strnlen SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG strnlen SIGSEGV READ 0xffff CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x67010000
+SIG strnlen SIGSEGV READ 0x424242 CONTROLLED
+SIG strnlen SIGSEGV READ 0x100
+TAG /lib/ld-musl-powerpc64le.so.1 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x68010000
+SIG strpbrk SIGSEGV READ 0x10 CONTROLLED
+SIG strpbrk SIGSEGV READ 0xffff CONTROLLED
+SIG strpbrk SIGSEGV READ 0x424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x200
+SIG strpbrk SIGSEGV READ 0x1
+SIG strpbrk SIGSEGV READ 0x8000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0xff CONTROLLED
+SIG strpbrk SIGSEGV 8 0x0 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x3e8
+SIG strpbrk SIGSEGV 8 0x0
+SIG strpbrk SIGSEGV READ 0x64
+SIG strpbrk SIGSEGV READ 0x67010000
+SIG strpbrk SIGSEGV READ 0x10000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x10000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x67010000
+SIG strpbrk SIGSEGV 8 0x0
+SIG strpbrk SIGSEGV READ 0xff CONTROLLED
+SIG strpbrk SIGSEGV READ 0xff
+TAG /lib/ld-musl-powerpc64le.so.1 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x20
+SIG strpbrk SIGSEGV READ 0x80
+SIG strpbrk SIGSEGV READ 0x67010000
+SIG strpbrk SIGSEGV READ 0x400
+TAG /lib/ld-musl-powerpc64le.so.1 strpbrk argument1 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x41414141 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x20
+SIG strpbrk SIGSEGV 8 0x0
+SIG strpbrk SIGSEGV READ 0x20 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x200
+SIG strpbrk SIGSEGV READ 0x10
+TAG /lib/ld-musl-powerpc64le.so.1 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strpbrk argument1 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x41414141 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x68010000
+TAG /lib/ld-musl-powerpc64le.so.1 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x67010000
+SIG strpbrk SIGSEGV READ 0x68010000
+TAG /lib/ld-musl-powerpc64le.so.1 strpbrk argument1 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x41414141 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x1 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x8000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x424242 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV 8 0x0
+SIG strpbrk SIGSEGV 8 0x0
+SIG strpbrk SIGSEGV READ 0x20
+TAG /lib/ld-musl-powerpc64le.so.1 strpbrk argument1 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x41414141 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x67010000
+SIG strpbrk SIGSEGV READ 0x8000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0xff
+SIG strpbrk SIGSEGV READ 0xff
+TAG /lib/ld-musl-powerpc64le.so.1 strpbrk argument1 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x41414141 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x67010000
+SIG strpbrk SIGSEGV READ 0x424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0xffff CONTROLLED
+SIG strpbrk SIGSEGV READ 0x1000
+SIG strpbrk SIGSEGV READ 0x400
+SIG strpbrk SIGSEGV READ 0x68010000
+SIG strpbrk SIGSEGV READ 0x68010000
+SIG strpbrk SIGSEGV READ 0x68010000
+SIG strpbrk SIGSEGV READ 0x424242 CONTROLLED
+SIG strpbrk SIGSEGV 8 0x0
+SIG strpbrk SIGSEGV READ 0x3e8 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x400
+SIG strpbrk SIGSEGV READ 0x67010000
+SIG strpbrk SIGSEGV READ 0x64
+SIG strpbrk SIGSEGV READ 0x40
+SIG strpbrk SIGSEGV READ 0x100
+SIG strpbrk SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67010000
+SIG strrchr SIGSEGV READ 0x67010000
+SIG strrchr SIGSEGV READ 0x67010000
+TAG /lib/ld-musl-powerpc64le.so.1 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x10000 CONTROLLED
+SIG strrchr SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67010000
+SIG strrchr SIGSEGV READ 0x67010000
+SIG strrchr SIGSEGV READ 0x67010000
+SIG strrchr SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x20
+SIG strrchr SIGSEGV READ 0x20
+SIG strrchr SIGSEGV READ 0x67010000
+TAG /lib/ld-musl-powerpc64le.so.1 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x20
+SIG strrchr SIGSEGV 8 0x0
+SIG strrchr SIGSEGV READ 0x20 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x3e8
+SIG strrchr SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67010000
+TAG /lib/ld-musl-powerpc64le.so.1 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67010000
+SIG strrchr SIGSEGV READ 0x67010000
+SIG strrchr SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67010000
+SIG strrchr SIGSEGV READ 0x67010000
+SIG strrchr SIGSEGV READ 0x200
+TAG /lib/ld-musl-powerpc64le.so.1 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67010000
+SIG strrchr SIGSEGV READ 0x67010000
+SIG strrchr SIGSEGV READ 0x67010000
+SIG strrchr SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG strrchr SIGSEGV READ 0xffff CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67010000
+SIG strrchr SIGSEGV READ 0x424242 CONTROLLED
+SIG strrchr SIGSEGV READ 0x100
+TAG /lib/ld-musl-powerpc64le.so.1 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x68010000
+SIG strspn SIGSEGV READ 0x10 CONTROLLED
+SIG strspn SIGSEGV READ 0xffff CONTROLLED
+SIG strspn SIGSEGV READ 0x424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x200
+SIG strspn SIGSEGV READ 0x1
+SIG strspn SIGSEGV READ 0x8000 CONTROLLED
+SIG strspn SIGSEGV READ 0xff CONTROLLED
+SIG strspn SIGSEGV 8 0x0 CONTROLLED
+SIG strspn SIGSEGV READ 0x3e8
+SIG strspn SIGSEGV 8 0x0
+SIG strspn SIGSEGV READ 0x64
+SIG strspn SIGSEGV READ 0x10000 CONTROLLED
+SIG strspn SIGSEGV READ 0x10000 CONTROLLED
+SIG strspn SIGSEGV 8 0x0
+SIG strspn SIGSEGV READ 0xff CONTROLLED
+SIG strspn SIGSEGV READ 0xff
+TAG /lib/ld-musl-powerpc64le.so.1 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x20
+SIG strspn SIGSEGV READ 0x80
+SIG strspn SIGSEGV READ 0x400
+TAG /lib/ld-musl-powerpc64le.so.1 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strspn SIGSEGV READ 0x20
+SIG strspn SIGSEGV 8 0x0
+SIG strspn SIGSEGV READ 0x20 CONTROLLED
+SIG strspn SIGSEGV READ 0x200
+SIG strspn SIGSEGV READ 0x10
+TAG /lib/ld-musl-powerpc64le.so.1 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strspn SIGSEGV READ 0x68010000
+TAG /lib/ld-musl-powerpc64le.so.1 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x68010000
+TAG /lib/ld-musl-powerpc64le.so.1 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strspn SIGSEGV READ 0x1 CONTROLLED
+SIG strspn SIGSEGV READ 0x8000 CONTROLLED
+SIG strspn SIGSEGV READ 0x424242 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV 8 0x0
+SIG strspn SIGSEGV 8 0x0
+SIG strspn SIGSEGV READ 0x20
+TAG /lib/ld-musl-powerpc64le.so.1 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strspn SIGSEGV READ 0x8000 CONTROLLED
+SIG strspn SIGSEGV READ 0xff
+SIG strspn SIGSEGV READ 0xff
+TAG /lib/ld-musl-powerpc64le.so.1 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strspn SIGSEGV READ 0x424242 CONTROLLED
+SIG strspn SIGSEGV READ 0xffff CONTROLLED
+SIG strspn SIGSEGV READ 0x1000
+SIG strspn SIGSEGV READ 0x400
+SIG strspn SIGSEGV READ 0x68010000
+SIG strspn SIGSEGV READ 0x68010000
+SIG strspn SIGSEGV READ 0x68010000
+SIG strspn SIGSEGV READ 0x424242 CONTROLLED
+SIG strspn SIGSEGV 8 0x0
+SIG strspn SIGSEGV READ 0x3e8 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x400
+SIG strspn SIGSEGV READ 0x64
+SIG strspn SIGSEGV READ 0x40
+SIG strspn SIGSEGV READ 0x100
+SIG strspn SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x67010000
+SIG strstr SIGSEGV READ 0x10 CONTROLLED
+SIG strstr SIGSEGV READ 0xffff CONTROLLED
+SIG strstr SIGSEGV READ 0x424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x200
+SIG strstr SIGSEGV READ 0x1
+SIG strstr SIGSEGV READ 0x8000 CONTROLLED
+SIG strstr SIGSEGV READ 0xff CONTROLLED
+SIG strstr SIGSEGV 8 0x0 CONTROLLED
+SIG strstr SIGSEGV READ 0x3e8
+SIG strstr SIGSEGV 8 0x0
+SIG strstr SIGSEGV READ 0x64
+SIG strstr SIGSEGV READ 0x10000 CONTROLLED
+SIG strstr SIGSEGV READ 0x10000 CONTROLLED
+SIG strstr SIGSEGV READ 0x67010000
+SIG strstr SIGSEGV 8 0x0
+SIG strstr SIGSEGV READ 0xff CONTROLLED
+SIG strstr SIGSEGV READ 0xff
+TAG /lib/ld-musl-powerpc64le.so.1 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x20
+SIG strstr SIGSEGV READ 0x80
+SIG strstr SIGSEGV READ 0x400
+TAG /lib/ld-musl-powerpc64le.so.1 strstr argument1 _input_ptr 0
+SIG strstr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strstr SIGSEGV READ 0x20
+SIG strstr SIGSEGV 8 0x0
+SIG strstr SIGSEGV READ 0x20 CONTROLLED
+SIG strstr SIGSEGV READ 0x200
+SIG strstr SIGSEGV READ 0x10
+TAG /lib/ld-musl-powerpc64le.so.1 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strstr argument1 _input_ptr 0
+SIG strstr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strstr SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x67010000
+TAG /lib/ld-musl-powerpc64le.so.1 strstr argument1 _input_ptr 0
+SIG strstr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strstr SIGSEGV READ 0x1 CONTROLLED
+SIG strstr SIGSEGV READ 0x8000 CONTROLLED
+SIG strstr SIGSEGV READ 0x424242 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV 8 0x0
+SIG strstr SIGSEGV 8 0x0
+SIG strstr SIGSEGV READ 0x20
+TAG /lib/ld-musl-powerpc64le.so.1 strstr argument1 _input_ptr 0
+SIG strstr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strstr SIGSEGV READ 0x67010000
+SIG strstr SIGSEGV READ 0x8000 CONTROLLED
+SIG strstr SIGSEGV READ 0xff
+SIG strstr SIGSEGV READ 0xff
+TAG /lib/ld-musl-powerpc64le.so.1 strstr argument1 _input_ptr 0
+SIG strstr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strstr SIGSEGV READ 0x424242 CONTROLLED
+SIG strstr SIGSEGV READ 0xffff CONTROLLED
+SIG strstr SIGSEGV READ 0x1000
+SIG strstr SIGSEGV READ 0x400
+SIG strstr SIGSEGV READ 0x424242 CONTROLLED
+SIG strstr SIGSEGV 8 0x0
+SIG strstr SIGSEGV READ 0x3e8 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x400
+SIG strstr SIGSEGV READ 0x67010000
+SIG strstr SIGSEGV READ 0x64
+SIG strstr SIGSEGV READ 0x40
+SIG strstr SIGSEGV READ 0x100
+SIG strstr SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x6200fc00 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x10 CONTROLLED
+SIG strtod SIGSEGV WRITE 0xffff CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x6200fc00 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x424242 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x200
+SIG strtod SIGSEGV WRITE 0x1
+SIG strtod SIGSEGV WRITE 0x8000 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV READ 0x10000 CONTROLLED
+SIG strtod SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x64
+TAG /lib/ld-musl-powerpc64le.so.1 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x6200fc00 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x10000 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x10000 CONTROLLED
+SIG strtod SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV READ 0x20
+TAG /lib/ld-musl-powerpc64le.so.1 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x42424242 CONTROLLED
+SIG strtod SIGSEGV READ 0x20
+SIG strtod SIGSEGV WRITE 0x80
+TAG /lib/ld-musl-powerpc64le.so.1 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x6200fc00 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x400
+TAG /lib/ld-musl-powerpc64le.so.1 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV READ 0x20
+SIG strtod SIGSEGV 8 0x0
+SIG strtod SIGSEGV READ 0x20 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x10
+SIG strtod SIGSEGV READ 0x3e8
+SIG strtod SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x68000000 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x1 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x8000 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x424242 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x42424242 CONTROLLED
+SIG strtod SIGSEGV 8 0x0
+SIG strtod SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x6200fc00 CONTROLLED
+SIG strtod SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x6200fc00 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x8000 CONTROLLED
+SIG strtod SIGSEGV WRITE 0xff
+SIG strtod SIGSEGV READ 0x200
+TAG /lib/ld-musl-powerpc64le.so.1 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x6200fc00 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x424242 CONTROLLED
+SIG strtod SIGSEGV WRITE 0xffff CONTROLLED
+SIG strtod SIGSEGV WRITE 0x1000
+SIG strtod SIGSEGV WRITE 0x400
+TAG /lib/ld-musl-powerpc64le.so.1 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x68000000 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x68000000 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x6e00ff9c CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x424242 CONTROLLED
+SIG strtod SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x3e8 CONTROLLED
+SIG strtod SIGSEGV READ 0xffff CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x64
+SIG strtod SIGSEGV READ 0x424242 CONTROLLED
+SIG strtod SIGSEGV READ 0x100
+SIG strtod SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242 CONTROLLED
+SIG strtok SIGSEGV READ 0x68010000
+SIG strtok SIGSEGV READ 0x10 CONTROLLED
+SIG strtok SIGSEGV READ 0xffff CONTROLLED
+SIG strtok SIGSEGV READ 0x424242 CONTROLLED
+SIG strtok SIGSEGV READ 0x200
+SIG strtok SIGSEGV READ 0x1
+SIG strtok SIGSEGV READ 0x8000 CONTROLLED
+SIG strtok SIGSEGV READ 0xff CONTROLLED
+SIG strtok SIGSEGV 8 0x0 CONTROLLED
+SIG strtok SIGSEGV READ 0x3e8
+SIG strtok SIGSEGV 8 0x0
+SIG strtok SIGSEGV READ 0x64
+SIG strtok SIGSEGV READ 0x67010000
+SIG strtok SIGSEGV READ 0x10000 CONTROLLED
+SIG strtok SIGSEGV READ 0x10000 CONTROLLED
+SIG strtok SIGSEGV READ 0x67010000
+SIG strtok SIGSEGV 8 0x0
+SIG strtok SIGSEGV READ 0xff CONTROLLED
+SIG strtok SIGSEGV READ 0xff
+TAG /lib/ld-musl-powerpc64le.so.1 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242 CONTROLLED
+SIG strtok SIGSEGV READ 0x20
+SIG strtok SIGSEGV READ 0x80
+SIG strtok SIGSEGV READ 0x67010000
+SIG strtok SIGSEGV READ 0x400
+TAG /lib/ld-musl-powerpc64le.so.1 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x20
+SIG strtok SIGSEGV 8 0x0
+SIG strtok SIGSEGV READ 0x20 CONTROLLED
+SIG strtok SIGSEGV READ 0x200
+SIG strtok SIGSEGV READ 0x10
+TAG /lib/ld-musl-powerpc64le.so.1 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242 CONTROLLED
+SIG strtok SIGSEGV READ 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x68010000
+TAG /lib/ld-musl-powerpc64le.so.1 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242 CONTROLLED
+SIG strtok SIGSEGV READ 0x67010000
+SIG strtok SIGSEGV READ 0x68010000
+TAG /lib/ld-musl-powerpc64le.so.1 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x1 CONTROLLED
+SIG strtok SIGSEGV READ 0x8000 CONTROLLED
+SIG strtok SIGSEGV READ 0x424242 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242 CONTROLLED
+SIG strtok SIGSEGV 8 0x0
+SIG strtok SIGSEGV 8 0x0
+SIG strtok SIGSEGV READ 0x20
+TAG /lib/ld-musl-powerpc64le.so.1 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x67010000
+SIG strtok SIGSEGV READ 0x8000 CONTROLLED
+SIG strtok SIGSEGV READ 0xff
+SIG strtok SIGSEGV READ 0xff
+TAG /lib/ld-musl-powerpc64le.so.1 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x67010000
+SIG strtok SIGSEGV READ 0x424242 CONTROLLED
+SIG strtok SIGSEGV READ 0xffff CONTROLLED
+SIG strtok SIGSEGV READ 0x1000
+SIG strtok SIGSEGV READ 0x400
+SIG strtok SIGSEGV READ 0x68010000
+SIG strtok SIGSEGV READ 0x68010000
+SIG strtok SIGSEGV READ 0x68010000
+SIG strtok SIGSEGV READ 0x424242 CONTROLLED
+SIG strtok SIGSEGV 8 0x0
+SIG strtok SIGSEGV READ 0x3e8 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242 CONTROLLED
+SIG strtok SIGSEGV READ 0x400
+SIG strtok SIGSEGV READ 0x67010000
+SIG strtok SIGSEGV READ 0x64
+SIG strtok SIGSEGV READ 0x40
+SIG strtok SIGSEGV READ 0x100
+SIG strtok SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x42424242 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x6200fc00 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtol SIGSEGV WRITE 0x10 CONTROLLED
+SIG strtol SIGSEGV WRITE 0xffff CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x6200fc00 CONTROLLED
+SIG strtol SIGSEGV WRITE 0x424242 CONTROLLED
+SIG strtol SIGSEGV WRITE 0x200
+SIG strtol SIGSEGV WRITE 0x1
+SIG strtol SIGSEGV WRITE 0x8000 CONTROLLED
+SIG strtol SIGSEGV WRITE 0xff CONTROLLED
+SIG strtol SIGSEGV 8 0x0 CONTROLLED
+SIG strtol SIGSEGV WRITE 0x3e8
+SIG strtol SIGSEGV 8 0x0
+SIG strtol SIGSEGV WRITE 0x64
+TAG /lib/ld-musl-powerpc64le.so.1 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x6200fc00 CONTROLLED
+SIG strtol SIGSEGV WRITE 0x10000 CONTROLLED
+SIG strtol SIGSEGV WRITE 0x10000 CONTROLLED
+SIG strtol SIGSEGV WRITE 0xff CONTROLLED
+SIG strtol SIGSEGV WRITE 0xff
+TAG /lib/ld-musl-powerpc64le.so.1 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x42424242 CONTROLLED
+SIG strtol SIGSEGV WRITE 0x80
+TAG /lib/ld-musl-powerpc64le.so.1 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x6200fc00 CONTROLLED
+SIG strtol SIGSEGV WRITE 0x400
+SIG strtol SIGSEGV WRITE 0x200
+SIG strtol SIGSEGV WRITE 0x10
+TAG /lib/ld-musl-powerpc64le.so.1 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x42424242 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x68000000 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x42424242 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtol SIGSEGV WRITE 0x1 CONTROLLED
+SIG strtol SIGSEGV WRITE 0x8000 CONTROLLED
+SIG strtol SIGSEGV WRITE 0x424242 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x42424242 CONTROLLED
+SIG strtol SIGSEGV 8 0x0
+SIG strtol SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x6200fc00 CONTROLLED
+SIG strtol SIGSEGV WRITE 0x20
+TAG /lib/ld-musl-powerpc64le.so.1 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x6200fc00 CONTROLLED
+SIG strtol SIGSEGV WRITE 0x8000 CONTROLLED
+SIG strtol SIGSEGV WRITE 0xff
+SIG strtol SIGSEGV WRITE 0xff
+TAG /lib/ld-musl-powerpc64le.so.1 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x6200fc00 CONTROLLED
+SIG strtol SIGSEGV WRITE 0x424242 CONTROLLED
+SIG strtol SIGSEGV WRITE 0xffff CONTROLLED
+SIG strtol SIGSEGV READ 0x67010000
+SIG strtol SIGSEGV WRITE 0x400
+TAG /lib/ld-musl-powerpc64le.so.1 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x68000000 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x68000000 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x6e00ff9c CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtol SIGSEGV WRITE 0x424242 CONTROLLED
+SIG strtol SIGSEGV 8 0x0
+SIG strtol SIGSEGV WRITE 0x3e8 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x42424242 CONTROLLED
+SIG strtol SIGSEGV WRITE 0x400
+SIG strtol SIGSEGV WRITE 0x64
+SIG strtol SIGSEGV WRITE 0x40
+SIG strtol SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x42424242 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x6200fc00 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtoul SIGSEGV WRITE 0x10 CONTROLLED
+SIG strtoul SIGSEGV WRITE 0xffff CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x6200fc00 CONTROLLED
+SIG strtoul SIGSEGV WRITE 0x424242 CONTROLLED
+SIG strtoul SIGSEGV WRITE 0x200
+SIG strtoul SIGSEGV WRITE 0x1
+SIG strtoul SIGSEGV WRITE 0x8000 CONTROLLED
+SIG strtoul SIGSEGV WRITE 0xff CONTROLLED
+SIG strtoul SIGSEGV 8 0x0 CONTROLLED
+SIG strtoul SIGSEGV WRITE 0x3e8
+SIG strtoul SIGSEGV 8 0x0
+SIG strtoul SIGSEGV WRITE 0x64
+TAG /lib/ld-musl-powerpc64le.so.1 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x6200fc00 CONTROLLED
+SIG strtoul SIGSEGV WRITE 0x10000 CONTROLLED
+SIG strtoul SIGSEGV WRITE 0x10000 CONTROLLED
+SIG strtoul SIGSEGV WRITE 0xff CONTROLLED
+SIG strtoul SIGSEGV WRITE 0xff
+TAG /lib/ld-musl-powerpc64le.so.1 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x42424242 CONTROLLED
+SIG strtoul SIGSEGV WRITE 0x80
+TAG /lib/ld-musl-powerpc64le.so.1 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x6200fc00 CONTROLLED
+SIG strtoul SIGSEGV WRITE 0x400
+SIG strtoul SIGSEGV WRITE 0x200
+SIG strtoul SIGSEGV WRITE 0x10
+TAG /lib/ld-musl-powerpc64le.so.1 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x42424242 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x68000000 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x42424242 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtoul SIGSEGV WRITE 0x1 CONTROLLED
+SIG strtoul SIGSEGV WRITE 0x8000 CONTROLLED
+SIG strtoul SIGSEGV WRITE 0x424242 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x42424242 CONTROLLED
+SIG strtoul SIGSEGV 8 0x0
+SIG strtoul SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x6200fc00 CONTROLLED
+SIG strtoul SIGSEGV WRITE 0x20
+TAG /lib/ld-musl-powerpc64le.so.1 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x6200fc00 CONTROLLED
+SIG strtoul SIGSEGV WRITE 0x8000 CONTROLLED
+SIG strtoul SIGSEGV WRITE 0xff
+SIG strtoul SIGSEGV WRITE 0xff
+TAG /lib/ld-musl-powerpc64le.so.1 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x6200fc00 CONTROLLED
+SIG strtoul SIGSEGV WRITE 0x424242 CONTROLLED
+SIG strtoul SIGSEGV WRITE 0xffff CONTROLLED
+SIG strtoul SIGSEGV READ 0x67010000
+SIG strtoul SIGSEGV WRITE 0x400
+TAG /lib/ld-musl-powerpc64le.so.1 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x68000000 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x68000000 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x6e00ff9c CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtoul SIGSEGV WRITE 0x424242 CONTROLLED
+SIG strtoul SIGSEGV 8 0x0
+SIG strtoul SIGSEGV WRITE 0x3e8 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x42424242 CONTROLLED
+SIG strtoul SIGSEGV WRITE 0x400
+SIG strtoul SIGSEGV WRITE 0x64
+SIG strtoul SIGSEGV WRITE 0x40
+SIG strtoul SIGSEGV 8 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x6100fc00 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x68010000
+SIG strxfrm SIGSEGV READ 0x10 CONTROLLED
+SIG strxfrm SIGSEGV READ 0xffff CONTROLLED
+SIG strxfrm SIGSEGV READ 0x424242 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x200
+SIG strxfrm SIGSEGV READ 0x1
+SIG strxfrm SIGSEGV READ 0x8000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0xff CONTROLLED
+SIG strxfrm SIGSEGV 8 0x0 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x3e8
+SIG strxfrm SIGSEGV 8 0x0
+SIG strxfrm SIGSEGV READ 0x64
+TAG /lib/ld-musl-powerpc64le.so.1 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x10000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x10000 CONTROLLED
+SIG strxfrm SIGSEGV 8 0x0
+SIG strxfrm SIGSEGV READ 0xff CONTROLLED
+SIG strxfrm SIGSEGV READ 0xff
+TAG /lib/ld-musl-powerpc64le.so.1 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x20
+SIG strxfrm SIGSEGV READ 0x80
+TAG /lib/ld-musl-powerpc64le.so.1 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x400
+TAG /lib/ld-musl-powerpc64le.so.1 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x20
+SIG strxfrm SIGSEGV 8 0x0
+SIG strxfrm SIGSEGV WRITE 0x20 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x200
+SIG strxfrm SIGSEGV READ 0x10
+TAG /lib/ld-musl-powerpc64le.so.1 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x0
+TAG /lib/ld-musl-powerpc64le.so.1 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x68010000
+TAG /lib/ld-musl-powerpc64le.so.1 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x68010000
+TAG /lib/ld-musl-powerpc64le.so.1 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x1 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x8000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x424242 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x6100fc00 CONTROLLED
+SIG strxfrm SIGSEGV 8 0x0
+SIG strxfrm SIGSEGV 8 0x0
+SIG strxfrm SIGSEGV READ 0x20
+TAG /lib/ld-musl-powerpc64le.so.1 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x8000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0xff
+SIG strxfrm SIGSEGV READ 0xff
+TAG /lib/ld-musl-powerpc64le.so.1 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x424242 CONTROLLED
+SIG strxfrm SIGSEGV READ 0xffff CONTROLLED
+SIG strxfrm SIGSEGV READ 0x1000
+SIG strxfrm SIGSEGV READ 0x400
+SIG strxfrm SIGSEGV READ 0x68010000
+SIG strxfrm SIGSEGV READ 0x68010000
+SIG strxfrm SIGSEGV READ 0x68010000
+SIG strxfrm SIGSEGV READ 0x424242 CONTROLLED
+SIG strxfrm SIGSEGV 8 0x0
+SIG strxfrm SIGSEGV READ 0x3e8 CONTROLLED
+TAG /lib/ld-musl-powerpc64le.so.1 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x400
+TAG /lib/ld-musl-powerpc64le.so.1 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x64
+SIG strxfrm SIGSEGV READ 0x40
+SIG strxfrm SIGSEGV WRITE 0x100
+SIG strxfrm SIGSEGV 8 0x0

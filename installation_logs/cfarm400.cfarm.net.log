@@ -1,0 +1,1910 @@
+jonathan@blackbox:~$ ssh -p 25465 endrazine@cfarm400.cfarm.net
+Linux gcc400 6.1.0-rc7+ #28 SMP PREEMPT Mon Dec  5 09:09:12 CST 2022 loongarch64
+
+The programs included with the Debian GNU/Linux system are free software;
+the exact distribution terms for each program are described in the
+individual files in /usr/share/doc/*/copyright.
+
+Debian GNU/Linux comes with ABSOLUTELY NO WARRANTY, to the extent
+permitted by applicable law.
+Last login: Fri Dec 11 22:47:34 2026 from 90.116.178.0
+endrazine@gcc400:~$ tar xzf ~/wcc-src.tgz -C ~/wcc-src
+WCC_SRC=$HOME/wcc-src WCC_NO_RUST=1 bash -c "$(curl -fsSL https://raw.githubusercontent.com/endrazine/wcc-installer/v1/install-wcc.sh)"
+== WCC_NO_RUST set: skipping Rust; wsh will link a stub rust_demangle()
+== clean /home/endrazine/wcc-env
+== resolve dependencies
+== libbfd-dev provided by binutils-dev
+== download: gcc-15-base libc-gconv-modules-extra libcapstone-dev libcapstone5 libgsl-dev libgsl28 libgslcblas0 libreadline-dev libsframe-dev libsframe2 uthash-dev
+Err:1 http://ftp.ports.debian.org/debian-ports sid/main loong64 gcc-15-base loong64 15.2.0-12
+  404  Not Found [IP: 194.71.11.122 80]
+E: Failed to fetch http://ftp.ports.debian.org/debian-ports/pool-loong64/main/g/gcc-15/gcc-15-base_15.2.0-12_loong64.deb  404  Not Found [IP: 194.71.11.122 80]
+-- skip gcc-15-base (fetch failed)
+Err:1 http://ftp.ports.debian.org/debian-ports sid/main loong64 libc-gconv-modules-extra loong64 2.42-6
+  404  Not Found [IP: 194.71.11.122 80]
+E: Failed to fetch http://ftp.ports.debian.org/debian-ports/pool-loong64/main/g/glibc/libc-gconv-modules-extra_2.42-6_loong64.deb  404  Not Found [IP: 194.71.11.122 80]
+-- skip libc-gconv-modules-extra (fetch failed)
+Err:1 http://ftp.ports.debian.org/debian-ports sid/main loong64 libcapstone-dev loong64 5.0.6-1
+  404  Not Found [IP: 130.89.148.77 80]
+E: Failed to fetch http://ftp.ports.debian.org/debian-ports/pool-loong64/main/c/capstone/libcapstone-dev_5.0.6-1_loong64.deb  404  Not Found [IP: 130.89.148.77 80]
+-- skip libcapstone-dev (fetch failed)
+Err:1 http://ftp.ports.debian.org/debian-ports sid/main loong64 libcapstone5 loong64 5.0.6-1
+  404  Not Found [IP: 130.89.148.77 80]
+E: Failed to fetch http://ftp.ports.debian.org/debian-ports/pool-loong64/main/c/capstone/libcapstone5_5.0.6-1_loong64.deb  404  Not Found [IP: 130.89.148.77 80]
+-- skip libcapstone5 (fetch failed)
+Err:1 http://ftp.ports.debian.org/debian-ports sid/main loong64 libgsl-dev loong64 2.8+dfsg-5.1
+  404  Not Found [IP: 194.71.11.122 80]
+E: Failed to fetch http://ftp.ports.debian.org/debian-ports/pool-loong64/main/g/gsl/libgsl-dev_2.8%2bdfsg-5.1_loong64.deb  404  Not Found [IP: 194.71.11.122 80]
+-- skip libgsl-dev (fetch failed)
+Err:1 http://ftp.ports.debian.org/debian-ports sid/main loong64 libgsl28 loong64 2.8+dfsg-5.1
+  404  Not Found [IP: 130.89.148.77 80]
+E: Failed to fetch http://ftp.ports.debian.org/debian-ports/pool-loong64/main/g/gsl/libgsl28_2.8%2bdfsg-5.1_loong64.deb  404  Not Found [IP: 130.89.148.77 80]
+-- skip libgsl28 (fetch failed)
+Err:1 http://ftp.ports.debian.org/debian-ports sid/main loong64 libgslcblas0 loong64 2.8+dfsg-5.1
+  404  Not Found [IP: 194.71.11.122 80]
+E: Failed to fetch http://ftp.ports.debian.org/debian-ports/pool-loong64/main/g/gsl/libgslcblas0_2.8%2bdfsg-5.1_loong64.deb  404  Not Found [IP: 194.71.11.122 80]
+-- skip libgslcblas0 (fetch failed)
+Err:1 http://ftp.ports.debian.org/debian-ports sid/main loong64 libreadline-dev loong64 8.3-3
+  404  Not Found [IP: 194.71.11.122 80]
+E: Failed to fetch http://ftp.ports.debian.org/debian-ports/pool-loong64/main/r/readline/libreadline-dev_8.3-3_loong64.deb  404  Not Found [IP: 194.71.11.122 80]
+-- skip libreadline-dev (fetch failed)
+Err:1 http://ftp.ports.debian.org/debian-ports sid/main loong64 libsframe-dev loong64 2.45.50.20251209-1
+  404  Not Found [IP: 194.71.11.122 80]
+E: Failed to fetch http://ftp.ports.debian.org/debian-ports/pool-loong64/main/b/binutils/libsframe-dev_2.45.50.20251209-1_loong64.deb  404  Not Found [IP: 194.71.11.122 80]
+-- skip libsframe-dev (fetch failed)
+Err:1 http://ftp.ports.debian.org/debian-ports sid/main loong64 libsframe2 loong64 2.45.50.20251209-1
+  404  Not Found [IP: 130.89.148.77 80]
+E: Failed to fetch http://ftp.ports.debian.org/debian-ports/pool-loong64/main/b/binutils/libsframe2_2.45.50.20251209-1_loong64.deb  404  Not Found [IP: 130.89.148.77 80]
+-- skip libsframe2 (fetch failed)
+Err:1 http://ftp.ports.debian.org/debian-ports sid/main loong64 uthash-dev loong64 2.3.0-2
+  404  Not Found [IP: 194.71.11.122 80]
+E: Failed to fetch http://ftp.ports.debian.org/debian-ports/pool-loong64/main/u/uthash/uthash-dev_2.3.0-2_loong64.deb  404  Not Found [IP: 194.71.11.122 80]
+-- skip uthash-dev (fetch failed)
+-- warning: not fetched: gcc-15-base libc-gconv-modules-extra libcapstone-dev libcapstone5 libgsl-dev libgsl28 libgslcblas0 libreadline-dev libsframe-dev libsframe2 uthash-dev (continuing; binutils-dev / Makefile fallback usually cover these)
+== capstone missing from sysroot/system -- building 5.0.6 core-only from source
+  CC      cs.o
+  CC      utils.o
+  CC      SStream.o
+  CC      MCInstrDesc.o
+  CC      MCRegisterInfo.o
+  CC      MCInst.o
+  CC      Mapping.o
+  CC      arch/ARM/ARMDisassembler.o
+  CC      arch/ARM/ARMInstPrinter.o
+  CC      arch/ARM/ARMMapping.o
+  CC      arch/ARM/ARMModule.o
+  CC      arch/AArch64/AArch64BaseInfo.o
+  CC      arch/AArch64/AArch64Disassembler.o
+  CC      arch/AArch64/AArch64InstPrinter.o
+  CC      arch/AArch64/AArch64Mapping.o
+  CC      arch/AArch64/AArch64Module.o
+  CC      arch/M68K/M68KDisassembler.o
+  CC      arch/M68K/M68KInstPrinter.o
+  CC      arch/M68K/M68KModule.o
+  CC      arch/Mips/MipsDisassembler.o
+  CC      arch/Mips/MipsInstPrinter.o
+  CC      arch/Mips/MipsMapping.o
+  CC      arch/Mips/MipsModule.o
+  CC      arch/PowerPC/PPCDisassembler.o
+  CC      arch/PowerPC/PPCInstPrinter.o
+  CC      arch/PowerPC/PPCMapping.o
+  CC      arch/PowerPC/PPCModule.o
+  CC      arch/RISCV/RISCVDisassembler.o
+  CC      arch/RISCV/RISCVInstPrinter.o
+  CC      arch/RISCV/RISCVMapping.o
+  CC      arch/RISCV/RISCVModule.o
+  CC      arch/Sparc/SparcDisassembler.o
+  CC      arch/Sparc/SparcInstPrinter.o
+  CC      arch/Sparc/SparcMapping.o
+  CC      arch/Sparc/SparcModule.o
+  CC      arch/SystemZ/SystemZDisassembler.o
+  CC      arch/SystemZ/SystemZInstPrinter.o
+  CC      arch/SystemZ/SystemZMCTargetDesc.o
+  CC      arch/SystemZ/SystemZMapping.o
+  CC      arch/SystemZ/SystemZModule.o
+  CC      arch/SH/SHDisassembler.o
+  CC      arch/SH/SHInstPrinter.o
+  CC      arch/SH/SHModule.o
+  CC      arch/X86/X86DisassemblerDecoder.o
+  CC      arch/X86/X86Disassembler.o
+  CC      arch/X86/X86InstPrinterCommon.o
+  CC      arch/X86/X86IntelInstPrinter.o
+  CC      arch/X86/X86ATTInstPrinter.o
+  CC      arch/X86/X86Mapping.o
+  CC      arch/X86/X86Module.o
+  CC      arch/XCore/XCoreDisassembler.o
+  CC      arch/XCore/XCoreInstPrinter.o
+  CC      arch/XCore/XCoreMapping.o
+  CC      arch/XCore/XCoreModule.o
+  CC      arch/TMS320C64x/TMS320C64xDisassembler.o
+  CC      arch/TMS320C64x/TMS320C64xInstPrinter.o
+  CC      arch/TMS320C64x/TMS320C64xMapping.o
+  CC      arch/TMS320C64x/TMS320C64xModule.o
+  CC      arch/M680X/M680XDisassembler.o
+  CC      arch/M680X/M680XInstPrinter.o
+  CC      arch/M680X/M680XModule.o
+  CC      arch/EVM/EVMDisassembler.o
+  CC      arch/EVM/EVMInstPrinter.o
+  CC      arch/EVM/EVMMapping.o
+  CC      arch/EVM/EVMModule.o
+  CC      arch/MOS65XX/MOS65XXDisassembler.o
+  CC      arch/MOS65XX/MOS65XXModule.o
+  CC      arch/WASM/WASMDisassembler.o
+  CC      arch/WASM/WASMInstPrinter.o
+  CC      arch/WASM/WASMMapping.o
+  CC      arch/WASM/WASMModule.o
+  CC      arch/BPF/BPFDisassembler.o
+  CC      arch/BPF/BPFInstPrinter.o
+In function ‘get_op_access’,
+    inlined from ‘printOperand’ at arch/X86/X86ATTInstPrinter.c:572:5:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 6 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printOperand’:
+arch/X86/X86ATTInstPrinter.c:566:41: note: destination object ‘access’ of size 6
+  566 |                                 uint8_t access[6];
+      |                                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printOperand’ at arch/X86/X86ATTInstPrinter.c:572:5:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printOperand’:
+arch/X86/X86ATTInstPrinter.c:566:41: note: at offset 16 into destination object ‘access’ of size 6
+  566 |                                 uint8_t access[6];
+      |                                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printOperand’ at arch/X86/X86ATTInstPrinter.c:572:5:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printOperand’:
+arch/X86/X86ATTInstPrinter.c:566:41: note: at offset 32 into destination object ‘access’ of size 6
+  566 |                                 uint8_t access[6];
+      |                                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printOperand’ at arch/X86/X86ATTInstPrinter.c:572:5:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printOperand’:
+arch/X86/X86ATTInstPrinter.c:566:41: note: at offset 48 into destination object ‘access’ of size 6
+  566 |                                 uint8_t access[6];
+      |                                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printOperand’ at arch/X86/X86ATTInstPrinter.c:572:5:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printOperand’:
+arch/X86/X86ATTInstPrinter.c:566:41: note: at offset 64 into destination object ‘access’ of size 6
+  566 |                                 uint8_t access[6];
+      |                                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printOperand’ at arch/X86/X86ATTInstPrinter.c:572:5:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printOperand’:
+arch/X86/X86ATTInstPrinter.c:566:41: note: at offset 80 into destination object ‘access’ of size 6
+  566 |                                 uint8_t access[6];
+      |                                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printOperand’ at arch/X86/X86ATTInstPrinter.c:572:5:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printOperand’:
+arch/X86/X86ATTInstPrinter.c:566:41: note: at offset 96 into destination object ‘access’ of size 6
+  566 |                                 uint8_t access[6];
+      |                                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printOperand’ at arch/X86/X86ATTInstPrinter.c:572:5:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printOperand’:
+arch/X86/X86ATTInstPrinter.c:566:41: note: at offset 112 into destination object ‘access’ of size 6
+  566 |                                 uint8_t access[6];
+      |                                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printOperand’ at arch/X86/X86ATTInstPrinter.c:572:5:
+  CC      arch/BPF/BPFMapping.o
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printOperand’:
+arch/X86/X86ATTInstPrinter.c:566:41: note: at offset 128 into destination object ‘access’ of size 6
+  566 |                                 uint8_t access[6];
+      |                                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printOperand’ at arch/X86/X86ATTInstPrinter.c:572:5:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printOperand’:
+arch/X86/X86ATTInstPrinter.c:566:41: note: at offset 144 into destination object ‘access’ of size 6
+  566 |                                 uint8_t access[6];
+      |                                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printOperand’ at arch/X86/X86ATTInstPrinter.c:572:5:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printOperand’:
+arch/X86/X86ATTInstPrinter.c:566:41: note: at offset 160 into destination object ‘access’ of size 6
+  566 |                                 uint8_t access[6];
+      |                                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printOperand’ at arch/X86/X86ATTInstPrinter.c:572:5:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printOperand’:
+arch/X86/X86ATTInstPrinter.c:566:41: note: at offset 176 into destination object ‘access’ of size 6
+  566 |                                 uint8_t access[6];
+      |                                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printOperand’ at arch/X86/X86ATTInstPrinter.c:572:5:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printOperand’:
+arch/X86/X86ATTInstPrinter.c:566:41: note: at offset 192 into destination object ‘access’ of size 6
+  566 |                                 uint8_t access[6];
+      |                                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printOperand’ at arch/X86/X86ATTInstPrinter.c:572:5:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printOperand’:
+arch/X86/X86ATTInstPrinter.c:566:41: note: at offset 208 into destination object ‘access’ of size 6
+  566 |                                 uint8_t access[6];
+      |                                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printOperand’ at arch/X86/X86ATTInstPrinter.c:572:5:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printOperand’:
+arch/X86/X86ATTInstPrinter.c:566:41: note: at offset 224 into destination object ‘access’ of size 6
+  566 |                                 uint8_t access[6];
+      |                                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printOperand’ at arch/X86/X86ATTInstPrinter.c:572:5:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printOperand’:
+arch/X86/X86ATTInstPrinter.c:566:41: note: at offset [16, 240] into destination object ‘access’ of size 6
+  566 |                                 uint8_t access[6];
+      |                                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printOperand’ at arch/X86/X86ATTInstPrinter.c:572:5:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printOperand’:
+arch/X86/X86ATTInstPrinter.c:566:41: note: at offset [17, 241] into destination object ‘access’ of size 6
+  566 |                                 uint8_t access[6];
+      |                                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printOperand’ at arch/X86/X86ATTInstPrinter.c:572:5:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printOperand’:
+arch/X86/X86ATTInstPrinter.c:566:41: note: at offset [18, 242] into destination object ‘access’ of size 6
+  566 |                                 uint8_t access[6];
+      |                                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printOperand’ at arch/X86/X86ATTInstPrinter.c:572:5:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printOperand’:
+arch/X86/X86ATTInstPrinter.c:566:41: note: at offset [19, 243] into destination object ‘access’ of size 6
+  566 |                                 uint8_t access[6];
+      |                                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printOperand’ at arch/X86/X86ATTInstPrinter.c:572:5:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printOperand’:
+arch/X86/X86ATTInstPrinter.c:566:41: note: at offset [20, 244] into destination object ‘access’ of size 6
+  566 |                                 uint8_t access[6];
+      |                                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printOperand’ at arch/X86/X86ATTInstPrinter.c:572:5:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printOperand’:
+arch/X86/X86ATTInstPrinter.c:566:41: note: at offset [21, 245] into destination object ‘access’ of size 6
+  566 |                                 uint8_t access[6];
+      |                                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printOperand’ at arch/X86/X86ATTInstPrinter.c:572:5:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printOperand’:
+arch/X86/X86ATTInstPrinter.c:566:41: note: at offset [22, 246] into destination object ‘access’ of size 6
+  566 |                                 uint8_t access[6];
+      |                                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printOperand’ at arch/X86/X86ATTInstPrinter.c:572:5:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printOperand’:
+arch/X86/X86ATTInstPrinter.c:566:41: note: at offset [23, 247] into destination object ‘access’ of size 6
+  566 |                                 uint8_t access[6];
+      |                                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printOperand’ at arch/X86/X86ATTInstPrinter.c:572:5:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printOperand’:
+arch/X86/X86ATTInstPrinter.c:566:41: note: at offset [24, 248] into destination object ‘access’ of size 6
+  566 |                                 uint8_t access[6];
+      |                                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printOperand’ at arch/X86/X86ATTInstPrinter.c:572:5:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printOperand’:
+arch/X86/X86ATTInstPrinter.c:566:41: note: at offset [25, 249] into destination object ‘access’ of size 6
+  566 |                                 uint8_t access[6];
+      |                                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printOperand’ at arch/X86/X86ATTInstPrinter.c:572:5:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printOperand’:
+arch/X86/X86ATTInstPrinter.c:566:41: note: at offset [26, 250] into destination object ‘access’ of size 6
+  566 |                                 uint8_t access[6];
+      |                                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printOperand’ at arch/X86/X86ATTInstPrinter.c:572:5:
+  CC      arch/BPF/BPFModule.o
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printOperand’:
+arch/X86/X86ATTInstPrinter.c:566:41: note: at offset [27, 251] into destination object ‘access’ of size 6
+  566 |                                 uint8_t access[6];
+      |                                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printOperand’ at arch/X86/X86ATTInstPrinter.c:572:5:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printOperand’:
+arch/X86/X86ATTInstPrinter.c:566:41: note: at offset [28, 252] into destination object ‘access’ of size 6
+  566 |                                 uint8_t access[6];
+      |                                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printOperand’ at arch/X86/X86ATTInstPrinter.c:572:5:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printOperand’:
+arch/X86/X86ATTInstPrinter.c:566:41: note: at offset [29, 253] into destination object ‘access’ of size 6
+  566 |                                 uint8_t access[6];
+      |                                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printOperand’ at arch/X86/X86ATTInstPrinter.c:572:5:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printOperand’:
+arch/X86/X86ATTInstPrinter.c:566:41: note: at offset [30, 254] into destination object ‘access’ of size 6
+  566 |                                 uint8_t access[6];
+      |                                         ^~~~~~
+  CC      arch/TriCore/TriCoreDisassembler.o
+  CC      arch/TriCore/TriCoreMapping.o
+  CC      arch/TriCore/TriCoreInstPrinter.o
+  CC      arch/TriCore/TriCoreModule.o
+  GEN     capstone.pc
+In function ‘get_op_access’,
+    inlined from ‘printDstIdx.constprop’ at arch/X86/X86ATTInstPrinter.c:364:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 6 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printDstIdx.constprop’:
+arch/X86/X86ATTInstPrinter.c:354:25: note: destination object ‘access’ of size 6
+  354 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printDstIdx.constprop’ at arch/X86/X86ATTInstPrinter.c:364:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printDstIdx.constprop’:
+arch/X86/X86ATTInstPrinter.c:354:25: note: at offset 16 into destination object ‘access’ of size 6
+  354 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printDstIdx.constprop’ at arch/X86/X86ATTInstPrinter.c:364:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printDstIdx.constprop’:
+arch/X86/X86ATTInstPrinter.c:354:25: note: at offset 32 into destination object ‘access’ of size 6
+  354 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printDstIdx.constprop’ at arch/X86/X86ATTInstPrinter.c:364:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printDstIdx.constprop’:
+arch/X86/X86ATTInstPrinter.c:354:25: note: at offset 48 into destination object ‘access’ of size 6
+  354 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printDstIdx.constprop’ at arch/X86/X86ATTInstPrinter.c:364:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printDstIdx.constprop’:
+arch/X86/X86ATTInstPrinter.c:354:25: note: at offset 64 into destination object ‘access’ of size 6
+  354 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printDstIdx.constprop’ at arch/X86/X86ATTInstPrinter.c:364:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printDstIdx.constprop’:
+arch/X86/X86ATTInstPrinter.c:354:25: note: at offset 80 into destination object ‘access’ of size 6
+  354 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printDstIdx.constprop’ at arch/X86/X86ATTInstPrinter.c:364:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printDstIdx.constprop’:
+arch/X86/X86ATTInstPrinter.c:354:25: note: at offset 96 into destination object ‘access’ of size 6
+  354 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printDstIdx.constprop’ at arch/X86/X86ATTInstPrinter.c:364:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printDstIdx.constprop’:
+arch/X86/X86ATTInstPrinter.c:354:25: note: at offset 112 into destination object ‘access’ of size 6
+  354 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printDstIdx.constprop’ at arch/X86/X86ATTInstPrinter.c:364:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printDstIdx.constprop’:
+arch/X86/X86ATTInstPrinter.c:354:25: note: at offset 128 into destination object ‘access’ of size 6
+  354 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printDstIdx.constprop’ at arch/X86/X86ATTInstPrinter.c:364:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printDstIdx.constprop’:
+arch/X86/X86ATTInstPrinter.c:354:25: note: at offset 144 into destination object ‘access’ of size 6
+  354 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printDstIdx.constprop’ at arch/X86/X86ATTInstPrinter.c:364:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printDstIdx.constprop’:
+arch/X86/X86ATTInstPrinter.c:354:25: note: at offset 160 into destination object ‘access’ of size 6
+  354 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printDstIdx.constprop’ at arch/X86/X86ATTInstPrinter.c:364:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printDstIdx.constprop’:
+arch/X86/X86ATTInstPrinter.c:354:25: note: at offset 176 into destination object ‘access’ of size 6
+  354 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printDstIdx.constprop’ at arch/X86/X86ATTInstPrinter.c:364:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printDstIdx.constprop’:
+arch/X86/X86ATTInstPrinter.c:354:25: note: at offset 192 into destination object ‘access’ of size 6
+  354 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printDstIdx.constprop’ at arch/X86/X86ATTInstPrinter.c:364:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printDstIdx.constprop’:
+arch/X86/X86ATTInstPrinter.c:354:25: note: at offset 208 into destination object ‘access’ of size 6
+  354 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printDstIdx.constprop’ at arch/X86/X86ATTInstPrinter.c:364:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printDstIdx.constprop’:
+arch/X86/X86ATTInstPrinter.c:354:25: note: at offset 224 into destination object ‘access’ of size 6
+  354 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printDstIdx.constprop’ at arch/X86/X86ATTInstPrinter.c:364:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printDstIdx.constprop’:
+arch/X86/X86ATTInstPrinter.c:354:25: note: at offset [16, 240] into destination object ‘access’ of size 6
+  354 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printDstIdx.constprop’ at arch/X86/X86ATTInstPrinter.c:364:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printDstIdx.constprop’:
+arch/X86/X86ATTInstPrinter.c:354:25: note: at offset [17, 241] into destination object ‘access’ of size 6
+  354 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printDstIdx.constprop’ at arch/X86/X86ATTInstPrinter.c:364:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printDstIdx.constprop’:
+arch/X86/X86ATTInstPrinter.c:354:25: note: at offset [18, 242] into destination object ‘access’ of size 6
+  354 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printDstIdx.constprop’ at arch/X86/X86ATTInstPrinter.c:364:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printDstIdx.constprop’:
+arch/X86/X86ATTInstPrinter.c:354:25: note: at offset [19, 243] into destination object ‘access’ of size 6
+  354 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printDstIdx.constprop’ at arch/X86/X86ATTInstPrinter.c:364:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printDstIdx.constprop’:
+arch/X86/X86ATTInstPrinter.c:354:25: note: at offset [20, 244] into destination object ‘access’ of size 6
+  354 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printDstIdx.constprop’ at arch/X86/X86ATTInstPrinter.c:364:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printDstIdx.constprop’:
+arch/X86/X86ATTInstPrinter.c:354:25: note: at offset [21, 245] into destination object ‘access’ of size 6
+  354 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printDstIdx.constprop’ at arch/X86/X86ATTInstPrinter.c:364:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printDstIdx.constprop’:
+arch/X86/X86ATTInstPrinter.c:354:25: note: at offset [22, 246] into destination object ‘access’ of size 6
+  354 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printDstIdx.constprop’ at arch/X86/X86ATTInstPrinter.c:364:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printDstIdx.constprop’:
+arch/X86/X86ATTInstPrinter.c:354:25: note: at offset [23, 247] into destination object ‘access’ of size 6
+  354 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printDstIdx.constprop’ at arch/X86/X86ATTInstPrinter.c:364:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printDstIdx.constprop’:
+arch/X86/X86ATTInstPrinter.c:354:25: note: at offset [24, 248] into destination object ‘access’ of size 6
+  354 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printDstIdx.constprop’ at arch/X86/X86ATTInstPrinter.c:364:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printDstIdx.constprop’:
+arch/X86/X86ATTInstPrinter.c:354:25: note: at offset [25, 249] into destination object ‘access’ of size 6
+  354 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printDstIdx.constprop’ at arch/X86/X86ATTInstPrinter.c:364:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printDstIdx.constprop’:
+arch/X86/X86ATTInstPrinter.c:354:25: note: at offset [26, 250] into destination object ‘access’ of size 6
+  354 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printDstIdx.constprop’ at arch/X86/X86ATTInstPrinter.c:364:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printDstIdx.constprop’:
+arch/X86/X86ATTInstPrinter.c:354:25: note: at offset [27, 251] into destination object ‘access’ of size 6
+  354 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printDstIdx.constprop’ at arch/X86/X86ATTInstPrinter.c:364:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printDstIdx.constprop’:
+arch/X86/X86ATTInstPrinter.c:354:25: note: at offset [28, 252] into destination object ‘access’ of size 6
+  354 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printDstIdx.constprop’ at arch/X86/X86ATTInstPrinter.c:364:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printDstIdx.constprop’:
+arch/X86/X86ATTInstPrinter.c:354:25: note: at offset [29, 253] into destination object ‘access’ of size 6
+  354 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printDstIdx.constprop’ at arch/X86/X86ATTInstPrinter.c:364:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printDstIdx.constprop’:
+arch/X86/X86ATTInstPrinter.c:354:25: note: at offset [30, 254] into destination object ‘access’ of size 6
+  354 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printSrcIdx’ at arch/X86/X86ATTInstPrinter.c:326:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 6 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printSrcIdx’:
+arch/X86/X86ATTInstPrinter.c:316:25: note: destination object ‘access’ of size 6
+  316 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printSrcIdx’ at arch/X86/X86ATTInstPrinter.c:326:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printSrcIdx’:
+arch/X86/X86ATTInstPrinter.c:316:25: note: at offset 16 into destination object ‘access’ of size 6
+  316 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printSrcIdx’ at arch/X86/X86ATTInstPrinter.c:326:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printSrcIdx’:
+arch/X86/X86ATTInstPrinter.c:316:25: note: at offset 32 into destination object ‘access’ of size 6
+  316 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printSrcIdx’ at arch/X86/X86ATTInstPrinter.c:326:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printSrcIdx’:
+arch/X86/X86ATTInstPrinter.c:316:25: note: at offset 48 into destination object ‘access’ of size 6
+  316 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printSrcIdx’ at arch/X86/X86ATTInstPrinter.c:326:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printSrcIdx’:
+arch/X86/X86ATTInstPrinter.c:316:25: note: at offset 64 into destination object ‘access’ of size 6
+  316 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printSrcIdx’ at arch/X86/X86ATTInstPrinter.c:326:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printSrcIdx’:
+arch/X86/X86ATTInstPrinter.c:316:25: note: at offset 80 into destination object ‘access’ of size 6
+  316 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printSrcIdx’ at arch/X86/X86ATTInstPrinter.c:326:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printSrcIdx’:
+arch/X86/X86ATTInstPrinter.c:316:25: note: at offset 96 into destination object ‘access’ of size 6
+  316 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printSrcIdx’ at arch/X86/X86ATTInstPrinter.c:326:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printSrcIdx’:
+arch/X86/X86ATTInstPrinter.c:316:25: note: at offset 112 into destination object ‘access’ of size 6
+  316 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printSrcIdx’ at arch/X86/X86ATTInstPrinter.c:326:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printSrcIdx’:
+arch/X86/X86ATTInstPrinter.c:316:25: note: at offset 128 into destination object ‘access’ of size 6
+  316 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printSrcIdx’ at arch/X86/X86ATTInstPrinter.c:326:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printSrcIdx’:
+arch/X86/X86ATTInstPrinter.c:316:25: note: at offset 144 into destination object ‘access’ of size 6
+  316 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printSrcIdx’ at arch/X86/X86ATTInstPrinter.c:326:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printSrcIdx’:
+arch/X86/X86ATTInstPrinter.c:316:25: note: at offset 160 into destination object ‘access’ of size 6
+  316 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printSrcIdx’ at arch/X86/X86ATTInstPrinter.c:326:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printSrcIdx’:
+arch/X86/X86ATTInstPrinter.c:316:25: note: at offset 176 into destination object ‘access’ of size 6
+  316 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printSrcIdx’ at arch/X86/X86ATTInstPrinter.c:326:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printSrcIdx’:
+arch/X86/X86ATTInstPrinter.c:316:25: note: at offset 192 into destination object ‘access’ of size 6
+  316 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printSrcIdx’ at arch/X86/X86ATTInstPrinter.c:326:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printSrcIdx’:
+arch/X86/X86ATTInstPrinter.c:316:25: note: at offset 208 into destination object ‘access’ of size 6
+  316 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printSrcIdx’ at arch/X86/X86ATTInstPrinter.c:326:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printSrcIdx’:
+arch/X86/X86ATTInstPrinter.c:316:25: note: at offset 224 into destination object ‘access’ of size 6
+  316 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printSrcIdx’ at arch/X86/X86ATTInstPrinter.c:326:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printSrcIdx’:
+arch/X86/X86ATTInstPrinter.c:316:25: note: at offset [16, 240] into destination object ‘access’ of size 6
+  316 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printSrcIdx’ at arch/X86/X86ATTInstPrinter.c:326:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printSrcIdx’:
+arch/X86/X86ATTInstPrinter.c:316:25: note: at offset [17, 241] into destination object ‘access’ of size 6
+  316 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printSrcIdx’ at arch/X86/X86ATTInstPrinter.c:326:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printSrcIdx’:
+arch/X86/X86ATTInstPrinter.c:316:25: note: at offset [18, 242] into destination object ‘access’ of size 6
+  316 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printSrcIdx’ at arch/X86/X86ATTInstPrinter.c:326:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printSrcIdx’:
+arch/X86/X86ATTInstPrinter.c:316:25: note: at offset [19, 243] into destination object ‘access’ of size 6
+  316 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printSrcIdx’ at arch/X86/X86ATTInstPrinter.c:326:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printSrcIdx’:
+arch/X86/X86ATTInstPrinter.c:316:25: note: at offset [20, 244] into destination object ‘access’ of size 6
+  316 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printSrcIdx’ at arch/X86/X86ATTInstPrinter.c:326:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printSrcIdx’:
+arch/X86/X86ATTInstPrinter.c:316:25: note: at offset [21, 245] into destination object ‘access’ of size 6
+  316 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printSrcIdx’ at arch/X86/X86ATTInstPrinter.c:326:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printSrcIdx’:
+arch/X86/X86ATTInstPrinter.c:316:25: note: at offset [22, 246] into destination object ‘access’ of size 6
+  316 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printSrcIdx’ at arch/X86/X86ATTInstPrinter.c:326:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printSrcIdx’:
+arch/X86/X86ATTInstPrinter.c:316:25: note: at offset [23, 247] into destination object ‘access’ of size 6
+  316 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printSrcIdx’ at arch/X86/X86ATTInstPrinter.c:326:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printSrcIdx’:
+arch/X86/X86ATTInstPrinter.c:316:25: note: at offset [24, 248] into destination object ‘access’ of size 6
+  316 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printSrcIdx’ at arch/X86/X86ATTInstPrinter.c:326:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printSrcIdx’:
+arch/X86/X86ATTInstPrinter.c:316:25: note: at offset [25, 249] into destination object ‘access’ of size 6
+  316 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printSrcIdx’ at arch/X86/X86ATTInstPrinter.c:326:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printSrcIdx’:
+arch/X86/X86ATTInstPrinter.c:316:25: note: at offset [26, 250] into destination object ‘access’ of size 6
+  316 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printSrcIdx’ at arch/X86/X86ATTInstPrinter.c:326:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printSrcIdx’:
+arch/X86/X86ATTInstPrinter.c:316:25: note: at offset [27, 251] into destination object ‘access’ of size 6
+  316 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printSrcIdx’ at arch/X86/X86ATTInstPrinter.c:326:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printSrcIdx’:
+arch/X86/X86ATTInstPrinter.c:316:25: note: at offset [28, 252] into destination object ‘access’ of size 6
+  316 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printSrcIdx’ at arch/X86/X86ATTInstPrinter.c:326:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printSrcIdx’:
+arch/X86/X86ATTInstPrinter.c:316:25: note: at offset [29, 253] into destination object ‘access’ of size 6
+  316 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printSrcIdx’ at arch/X86/X86ATTInstPrinter.c:326:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printSrcIdx’:
+arch/X86/X86ATTInstPrinter.c:316:25: note: at offset [30, 254] into destination object ‘access’ of size 6
+  316 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemOffset.constprop’ at arch/X86/X86ATTInstPrinter.c:450:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 6 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemOffset.constprop’:
+arch/X86/X86ATTInstPrinter.c:440:25: note: destination object ‘access’ of size 6
+  440 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemOffset.constprop’ at arch/X86/X86ATTInstPrinter.c:450:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemOffset.constprop’:
+arch/X86/X86ATTInstPrinter.c:440:25: note: at offset 16 into destination object ‘access’ of size 6
+  440 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemOffset.constprop’ at arch/X86/X86ATTInstPrinter.c:450:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemOffset.constprop’:
+arch/X86/X86ATTInstPrinter.c:440:25: note: at offset 32 into destination object ‘access’ of size 6
+  440 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemOffset.constprop’ at arch/X86/X86ATTInstPrinter.c:450:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemOffset.constprop’:
+arch/X86/X86ATTInstPrinter.c:440:25: note: at offset 48 into destination object ‘access’ of size 6
+  440 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemOffset.constprop’ at arch/X86/X86ATTInstPrinter.c:450:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemOffset.constprop’:
+arch/X86/X86ATTInstPrinter.c:440:25: note: at offset 64 into destination object ‘access’ of size 6
+  440 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemOffset.constprop’ at arch/X86/X86ATTInstPrinter.c:450:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemOffset.constprop’:
+arch/X86/X86ATTInstPrinter.c:440:25: note: at offset 80 into destination object ‘access’ of size 6
+  440 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemOffset.constprop’ at arch/X86/X86ATTInstPrinter.c:450:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemOffset.constprop’:
+arch/X86/X86ATTInstPrinter.c:440:25: note: at offset 96 into destination object ‘access’ of size 6
+  440 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemOffset.constprop’ at arch/X86/X86ATTInstPrinter.c:450:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemOffset.constprop’:
+arch/X86/X86ATTInstPrinter.c:440:25: note: at offset 112 into destination object ‘access’ of size 6
+  440 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemOffset.constprop’ at arch/X86/X86ATTInstPrinter.c:450:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemOffset.constprop’:
+arch/X86/X86ATTInstPrinter.c:440:25: note: at offset 128 into destination object ‘access’ of size 6
+  440 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemOffset.constprop’ at arch/X86/X86ATTInstPrinter.c:450:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemOffset.constprop’:
+arch/X86/X86ATTInstPrinter.c:440:25: note: at offset 144 into destination object ‘access’ of size 6
+  440 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemOffset.constprop’ at arch/X86/X86ATTInstPrinter.c:450:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemOffset.constprop’:
+arch/X86/X86ATTInstPrinter.c:440:25: note: at offset 160 into destination object ‘access’ of size 6
+  440 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemOffset.constprop’ at arch/X86/X86ATTInstPrinter.c:450:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemOffset.constprop’:
+arch/X86/X86ATTInstPrinter.c:440:25: note: at offset 176 into destination object ‘access’ of size 6
+  440 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemOffset.constprop’ at arch/X86/X86ATTInstPrinter.c:450:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemOffset.constprop’:
+arch/X86/X86ATTInstPrinter.c:440:25: note: at offset 192 into destination object ‘access’ of size 6
+  440 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemOffset.constprop’ at arch/X86/X86ATTInstPrinter.c:450:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemOffset.constprop’:
+arch/X86/X86ATTInstPrinter.c:440:25: note: at offset 208 into destination object ‘access’ of size 6
+  440 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemOffset.constprop’ at arch/X86/X86ATTInstPrinter.c:450:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemOffset.constprop’:
+arch/X86/X86ATTInstPrinter.c:440:25: note: at offset 224 into destination object ‘access’ of size 6
+  440 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemOffset.constprop’ at arch/X86/X86ATTInstPrinter.c:450:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemOffset.constprop’:
+arch/X86/X86ATTInstPrinter.c:440:25: note: at offset [16, 240] into destination object ‘access’ of size 6
+  440 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemOffset.constprop’ at arch/X86/X86ATTInstPrinter.c:450:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemOffset.constprop’:
+arch/X86/X86ATTInstPrinter.c:440:25: note: at offset [17, 241] into destination object ‘access’ of size 6
+  440 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemOffset.constprop’ at arch/X86/X86ATTInstPrinter.c:450:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemOffset.constprop’:
+arch/X86/X86ATTInstPrinter.c:440:25: note: at offset [18, 242] into destination object ‘access’ of size 6
+  440 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemOffset.constprop’ at arch/X86/X86ATTInstPrinter.c:450:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemOffset.constprop’:
+arch/X86/X86ATTInstPrinter.c:440:25: note: at offset [19, 243] into destination object ‘access’ of size 6
+  440 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemOffset.constprop’ at arch/X86/X86ATTInstPrinter.c:450:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemOffset.constprop’:
+arch/X86/X86ATTInstPrinter.c:440:25: note: at offset [20, 244] into destination object ‘access’ of size 6
+  440 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemOffset.constprop’ at arch/X86/X86ATTInstPrinter.c:450:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemOffset.constprop’:
+arch/X86/X86ATTInstPrinter.c:440:25: note: at offset [21, 245] into destination object ‘access’ of size 6
+  440 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemOffset.constprop’ at arch/X86/X86ATTInstPrinter.c:450:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemOffset.constprop’:
+arch/X86/X86ATTInstPrinter.c:440:25: note: at offset [22, 246] into destination object ‘access’ of size 6
+  440 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemOffset.constprop’ at arch/X86/X86ATTInstPrinter.c:450:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemOffset.constprop’:
+arch/X86/X86ATTInstPrinter.c:440:25: note: at offset [23, 247] into destination object ‘access’ of size 6
+  440 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemOffset.constprop’ at arch/X86/X86ATTInstPrinter.c:450:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemOffset.constprop’:
+arch/X86/X86ATTInstPrinter.c:440:25: note: at offset [24, 248] into destination object ‘access’ of size 6
+  440 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemOffset.constprop’ at arch/X86/X86ATTInstPrinter.c:450:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemOffset.constprop’:
+arch/X86/X86ATTInstPrinter.c:440:25: note: at offset [25, 249] into destination object ‘access’ of size 6
+  440 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemOffset.constprop’ at arch/X86/X86ATTInstPrinter.c:450:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemOffset.constprop’:
+arch/X86/X86ATTInstPrinter.c:440:25: note: at offset [26, 250] into destination object ‘access’ of size 6
+  440 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemOffset.constprop’ at arch/X86/X86ATTInstPrinter.c:450:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemOffset.constprop’:
+arch/X86/X86ATTInstPrinter.c:440:25: note: at offset [27, 251] into destination object ‘access’ of size 6
+  440 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemOffset.constprop’ at arch/X86/X86ATTInstPrinter.c:450:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemOffset.constprop’:
+arch/X86/X86ATTInstPrinter.c:440:25: note: at offset [28, 252] into destination object ‘access’ of size 6
+  440 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemOffset.constprop’ at arch/X86/X86ATTInstPrinter.c:450:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemOffset.constprop’:
+arch/X86/X86ATTInstPrinter.c:440:25: note: at offset [29, 253] into destination object ‘access’ of size 6
+  440 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemOffset.constprop’ at arch/X86/X86ATTInstPrinter.c:450:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemOffset.constprop’:
+arch/X86/X86ATTInstPrinter.c:440:25: note: at offset [30, 254] into destination object ‘access’ of size 6
+  440 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemReference’ at arch/X86/X86ATTInstPrinter.c:727:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 6 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemReference’:
+arch/X86/X86ATTInstPrinter.c:715:25: note: destination object ‘access’ of size 6
+  715 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemReference’ at arch/X86/X86ATTInstPrinter.c:727:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemReference’:
+arch/X86/X86ATTInstPrinter.c:715:25: note: at offset 16 into destination object ‘access’ of size 6
+  715 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemReference’ at arch/X86/X86ATTInstPrinter.c:727:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemReference’:
+arch/X86/X86ATTInstPrinter.c:715:25: note: at offset 32 into destination object ‘access’ of size 6
+  715 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemReference’ at arch/X86/X86ATTInstPrinter.c:727:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemReference’:
+arch/X86/X86ATTInstPrinter.c:715:25: note: at offset 48 into destination object ‘access’ of size 6
+  715 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemReference’ at arch/X86/X86ATTInstPrinter.c:727:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemReference’:
+arch/X86/X86ATTInstPrinter.c:715:25: note: at offset 64 into destination object ‘access’ of size 6
+  715 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemReference’ at arch/X86/X86ATTInstPrinter.c:727:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemReference’:
+arch/X86/X86ATTInstPrinter.c:715:25: note: at offset 80 into destination object ‘access’ of size 6
+  715 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemReference’ at arch/X86/X86ATTInstPrinter.c:727:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemReference’:
+arch/X86/X86ATTInstPrinter.c:715:25: note: at offset 96 into destination object ‘access’ of size 6
+  715 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemReference’ at arch/X86/X86ATTInstPrinter.c:727:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemReference’:
+arch/X86/X86ATTInstPrinter.c:715:25: note: at offset 112 into destination object ‘access’ of size 6
+  715 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemReference’ at arch/X86/X86ATTInstPrinter.c:727:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemReference’:
+arch/X86/X86ATTInstPrinter.c:715:25: note: at offset 128 into destination object ‘access’ of size 6
+  715 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemReference’ at arch/X86/X86ATTInstPrinter.c:727:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemReference’:
+arch/X86/X86ATTInstPrinter.c:715:25: note: at offset 144 into destination object ‘access’ of size 6
+  715 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemReference’ at arch/X86/X86ATTInstPrinter.c:727:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemReference’:
+arch/X86/X86ATTInstPrinter.c:715:25: note: at offset 160 into destination object ‘access’ of size 6
+  715 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemReference’ at arch/X86/X86ATTInstPrinter.c:727:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemReference’:
+arch/X86/X86ATTInstPrinter.c:715:25: note: at offset 176 into destination object ‘access’ of size 6
+  715 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemReference’ at arch/X86/X86ATTInstPrinter.c:727:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemReference’:
+arch/X86/X86ATTInstPrinter.c:715:25: note: at offset 192 into destination object ‘access’ of size 6
+  715 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemReference’ at arch/X86/X86ATTInstPrinter.c:727:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemReference’:
+arch/X86/X86ATTInstPrinter.c:715:25: note: at offset 208 into destination object ‘access’ of size 6
+  715 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemReference’ at arch/X86/X86ATTInstPrinter.c:727:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemReference’:
+arch/X86/X86ATTInstPrinter.c:715:25: note: at offset 224 into destination object ‘access’ of size 6
+  715 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemReference’ at arch/X86/X86ATTInstPrinter.c:727:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemReference’:
+arch/X86/X86ATTInstPrinter.c:715:25: note: at offset [16, 240] into destination object ‘access’ of size 6
+  715 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemReference’ at arch/X86/X86ATTInstPrinter.c:727:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemReference’:
+arch/X86/X86ATTInstPrinter.c:715:25: note: at offset [17, 241] into destination object ‘access’ of size 6
+  715 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemReference’ at arch/X86/X86ATTInstPrinter.c:727:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemReference’:
+arch/X86/X86ATTInstPrinter.c:715:25: note: at offset [18, 242] into destination object ‘access’ of size 6
+  715 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemReference’ at arch/X86/X86ATTInstPrinter.c:727:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemReference’:
+arch/X86/X86ATTInstPrinter.c:715:25: note: at offset [19, 243] into destination object ‘access’ of size 6
+  715 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemReference’ at arch/X86/X86ATTInstPrinter.c:727:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemReference’:
+arch/X86/X86ATTInstPrinter.c:715:25: note: at offset [20, 244] into destination object ‘access’ of size 6
+  715 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemReference’ at arch/X86/X86ATTInstPrinter.c:727:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemReference’:
+arch/X86/X86ATTInstPrinter.c:715:25: note: at offset [21, 245] into destination object ‘access’ of size 6
+  715 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemReference’ at arch/X86/X86ATTInstPrinter.c:727:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemReference’:
+arch/X86/X86ATTInstPrinter.c:715:25: note: at offset [22, 246] into destination object ‘access’ of size 6
+  715 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemReference’ at arch/X86/X86ATTInstPrinter.c:727:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemReference’:
+arch/X86/X86ATTInstPrinter.c:715:25: note: at offset [23, 247] into destination object ‘access’ of size 6
+  715 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemReference’ at arch/X86/X86ATTInstPrinter.c:727:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemReference’:
+arch/X86/X86ATTInstPrinter.c:715:25: note: at offset [24, 248] into destination object ‘access’ of size 6
+  715 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemReference’ at arch/X86/X86ATTInstPrinter.c:727:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemReference’:
+arch/X86/X86ATTInstPrinter.c:715:25: note: at offset [25, 249] into destination object ‘access’ of size 6
+  715 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemReference’ at arch/X86/X86ATTInstPrinter.c:727:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemReference’:
+arch/X86/X86ATTInstPrinter.c:715:25: note: at offset [26, 250] into destination object ‘access’ of size 6
+  715 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemReference’ at arch/X86/X86ATTInstPrinter.c:727:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemReference’:
+arch/X86/X86ATTInstPrinter.c:715:25: note: at offset [27, 251] into destination object ‘access’ of size 6
+  715 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemReference’ at arch/X86/X86ATTInstPrinter.c:727:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemReference’:
+arch/X86/X86ATTInstPrinter.c:715:25: note: at offset [28, 252] into destination object ‘access’ of size 6
+  715 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemReference’ at arch/X86/X86ATTInstPrinter.c:727:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemReference’:
+arch/X86/X86ATTInstPrinter.c:715:25: note: at offset [29, 253] into destination object ‘access’ of size 6
+  715 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘printMemReference’ at arch/X86/X86ATTInstPrinter.c:727:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘printMemReference’:
+arch/X86/X86ATTInstPrinter.c:715:25: note: at offset [30, 254] into destination object ‘access’ of size 6
+  715 |                 uint8_t access[6];
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘X86_ATT_printInst’ at arch/X86/X86ATTInstPrinter.c:990:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 6 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘X86_ATT_printInst’:
+arch/X86/X86ATTInstPrinter.c:878:25: note: destination object ‘access’ of size 6
+  878 |                 uint8_t access[6] = {0};
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘X86_ATT_printInst’ at arch/X86/X86ATTInstPrinter.c:990:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘X86_ATT_printInst’:
+arch/X86/X86ATTInstPrinter.c:878:25: note: at offset 16 into destination object ‘access’ of size 6
+  878 |                 uint8_t access[6] = {0};
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘X86_ATT_printInst’ at arch/X86/X86ATTInstPrinter.c:990:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘X86_ATT_printInst’:
+arch/X86/X86ATTInstPrinter.c:878:25: note: at offset 32 into destination object ‘access’ of size 6
+  878 |                 uint8_t access[6] = {0};
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘X86_ATT_printInst’ at arch/X86/X86ATTInstPrinter.c:990:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘X86_ATT_printInst’:
+arch/X86/X86ATTInstPrinter.c:878:25: note: at offset 48 into destination object ‘access’ of size 6
+  878 |                 uint8_t access[6] = {0};
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘X86_ATT_printInst’ at arch/X86/X86ATTInstPrinter.c:990:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘X86_ATT_printInst’:
+arch/X86/X86ATTInstPrinter.c:878:25: note: at offset 64 into destination object ‘access’ of size 6
+  878 |                 uint8_t access[6] = {0};
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘X86_ATT_printInst’ at arch/X86/X86ATTInstPrinter.c:990:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘X86_ATT_printInst’:
+arch/X86/X86ATTInstPrinter.c:878:25: note: at offset 80 into destination object ‘access’ of size 6
+  878 |                 uint8_t access[6] = {0};
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘X86_ATT_printInst’ at arch/X86/X86ATTInstPrinter.c:990:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘X86_ATT_printInst’:
+arch/X86/X86ATTInstPrinter.c:878:25: note: at offset 96 into destination object ‘access’ of size 6
+  878 |                 uint8_t access[6] = {0};
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘X86_ATT_printInst’ at arch/X86/X86ATTInstPrinter.c:990:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘X86_ATT_printInst’:
+arch/X86/X86ATTInstPrinter.c:878:25: note: at offset 112 into destination object ‘access’ of size 6
+  878 |                 uint8_t access[6] = {0};
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘X86_ATT_printInst’ at arch/X86/X86ATTInstPrinter.c:990:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘X86_ATT_printInst’:
+arch/X86/X86ATTInstPrinter.c:878:25: note: at offset 128 into destination object ‘access’ of size 6
+  878 |                 uint8_t access[6] = {0};
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘X86_ATT_printInst’ at arch/X86/X86ATTInstPrinter.c:990:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘X86_ATT_printInst’:
+arch/X86/X86ATTInstPrinter.c:878:25: note: at offset 144 into destination object ‘access’ of size 6
+  878 |                 uint8_t access[6] = {0};
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘X86_ATT_printInst’ at arch/X86/X86ATTInstPrinter.c:990:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘X86_ATT_printInst’:
+arch/X86/X86ATTInstPrinter.c:878:25: note: at offset 160 into destination object ‘access’ of size 6
+  878 |                 uint8_t access[6] = {0};
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘X86_ATT_printInst’ at arch/X86/X86ATTInstPrinter.c:990:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘X86_ATT_printInst’:
+arch/X86/X86ATTInstPrinter.c:878:25: note: at offset 176 into destination object ‘access’ of size 6
+  878 |                 uint8_t access[6] = {0};
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘X86_ATT_printInst’ at arch/X86/X86ATTInstPrinter.c:990:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘X86_ATT_printInst’:
+arch/X86/X86ATTInstPrinter.c:878:25: note: at offset 192 into destination object ‘access’ of size 6
+  878 |                 uint8_t access[6] = {0};
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘X86_ATT_printInst’ at arch/X86/X86ATTInstPrinter.c:990:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘X86_ATT_printInst’:
+arch/X86/X86ATTInstPrinter.c:878:25: note: at offset 208 into destination object ‘access’ of size 6
+  878 |                 uint8_t access[6] = {0};
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘X86_ATT_printInst’ at arch/X86/X86ATTInstPrinter.c:990:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 16 bytes into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘X86_ATT_printInst’:
+arch/X86/X86ATTInstPrinter.c:878:25: note: at offset 224 into destination object ‘access’ of size 6
+  878 |                 uint8_t access[6] = {0};
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘X86_ATT_printInst’ at arch/X86/X86ATTInstPrinter.c:990:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘X86_ATT_printInst’:
+arch/X86/X86ATTInstPrinter.c:878:25: note: at offset [16, 240] into destination object ‘access’ of size 6
+  878 |                 uint8_t access[6] = {0};
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘X86_ATT_printInst’ at arch/X86/X86ATTInstPrinter.c:990:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘X86_ATT_printInst’:
+arch/X86/X86ATTInstPrinter.c:878:25: note: at offset [17, 241] into destination object ‘access’ of size 6
+  878 |                 uint8_t access[6] = {0};
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘X86_ATT_printInst’ at arch/X86/X86ATTInstPrinter.c:990:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘X86_ATT_printInst’:
+arch/X86/X86ATTInstPrinter.c:878:25: note: at offset [18, 242] into destination object ‘access’ of size 6
+  878 |                 uint8_t access[6] = {0};
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘X86_ATT_printInst’ at arch/X86/X86ATTInstPrinter.c:990:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘X86_ATT_printInst’:
+arch/X86/X86ATTInstPrinter.c:878:25: note: at offset [19, 243] into destination object ‘access’ of size 6
+  878 |                 uint8_t access[6] = {0};
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘X86_ATT_printInst’ at arch/X86/X86ATTInstPrinter.c:990:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘X86_ATT_printInst’:
+arch/X86/X86ATTInstPrinter.c:878:25: note: at offset [20, 244] into destination object ‘access’ of size 6
+  878 |                 uint8_t access[6] = {0};
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘X86_ATT_printInst’ at arch/X86/X86ATTInstPrinter.c:990:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘X86_ATT_printInst’:
+arch/X86/X86ATTInstPrinter.c:878:25: note: at offset [21, 245] into destination object ‘access’ of size 6
+  878 |                 uint8_t access[6] = {0};
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘X86_ATT_printInst’ at arch/X86/X86ATTInstPrinter.c:990:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘X86_ATT_printInst’:
+arch/X86/X86ATTInstPrinter.c:878:25: note: at offset [22, 246] into destination object ‘access’ of size 6
+  878 |                 uint8_t access[6] = {0};
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘X86_ATT_printInst’ at arch/X86/X86ATTInstPrinter.c:990:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘X86_ATT_printInst’:
+arch/X86/X86ATTInstPrinter.c:878:25: note: at offset [23, 247] into destination object ‘access’ of size 6
+  878 |                 uint8_t access[6] = {0};
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘X86_ATT_printInst’ at arch/X86/X86ATTInstPrinter.c:990:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘X86_ATT_printInst’:
+arch/X86/X86ATTInstPrinter.c:878:25: note: at offset [24, 248] into destination object ‘access’ of size 6
+  878 |                 uint8_t access[6] = {0};
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘X86_ATT_printInst’ at arch/X86/X86ATTInstPrinter.c:990:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘X86_ATT_printInst’:
+arch/X86/X86ATTInstPrinter.c:878:25: note: at offset [25, 249] into destination object ‘access’ of size 6
+  878 |                 uint8_t access[6] = {0};
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘X86_ATT_printInst’ at arch/X86/X86ATTInstPrinter.c:990:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘X86_ATT_printInst’:
+arch/X86/X86ATTInstPrinter.c:878:25: note: at offset [26, 250] into destination object ‘access’ of size 6
+  878 |                 uint8_t access[6] = {0};
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘X86_ATT_printInst’ at arch/X86/X86ATTInstPrinter.c:990:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘X86_ATT_printInst’:
+arch/X86/X86ATTInstPrinter.c:878:25: note: at offset [27, 251] into destination object ‘access’ of size 6
+  878 |                 uint8_t access[6] = {0};
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘X86_ATT_printInst’ at arch/X86/X86ATTInstPrinter.c:990:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘X86_ATT_printInst’:
+arch/X86/X86ATTInstPrinter.c:878:25: note: at offset [28, 252] into destination object ‘access’ of size 6
+  878 |                 uint8_t access[6] = {0};
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘X86_ATT_printInst’ at arch/X86/X86ATTInstPrinter.c:990:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘X86_ATT_printInst’:
+arch/X86/X86ATTInstPrinter.c:878:25: note: at offset [29, 253] into destination object ‘access’ of size 6
+  878 |                 uint8_t access[6] = {0};
+      |                         ^~~~~~
+In function ‘get_op_access’,
+    inlined from ‘X86_ATT_printInst’ at arch/X86/X86ATTInstPrinter.c:990:3:
+arch/X86/X86ATTInstPrinter.c:304:35: warning: writing 1 byte into a region of size 0 [-Wstringop-overflow=]
+  304 |                         access[i] = arr[count - i];
+      |                         ~~~~~~~~~~^~~~~~~~~~~~~~~~
+arch/X86/X86ATTInstPrinter.c: In function ‘X86_ATT_printInst’:
+arch/X86/X86ATTInstPrinter.c:878:25: note: at offset [30, 254] into destination object ‘access’ of size 6
+  878 |                 uint8_t access[6] = {0};
+      |                         ^~~~~~
+  LINK    libcapstone.so.5
+  AR      libcapstone.a
+ar: creating ./libcapstone.a
+== uthash.h missing -- fetching header
+== using local tree /home/endrazine/wcc-src (no clone; submodules must be populated there)
+== build (-j32)
+mkdir -p bin
+cd src && make CFLAGS=" -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2  "
+make[1]: Entering directory '/home/endrazine/wcc-env/wcc/src'
+cd wcc && make CFLAGS=" -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2  "
+make[2]: Entering directory '/home/endrazine/wcc-env/wcc/src/wcc'
+cc -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   wcc.c -o wcc -l:libbfd.a -l:libsframe.a -lz -ldl -liberty -l:libzstd.a -lelf  -lcapstone
+cp wcc ../../bin/  || :
+make[2]: Leaving directory '/home/endrazine/wcc-env/wcc/src/wcc'
+cd wld && make CFLAGS=" -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2  "
+make[2]: Entering directory '/home/endrazine/wcc-env/wcc/src/wld'
+cc  -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   -L/home/endrazine/wcc-env/sysroot/usr/lib/loongarch64-linux-gnu -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/lib/loongarch64-linux-gnu wld.c -o wld.o -c
+cc  -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   -L/home/endrazine/wcc-env/sysroot/usr/lib/loongarch64-linux-gnu -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/lib/loongarch64-linux-gnu main.c wld.o -o wld -l:libbfd.a -lz -ldl -liberty 
+cp wld ../../bin/
+make[2]: Leaving directory '/home/endrazine/wcc-env/wcc/src/wld'
+cd wsh && make CFLAGS=" -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2  "
+make[2]: Entering directory '/home/endrazine/wcc-env/wcc/src/wsh'
+printf '__attribute__((weak)) char *rust_demangle(const char *s){ extern char *strdup(const char*); return s ? strdup(s) : (char*)0; }\n' > rust_demangle_stub.c && cc -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   -c rust_demangle_stub.c -o rust_demangle_stub.o
+== system libm (-lm): skipping openlibm build
+cd lua/src && make liblua.a CFLAGS="-fpie -fPIC"
+make[3]: Entering directory '/home/endrazine/wcc-env/wcc/src/wsh/lua/src'
+gcc -std=gnu99 -fpie -fPIC   -c -o lapi.o lapi.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lcode.o lcode.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lctype.o lctype.c
+gcc -std=gnu99 -fpie -fPIC   -c -o ldebug.o ldebug.c
+gcc -std=gnu99 -fpie -fPIC   -c -o ldo.o ldo.c
+gcc -std=gnu99 -fpie -fPIC   -c -o ldump.o ldump.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lfunc.o lfunc.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lgc.o lgc.c
+gcc -std=gnu99 -fpie -fPIC   -c -o llex.o llex.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lmem.o lmem.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lobject.o lobject.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lopcodes.o lopcodes.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lparser.o lparser.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lstate.o lstate.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lstring.o lstring.c
+gcc -std=gnu99 -fpie -fPIC   -c -o ltable.o ltable.c
+gcc -std=gnu99 -fpie -fPIC   -c -o ltm.o ltm.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lundump.o lundump.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lvm.o lvm.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lzio.o lzio.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lauxlib.o lauxlib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lbaselib.o lbaselib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lbitlib.o lbitlib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lcorolib.o lcorolib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o ldblib.o ldblib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o liolib.o liolib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lmathlib.o lmathlib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o loslib.o loslib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lstrlib.o lstrlib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o ltablib.o ltablib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lutf8lib.o lutf8lib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o loadlib.o loadlib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o linit.o linit.c
+ar rcu liblua.a lapi.o lcode.o lctype.o ldebug.o ldo.o ldump.o lfunc.o lgc.o llex.o lmem.o lobject.o lopcodes.o lparser.o lstate.o lstring.o ltable.o ltm.o lundump.o lvm.o lzio.o lauxlib.o lbaselib.o lbitlib.o lcorolib.o ldblib.o liolib.o lmathlib.o loslib.o lstrlib.o ltablib.o lutf8lib.o loadlib.o linit.o 
+ar: `u' modifier ignored since `D' is the default (see `U')
+ranlib liblua.a
+make[3]: Leaving directory '/home/endrazine/wcc-env/wcc/src/wsh/lua/src'
+cc  -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   -L/home/endrazine/wcc-env/sysroot/usr/lib/loongarch64-linux-gnu -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/lib/loongarch64-linux-gnu wsh.c -o wsh.o -c -fpie -fPIC -ldl -lreadline
+wsh.c: In function ‘libcall’:
+wsh.c:4404:36: warning: unused variable ‘notascii’ [-Wunused-variable]
+ 4404 |         unsigned int n = 0, j = 0, notascii = 0;
+      |                                    ^~~~~~~~
+wsh.c:4404:22: warning: unused variable ‘n’ [-Wunused-variable]
+ 4404 |         unsigned int n = 0, j = 0, notascii = 0;
+      |                      ^
+wsh.c: In function ‘bushandler’:
+wsh.c:5920:21: warning: unused variable ‘u’ [-Wunused-variable]
+ 5920 |         ucontext_t *u = (ucontext_t *) ptr;
+      |                     ^
+wsh.c: In function ‘traphandler’:
+wsh.c:6074:15: warning: unused variable ‘signame’ [-Wunused-variable]
+ 6074 |         char *signame = 0;
+      |               ^~~~~~~
+wsh.c:6073:15: warning: unused variable ‘hfault’ [-Wunused-variable]
+ 6073 |         char *hfault = 0;
+      |               ^~~~~~
+wsh.c:6072:21: warning: variable ‘u’ set but not used [-Wunused-but-set-variable]
+ 6072 |         ucontext_t *u = 0;
+      |                     ^
+wsh.c:6071:15: warning: unused variable ‘ptrd’ [-Wunused-variable]
+ 6071 |         char *ptrd = 0x00;
+      |               ^~~~
+wsh.c:6070:22: warning: unused variable ‘i’ [-Wunused-variable]
+ 6070 |         unsigned int i = 0;
+      |                      ^
+wsh.c: At top level:
+wsh.c:7810:1: warning: ‘disable_sanitizer_instrumentation’ attribute directive ignored [-Wattributes]
+ 7810 | {
+      | ^
+wsh.c: In function ‘add_script_arguments’:
+wsh.c:8815:42: warning: ‘calloc’ sizes specified with ‘sizeof’ in the earlier argument and not in the later argument [-Wcalloc-transposed-args]
+ 8815 |         wsh->script_args = calloc(sizeof(void *), argc);
+      |                                          ^~~~
+wsh.c:8815:42: note: earlier argument should specify number of elements, later size of each element
+cc  -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   -L/home/endrazine/wcc-env/sysroot/usr/lib/loongarch64-linux-gnu -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/lib/loongarch64-linux-gnu wshmain.c -o wshmain.o -c -fpie -fPIC -ldl -lreadline
+cc  -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   -L/home/endrazine/wcc-env/sysroot/usr/lib/loongarch64-linux-gnu -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/lib/loongarch64-linux-gnu helper.c -o helper.o -c -fpie -fPIC
+cc  -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   -L/home/endrazine/wcc-env/sysroot/usr/lib/loongarch64-linux-gnu -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/lib/loongarch64-linux-gnu linenoise/linenoise.c -o linenoise.o -c -fpie -fPIC
+cc -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   wsh.o helper.o linenoise.o -shared -fPIC -o libwitch.so
+ar cr libwitch.a wsh.o helper.o linenoise.o
+cc -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   elfloader64.c -o elfloader64.o -c
+cc -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   disasm.c -o disasm.o -c
+cc  -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   -L/home/endrazine/wcc-env/sysroot/usr/lib/loongarch64-linux-gnu -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/lib/loongarch64-linux-gnu ../wld/wld.o disasm.o elfloader64.o wsh.o helper.o linenoise.o wshmain.o -o wsh  -liberty ./lua/src/liblua.a -lm rust_demangle_stub.o -ldl -lcapstone
+/usr/bin/ld: ./lua/src/liblua.a(loslib.o): in function `os_tmpname':
+loslib.c:(.text+0x1d0): warning: the use of `tmpnam' is dangerous, better use `mkstemp'
+cc  -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   -L/home/endrazine/wcc-env/sysroot/usr/lib/loongarch64-linux-gnu -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/lib/loongarch64-linux-gnu ../wld/wld.o disasm.o elfloader64.o wsh.o helper.o linenoise.o wshmain.o -o wsh-`uname -m`  -liberty -lcapstone ./lua/src/liblua.a -lm rust_demangle_stub.o -ldl -Wl,-rpath=/tmp/wsh/`uname -m`/,-rpath=/tmp/wsh/,-rpath=.
+/usr/bin/ld: ./lua/src/liblua.a(loslib.o): in function `os_tmpname':
+loslib.c:(.text+0x1d0): warning: the use of `tmpnam' is dangerous, better use `mkstemp'
+cp wsh libwsh.so
+../wld/wld -l libwsh.so
+cp wsh ../../bin/
+make[2]: Leaving directory '/home/endrazine/wcc-env/wcc/src/wsh'
+cd wldd && make CFLAGS=" -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2  "
+make[2]: Entering directory '/home/endrazine/wcc-env/wcc/src/wldd'
+cc  -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   -L/home/endrazine/wcc-env/sysroot/usr/lib/loongarch64-linux-gnu -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/lib/loongarch64-linux-gnu wldd.c -o wldd -lelf
+cp wldd ../../bin/
+make[2]: Leaving directory '/home/endrazine/wcc-env/wcc/src/wldd'
+cd tools && make CFLAGS=" -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2  "
+make[2]: Entering directory '/home/endrazine/wcc-env/wcc/src/tools'
+cp wcch ../../bin/
+make[2]: Leaving directory '/home/endrazine/wcc-env/wcc/src/tools'
+make[1]: Leaving directory '/home/endrazine/wcc-env/wcc/src'
+host:      gcc400
+arch:      loongarch64
+endian:    Little Endian
+kernel:    6.1.0-rc7+
+pagesize:  16384
+multiarch: loongarch64-linux-gnu
+gcc:       14.2.0
+libc:      ldd (Debian GLIBC 2.41-6) 2.41
+wcc_ref:   master
+commit:    unknown
+built:     2026-12-11T22:53:23Z
+wsh:       Witchcraft Compiler Collection (WCC) version:0.0.14
+wsh:       scripts: /home/endrazine/wcc-env/share/wcc/scripts
+== done
+   run:      /home/endrazine/wcc-env/wsh /lib/loongarch64-linux-gnu/libc.so.6
+   manifest: /home/endrazine/wcc-env/manifest.txt
+endrazine@gcc400:~$ exit
+logout
+Connection to cfarm400.cfarm.net closed.
+jonathan@blackbox:~$ 

@@ -1,0 +1,79 @@
+=== wsh SAL annotation benchmark (evbarm / NetBSD / bsd) ===
+Date: Sat Dec 19 15:31:52 UTC 2026
+OS: NetBSD
+Architecture: evbarm
+Board: cfarm428
+Kernel: 10.1
+CPU: pmull sha1 sha2 crc32 atomics fphp asimdhp asimdrdm lrcpc dcpop asimddp ssbs
+libc: bsd /usr/lib/libc.so -- NetBSD libc (libc.so)
+Budget: 1h total, 112s per function (hard cap)
+Trials per function: 80 (seed 1234)
+Per-call timeout (WSH_TIMEOUT): 10s
+
+=== Results ===
+Total benchmark time: 638s
+Total TAG entries:    540
+Total SIG records:    1784
+Unique functions:     30
+_input_ptr (read):    391
+_output_ptr (write):  149
+_exec_ptr (exec):     0
+
+Per-function breakdown:
+---
+  _strdup  argument1  _input_ptr
+  atof  argument1  _input_ptr
+  atoi  argument1  _input_ptr
+  atol  argument1  _input_ptr
+  bcmp  argument1  _input_ptr
+  bcmp  argument2  _input_ptr
+  index  argument1  _input_ptr
+  memchr  argument1  _input_ptr
+  memcmp  argument1  _input_ptr
+  memcmp  argument2  _input_ptr
+  memcpy  argument1  _output_ptr
+  memcpy  argument2  _input_ptr
+  memmove  argument1  _output_ptr
+  memmove  argument2  _input_ptr
+  memmove  argument3  _input_ptr
+  memset  argument1  _output_ptr
+  rindex  argument1  _input_ptr
+  strcat  argument1  _input_ptr
+  strcat  argument1  _output_ptr
+  strcat  argument2  _input_ptr
+  strcmp  argument1  _input_ptr
+  strcmp  argument2  _input_ptr
+  strcoll  argument1  _input_ptr
+  strcoll  argument2  _input_ptr
+  strcpy  argument1  _output_ptr
+  strcpy  argument2  _input_ptr
+  strcspn  argument1  _input_ptr
+  strcspn  argument2  _input_ptr
+  strlen  argument1  _input_ptr
+  strncat  argument1  _input_ptr
+  strncat  argument1  _output_ptr
+  strncat  argument2  _input_ptr
+  strncmp  argument1  _input_ptr
+  strncmp  argument2  _input_ptr
+  strncpy  argument1  _output_ptr
+  strncpy  argument2  _input_ptr
+  strnlen  argument1  _input_ptr
+  strpbrk  argument1  _input_ptr
+  strpbrk  argument2  _input_ptr
+  strspn  argument1  _input_ptr
+  strspn  argument2  _input_ptr
+  strstr  argument1  _input_ptr
+  strstr  argument2  _input_ptr
+  strtod  argument1  _input_ptr
+  strtod  argument2  _output_ptr
+  strtok  argument1  _input_ptr
+  strtok  argument2  _input_ptr
+  strtol  argument1  _input_ptr
+  strtol  argument2  _output_ptr
+  strtoul  argument1  _input_ptr
+  strtoul  argument2  _output_ptr
+  strxfrm  argument1  _output_ptr
+  strxfrm  argument2  _input_ptr
+
+PASS: Both read and write faults detected -- signal handler is working!
+NOTE: per-function stderr captured in stderr_*.log

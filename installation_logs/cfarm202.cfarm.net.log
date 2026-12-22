@@ -1,0 +1,237 @@
+jonathan@blackbox:~$ ssh -p 22 endrazine@cfarm202.cfarm.net
+Linux cfarm202 7.2.14+deb14-sparc64 #1 SMP Debian 7.2.14-1 (2026-10-30) sparc64
+
+The programs included with the Debian GNU/Linux system are free software;
+the exact distribution terms for each program are described in the
+individual files in /usr/share/doc/*/copyright.
+
+Debian GNU/Linux comes with ABSOLUTELY NO WARRANTY, to the extent
+permitted by applicable law.
+Last login: Thu Dec 10 18:16:44 2026 from 10.8.1.1
+endrazine@cfarm202:~$ bash -c "$(curl -fsSL https://raw.githubusercontent.com/endrazine/wcc-installer/v1/install-wcc.sh)"
+== clean /home/endrazine/wcc-env
+== resolve dependencies
+== libbfd-dev provided by binutils-dev
+== download: libcapstone-dev libcapstone5 libgsl-dev libgsl28 libgslcblas0 libsframe-dev uthash-dev
+Get:1 http://ftp.ports.debian.org/debian-ports unstable/main sparc64 libcapstone-dev sparc64 5.0.9-1 [836 kB]
+Fetched 836 kB in 1s (1615 kB/s)        
+Get:1 http://ftp.ports.debian.org/debian-ports unstable/main sparc64 libcapstone5 sparc64 5.0.9-1 [667 kB]
+Fetched 667 kB in 0s (1357 kB/s)     
+Get:1 http://ftp.ports.debian.org/debian-ports unstable/main sparc64 libgsl-dev sparc64 2.8+dfsg-6+b1 [1188 kB]
+Fetched 1188 kB in 1s (2074 kB/s)   
+Get:1 http://ftp.ports.debian.org/debian-ports unstable/main sparc64 libgsl28 sparc64 2.8+dfsg-6+b1 [856 kB]
+Fetched 856 kB in 0s (1858 kB/s)
+Get:1 http://ftp.ports.debian.org/debian-ports unstable/main sparc64 libgslcblas0 sparc64 2.8+dfsg-6+b1 [80.8 kB]
+Fetched 80.8 kB in 1s (107 kB/s)         
+Err:1 http://ftp.ports.debian.org/debian-ports unstable/main sparc64 libsframe-dev sparc64 2.47.50.20261021-1
+  404  Not Found [IP: 194.71.11.122 80]
+E: Failed to fetch http://ftp.ports.debian.org/debian-ports/pool-sparc64/main/b/binutils/libsframe-dev_2.47.50.20261021-1_sparc64.deb  404  Not Found [IP: 194.71.11.122 80]
+-- skip libsframe-dev (fetch failed)
+Get:1 http://ftp.ports.debian.org/debian-ports unstable/main sparc64 uthash-dev sparc64 2.3.0-2+b1 [196 kB]
+Fetched 196 kB in 0s (414 kB/s)    
+-- warning: not fetched: libsframe-dev (continuing; binutils-dev / Makefile fallback usually cover these)
+== clone https://github.com/endrazine/wcc.git @ master
+Cloning into '/home/endrazine/wcc-env/wcc'...
+remote: Enumerating objects: 2294, done.
+remote: Counting objects: 100% (565/565), done.
+remote: Compressing objects: 100% (418/418), done.
+remote: Total 2294 (delta 242), reused 256 (delta 147), pack-reused 1729 (from 7)
+Receiving objects: 100% (2294/2294), 9.18 MiB | 13.83 MiB/s, done.
+Resolving deltas: 100% (1291/1291), done.
+HEAD is now at 6323a38 Improve SPARC decoder.
+Submodule 'doc/wikidocs' (https://github.com/endrazine/wcc.wiki.git) registered for path 'doc/wikidocs'
+Submodule 'src/wsh/linenoise' (https://github.com/endrazine/linenoise.git) registered for path 'src/wsh/linenoise'
+Submodule 'src/wsh/openlibm' (https://github.com/JuliaMath/openlibm.git) registered for path 'src/wsh/openlibm'
+Cloning into '/home/endrazine/wcc-env/wcc/doc/wikidocs'...
+Cloning into '/home/endrazine/wcc-env/wcc/src/wsh/linenoise'...
+Cloning into '/home/endrazine/wcc-env/wcc/src/wsh/openlibm'...
+Submodule path 'doc/wikidocs': checked out '30eb6ebac918dacf5598a6f1598c52727751dc06'
+Submodule path 'src/wsh/linenoise': checked out 'dda892b64d181bb8dd30937427b453b71633cf1f'
+Submodule path 'src/wsh/openlibm': checked out '3cfad148058a1dda6346821c9ca6b4c10d726543'
+== build (-j64)
+mkdir -p bin
+cd src && make CFLAGS=" -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2  "
+make[1]: Entering directory '/home/endrazine/wcc-env/wcc/src'
+cd wcc && make CFLAGS=" -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2  "
+make[2]: Entering directory '/home/endrazine/wcc-env/wcc/src/wcc'
+cc -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   wcc.c -o wcc -l:libbfd.a /usr/lib/sparc64-linux-gnu/libsframe.so.3 -lz -ldl -liberty -lzstd -lelf -lcapstone
+cp wcc ../../bin/  || :
+make[2]: Leaving directory '/home/endrazine/wcc-env/wcc/src/wcc'
+cd wld && make CFLAGS=" -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2  "
+make[2]: Entering directory '/home/endrazine/wcc-env/wcc/src/wld'
+cc  -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   -L/home/endrazine/wcc-env/sysroot/usr/lib/sparc64-linux-gnu -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/lib/sparc64-linux-gnu wld.c -o wld.o -c
+cc  -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   -L/home/endrazine/wcc-env/sysroot/usr/lib/sparc64-linux-gnu -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/lib/sparc64-linux-gnu main.c wld.o -o wld -l:libbfd.a -lz -ldl -liberty
+cp wld ../../bin/
+make[2]: Leaving directory '/home/endrazine/wcc-env/wcc/src/wld'
+cd wsh && make CFLAGS=" -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2  "
+make[2]: Entering directory '/home/endrazine/wcc-env/wcc/src/wsh'
+cd librustdemangle && cargo build --release
+    Updating crates.io index
+     Locking 1 package to latest compatible version
+   Compiling rustc-demangle v0.1.28
+   Compiling rust_demangle_lib v0.1.0 (/home/endrazine/wcc-env/wcc/src/wsh/librustdemangle)
+warning: unused return value of `CString::from_raw` that must be used
+  --> src/lib.rs:27:18
+   |
+27 |         unsafe { CString::from_raw(ptr) };
+   |                  ^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = note: call `drop(from_raw(ptr))` if you intend to drop the `CString`
+   = note: `#[warn(unused_must_use)]` (part of `#[warn(unused)]`) on by default
+help: use `let _ = ...` to ignore the resulting value
+   |
+27 |         unsafe { let _ = CString::from_raw(ptr); };
+   |                  +++++++                       +
+
+warning: `rust_demangle_lib` (lib) generated 1 warning
+    Finished `release` profile [optimized] target(s) in 4.25s
+== system libm (-lm): skipping openlibm build
+cd lua && make linux CFLAGS="-fpie -fPIC"
+make[3]: Entering directory '/home/endrazine/wcc-env/wcc/src/wsh/lua'
+cd src && make linux
+make[4]: Entering directory '/home/endrazine/wcc-env/wcc/src/wsh/lua/src'
+make all SYSCFLAGS="-DLUA_USE_LINUX" SYSLIBS="-Wl,-E -ldl -lreadline"
+make[5]: Entering directory '/home/endrazine/wcc-env/wcc/src/wsh/lua/src'
+gcc -std=gnu99 -fpie -fPIC   -c -o lapi.o lapi.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lcode.o lcode.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lctype.o lctype.c
+gcc -std=gnu99 -fpie -fPIC   -c -o ldebug.o ldebug.c
+gcc -std=gnu99 -fpie -fPIC   -c -o ldo.o ldo.c
+gcc -std=gnu99 -fpie -fPIC   -c -o ldump.o ldump.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lfunc.o lfunc.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lgc.o lgc.c
+gcc -std=gnu99 -fpie -fPIC   -c -o llex.o llex.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lmem.o lmem.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lobject.o lobject.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lopcodes.o lopcodes.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lparser.o lparser.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lstate.o lstate.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lstring.o lstring.c
+gcc -std=gnu99 -fpie -fPIC   -c -o ltable.o ltable.c
+gcc -std=gnu99 -fpie -fPIC   -c -o ltm.o ltm.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lundump.o lundump.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lvm.o lvm.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lzio.o lzio.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lauxlib.o lauxlib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lbaselib.o lbaselib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lbitlib.o lbitlib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lcorolib.o lcorolib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o ldblib.o ldblib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o liolib.o liolib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lmathlib.o lmathlib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o loslib.o loslib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lstrlib.o lstrlib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o ltablib.o ltablib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lutf8lib.o lutf8lib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o loadlib.o loadlib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o linit.o linit.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lua.o lua.c
+gcc -std=gnu99 -fpie -fPIC   -c -o luac.o luac.c
+ar rcu liblua.a lapi.o lcode.o lctype.o ldebug.o ldo.o ldump.o lfunc.o lgc.o llex.o lmem.o lobject.o lopcodes.o lparser.o lstate.o lstring.o ltable.o ltm.o lundump.o lvm.o lzio.o lauxlib.o lbaselib.o lbitlib.o lcorolib.o ldblib.o liolib.o lmathlib.o loslib.o lstrlib.o ltablib.o lutf8lib.o loadlib.o linit.o 
+ar: `u' modifier ignored since `D' is the default (see `U')
+ranlib liblua.a
+gcc -std=gnu99 -o lua   lua.o liblua.a -lm -Wl,-E -ldl -lreadline 
+gcc -std=gnu99 -o luac   luac.o liblua.a -lm -Wl,-E -ldl -lreadline 
+/usr/bin/sparc64-linux-gnu-ld.bfd: liblua.a(loslib.o): in function `os_tmpname':
+loslib.c:(.text+0x1e0): warning: the use of `tmpnam' is dangerous, better use `mkstemp'
+make[5]: Leaving directory '/home/endrazine/wcc-env/wcc/src/wsh/lua/src'
+make[4]: Leaving directory '/home/endrazine/wcc-env/wcc/src/wsh/lua/src'
+make[3]: Leaving directory '/home/endrazine/wcc-env/wcc/src/wsh/lua'
+cc  -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   -L/home/endrazine/wcc-env/sysroot/usr/lib/sparc64-linux-gnu -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/lib/sparc64-linux-gnu wsh.c -o wsh.o -c -fpie -fPIC -ldl -lreadline
+wsh.c: In function ‘headers’:
+wsh.c:1901:22: warning: variable ‘scount’ set but not used [-Wunused-but-set-variable=]
+ 1901 |         unsigned int scount = 0;
+      |                      ^~~~~~
+wsh.c: In function ‘libcall’:
+wsh.c:4509:26: warning: comparison between pointer and integer
+ 4509 |                 if ((ret != -1)&&(!msync((long unsigned int)ret &~0xfff,4096,0))){
+      |                          ^~
+wsh.c: In function ‘parse_dyn’:
+wsh.c:4839:22: warning: variable ‘cnt’ set but not used [-Wunused-but-set-variable=]
+ 4839 |         unsigned int cnt = 0;
+      |                      ^~~
+wsh.c: In function ‘bushandler’:
+wsh.c:5711:21: warning: unused variable ‘u’ [-Wunused-variable]
+ 5711 |         ucontext_t *u = (ucontext_t *) ptr;
+      |                     ^
+wsh.c: In function ‘traphandler’:
+wsh.c:5865:15: warning: unused variable ‘signame’ [-Wunused-variable]
+ 5865 |         char *signame = 0;
+      |               ^~~~~~~
+wsh.c:5864:15: warning: unused variable ‘hfault’ [-Wunused-variable]
+ 5864 |         char *hfault = 0;
+      |               ^~~~~~
+wsh.c:5863:21: warning: variable ‘u’ set but not used [-Wunused-but-set-variable=]
+ 5863 |         ucontext_t *u = 0;
+      |                     ^
+wsh.c:5862:15: warning: unused variable ‘ptrd’ [-Wunused-variable]
+ 5862 |         char *ptrd = 0x00;
+      |               ^~~~
+wsh.c:5861:22: warning: unused variable ‘i’ [-Wunused-variable]
+ 5861 |         unsigned int i = 0;
+      |                      ^
+wsh.c: At top level:
+wsh.c:7600:1: warning: ‘disable_sanitizer_instrumentation’ attribute directive ignored [-Wattributes]
+ 7600 | {
+      | ^
+wsh.c: In function ‘read_elf_sig’:
+wsh.c:8381:28: warning: initializer-string for array of ‘char’ truncates NUL terminator but destination lacks ‘nonstring’ attribute (5 chars into 4 available) [-Wunterminated-string-initialization]
+ 8381 |         char validelf[4] = "\177ELF";
+      |                            ^~~~~~~~~
+wsh.c: In function ‘add_script_arguments’:
+wsh.c:8605:42: warning: ‘calloc’ sizes specified with ‘sizeof’ in the earlier argument and not in the later argument [-Wcalloc-transposed-args]
+ 8605 |         wsh->script_args = calloc(sizeof(void *), argc);
+      |                                          ^~~~
+wsh.c:8605:42: note: earlier argument should specify number of elements, later size of each element
+wsh.c: In function ‘wsh_getopt’:
+wsh.c:8842:13: warning: variable ‘count’ set but not used [-Wunused-but-set-variable=]
+ 8842 |         int count = 0;
+      |             ^~~~~
+cc  -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   -L/home/endrazine/wcc-env/sysroot/usr/lib/sparc64-linux-gnu -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/lib/sparc64-linux-gnu wshmain.c -o wshmain.o -c -fpie -fPIC -ldl -lreadline
+cc  -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   -L/home/endrazine/wcc-env/sysroot/usr/lib/sparc64-linux-gnu -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/lib/sparc64-linux-gnu helper.c -o helper.o -c -fpie -fPIC
+cc  -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   -L/home/endrazine/wcc-env/sysroot/usr/lib/sparc64-linux-gnu -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/lib/sparc64-linux-gnu linenoise/linenoise.c -o linenoise.o -c -fpie -fPIC
+cc -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   wsh.o helper.o linenoise.o -shared -fPIC -o libwitch.so
+ar cr libwitch.a wsh.o helper.o linenoise.o
+cc -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   elfloader64.c -o elfloader64.o -c
+cc -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   disasm.c -o disasm.o -c
+cc  -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   -L/home/endrazine/wcc-env/sysroot/usr/lib/sparc64-linux-gnu -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/lib/sparc64-linux-gnu ../wld/wld.o disasm.o elfloader64.o wsh.o helper.o linenoise.o wshmain.o -o wsh  -liberty ./lua/src/liblua.a -lm ./librustdemangle/target/release/librust_demangle.a -ldl -lcapstone
+/usr/bin/sparc64-linux-gnu-ld.bfd: ./lua/src/liblua.a(loslib.o): in function `os_tmpname':
+loslib.c:(.text+0x1e0): warning: the use of `tmpnam' is dangerous, better use `mkstemp'
+cc  -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   -L/home/endrazine/wcc-env/sysroot/usr/lib/sparc64-linux-gnu -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/lib/sparc64-linux-gnu ../wld/wld.o disasm.o elfloader64.o wsh.o helper.o linenoise.o wshmain.o -o wsh-`uname -m`  -liberty -lcapstone ./lua/src/liblua.a -lm ./librustdemangle/target/release/librust_demangle.a -ldl -Wl,-rpath=/tmp/wsh/`uname -m`/,-rpath=/tmp/wsh/,-rpath=.
+/usr/bin/sparc64-linux-gnu-ld.bfd: ./lua/src/liblua.a(loslib.o): in function `os_tmpname':
+loslib.c:(.text+0x1e0): warning: the use of `tmpnam' is dangerous, better use `mkstemp'
+cp wsh libwsh.so
+../wld/wld -l libwsh.so
+cp wsh ../../bin/
+make[2]: Leaving directory '/home/endrazine/wcc-env/wcc/src/wsh'
+cd wldd && make CFLAGS=" -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2  "
+make[2]: Entering directory '/home/endrazine/wcc-env/wcc/src/wldd'
+cc  -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   -L/home/endrazine/wcc-env/sysroot/usr/lib/sparc64-linux-gnu -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/lib/sparc64-linux-gnu wldd.c -o wldd -lelf
+cp wldd ../../bin/
+make[2]: Leaving directory '/home/endrazine/wcc-env/wcc/src/wldd'
+cd tools && make CFLAGS=" -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2  "
+make[2]: Entering directory '/home/endrazine/wcc-env/wcc/src/tools'
+cp wcch ../../bin/
+make[2]: Leaving directory '/home/endrazine/wcc-env/wcc/src/tools'
+make[1]: Leaving directory '/home/endrazine/wcc-env/wcc/src'
+host:      cfarm202
+arch:      sparc64
+endian:    Big Endian
+kernel:    7.2.14+deb14-sparc64
+pagesize:  8192
+multiarch: sparc64-linux-gnu
+gcc:       16.2.0
+libc:      ldd (Debian GLIBC 2.43-7) 2.43
+wcc_ref:   master
+commit:    6323a3893568a8a5267dc2c4cff7f9c7b382cbf0
+built:     2026-12-10T15:17:51Z
+wsh:       Witchcraft Compiler Collection (WCC) version:0.0.14
+wsh:       scripts: /home/endrazine/wcc-env/share/wcc/scripts
+== done
+   run:      /home/endrazine/wcc-env/wsh /lib/sparc64-linux-gnu/libc.so.6
+   manifest: /home/endrazine/wcc-env/manifest.txt
+endrazine@cfarm202:~$ exit
+logout
+Connection to cfarm202.cfarm.net closed.
+jonathan@blackbox:~$ 
+

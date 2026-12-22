@@ -1,0 +1,101 @@
+[!] /proc/21674/maps: no Linux-format maps (No such file or directory); map() unavailable, SAL unaffected
+
+[1;32m[SIGSEGV]	Read	42424242  pc=ffffffff72f08d30[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	61001c00  pc=ffffffff72f08d34[1;34m  (invalid permissions for mapped object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;33m[SIGSEGV]	Write	67000000  pc=ffffffff72f08d34[1;34m  (invalid permissions for mapped object)
+[0m
+[1;33m[SIGSEGV]	Write	7fff  pc=ffffffff72f08d34[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	200  pc=ffffffff72f08d30[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	42424242  pc=ffffffff72f08d30[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	42424242  pc=ffffffff72f08d30[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	1000  pc=ffffffff72f08d34[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	ffffffffffff7fff  pc=ffffffff72f08d30[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	ffffffff80000000  pc=ffffffff72f08d30[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	ffffffffffff8000  pc=ffffffff72dde4d0[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	68002000  pc=ffffffff72f08d88[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	1114efbc0  pc=10054975c[1;34m  (address not mapped to object)
+[0mERROR: Operation canceled (47)
+ERROR: Operation canceled (47)
+ERROR: Operation canceled (47)
+ERROR: Operation canceled (47)
+ERROR: Operation canceled (47)
+ERROR: Operation canceled (47)
+
+[1;32m[SIGSEGV]	Read	1  pc=ffffffff72f08d30[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	ffffffffffff7fff  pc=ffffffff72f08d30[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	42424242  pc=ffffffff72f08d30[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	61001c00  pc=ffffffff72f08d34[1;34m  (invalid permissions for mapped object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;33m[SIGSEGV]	Write	67000000  pc=ffffffff72f08d34[1;34m  (invalid permissions for mapped object)
+[0mERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	ffffffff80000000  pc=ffffffff72f08d30[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	42424242  pc=ffffffff72f08d30[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Invalid argument (22)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	68002000  pc=ffffffff72f08d88[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	1114efbc0  pc=10054975c[1;34m  (address not mapped to object)
+[0mERROR: Operation canceled (47)
+ERROR: Operation canceled (47)
+ERROR: Operation canceled (47)

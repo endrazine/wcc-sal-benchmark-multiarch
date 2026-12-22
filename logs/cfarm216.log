@@ -1,0 +1,41 @@
+== wsh: /home/endrazine/wcc-env/wsh
+== libc: /lib/64/libc.so.1
+== SAL benchmark: 32 functions, seed=1234, iter=80, per-call=10s, cap=112s/fn, budget=1h
+==  [+] atof
+==  [+] atoi
+==  [+] atol
+==  [+] bcmp
+==  [+] index
+==  [+] rindex
+==  [+] memchr
+==  [+] memcmp
+==  [+] memcpy
+==  [+] memmove
+==  [+] memset
+==  [+] strcat
+==  [+] strchr
+==  [+] strcmp
+==  [+] strcoll
+==  [+] strcpy
+==  [+] strcspn
+==  [+] strdup
+==  [+] strlen
+==  [+] strncat
+==  [+] strncmp
+==  [+] strncpy
+==  [+] strnlen
+==  [+] strpbrk
+==  [+] strrchr
+==  [+] strspn
+==  [+] strstr
+==  [+] strtod
+==  [+] strtok
+==  [+] strtol
+==  [+] strtoul
+==  [+] strxfrm
+== fortified PoCs collected: 60 lines in witchcraft-pocs.log
+
+== done in 1512s -- 375 TAGs, 1315 SIGs, 32/32 functions annotated
+== summary:  /home/endrazine/wcc-sal-benchmark-multiarch/sal_bench/sal_bench_summary.log
+== tarball:  /home/endrazine/wcc-sal-benchmark-multiarch/sal_bench.tgz
+head: illegal option -- c

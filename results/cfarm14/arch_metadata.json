@@ -1,0 +1,16 @@
+{
+  "os": "Linux",
+  "architecture": "x86_64",
+  "board": "cfarm14",
+  "kernel": "6.1.0-59-amd64",
+  "cpu_isa": "Intel(R) Xeon(R) CPU E5-2620 v3 @ 2.40GHz",
+  "libc_type": "glibc",
+  "libc_path": "/lib/x86_64-linux-gnu/libc.so.6",
+  "libc_version": "ldd (Debian GLIBC 2.36-9+deb12u15) 2.36",
+  "seed": 1234,
+  "iterations": 80,
+  "perfunc_cap_s": 112,
+  "wsh_timeout_s": 10,
+  "timestamp": "2026-12-19T23:43:53Z",
+  "page_size": "4096"
+}

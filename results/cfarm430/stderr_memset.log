@@ -1,0 +1,28 @@
+[!] /proc/34859/maps: no Linux-format maps (No such file or directory); map() unavailable, SAL unaffected
+
+[1;33m[SIGSEGV]	Write	0x41414141  pc=0x8238051b0[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;33m[SIGSEGV]	Write	0x61616161c00  pc=0x823805195[1;34m  (invalid permissions for mapped object)
+[0m
+[1;33m[SIGSEGV]	Write	0x24ec55900000  pc=0x823805195[1;34m  (address not mapped to object)
+[0mERROR: Operation canceled (85)
+ERROR: Operation canceled (85)
+ERROR: Operation canceled (85)
+ERROR: Operation canceled (85)
+ERROR: Operation canceled (85)
+ERROR: Operation canceled (85)
+
+[1;33m[SIGSEGV]	Write	0x67676767000  pc=0x823805195[1;34m  (invalid permissions for mapped object)
+[0m
+[1;33m[SIGSEGV]	Write	0x24ec55900000  pc=0x823805195[1;34m  (address not mapped to object)
+[0mERROR: Operation canceled (85)
+ERROR: Operation canceled (85)
+ERROR: Operation canceled (85)
+ERROR: Operation canceled (85)

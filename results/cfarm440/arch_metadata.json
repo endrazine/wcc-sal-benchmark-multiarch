@@ -1,0 +1,16 @@
+{
+  "os": "FreeBSD",
+  "architecture": "powerpc",
+  "board": "cfarm440",
+  "kernel": "16.0-CURRENT",
+  "cpu_isa": "IBM POWER9",
+  "libc_type": "bsd",
+  "libc_path": "/lib/libc.so.7",
+  "libc_version": "FreeBSD libc (libc.so.7)",
+  "seed": 1234,
+  "iterations": 80,
+  "perfunc_cap_s": 112,
+  "wsh_timeout_s": 10,
+  "timestamp": "2026-12-19T17:10:29Z",
+  "page_size": "4096"
+}

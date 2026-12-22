@@ -1,0 +1,222 @@
+jonathan@blackbox:~$ ssh -p 22 endrazine@cfarm95.cfarm.net
+The authenticity of host 'cfarm95.cfarm.net (2a03:7220:8080:c300::1)' can't be established.
+ED25519 key fingerprint is: SHA256:l7a61u8CVxZWzAuY6gy+YacSFvLOy9OlN+ccm69r4a4
+This key is not known by any other names.
+Are you sure you want to continue connecting (yes/no/[fingerprint])? yes
+Warning: Permanently added 'cfarm95.cfarm.net' (ED25519) to the list of known hosts.
+Linux cfarm95 6.6.36-cfarm #1 SMP PREEMPT Sun Oct  6 18:27:25 UTC 2024 riscv64
+cfarm95.cfarm.net -- running Debian riscv64 trixie
+
+Kernel built from https://framagit.org/compile-farm/riscv64-kernel-build-bananapi-f3
+
+endrazine@cfarm95:~$ bash -c "$(curl -fsSL https://raw.githubusercontent.com/endrazine/wcc-installer/v1/install-wcc.sh)"
+== clean /home/endrazine/wcc-env
+== resolve dependencies
+== libbfd-dev provided by binutils-dev
+-- libsframe-dev: no provider on this host, skipping
+== download: libcapstone-dev libcapstone5 libgsl-dev libgsl28 libgslcblas0 libiberty-dev uthash-dev
+Get:1 http://apt.tetaneutral.net/debian trixie/main riscv64 libcapstone-dev riscv64 5.0.7-1~deb13u1 [1722 kB]
+Fetched 1722 kB in 0s (9521 kB/s)       
+Get:1 http://apt.tetaneutral.net/debian trixie/main riscv64 libcapstone5 riscv64 5.0.7-1~deb13u1 [763 kB]
+Fetched 763 kB in 0s (7995 kB/s)    
+Get:1 http://apt.tetaneutral.net/debian trixie/main riscv64 libgsl-dev riscv64 2.8+dfsg-5 [3154 kB]
+Fetched 3154 kB in 0s (11.5 MB/s)  
+Get:1 http://apt.tetaneutral.net/debian trixie/main riscv64 libgsl28 riscv64 2.8+dfsg-5 [1013 kB]
+Fetched 1013 kB in 0s (5412 kB/s)
+Get:1 http://apt.tetaneutral.net/debian trixie/main riscv64 libgslcblas0 riscv64 2.8+dfsg-5 [90.2 kB]
+Fetched 90.2 kB in 0s (651 kB/s)     
+Get:1 http://apt.tetaneutral.net/debian trixie/main riscv64 libiberty-dev riscv64 20250315-1 [349 kB]
+Fetched 349 kB in 0s (2321 kB/s)     
+Get:1 http://apt.tetaneutral.net/debian trixie/main riscv64 uthash-dev riscv64 2.3.0-2 [201 kB]
+Fetched 201 kB in 0s (1625 kB/s)  
+== clone https://github.com/endrazine/wcc.git @ master
+Cloning into '/home/endrazine/wcc-env/wcc'...
+remote: Enumerating objects: 2299, done.
+remote: Counting objects: 100% (570/570), done.
+remote: Compressing objects: 100% (423/423), done.
+remote: Total 2299 (delta 246), reused 257 (delta 147), pack-reused 1729 (from 7)
+Receiving objects: 100% (2299/2299), 9.18 MiB | 7.77 MiB/s, done.
+Resolving deltas: 100% (1295/1295), done.
+HEAD is now at d31a1e7 Improved MIPS64 invalid pointers handling.
+Submodule 'doc/wikidocs' (https://github.com/endrazine/wcc.wiki.git) registered for path 'doc/wikidocs'
+Submodule 'src/wsh/linenoise' (https://github.com/endrazine/linenoise.git) registered for path 'src/wsh/linenoise'
+Submodule 'src/wsh/openlibm' (https://github.com/JuliaMath/openlibm.git) registered for path 'src/wsh/openlibm'
+Cloning into '/home/endrazine/wcc-env/wcc/doc/wikidocs'...
+Cloning into '/home/endrazine/wcc-env/wcc/src/wsh/linenoise'...
+Cloning into '/home/endrazine/wcc-env/wcc/src/wsh/openlibm'...
+Submodule path 'doc/wikidocs': checked out '30eb6ebac918dacf5598a6f1598c52727751dc06'
+Submodule path 'src/wsh/linenoise': checked out 'dda892b64d181bb8dd30937427b453b71633cf1f'
+Submodule path 'src/wsh/openlibm': checked out '3cfad148058a1dda6346821c9ca6b4c10d726543'
+== build (-j8)
+mkdir -p bin
+cd src && make CFLAGS=" -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2  "
+make[1]: Entering directory '/home/endrazine/wcc-env/wcc/src'
+cd wcc && make CFLAGS=" -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2  "
+make[2]: Entering directory '/home/endrazine/wcc-env/wcc/src/wcc'
+cc -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   wcc.c -o wcc -l:libbfd.a -l:libsframe.a -lz -ldl -liberty -lzstd -lelf -lcapstone
+cp wcc ../../bin/  || :
+make[2]: Leaving directory '/home/endrazine/wcc-env/wcc/src/wcc'
+cd wld && make CFLAGS=" -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2  "
+make[2]: Entering directory '/home/endrazine/wcc-env/wcc/src/wld'
+cc  -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   -L/home/endrazine/wcc-env/sysroot/usr/lib/riscv64-linux-gnu -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/lib/riscv64-linux-gnu wld.c -o wld.o -c
+cc  -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   -L/home/endrazine/wcc-env/sysroot/usr/lib/riscv64-linux-gnu -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/lib/riscv64-linux-gnu main.c wld.o -o wld -l:libbfd.a -lz -ldl -liberty
+cp wld ../../bin/
+make[2]: Leaving directory '/home/endrazine/wcc-env/wcc/src/wld'
+cd wsh && make CFLAGS=" -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2  "
+make[2]: Entering directory '/home/endrazine/wcc-env/wcc/src/wsh'
+cd librustdemangle && cargo build --release
+    Updating crates.io index
+     Locking 1 package to latest compatible version
+  Downloaded rustc-demangle v0.1.28
+  Downloaded 1 crate (30.9 KB) in 0.20s
+   Compiling rustc-demangle v0.1.28
+   Compiling rust_demangle_lib v0.1.0 (/home/endrazine/wcc-env/wcc/src/wsh/librustdemangle)
+warning: unused return value of `CString::from_raw` that must be used
+  --> src/lib.rs:27:18
+   |
+27 |         unsafe { CString::from_raw(ptr) };
+   |                  ^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = note: call `drop(from_raw(ptr))` if you intend to drop the `CString`
+   = note: `#[warn(unused_must_use)]` on by default
+help: use `let _ = ...` to ignore the resulting value
+   |
+27 |         unsafe { let _ = CString::from_raw(ptr); };
+   |                  +++++++                       +
+
+warning: `rust_demangle_lib` (lib) generated 1 warning
+    Finished `release` profile [optimized] target(s) in 17.52s
+== system libm (-lm): skipping openlibm build
+cd lua && make linux CFLAGS="-fpie -fPIC"
+make[3]: Entering directory '/home/endrazine/wcc-env/wcc/src/wsh/lua'
+cd src && make linux
+make[4]: Entering directory '/home/endrazine/wcc-env/wcc/src/wsh/lua/src'
+make all SYSCFLAGS="-DLUA_USE_LINUX" SYSLIBS="-Wl,-E -ldl -lreadline"
+make[5]: Entering directory '/home/endrazine/wcc-env/wcc/src/wsh/lua/src'
+gcc -std=gnu99 -fpie -fPIC   -c -o lapi.o lapi.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lcode.o lcode.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lctype.o lctype.c
+gcc -std=gnu99 -fpie -fPIC   -c -o ldebug.o ldebug.c
+gcc -std=gnu99 -fpie -fPIC   -c -o ldo.o ldo.c
+gcc -std=gnu99 -fpie -fPIC   -c -o ldump.o ldump.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lfunc.o lfunc.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lgc.o lgc.c
+gcc -std=gnu99 -fpie -fPIC   -c -o llex.o llex.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lmem.o lmem.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lobject.o lobject.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lopcodes.o lopcodes.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lparser.o lparser.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lstate.o lstate.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lstring.o lstring.c
+gcc -std=gnu99 -fpie -fPIC   -c -o ltable.o ltable.c
+gcc -std=gnu99 -fpie -fPIC   -c -o ltm.o ltm.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lundump.o lundump.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lvm.o lvm.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lzio.o lzio.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lauxlib.o lauxlib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lbaselib.o lbaselib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lbitlib.o lbitlib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lcorolib.o lcorolib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o ldblib.o ldblib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o liolib.o liolib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lmathlib.o lmathlib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o loslib.o loslib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lstrlib.o lstrlib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o ltablib.o ltablib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lutf8lib.o lutf8lib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o loadlib.o loadlib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o linit.o linit.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lua.o lua.c
+gcc -std=gnu99 -fpie -fPIC   -c -o luac.o luac.c
+ar rcu liblua.a lapi.o lcode.o lctype.o ldebug.o ldo.o ldump.o lfunc.o lgc.o llex.o lmem.o lobject.o lopcodes.o lparser.o lstate.o lstring.o ltable.o ltm.o lundump.o lvm.o lzio.o lauxlib.o lbaselib.o lbitlib.o lcorolib.o ldblib.o liolib.o lmathlib.o loslib.o lstrlib.o ltablib.o lutf8lib.o loadlib.o linit.o 
+ar: `u' modifier ignored since `D' is the default (see `U')
+ranlib liblua.a
+gcc -std=gnu99 -o lua   lua.o liblua.a -lm -Wl,-E -ldl -lreadline 
+gcc -std=gnu99 -o luac   luac.o liblua.a -lm -Wl,-E -ldl -lreadline 
+/usr/bin/ld: liblua.a(loslib.o): in function `os_tmpname':
+loslib.c:(.text+0x178): warning: the use of `tmpnam' is dangerous, better use `mkstemp'
+make[5]: Leaving directory '/home/endrazine/wcc-env/wcc/src/wsh/lua/src'
+make[4]: Leaving directory '/home/endrazine/wcc-env/wcc/src/wsh/lua/src'
+make[3]: Leaving directory '/home/endrazine/wcc-env/wcc/src/wsh/lua'
+cc  -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   -L/home/endrazine/wcc-env/sysroot/usr/lib/riscv64-linux-gnu -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/lib/riscv64-linux-gnu wsh.c -o wsh.o -c -fpie -fPIC -ldl -lreadline
+wsh.c: In function ‘libcall’:
+wsh.c:4526:26: warning: comparison between pointer and integer
+ 4526 |                 if ((ret != -1)&&(!msync((long unsigned int)ret &~0xfff,4096,0))){
+      |                          ^~
+wsh.c: In function ‘bushandler’:
+wsh.c:5728:21: warning: unused variable ‘u’ [-Wunused-variable]
+ 5728 |         ucontext_t *u = (ucontext_t *) ptr;
+      |                     ^
+wsh.c: In function ‘traphandler’:
+wsh.c:5882:15: warning: unused variable ‘signame’ [-Wunused-variable]
+ 5882 |         char *signame = 0;
+      |               ^~~~~~~
+wsh.c:5881:15: warning: unused variable ‘hfault’ [-Wunused-variable]
+ 5881 |         char *hfault = 0;
+      |               ^~~~~~
+wsh.c:5880:21: warning: variable ‘u’ set but not used [-Wunused-but-set-variable]
+ 5880 |         ucontext_t *u = 0;
+      |                     ^
+wsh.c:5879:15: warning: unused variable ‘ptrd’ [-Wunused-variable]
+ 5879 |         char *ptrd = 0x00;
+      |               ^~~~
+wsh.c:5878:22: warning: unused variable ‘i’ [-Wunused-variable]
+ 5878 |         unsigned int i = 0;
+      |                      ^
+wsh.c: At top level:
+wsh.c:7617:1: warning: ‘disable_sanitizer_instrumentation’ attribute directive ignored [-Wattributes]
+ 7617 | {
+      | ^
+wsh.c: In function ‘add_script_arguments’:
+wsh.c:8622:42: warning: ‘calloc’ sizes specified with ‘sizeof’ in the earlier argument and not in the later argument [-Wcalloc-transposed-args]
+ 8622 |         wsh->script_args = calloc(sizeof(void *), argc);
+      |                                          ^~~~
+wsh.c:8622:42: note: earlier argument should specify number of elements, later size of each element
+cc  -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   -L/home/endrazine/wcc-env/sysroot/usr/lib/riscv64-linux-gnu -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/lib/riscv64-linux-gnu wshmain.c -o wshmain.o -c -fpie -fPIC -ldl -lreadline
+cc  -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   -L/home/endrazine/wcc-env/sysroot/usr/lib/riscv64-linux-gnu -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/lib/riscv64-linux-gnu helper.c -o helper.o -c -fpie -fPIC
+cc  -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   -L/home/endrazine/wcc-env/sysroot/usr/lib/riscv64-linux-gnu -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/lib/riscv64-linux-gnu linenoise/linenoise.c -o linenoise.o -c -fpie -fPIC
+linenoise/linenoise.c: In function ‘linenoiseEditFeed’:
+linenoise/linenoise.c:946:15: warning: comparison is always false due to limited range of data type [-Wtype-limits]
+  946 |         if (c < 0) return NULL;
+      |               ^
+cc -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   wsh.o helper.o linenoise.o -shared -fPIC -o libwitch.so
+ar cr libwitch.a wsh.o helper.o linenoise.o
+cc -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   elfloader64.c -o elfloader64.o -c
+cc -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   disasm.c -o disasm.o -c
+cc  -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   -L/home/endrazine/wcc-env/sysroot/usr/lib/riscv64-linux-gnu -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/lib/riscv64-linux-gnu ../wld/wld.o disasm.o elfloader64.o wsh.o helper.o linenoise.o wshmain.o -o wsh  -liberty ./lua/src/liblua.a -lm ./librustdemangle/target/release/librust_demangle.a -ldl -lcapstone
+/usr/bin/ld: ./lua/src/liblua.a(loslib.o): in function `os_tmpname':
+loslib.c:(.text+0x178): warning: the use of `tmpnam' is dangerous, better use `mkstemp'
+cc  -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   -L/home/endrazine/wcc-env/sysroot/usr/lib/riscv64-linux-gnu -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/lib/riscv64-linux-gnu ../wld/wld.o disasm.o elfloader64.o wsh.o helper.o linenoise.o wshmain.o -o wsh-`uname -m`  -liberty -lcapstone ./lua/src/liblua.a -lm ./librustdemangle/target/release/librust_demangle.a -ldl -Wl,-rpath=/tmp/wsh/`uname -m`/,-rpath=/tmp/wsh/,-rpath=.
+/usr/bin/ld: ./lua/src/liblua.a(loslib.o): in function `os_tmpname':
+loslib.c:(.text+0x178): warning: the use of `tmpnam' is dangerous, better use `mkstemp'
+cp wsh libwsh.so
+../wld/wld -l libwsh.so
+cp wsh ../../bin/
+make[2]: Leaving directory '/home/endrazine/wcc-env/wcc/src/wsh'
+cd wldd && make CFLAGS=" -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2  "
+make[2]: Entering directory '/home/endrazine/wcc-env/wcc/src/wldd'
+cc  -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   -L/home/endrazine/wcc-env/sysroot/usr/lib/riscv64-linux-gnu -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/lib/riscv64-linux-gnu wldd.c -o wldd -lelf
+cp wldd ../../bin/
+make[2]: Leaving directory '/home/endrazine/wcc-env/wcc/src/wldd'
+cd tools && make CFLAGS=" -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2  "
+make[2]: Entering directory '/home/endrazine/wcc-env/wcc/src/tools'
+cp wcch ../../bin/
+make[2]: Leaving directory '/home/endrazine/wcc-env/wcc/src/tools'
+make[1]: Leaving directory '/home/endrazine/wcc-env/wcc/src'
+host:      cfarm95
+arch:      riscv64
+endian:    Little Endian
+kernel:    6.6.36-cfarm
+pagesize:  4096
+multiarch: riscv64-linux-gnu
+gcc:       14.2.0
+libc:      ldd (Debian GLIBC 2.41-12+deb13u5) 2.41
+wcc_ref:   master
+commit:    d31a1e7dc1a2a90d902944c85a182bd9106435ef
+built:     2026-12-10T15:49:46Z
+wsh:       Witchcraft Compiler Collection (WCC) version:0.0.14
+wsh:       scripts: /home/endrazine/wcc-env/share/wcc/scripts
+== done
+   run:      /home/endrazine/wcc-env/wsh /lib/riscv64-linux-gnu/libc.so.6
+   manifest: /home/endrazine/wcc-env/manifest.txt
+endrazine@cfarm95:~$ 

@@ -1,0 +1,17 @@
+	0x127a38344    /home/endrazine/wcc-env/wcc/bin/wsh(+0x88344)
+	0x127a22b48    /home/endrazine/wcc-env/wcc/bin/wsh(+0x72b48)
+	0x127a22bd8    /home/endrazine/wcc-env/wcc/bin/wsh(+0x72bd8)
+	0x127a1db94    /home/endrazine/wcc-env/wcc/bin/wsh(+0x6db94)
+	0x127a2172c    /home/endrazine/wcc-env/wcc/bin/wsh(+0x7172c)
+	0x127a23644    /home/endrazine/wcc-env/wcc/bin/wsh(+0x73644)
+	0x127a1dcac    /home/endrazine/wcc-env/wcc/bin/wsh(lua_pcallk-0x6c62c)
+	0x127a47990    /home/endrazine/wcc-env/wcc/bin/wsh(+0x97990)
+[1;34m
+[SIGALRM]	Timeout[0m
+[1;34m
+[SIGALRM]	Timeout[0m
+[1;34m
+[SIGALRM]	Timeout[0m
+[1;34m
+[SIGALRM]	Timeout[0m
+ [*] all tests done (85 calls)

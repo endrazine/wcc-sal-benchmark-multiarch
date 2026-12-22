@@ -1,0 +1,546 @@
+[!] /proc/63632/maps: no Linux-format maps (No such file or directory); map() unavailable, SAL unaffected
+ERROR: Not supported (91)
+
+[1;32m[SIGSEGV]	Read	0x42424242  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;33m[SIGSEGV]	Write	0x61616161c00  pc=0x3ceba2b58d5[1;34m  (invalid permissions for mapped object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	0x3ced1706000  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x3cca67b7374 pc 0x3cca67b7374 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x3cca67b7374 pc 0x3cca67b7374 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x67676767000  pc=0x3ceba2b58d5[1;34m  (invalid permissions for mapped object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	0x3ced1706000  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x3cca67b7374 pc 0x3cca67b7374 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x3cca67b7374 pc 0x3cca67b7374 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x5ffff05  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;33m[SIGSEGV]	Write	0x41414141  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;33m[SIGSEGV]	Write	0xffffffffffff8000  pc=0x3ceba2b58df[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x1000  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x10  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x64  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x100  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x68686869000  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0m
+[1;31m[SIGSEGV]	Exec	0x3cca67e673e  pc=0x3cca67e673e[1;34m  (address not mapped to object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x10 pc 0x3cca67c90af (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x10 pc 0x3cca67c90af (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;32m[SIGSEGV]	Read	0xff  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x200  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x10000  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	0x100  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0xfffffffffa0000fa  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x69696978ff7  pc=0x3ceba2b5908[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	0x1000  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x61616161c00  pc=0x3ceba2b58d5[1;34m  (invalid permissions for mapped object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	0xfffffffffffffffe  pc=0x3ceba2b58f7[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x5ffff05  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;33m[SIGSEGV]	Write	0x61616161c00  pc=0x3ceba2b58d5[1;34m  (invalid permissions for mapped object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;33m[SIGSEGV]	Write	0x3cf12ae2451  pc=0x3ceba2b5908[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	0xa65f4eb97f0  pc=0x3ceba2b5908[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	0x686808680f9  pc=0x3ceba2b58f7[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	0x62626263000  pc=0x3ceba2b58d5[1;34m  (invalid permissions for mapped object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	0x68686869000  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0m
+[1;31m[SIGSEGV]	Exec	0x3cca67e673e  pc=0x3cca67e673e[1;34m  (address not mapped to object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x10 pc 0x3cca67c90af (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x10 pc 0x3cca67c90af (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0xfffffffffa0000fa  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x64  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0xffffffffffff7fff  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x10  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x7fff  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	0x42424242  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;33m[SIGSEGV]	Write	0x41414141  pc=0x3ceba2b58df[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	0x1000  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x80  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0xffffffff7fffff78  pc=0x3ceba2b5908[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x80  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x200  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x3ced16c5fff  pc=0x3ceba2b5908[1;34m  (address not mapped to object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x3cca67e6d06 pc 0x3cca67e6d06 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x3cca67e6d06 pc 0x3cca67e6d06 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;32m[SIGSEGV]	Read	0x64  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x10  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0xa0564529550  pc=0x3ceba2b5908[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	0x68686867f78  pc=0x3ceba2b5908[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	0x3ce516ce310  pc=0x3ceba2b5908[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;33m[SIGSEGV]	Write	0x61616161c00  pc=0x3ceba2b58d5[1;34m  (invalid permissions for mapped object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;33m[SIGSEGV]	Write	0x41414141  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	0x6d6d6d6e000  pc=0x3ceba2b58d5[1;34m  (invalid permissions for mapped object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	0x68686869000  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0m
+[1;31m[SIGSEGV]	Exec	0x3cca67e673e  pc=0x3cca67e673e[1;34m  (address not mapped to object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x10 pc 0x3cca67c90af (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x10 pc 0x3cca67c90af (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0xffffffffffffff7f  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x40  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x4141413f  pc=0x3ceba2b58f7[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	0x63630363cf2  pc=0x3ceba2b5908[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;33m[SIGSEGV]	Write	0x10  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x4140c139  pc=0x3ceba2b5908[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	0xffff  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	0x42424242  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	0x6e6e6e66f9a  pc=0x3ceba2b58f7[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	0x3ced1706000  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x3cca67b7374 pc 0x3cca67b7374 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x3cca67b7374 pc 0x3cca67b7374 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;32m[SIGSEGV]	Read	0x400  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x200  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x3ced16c5ff8  pc=0x3ceba2b5908[1;34m  (address not mapped to object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x2100000002 pc 0x3cca67e673e (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x2100000002 pc 0x3cca67e673e (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;33m[SIGSEGV]	Write	0x61616161c00  pc=0x3ceba2b58d5[1;34m  (invalid permissions for mapped object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x3cca67b7374 pc 0x3cca67b7374 (in libcall post-processing, not attributed to the call)
+ERROR: State not recoverable (93)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x3cca67b7374 pc 0x3cca67b7374 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;32m[SIGSEGV]	Read	0x1000  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0x3cf5e53dff8  pc=0x3ceba2b5908[1;34m  (address not mapped to object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x3cca67b7374 pc 0x3cca67b7374 (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x3cca67b7374 pc 0x3cca67b7374 (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;32m[SIGSEGV]	Read	0x3cf13af2552  pc=0x3ceba2b5908[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;33m[SIGSEGV]	Write	0x6d6d6d6dc00  pc=0x3ceba2b58d5[1;34m  (invalid permissions for mapped object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	0xa6568059350  pc=0x3ceba2b5908[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	0x3ce516f0350  pc=0x3ceba2b5908[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	0x79dff893688  pc=0x3ceba2b5908[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	0x10000  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;33m[SIGSEGV]	Write	0xffff  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;33m[SIGSEGV]	Write	0x41414141  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	0x6969c968efd  pc=0x3ceba2b5908[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	0x3cf13af2552  pc=0x3ceba2b5908[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;32m[SIGSEGV]	Read	0x63678787e3a  pc=0x3ceba2b5908[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;33m[SIGSEGV]	Write	0x67676767000  pc=0x3ceba2b58d5[1;34m  (invalid permissions for mapped object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;33m[SIGSEGV]	Write	0x64  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0m
+[1;33m[SIGSEGV]	Write	0x3cf5e55d000  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x3cca67e673e pc 0x3cca67e673e (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x3cca67e673e pc 0x3cca67e673e (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;32m[SIGSEGV]	Read	0x42424242  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;33m[SIGSEGV]	Write	0x41414141  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+
+[1;33m[SIGSEGV]	Write	0x10000  pc=0x3ceba2b58d5[1;34m  (address not mapped to object)
+[0mERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)
+ERROR: Invalid argument (22)

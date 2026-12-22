@@ -1,0 +1,16 @@
+{
+  "os": "Linux",
+  "architecture": "ppc64",
+  "board": "cfarm436",
+  "kernel": "7.3.8+deb14-powerpc64",
+  "cpu_isa": "CHRP IBM pSeries (emulated by qemu)",
+  "libc_type": "glibc",
+  "libc_path": "/lib/powerpc64-linux-gnu/libc.so.6",
+  "libc_version": "ldd (Debian GLIBC 2.43-9) 2.43",
+  "seed": 1234,
+  "iterations": 80,
+  "perfunc_cap_s": 112,
+  "wsh_timeout_s": 10,
+  "timestamp": "2026-12-20T02:20:27Z",
+  "page_size": "4096"
+}

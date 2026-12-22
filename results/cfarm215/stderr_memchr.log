@@ -1,0 +1,283 @@
+[!] /proc/17902/maps: no Linux-format maps (No such file or directory); map() unavailable, SAL unaffected
+
+[1;32m[SIGSEGV]	Read	41414141  pc=7fffbf145dd6[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	67676768000  pc=7fffbf145d94[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	7fff  pc=7fffbf145dd6[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	41414141  pc=7fffbf145dd6[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	20  pc=7fffbf145d94[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	1000  pc=7fffbf145d94[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	100  pc=7fffbf145d94[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	41414141  pc=7fffbf145dd6[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	7fff  pc=7fffbf145dd6[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	61616162000  pc=7fffbf145d94[1;34m  (invalid permissions for mapped object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	61616162000  pc=953873[1;34m  (invalid permissions for mapped object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x1b pc 0x9431be (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x1b pc 0x9431be (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;32m[SIGSEGV]	Read	67676768000  pc=7fffbf145d94[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	1  pc=7fffbf145dd6[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	20  pc=7fffbf145d94[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	20  pc=7fffbf145d94[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	ffffffffffffff7f  pc=7fffbf145dd6[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	7f  pc=7fffbf145dd6[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	20  pc=7fffbf145d94[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	61616162000  pc=7fffbf145d94[1;34m  (invalid permissions for mapped object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	61616162000  pc=953873[1;34m  (invalid permissions for mapped object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x1b pc 0x9431be (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x1b pc 0x9431be (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;32m[SIGSEGV]	Read	10000  pc=7fffbf145d94[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	8000  pc=7fffbf145d94[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	10000  pc=7fffbf145d94[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	41414141  pc=7fffbf145dd6[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	ffffffffffffff80  pc=7fffbf145d94[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	64  pc=7fffbf145d94[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	ffffffffffff7fff  pc=7fffbf145dd6[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	61616162000  pc=7fffbf145d94[1;34m  (invalid permissions for mapped object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	61616162000  pc=953873[1;34m  (invalid permissions for mapped object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x1b pc 0x9431be (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x1b pc 0x9431be (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;32m[SIGSEGV]	Read	1000  pc=7fffbf145d94[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	6e6e6e6f000  pc=7fffbf145d94[1;34m  (invalid permissions for mapped object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	6e6e6e6f000  pc=953873[1;34m  (invalid permissions for mapped object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x1b pc 0x9431be (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x1b pc 0x9431be (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;32m[SIGSEGV]	Read	41414141  pc=7fffbf145dd6[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	20  pc=7fffbf145d94[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	61616162000  pc=7fffbf145d94[1;34m  (invalid permissions for mapped object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	61616162000  pc=953873[1;34m  (invalid permissions for mapped object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x1b pc 0x9431be (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x1b pc 0x9431be (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;32m[SIGSEGV]	Read	fffffffffa0000fa  pc=7fffbf145dd6[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	61616162000  pc=7fffbf145d94[1;34m  (invalid permissions for mapped object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	61616162000  pc=953873[1;34m  (invalid permissions for mapped object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x1b pc 0x9431be (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x1b pc 0x9431be (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;32m[SIGSEGV]	Read	ffffffffffffff80  pc=7fffbf145d94[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	0  pc=7fffbf145d94[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	41414141  pc=7fffbf145dd6[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	64  pc=7fffbf145d94[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	ffffffffffff8000  pc=7fffbf145d94[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	10000  pc=7fffbf145d94[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	61616162000  pc=7fffbf145d94[1;34m  (invalid permissions for mapped object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	61616162000  pc=953873[1;34m  (invalid permissions for mapped object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x1b pc 0x9431be (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x1b pc 0x9431be (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;32m[SIGSEGV]	Read	1000  pc=7fffbf145d94[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	ffffffffffff7fff  pc=7fffbf145dd6[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	41414141  pc=7fffbf145dd6[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	0  pc=7fffbf145d94[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	41414141  pc=7fffbf145dd6[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	67676768000  pc=7fffbf145d94[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	67676768000  pc=7fffbf145d94[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	10  pc=7fffbf145d94[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	61616162000  pc=7fffbf145d94[1;34m  (invalid permissions for mapped object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	61616162000  pc=953873[1;34m  (invalid permissions for mapped object)
+[0m
+[WSH INTERNAL FAULT] sig 11 addr 0x1b pc 0x9431be (in libcall post-processing, not attributed to the call)
+
+[WSH INTERNAL FAULT] sig 11 addr 0x1b pc 0x9431be (in libcall post-processing, not attributed to the call)
+[WSH INTERNAL FAULT] repeated: aborting
+
+[1;32m[SIGSEGV]	Read	67676768000  pc=7fffbf145d94[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	ffff  pc=7fffbf145dd6[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	64  pc=7fffbf145d94[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	7fffffff  pc=7fffbf145dd6[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	41414141  pc=7fffbf145dd6[1;34m  (address not mapped to object)
+[0mERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+ERROR: Cannot allocate memory (12)
+
+[1;32m[SIGSEGV]	Read	200  pc=7fffbf145d94[1;34m  (address not mapped to object)
+[0m
+[1;32m[SIGSEGV]	Read	ffffffffffffff7f  pc=7fffbf145dd6[1;34m  (address not mapped to object)
+[0m

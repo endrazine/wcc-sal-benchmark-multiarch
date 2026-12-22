@@ -1,0 +1,46 @@
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+== wsh: /home/endrazine/wcc-env/wsh
+== libc: /lib/mips-linux-gnu/libc.so.6
+== SAL benchmark: 32 functions, seed=1234, iter=80, per-call=10s, cap=112s/fn, budget=1h
+==  [+] atof
+==  [+] atoi
+==  [+] atol
+==  [+] bcmp
+==  [+] index
+==  [+] rindex
+==  [+] memchr
+==  [+] memcmp
+==  [+] memcpy
+==  [+] memmove
+==  [+] memset
+==  [+] strcat
+==  [+] strchr
+==  [+] strcmp
+==  [+] strcoll
+==  [+] strcpy
+==  [+] strcspn
+==  [+] strdup
+==  [+] strlen
+==  [+] strncat
+==  [+] strncmp
+==  [+] strncpy
+==  [+] strnlen
+==  [+] strpbrk
+==  [+] strrchr
+==  [+] strspn
+==  [+] strstr
+==  [+] strtod
+==  [+] strtok
+==  [+] strtol
+==  [+] strtoul
+==  [+] strxfrm
+== fortified PoCs collected: 71 lines in witchcraft-pocs.log
+
+== done in 3587s -- 177 TAGs, 407 SIGs, 29/32 functions annotated
+== summary:  /home/endrazine/wcc-sal-benchmark-multiarch/sal_bench/sal_bench_summary.log
+== tarball:  /home/endrazine/wcc-sal-benchmark-multiarch/sal_bench.tgz

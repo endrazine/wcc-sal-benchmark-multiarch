@@ -1,0 +1,7 @@
+# Core dumps from the fault-injection campaign — can contain arbitrary process
+# memory (environment, libc buffers); never publish.
+*.core
+results/**/*.core
+
+# scrub-logs.sh backups
+*.bak

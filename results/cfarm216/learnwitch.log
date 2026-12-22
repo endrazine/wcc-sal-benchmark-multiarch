@@ -1,0 +1,1690 @@
+TAG /lib/sparcv9/libc.so.1 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/sparcv9/libc.so.1 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x20
+SIG atof SIGSEGV READ 0x1000
+SIG atof SIGSEGV READ 0x100
+TAG /lib/sparcv9/libc.so.1 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x7fff CONTROLLED
+SIG atof SIGSEGV READ 0x1
+SIG atof SIGSEGV READ 0x20
+SIG atof SIGSEGV READ 0x20 CONTROLLED
+SIG atof SIGSEGV READ 0x0
+SIG atof SIGSEGV READ 0x7f
+SIG atof SIGSEGV READ 0x20 CONTROLLED
+SIG atof SIGSEGV READ 0x10000 CONTROLLED
+SIG atof SIGSEGV READ 0x8000 CONTROLLED
+SIG atof SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x0
+SIG atof SIGSEGV READ 0x64
+SIG atof SIGSEGV READ 0x0
+SIG atof SIGSEGV READ 0x1000
+TAG /lib/sparcv9/libc.so.1 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x20
+SIG atof SIGSEGV READ 0x0
+SIG atof SIGSEGV READ 0x0
+SIG atof SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x64
+SIG atof SIGSEGV READ 0x0
+SIG atof SIGSEGV READ 0x10000 CONTROLLED
+SIG atof SIGSEGV READ 0x1000
+SIG atof SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x10
+SIG atof SIGSEGV READ 0xffff CONTROLLED
+SIG atof SIGSEGV READ 0x64
+SIG atof SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/sparcv9/libc.so.1 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x200
+SIG atof SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/sparcv9/libc.so.1 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x20
+SIG atoi SIGSEGV READ 0x1000
+SIG atoi SIGSEGV READ 0x100
+TAG /lib/sparcv9/libc.so.1 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x7fff CONTROLLED
+SIG atoi SIGSEGV READ 0x1
+SIG atoi SIGSEGV READ 0x20
+SIG atoi SIGSEGV READ 0x20 CONTROLLED
+SIG atoi SIGSEGV READ 0x0
+SIG atoi SIGSEGV READ 0x7f
+SIG atoi SIGSEGV READ 0x20 CONTROLLED
+SIG atoi SIGSEGV READ 0x10000 CONTROLLED
+SIG atoi SIGSEGV READ 0x8000 CONTROLLED
+SIG atoi SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x0
+SIG atoi SIGSEGV READ 0x64
+SIG atoi SIGSEGV READ 0x0
+SIG atoi SIGSEGV READ 0x1000
+TAG /lib/sparcv9/libc.so.1 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x20
+SIG atoi SIGSEGV READ 0x0
+SIG atoi SIGSEGV READ 0x0
+SIG atoi SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x64
+SIG atoi SIGSEGV READ 0x0
+SIG atoi SIGSEGV READ 0x10000 CONTROLLED
+SIG atoi SIGSEGV READ 0x1000
+SIG atoi SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x10
+SIG atoi SIGSEGV READ 0xffff CONTROLLED
+SIG atoi SIGSEGV READ 0x64
+SIG atoi SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/sparcv9/libc.so.1 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x200
+SIG atoi SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/sparcv9/libc.so.1 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x20
+SIG atol SIGSEGV READ 0x1000
+SIG atol SIGSEGV READ 0x100
+TAG /lib/sparcv9/libc.so.1 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x7fff CONTROLLED
+SIG atol SIGSEGV READ 0x1
+SIG atol SIGSEGV READ 0x20
+SIG atol SIGSEGV READ 0x20 CONTROLLED
+SIG atol SIGSEGV READ 0x0
+SIG atol SIGSEGV READ 0x7f
+SIG atol SIGSEGV READ 0x20 CONTROLLED
+SIG atol SIGSEGV READ 0x10000 CONTROLLED
+SIG atol SIGSEGV READ 0x8000 CONTROLLED
+SIG atol SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x0
+SIG atol SIGSEGV READ 0x64
+SIG atol SIGSEGV READ 0x0
+SIG atol SIGSEGV READ 0x1000
+TAG /lib/sparcv9/libc.so.1 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x20
+SIG atol SIGSEGV READ 0x0
+SIG atol SIGSEGV READ 0x0
+SIG atol SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x64
+SIG atol SIGSEGV READ 0x0
+SIG atol SIGSEGV READ 0x10000 CONTROLLED
+SIG atol SIGSEGV READ 0x1000
+SIG atol SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x10
+SIG atol SIGSEGV READ 0xffff CONTROLLED
+SIG atol SIGSEGV READ 0x64
+SIG atol SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/sparcv9/libc.so.1 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x200
+SIG atol SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 bcmp argument1 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG bcmp SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/sparcv9/libc.so.1 bcmp argument1 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 bcmp argument2 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 bcmp argument2 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG bcmp SIGSEGV READ 0x1000
+SIG bcmp SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 bcmp argument1 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG bcmp SIGSEGV READ 0x1
+SIG bcmp SIGSEGV READ 0x0
+SIG bcmp SIGSEGV READ 0x7fff CONTROLLED
+SIG bcmp SIGSEGV READ 0x0
+SIG bcmp SIGSEGV READ 0x1
+SIG bcmp SIGSEGV READ 0x20
+SIG bcmp SIGSEGV READ 0x7fff CONTROLLED
+SIG bcmp SIGSEGV READ 0x0
+SIG bcmp SIGSEGV READ 0x7f
+TAG /lib/sparcv9/libc.so.1 bcmp argument2 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 bcmp argument2 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 bcmp argument2 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG bcmp SIGSEGV READ 0x0 CONTROLLED
+SIG bcmp SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 bcmp argument1 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 bcmp argument2 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 bcmp argument2 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG bcmp SIGSEGV READ 0x0
+SIG bcmp SIGSEGV READ 0x3e8
+TAG /lib/sparcv9/libc.so.1 bcmp argument1 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG bcmp SIGSEGV READ 0x7f
+SIG bcmp SIGSEGV READ 0x100
+TAG /lib/sparcv9/libc.so.1 bcmp argument2 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG bcmp SIGSEGV READ 0x0
+SIG bcmp SIGSEGV READ 0x0
+SIG bcmp SIGSEGV READ 0x7fffffff
+TAG /lib/sparcv9/libc.so.1 bcmp argument1 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 bcmp argument2 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 bcmp argument2 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG bcmp SIGSEGV READ 0x10000 CONTROLLED
+SIG bcmp SIGSEGV READ 0x1
+SIG bcmp SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 bcmp argument1 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG bcmp SIGSEGV READ 0x40
+SIG bcmp SIGSEGV READ 0x7f
+TAG /lib/sparcv9/libc.so.1 bcmp argument1 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG bcmp SIGSEGV READ 0x64
+SIG bcmp SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 bcmp argument2 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 bcmp argument2 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG bcmp SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 bcmp argument2 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG bcmp SIGSEGV READ 0xffff CONTROLLED
+SIG bcmp SIGSEGV READ 0x64
+SIG bcmp SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/sparcv9/libc.so.1 bcmp argument1 _input_ptr 0
+SIG bcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG bcmp SIGSEGV READ 0x200
+SIG bcmp SIGSEGV READ 0x400
+SIG bcmp SIGSEGV READ 0x0
+SIG bcmp SIGSEGV READ 0x1
+TAG /lib/sparcv9/libc.so.1 index argument1 _input_ptr 0
+SIG index SIGSEGV READ 0x41414141 CONTROLLED
+SIG index SIGSEGV READ 0x67002000 CONTROLLED
+SIG index SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/sparcv9/libc.so.1 index argument1 _input_ptr 0
+SIG index SIGSEGV READ 0x41414141 CONTROLLED
+SIG index SIGSEGV READ 0x20
+SIG index SIGSEGV READ 0x1000
+SIG index SIGSEGV READ 0x100
+TAG /lib/sparcv9/libc.so.1 index argument1 _input_ptr 0
+SIG index SIGSEGV READ 0x41414141 CONTROLLED
+SIG index SIGSEGV READ 0x7fff CONTROLLED
+SIG index SIGSEGV READ 0x67002000 CONTROLLED
+SIG index SIGSEGV READ 0x1
+SIG index SIGSEGV READ 0x20
+SIG index SIGSEGV READ 0x20 CONTROLLED
+SIG index SIGSEGV READ 0x0
+SIG index SIGSEGV READ 0x7f
+SIG index SIGSEGV READ 0x20 CONTROLLED
+SIG index SIGSEGV READ 0x10000 CONTROLLED
+SIG index SIGSEGV READ 0x8000 CONTROLLED
+SIG index SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 index argument1 _input_ptr 0
+SIG index SIGSEGV READ 0x41414141 CONTROLLED
+SIG index SIGSEGV READ 0x0
+SIG index SIGSEGV READ 0x64
+SIG index SIGSEGV READ 0x0
+SIG index SIGSEGV READ 0x1000
+TAG /lib/sparcv9/libc.so.1 index argument1 _input_ptr 0
+SIG index SIGSEGV READ 0x41414141 CONTROLLED
+SIG index SIGSEGV READ 0x67002000 CONTROLLED
+SIG index SIGSEGV READ 0x20
+SIG index SIGSEGV READ 0x0
+SIG index SIGSEGV READ 0x0
+SIG index SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 index argument1 _input_ptr 0
+SIG index SIGSEGV READ 0x41414141 CONTROLLED
+SIG index SIGSEGV READ 0x64
+SIG index SIGSEGV READ 0x0
+SIG index SIGSEGV READ 0x10000 CONTROLLED
+SIG index SIGSEGV READ 0x1000
+SIG index SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 index argument1 _input_ptr 0
+SIG index SIGSEGV READ 0x41414141 CONTROLLED
+SIG index SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 index argument1 _input_ptr 0
+SIG index SIGSEGV READ 0x41414141 CONTROLLED
+SIG index SIGSEGV READ 0x67002000 CONTROLLED
+SIG index SIGSEGV READ 0x67002000 CONTROLLED
+SIG index SIGSEGV READ 0x10
+SIG index SIGSEGV READ 0x67002000 CONTROLLED
+SIG index SIGSEGV READ 0x67002000 CONTROLLED
+SIG index SIGSEGV READ 0xffff CONTROLLED
+SIG index SIGSEGV READ 0x64
+SIG index SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/sparcv9/libc.so.1 index argument1 _input_ptr 0
+SIG index SIGSEGV READ 0x41414141 CONTROLLED
+SIG index SIGSEGV READ 0x200
+SIG index SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 rindex argument1 _input_ptr 0
+SIG rindex SIGSEGV READ 0x41414141 CONTROLLED
+SIG rindex SIGSEGV READ 0x67002000 CONTROLLED
+SIG rindex SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/sparcv9/libc.so.1 rindex argument1 _input_ptr 0
+SIG rindex SIGSEGV READ 0x41414141 CONTROLLED
+SIG rindex SIGSEGV READ 0x20
+SIG rindex SIGSEGV READ 0x1000
+SIG rindex SIGSEGV READ 0x100
+TAG /lib/sparcv9/libc.so.1 rindex argument1 _input_ptr 0
+SIG rindex SIGSEGV READ 0x41414141 CONTROLLED
+SIG rindex SIGSEGV READ 0x7fff CONTROLLED
+SIG rindex SIGSEGV READ 0x67002000 CONTROLLED
+SIG rindex SIGSEGV READ 0x1
+SIG rindex SIGSEGV READ 0x20
+SIG rindex SIGSEGV READ 0x20 CONTROLLED
+SIG rindex SIGSEGV READ 0x0
+SIG rindex SIGSEGV READ 0x7f
+SIG rindex SIGSEGV READ 0x20 CONTROLLED
+SIG rindex SIGSEGV READ 0x10000 CONTROLLED
+SIG rindex SIGSEGV READ 0x8000 CONTROLLED
+SIG rindex SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 rindex argument1 _input_ptr 0
+SIG rindex SIGSEGV READ 0x41414141 CONTROLLED
+SIG rindex SIGSEGV READ 0x0
+SIG rindex SIGSEGV READ 0x64
+SIG rindex SIGSEGV READ 0x0
+SIG rindex SIGSEGV READ 0x1000
+TAG /lib/sparcv9/libc.so.1 rindex argument1 _input_ptr 0
+SIG rindex SIGSEGV READ 0x41414141 CONTROLLED
+SIG rindex SIGSEGV READ 0x67002000 CONTROLLED
+SIG rindex SIGSEGV READ 0x20
+SIG rindex SIGSEGV READ 0x0
+SIG rindex SIGSEGV READ 0x0
+SIG rindex SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 rindex argument1 _input_ptr 0
+SIG rindex SIGSEGV READ 0x41414141 CONTROLLED
+SIG rindex SIGSEGV READ 0x64
+SIG rindex SIGSEGV READ 0x0
+SIG rindex SIGSEGV READ 0x10000 CONTROLLED
+SIG rindex SIGSEGV READ 0x1000
+SIG rindex SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 rindex argument1 _input_ptr 0
+SIG rindex SIGSEGV READ 0x41414141 CONTROLLED
+SIG rindex SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 rindex argument1 _input_ptr 0
+SIG rindex SIGSEGV READ 0x41414141 CONTROLLED
+SIG rindex SIGSEGV READ 0x67002000 CONTROLLED
+SIG rindex SIGSEGV READ 0x67002000 CONTROLLED
+SIG rindex SIGSEGV READ 0x10
+SIG rindex SIGSEGV READ 0x67002000 CONTROLLED
+SIG rindex SIGSEGV READ 0x67002000 CONTROLLED
+SIG rindex SIGSEGV READ 0xffff CONTROLLED
+SIG rindex SIGSEGV READ 0x64
+SIG rindex SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/sparcv9/libc.so.1 rindex argument1 _input_ptr 0
+SIG rindex SIGSEGV READ 0x41414141 CONTROLLED
+SIG rindex SIGSEGV READ 0x200
+SIG rindex SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV READ 0x67002000 CONTROLLED
+SIG memchr SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/sparcv9/libc.so.1 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV READ 0x20
+SIG memchr SIGSEGV READ 0x1000
+SIG memchr SIGSEGV READ 0x100
+TAG /lib/sparcv9/libc.so.1 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV READ 0x7fff CONTROLLED
+SIG memchr SIGSEGV READ 0x61002000 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/sparcv9/libc.so.1 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x1000
+SIG memcmp SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x1
+SIG memcmp SIGSEGV READ 0x0
+SIG memcmp SIGSEGV READ 0x7fff CONTROLLED
+SIG memcmp SIGSEGV READ 0x0
+SIG memcmp SIGSEGV READ 0x1
+SIG memcmp SIGSEGV READ 0x20
+SIG memcmp SIGSEGV READ 0x7fff CONTROLLED
+SIG memcmp SIGSEGV READ 0x0
+SIG memcmp SIGSEGV READ 0x7f
+TAG /lib/sparcv9/libc.so.1 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x0 CONTROLLED
+SIG memcmp SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x0
+SIG memcmp SIGSEGV READ 0x3e8
+TAG /lib/sparcv9/libc.so.1 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x7f
+SIG memcmp SIGSEGV READ 0x100
+TAG /lib/sparcv9/libc.so.1 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x0
+SIG memcmp SIGSEGV READ 0x0
+SIG memcmp SIGSEGV READ 0x7fffffff
+TAG /lib/sparcv9/libc.so.1 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x10000 CONTROLLED
+SIG memcmp SIGSEGV READ 0x1
+SIG memcmp SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x40
+SIG memcmp SIGSEGV READ 0x7f
+TAG /lib/sparcv9/libc.so.1 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x64
+SIG memcmp SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0xffff CONTROLLED
+SIG memcmp SIGSEGV READ 0x64
+SIG memcmp SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/sparcv9/libc.so.1 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x200
+SIG memcmp SIGSEGV READ 0x400
+SIG memcmp SIGSEGV READ 0x0
+SIG memcmp SIGSEGV READ 0x1
+TAG /lib/sparcv9/libc.so.1 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x61001c00 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memcpy SIGSEGV WRITE 0x7fff CONTROLLED
+TAG /lib/sparcv9/libc.so.1 memmove argument2 _input_ptr 0
+SIG memmove SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x61001c00 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memmove SIGSEGV WRITE 0x7fff CONTROLLED
+SIG memmove SIGSEGV READ 0x200 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 memmove argument2 _input_ptr 0
+SIG memmove SIGSEGV READ 0x42424242 CONTROLLED
+SIG memmove SIGSEGV READ 0x14300a138
+SIG memmove SIGSEGV WRITE 0x1000
+SIG memmove SIGSEGV READ 0x0
+SIG memmove SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x61001c00 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG memset SIGSEGV WRITE 0x7fff CONTROLLED
+TAG /lib/sparcv9/libc.so.1 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memset SIGSEGV WRITE 0x20
+SIG memset SIGSEGV WRITE 0x1000
+SIG memset SIGSEGV WRITE 0x100
+TAG /lib/sparcv9/libc.so.1 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strcat argument1 _output_ptr 0
+SIG strcat SIGSEGV WRITE 0x61001c00 CONTROLLED
+SIG strcat SIGSEGV READ 0x67002000 CONTROLLED
+SIG strcat SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcat SIGSEGV READ 0x20
+TAG /lib/sparcv9/libc.so.1 strcat argument2 _input_ptr 0
+SIG strcat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcat SIGSEGV READ 0x1000
+SIG strcat SIGSEGV READ 0x100
+TAG /lib/sparcv9/libc.so.1 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcat SIGSEGV READ 0x0
+SIG strcat SIGSEGV READ 0x1
+SIG strcat SIGSEGV READ 0x0
+SIG strcat SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strcat argument1 _output_ptr 0
+SIG strcat SIGSEGV WRITE 0x61001c00 CONTROLLED
+SIG strcat SIGSEGV READ 0x67002000 CONTROLLED
+SIG strcat SIGSEGV READ 0x0
+SIG strcat SIGSEGV READ 0x1
+TAG /lib/sparcv9/libc.so.1 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x67002000 CONTROLLED
+SIG strchr SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x20
+SIG strchr SIGSEGV READ 0x1000
+SIG strchr SIGSEGV READ 0x100
+TAG /lib/sparcv9/libc.so.1 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x7fff CONTROLLED
+SIG strchr SIGSEGV READ 0x67002000 CONTROLLED
+SIG strchr SIGSEGV READ 0x1
+SIG strchr SIGSEGV READ 0x20
+SIG strchr SIGSEGV READ 0x20 CONTROLLED
+SIG strchr SIGSEGV READ 0x0
+SIG strchr SIGSEGV READ 0x7f
+SIG strchr SIGSEGV READ 0x20 CONTROLLED
+SIG strchr SIGSEGV READ 0x10000 CONTROLLED
+SIG strchr SIGSEGV READ 0x8000 CONTROLLED
+SIG strchr SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x0
+SIG strchr SIGSEGV READ 0x64
+SIG strchr SIGSEGV READ 0x0
+SIG strchr SIGSEGV READ 0x1000
+TAG /lib/sparcv9/libc.so.1 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x67002000 CONTROLLED
+SIG strchr SIGSEGV READ 0x20
+SIG strchr SIGSEGV READ 0x0
+SIG strchr SIGSEGV READ 0x0
+SIG strchr SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x64
+SIG strchr SIGSEGV READ 0x0
+SIG strchr SIGSEGV READ 0x10000 CONTROLLED
+SIG strchr SIGSEGV READ 0x1000
+SIG strchr SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x67002000 CONTROLLED
+SIG strchr SIGSEGV READ 0x67002000 CONTROLLED
+SIG strchr SIGSEGV READ 0x10
+SIG strchr SIGSEGV READ 0x67002000 CONTROLLED
+SIG strchr SIGSEGV READ 0x67002000 CONTROLLED
+SIG strchr SIGSEGV READ 0xffff CONTROLLED
+SIG strchr SIGSEGV READ 0x64
+SIG strchr SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x200
+SIG strchr SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strcmp argument2 _input_ptr -2
+SIG strcmp SIGSEGV READ 0x42424240 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strcmp argument2 _input_ptr -2
+SIG strcmp SIGSEGV READ 0x42424240 CONTROLLED
+SIG strcmp SIGSEGV READ 0x1000
+SIG strcmp SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x7fff CONTROLLED
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x1
+SIG strcmp SIGSEGV READ 0x20
+SIG strcmp SIGSEGV READ 0x7ff8 CONTROLLED
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x7f
+TAG /lib/sparcv9/libc.so.1 strcmp argument2 _input_ptr -2
+SIG strcmp SIGSEGV READ 0x42424240 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strcmp argument2 _input_ptr -2
+SIG strcmp SIGSEGV READ 0x42424240 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strcmp argument2 _input_ptr -2
+SIG strcmp SIGSEGV READ 0x42424240 CONTROLLED
+SIG strcmp SIGSEGV READ 0x0 CONTROLLED
+SIG strcmp SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strcmp argument2 _input_ptr -2
+SIG strcmp SIGSEGV READ 0x42424240 CONTROLLED
+SIG strcmp SIGSEGV READ 0x64
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x1000
+TAG /lib/sparcv9/libc.so.1 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x78
+SIG strcmp SIGSEGV READ 0x20
+TAG /lib/sparcv9/libc.so.1 strcmp argument2 _input_ptr -2
+SIG strcmp SIGSEGV READ 0x42424240 CONTROLLED
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x7ffffff8
+TAG /lib/sparcv9/libc.so.1 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x64
+TAG /lib/sparcv9/libc.so.1 strcmp argument2 _input_ptr -2
+SIG strcmp SIGSEGV READ 0x42424240 CONTROLLED
+SIG strcmp SIGSEGV READ 0x10000 CONTROLLED
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x40
+SIG strcmp SIGSEGV READ 0x78
+TAG /lib/sparcv9/libc.so.1 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x60
+SIG strcmp SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strcmp argument2 _input_ptr -2
+SIG strcmp SIGSEGV READ 0x42424240 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strcmp argument2 _input_ptr -2
+SIG strcmp SIGSEGV READ 0x42424240 CONTROLLED
+SIG strcmp SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strcmp argument2 _input_ptr -2
+SIG strcmp SIGSEGV READ 0x42424240 CONTROLLED
+SIG strcmp SIGSEGV READ 0xffff CONTROLLED
+SIG strcmp SIGSEGV READ 0x64
+SIG strcmp SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x200
+SIG strcmp SIGSEGV READ 0x400
+SIG strcmp SIGSEGV READ 0x0
+SIG strcmp SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strcoll argument2 _input_ptr -2
+SIG strcoll SIGSEGV READ 0x42424240 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strcoll argument2 _input_ptr -2
+SIG strcoll SIGSEGV READ 0x42424240 CONTROLLED
+SIG strcoll SIGSEGV READ 0x1000
+SIG strcoll SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x0
+SIG strcoll SIGSEGV READ 0x0
+SIG strcoll SIGSEGV READ 0x0
+SIG strcoll SIGSEGV READ 0x7fff CONTROLLED
+SIG strcoll SIGSEGV READ 0x0
+SIG strcoll SIGSEGV READ 0x1
+SIG strcoll SIGSEGV READ 0x20
+SIG strcoll SIGSEGV READ 0x7ff8 CONTROLLED
+SIG strcoll SIGSEGV READ 0x0
+SIG strcoll SIGSEGV READ 0x7f
+TAG /lib/sparcv9/libc.so.1 strcoll argument2 _input_ptr -2
+SIG strcoll SIGSEGV READ 0x42424240 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strcoll argument2 _input_ptr -2
+SIG strcoll SIGSEGV READ 0x42424240 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strcoll argument2 _input_ptr -2
+SIG strcoll SIGSEGV READ 0x42424240 CONTROLLED
+SIG strcoll SIGSEGV READ 0x0 CONTROLLED
+SIG strcoll SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strcoll argument2 _input_ptr -2
+SIG strcoll SIGSEGV READ 0x42424240 CONTROLLED
+SIG strcoll SIGSEGV READ 0x64
+SIG strcoll SIGSEGV READ 0x0
+SIG strcoll SIGSEGV READ 0x1000
+TAG /lib/sparcv9/libc.so.1 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x78
+SIG strcoll SIGSEGV READ 0x20
+TAG /lib/sparcv9/libc.so.1 strcoll argument2 _input_ptr -2
+SIG strcoll SIGSEGV READ 0x42424240 CONTROLLED
+SIG strcoll SIGSEGV READ 0x0
+SIG strcoll SIGSEGV READ 0x0
+SIG strcoll SIGSEGV READ 0x7ffffff8
+TAG /lib/sparcv9/libc.so.1 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x64
+TAG /lib/sparcv9/libc.so.1 strcoll argument2 _input_ptr -2
+SIG strcoll SIGSEGV READ 0x42424240 CONTROLLED
+SIG strcoll SIGSEGV READ 0x10000 CONTROLLED
+SIG strcoll SIGSEGV READ 0x0
+SIG strcoll SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x40
+SIG strcoll SIGSEGV READ 0x78
+TAG /lib/sparcv9/libc.so.1 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x60
+SIG strcoll SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strcoll argument2 _input_ptr -2
+SIG strcoll SIGSEGV READ 0x42424240 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strcoll argument2 _input_ptr -2
+SIG strcoll SIGSEGV READ 0x42424240 CONTROLLED
+SIG strcoll SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strcoll argument2 _input_ptr -2
+SIG strcoll SIGSEGV READ 0x42424240 CONTROLLED
+SIG strcoll SIGSEGV READ 0xffff CONTROLLED
+SIG strcoll SIGSEGV READ 0x64
+SIG strcoll SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x200
+SIG strcoll SIGSEGV READ 0x400
+SIG strcoll SIGSEGV READ 0x0
+SIG strcoll SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x61001c00 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x7fff CONTROLLED
+SIG strcpy SIGSEGV READ 0x200 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x1000
+SIG strcpy SIGSEGV READ 0x0
+SIG strcpy SIGSEGV READ 0x0
+SIG strcpy SIGSEGV READ 0x0
+SIG strcpy SIGSEGV READ 0x1
+SIG strcpy SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x61001c00 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x20
+SIG strcpy SIGSEGV READ 0x7fff CONTROLLED
+SIG strcpy SIGSEGV READ 0x0
+SIG strcpy SIGSEGV WRITE 0x7f
+TAG /lib/sparcv9/libc.so.1 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcpy SIGSEGV READ 0x0 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x10000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x80
+TAG /lib/sparcv9/libc.so.1 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x61001c00 CONTROLLED
+SIG strcpy SIGSEGV READ 0x3e8
+TAG /lib/sparcv9/libc.so.1 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x6e001f9c CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strcpy SIGSEGV READ 0x7f
+TAG /lib/sparcv9/libc.so.1 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x100
+TAG /lib/sparcv9/libc.so.1 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcpy SIGSEGV READ 0xff
+TAG /lib/sparcv9/libc.so.1 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x61001c00 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x0
+SIG strcpy SIGSEGV READ 0x7fffffff
+TAG /lib/sparcv9/libc.so.1 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x10000 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x61001c00 CONTROLLED
+SIG strcpy SIGSEGV READ 0x1
+SIG strcpy SIGSEGV WRITE 0x0
+TAG /lib/sparcv9/libc.so.1 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strcpy SIGSEGV READ 0x40
+SIG strcpy SIGSEGV READ 0x7f
+TAG /lib/sparcv9/libc.so.1 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strcpy SIGSEGV READ 0x64
+SIG strcpy SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x10
+TAG /lib/sparcv9/libc.so.1 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcpy SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x64
+TAG /lib/sparcv9/libc.so.1 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcpy SIGSEGV READ 0x400
+SIG strcpy SIGSEGV WRITE 0x200
+SIG strcpy SIGSEGV READ 0x400
+SIG strcpy SIGSEGV WRITE 0x0
+SIG strcpy SIGSEGV READ 0x1
+TAG /lib/sparcv9/libc.so.1 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcspn SIGSEGV READ 0x68002000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcspn SIGSEGV READ 0x20
+TAG /lib/sparcv9/libc.so.1 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x1000
+SIG strcspn SIGSEGV READ 0x100
+TAG /lib/sparcv9/libc.so.1 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcspn SIGSEGV READ 0x0
+SIG strcspn SIGSEGV READ 0x68002000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x1
+SIG strcspn SIGSEGV READ 0x0
+SIG strcspn SIGSEGV READ 0x7fff CONTROLLED
+SIG strcspn SIGSEGV READ 0x67002000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x0
+SIG strcspn SIGSEGV READ 0x1
+SIG strcspn SIGSEGV READ 0x68002000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x20
+SIG strcspn SIGSEGV READ 0x20 CONTROLLED
+SIG strcspn SIGSEGV READ 0x0
+SIG strcspn SIGSEGV READ 0x7f
+SIG strcspn SIGSEGV READ 0x20 CONTROLLED
+SIG strcspn SIGSEGV READ 0x10000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x8000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcspn SIGSEGV READ 0x0
+SIG strcspn SIGSEGV READ 0x64
+SIG strcspn SIGSEGV READ 0x0
+SIG strcspn SIGSEGV READ 0x1000
+TAG /lib/sparcv9/libc.so.1 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcspn SIGSEGV READ 0x7f
+SIG strcspn SIGSEGV READ 0x67002000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x20
+SIG strcspn SIGSEGV READ 0x0
+SIG strcspn SIGSEGV READ 0x0
+SIG strcspn SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcspn SIGSEGV READ 0x64
+SIG strcspn SIGSEGV READ 0x0
+SIG strcspn SIGSEGV READ 0x10000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x1000
+SIG strcspn SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcspn SIGSEGV READ 0x40
+SIG strcspn SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcspn SIGSEGV READ 0x64
+SIG strcspn SIGSEGV READ 0x0
+SIG strcspn SIGSEGV READ 0x67002000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x10
+TAG /lib/sparcv9/libc.so.1 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x68002000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0xffff CONTROLLED
+SIG strcspn SIGSEGV READ 0x64
+SIG strcspn SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcspn SIGSEGV READ 0x200
+SIG strcspn SIGSEGV READ 0x400
+SIG strcspn SIGSEGV READ 0x0
+SIG strcspn SIGSEGV READ 0x1
+TAG /lib/sparcv9/libc.so.1 strdup argument1 _input_ptr 0
+SIG strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG strdup SIGSEGV READ 0x67002000 CONTROLLED
+SIG strdup SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strdup argument1 _input_ptr 0
+SIG strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG strdup SIGSEGV READ 0x20
+SIG strdup SIGSEGV READ 0x1000
+SIG strdup SIGSEGV READ 0x100
+TAG /lib/sparcv9/libc.so.1 strdup argument1 _input_ptr 0
+SIG strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG strdup SIGSEGV READ 0x7fff CONTROLLED
+SIG strdup SIGSEGV READ 0x67002000 CONTROLLED
+SIG strdup SIGSEGV READ 0x1
+SIG strdup SIGSEGV READ 0x20
+SIG strdup SIGSEGV READ 0x20 CONTROLLED
+SIG strdup SIGSEGV READ 0x0
+SIG strdup SIGSEGV READ 0x7f
+SIG strdup SIGSEGV READ 0x20 CONTROLLED
+SIG strdup SIGSEGV READ 0x10000 CONTROLLED
+SIG strdup SIGSEGV READ 0x8000 CONTROLLED
+SIG strdup SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strdup argument1 _input_ptr 0
+SIG strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG strdup SIGSEGV READ 0x0
+SIG strdup SIGSEGV READ 0x64
+SIG strdup SIGSEGV READ 0x0
+SIG strdup SIGSEGV READ 0x1000
+TAG /lib/sparcv9/libc.so.1 strdup argument1 _input_ptr 0
+SIG strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG strdup SIGSEGV READ 0x67002000 CONTROLLED
+SIG strdup SIGSEGV READ 0x20
+SIG strdup SIGSEGV READ 0x0
+SIG strdup SIGSEGV READ 0x0
+SIG strdup SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strdup argument1 _input_ptr 0
+SIG strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG strdup SIGSEGV READ 0x64
+SIG strdup SIGSEGV READ 0x0
+SIG strdup SIGSEGV READ 0x10000 CONTROLLED
+SIG strdup SIGSEGV READ 0x1000
+SIG strdup SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strdup argument1 _input_ptr 0
+SIG strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG strdup SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strdup argument1 _input_ptr 0
+SIG strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG strdup SIGSEGV READ 0x67002000 CONTROLLED
+SIG strdup SIGSEGV READ 0x67002000 CONTROLLED
+SIG strdup SIGSEGV READ 0x10
+SIG strdup SIGSEGV READ 0x67002000 CONTROLLED
+SIG strdup SIGSEGV READ 0x67002000 CONTROLLED
+SIG strdup SIGSEGV READ 0xffff CONTROLLED
+SIG strdup SIGSEGV READ 0x64
+SIG strdup SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strdup argument1 _input_ptr 0
+SIG strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG strdup SIGSEGV READ 0x200
+SIG strdup SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x67002000 CONTROLLED
+SIG strlen SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x20
+SIG strlen SIGSEGV READ 0x1000
+SIG strlen SIGSEGV READ 0x100
+TAG /lib/sparcv9/libc.so.1 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x7fff CONTROLLED
+SIG strlen SIGSEGV READ 0x67002000 CONTROLLED
+SIG strlen SIGSEGV READ 0x1
+SIG strlen SIGSEGV READ 0x20
+SIG strlen SIGSEGV READ 0x20 CONTROLLED
+SIG strlen SIGSEGV READ 0x0
+SIG strlen SIGSEGV READ 0x7f
+SIG strlen SIGSEGV READ 0x20 CONTROLLED
+SIG strlen SIGSEGV READ 0x10000 CONTROLLED
+SIG strlen SIGSEGV READ 0x8000 CONTROLLED
+SIG strlen SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x0
+SIG strlen SIGSEGV READ 0x64
+SIG strlen SIGSEGV READ 0x0
+SIG strlen SIGSEGV READ 0x1000
+TAG /lib/sparcv9/libc.so.1 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x67002000 CONTROLLED
+SIG strlen SIGSEGV READ 0x20
+SIG strlen SIGSEGV READ 0x0
+SIG strlen SIGSEGV READ 0x0
+SIG strlen SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x64
+SIG strlen SIGSEGV READ 0x0
+SIG strlen SIGSEGV READ 0x10000 CONTROLLED
+SIG strlen SIGSEGV READ 0x1000
+SIG strlen SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x67002000 CONTROLLED
+SIG strlen SIGSEGV READ 0x67002000 CONTROLLED
+SIG strlen SIGSEGV READ 0x10
+SIG strlen SIGSEGV READ 0x67002000 CONTROLLED
+SIG strlen SIGSEGV READ 0x67002000 CONTROLLED
+SIG strlen SIGSEGV READ 0xffff CONTROLLED
+SIG strlen SIGSEGV READ 0x64
+SIG strlen SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x200
+SIG strlen SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strncat argument1 _output_ptr 0
+SIG strncat SIGSEGV WRITE 0x61001c00 CONTROLLED
+SIG strncat SIGSEGV READ 0x67002000 CONTROLLED
+SIG strncat SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncat SIGSEGV READ 0x20
+TAG /lib/sparcv9/libc.so.1 strncat argument2 _input_ptr 0
+SIG strncat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncat SIGSEGV READ 0x1000
+SIG strncat SIGSEGV READ 0x100
+TAG /lib/sparcv9/libc.so.1 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncat SIGSEGV READ 0x1
+SIG strncat SIGSEGV READ 0x0
+SIG strncat SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strncat argument1 _output_ptr 0
+SIG strncat SIGSEGV WRITE 0x61001c00 CONTROLLED
+SIG strncat SIGSEGV READ 0x67002000 CONTROLLED
+SIG strncat SIGSEGV READ 0x0
+SIG strncat SIGSEGV READ 0x1
+TAG /lib/sparcv9/libc.so.1 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strncmp argument2 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strncmp argument2 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncmp SIGSEGV READ 0x1000
+SIG strncmp SIGSEGV READ 0x100
+TAG /lib/sparcv9/libc.so.1 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x1
+SIG strncmp SIGSEGV READ 0x0
+SIG strncmp SIGSEGV READ 0x7fff CONTROLLED
+SIG strncmp SIGSEGV READ 0x0
+SIG strncmp SIGSEGV READ 0x1
+SIG strncmp SIGSEGV READ 0x20
+SIG strncmp SIGSEGV READ 0x20 CONTROLLED
+SIG strncmp SIGSEGV READ 0x0
+SIG strncmp SIGSEGV READ 0x7f
+TAG /lib/sparcv9/libc.so.1 strncmp argument2 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strncmp argument2 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strncmp argument2 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncmp SIGSEGV READ 0x8000 CONTROLLED
+SIG strncmp SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strncmp argument2 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strncmp argument2 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncmp SIGSEGV READ 0x0
+SIG strncmp SIGSEGV READ 0x3e8
+TAG /lib/sparcv9/libc.so.1 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x7f
+SIG strncmp SIGSEGV READ 0x100
+TAG /lib/sparcv9/libc.so.1 strncmp argument2 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncmp SIGSEGV READ 0x0
+SIG strncmp SIGSEGV READ 0x0
+SIG strncmp SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strncmp argument2 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strncmp argument2 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncmp SIGSEGV READ 0x10000 CONTROLLED
+SIG strncmp SIGSEGV READ 0x1000
+SIG strncmp SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x40
+SIG strncmp SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x64
+SIG strncmp SIGSEGV READ 0x0
+SIG strncmp SIGSEGV READ 0x10
+TAG /lib/sparcv9/libc.so.1 strncmp argument2 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strncmp argument2 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncmp SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strncmp argument2 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncmp SIGSEGV READ 0xffff CONTROLLED
+SIG strncmp SIGSEGV READ 0x64
+SIG strncmp SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x200
+SIG strncmp SIGSEGV READ 0x400
+SIG strncmp SIGSEGV READ 0x0
+SIG strncmp SIGSEGV READ 0x1
+TAG /lib/sparcv9/libc.so.1 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x61001c00 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x67000000 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x67002000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x20
+SIG strnlen SIGSEGV READ 0x1000
+SIG strnlen SIGSEGV READ 0x100
+TAG /lib/sparcv9/libc.so.1 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x7fff CONTROLLED
+SIG strnlen SIGSEGV READ 0x67002000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x1
+SIG strnlen SIGSEGV READ 0x20
+SIG strnlen SIGSEGV READ 0x20 CONTROLLED
+SIG strnlen SIGSEGV READ 0x0
+SIG strnlen SIGSEGV READ 0x7f
+SIG strnlen SIGSEGV READ 0x20 CONTROLLED
+SIG strnlen SIGSEGV READ 0x10000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x8000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x0
+SIG strnlen SIGSEGV READ 0x64
+SIG strnlen SIGSEGV READ 0x0
+SIG strnlen SIGSEGV READ 0x1000
+TAG /lib/sparcv9/libc.so.1 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x67002000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x20
+SIG strnlen SIGSEGV READ 0x0
+SIG strnlen SIGSEGV READ 0x0
+SIG strnlen SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x64
+SIG strnlen SIGSEGV READ 0x0
+SIG strnlen SIGSEGV READ 0x10000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x1000
+SIG strnlen SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x67002000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x67002000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x10
+SIG strnlen SIGSEGV READ 0x67002000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x67002000 CONTROLLED
+SIG strnlen SIGSEGV READ 0xffff CONTROLLED
+SIG strnlen SIGSEGV READ 0x64
+SIG strnlen SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x200
+SIG strnlen SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x68002000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x7fff CONTROLLED
+SIG strpbrk SIGSEGV READ 0x200 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x1000
+SIG strpbrk SIGSEGV READ 0x0
+SIG strpbrk SIGSEGV READ 0x0
+SIG strpbrk SIGSEGV READ 0x0
+SIG strpbrk SIGSEGV READ 0x68002000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x1
+SIG strpbrk SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x67002000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x68002000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x20
+SIG strpbrk SIGSEGV READ 0x7fff CONTROLLED
+SIG strpbrk SIGSEGV READ 0x0
+SIG strpbrk SIGSEGV READ 0x7f
+TAG /lib/sparcv9/libc.so.1 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x0 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x10000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x80
+TAG /lib/sparcv9/libc.so.1 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x3e8
+TAG /lib/sparcv9/libc.so.1 strpbrk argument1 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x41414141 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x7f
+SIG strpbrk SIGSEGV READ 0x67002000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x100
+TAG /lib/sparcv9/libc.so.1 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0xff
+SIG strpbrk SIGSEGV READ 0x0
+SIG strpbrk SIGSEGV READ 0x7fffffff
+TAG /lib/sparcv9/libc.so.1 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x10000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x1
+SIG strpbrk SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strpbrk argument1 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x41414141 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x40
+SIG strpbrk SIGSEGV READ 0x7f
+TAG /lib/sparcv9/libc.so.1 strpbrk argument1 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x41414141 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x64
+SIG strpbrk SIGSEGV READ 0x0
+SIG strpbrk SIGSEGV READ 0x67002000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x10
+TAG /lib/sparcv9/libc.so.1 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x68002000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x64
+TAG /lib/sparcv9/libc.so.1 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x400
+SIG strpbrk SIGSEGV READ 0x200
+SIG strpbrk SIGSEGV READ 0x400
+SIG strpbrk SIGSEGV READ 0x0
+SIG strpbrk SIGSEGV READ 0x1
+TAG /lib/sparcv9/libc.so.1 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67002000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x20
+SIG strrchr SIGSEGV READ 0x1000
+SIG strrchr SIGSEGV READ 0x100
+TAG /lib/sparcv9/libc.so.1 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x7fff CONTROLLED
+SIG strrchr SIGSEGV READ 0x67002000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x1
+SIG strrchr SIGSEGV READ 0x20
+SIG strrchr SIGSEGV READ 0x20 CONTROLLED
+SIG strrchr SIGSEGV READ 0x0
+SIG strrchr SIGSEGV READ 0x7f
+SIG strrchr SIGSEGV READ 0x20 CONTROLLED
+SIG strrchr SIGSEGV READ 0x10000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x8000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x0
+SIG strrchr SIGSEGV READ 0x64
+SIG strrchr SIGSEGV READ 0x0
+SIG strrchr SIGSEGV READ 0x1000
+TAG /lib/sparcv9/libc.so.1 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67002000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x20
+SIG strrchr SIGSEGV READ 0x0
+SIG strrchr SIGSEGV READ 0x0
+SIG strrchr SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x64
+SIG strrchr SIGSEGV READ 0x0
+SIG strrchr SIGSEGV READ 0x10000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x1000
+SIG strrchr SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67002000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67002000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x10
+SIG strrchr SIGSEGV READ 0x67002000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x67002000 CONTROLLED
+SIG strrchr SIGSEGV READ 0xffff CONTROLLED
+SIG strrchr SIGSEGV READ 0x64
+SIG strrchr SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x200
+SIG strrchr SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strspn SIGSEGV READ 0x68002000 CONTROLLED
+SIG strspn SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strspn SIGSEGV READ 0x20
+TAG /lib/sparcv9/libc.so.1 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x1000
+SIG strspn SIGSEGV READ 0x100
+TAG /lib/sparcv9/libc.so.1 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strspn SIGSEGV READ 0x0
+SIG strspn SIGSEGV READ 0x68002000 CONTROLLED
+SIG strspn SIGSEGV READ 0x1
+SIG strspn SIGSEGV READ 0x0
+SIG strspn SIGSEGV READ 0x7fff CONTROLLED
+SIG strspn SIGSEGV READ 0x0
+SIG strspn SIGSEGV READ 0x1
+SIG strspn SIGSEGV READ 0x68002000 CONTROLLED
+SIG strspn SIGSEGV READ 0x20
+SIG strspn SIGSEGV READ 0x20 CONTROLLED
+SIG strspn SIGSEGV READ 0x0
+SIG strspn SIGSEGV READ 0x7f
+SIG strspn SIGSEGV READ 0x20 CONTROLLED
+SIG strspn SIGSEGV READ 0x10000 CONTROLLED
+SIG strspn SIGSEGV READ 0x8000 CONTROLLED
+SIG strspn SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strspn SIGSEGV READ 0x0
+SIG strspn SIGSEGV READ 0x64
+SIG strspn SIGSEGV READ 0x0
+SIG strspn SIGSEGV READ 0x1000
+TAG /lib/sparcv9/libc.so.1 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strspn SIGSEGV READ 0x7f
+SIG strspn SIGSEGV READ 0x20
+SIG strspn SIGSEGV READ 0x0
+SIG strspn SIGSEGV READ 0x0
+SIG strspn SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strspn SIGSEGV READ 0x64
+SIG strspn SIGSEGV READ 0x0
+SIG strspn SIGSEGV READ 0x10000 CONTROLLED
+SIG strspn SIGSEGV READ 0x1000
+SIG strspn SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strspn SIGSEGV READ 0x40
+SIG strspn SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strspn SIGSEGV READ 0x64
+SIG strspn SIGSEGV READ 0x0
+SIG strspn SIGSEGV READ 0x10
+TAG /lib/sparcv9/libc.so.1 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x68002000 CONTROLLED
+SIG strspn SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0xffff CONTROLLED
+SIG strspn SIGSEGV READ 0x64
+SIG strspn SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strspn SIGSEGV READ 0x200
+SIG strspn SIGSEGV READ 0x400
+SIG strspn SIGSEGV READ 0x0
+SIG strspn SIGSEGV READ 0x1
+TAG /lib/sparcv9/libc.so.1 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x67002000 CONTROLLED
+SIG strstr SIGSEGV READ 0x7fff CONTROLLED
+SIG strstr SIGSEGV READ 0x200 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x1000
+SIG strstr SIGSEGV READ 0x0
+SIG strstr SIGSEGV READ 0x0
+SIG strstr SIGSEGV READ 0x0
+SIG strstr SIGSEGV READ 0x1
+SIG strstr SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x67002000 CONTROLLED
+SIG strstr SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x20
+SIG strstr SIGSEGV READ 0x7fff CONTROLLED
+SIG strstr SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x0 CONTROLLED
+SIG strstr SIGSEGV READ 0x10000 CONTROLLED
+SIG strstr SIGSEGV READ 0x80
+TAG /lib/sparcv9/libc.so.1 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x3e8
+SIG strstr SIGSEGV READ 0x7f
+SIG strstr SIGSEGV READ 0x67002000 CONTROLLED
+SIG strstr SIGSEGV READ 0x100
+TAG /lib/sparcv9/libc.so.1 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0xff
+SIG strstr SIGSEGV READ 0x0
+SIG strstr SIGSEGV READ 0x7fffffff
+TAG /lib/sparcv9/libc.so.1 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x1
+SIG strstr SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strstr argument1 _input_ptr 0
+SIG strstr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strstr SIGSEGV READ 0x40
+SIG strstr SIGSEGV READ 0x7f
+TAG /lib/sparcv9/libc.so.1 strstr argument1 _input_ptr 0
+SIG strstr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strstr SIGSEGV READ 0x64
+SIG strstr SIGSEGV READ 0x0
+SIG strstr SIGSEGV READ 0x10
+TAG /lib/sparcv9/libc.so.1 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x67002000 CONTROLLED
+SIG strstr SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG strstr SIGSEGV READ 0x64
+TAG /lib/sparcv9/libc.so.1 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x400
+SIG strstr SIGSEGV READ 0x400
+SIG strstr SIGSEGV READ 0x1
+TAG /lib/sparcv9/libc.so.1 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x62001c00 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtod SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV READ 0x20
+SIG strtod SIGSEGV READ 0x1000
+SIG strtod SIGSEGV READ 0x100
+TAG /lib/sparcv9/libc.so.1 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x0
+TAG /lib/sparcv9/libc.so.1 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtod SIGSEGV READ 0x7fff CONTROLLED
+SIG strtod SIGSEGV WRITE 0x0
+SIG strtod SIGSEGV READ 0x1
+TAG /lib/sparcv9/libc.so.1 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtod SIGSEGV READ 0x20
+SIG strtod SIGSEGV READ 0x20 CONTROLLED
+SIG strtod SIGSEGV READ 0x0
+SIG strtod SIGSEGV READ 0x7f
+SIG strtod SIGSEGV READ 0x20 CONTROLLED
+SIG strtod SIGSEGV READ 0x10000 CONTROLLED
+SIG strtod SIGSEGV READ 0x8000 CONTROLLED
+SIG strtod SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV READ 0x0
+SIG strtod SIGSEGV READ 0x64
+SIG strtod SIGSEGV READ 0x0
+SIG strtod SIGSEGV READ 0x1000
+TAG /lib/sparcv9/libc.so.1 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV READ 0x20
+SIG strtod SIGSEGV READ 0x0
+SIG strtod SIGSEGV READ 0x0
+SIG strtod SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x6d001c00 CONTROLLED
+SIG strtod SIGSEGV READ 0x64
+SIG strtod SIGSEGV READ 0x0
+SIG strtod SIGSEGV READ 0x10000 CONTROLLED
+SIG strtod SIGSEGV READ 0x1000
+SIG strtod SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x40
+SIG strtod SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x62001c00 CONTROLLED
+SIG strtod SIGSEGV READ 0x10
+TAG /lib/sparcv9/libc.so.1 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x68002000 CONTROLLED
+SIG strtok SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x20
+TAG /lib/sparcv9/libc.so.1 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242 CONTROLLED
+SIG strtok SIGSEGV READ 0x1000
+SIG strtok SIGSEGV READ 0x100
+TAG /lib/sparcv9/libc.so.1 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x0
+SIG strtok SIGSEGV READ 0x68002000 CONTROLLED
+SIG strtok SIGSEGV READ 0x1
+SIG strtok SIGSEGV READ 0x0
+SIG strtok SIGSEGV READ 0x7fff CONTROLLED
+SIG strtok SIGSEGV READ 0x67002000 CONTROLLED
+SIG strtok SIGSEGV READ 0x0
+SIG strtok SIGSEGV READ 0x1
+SIG strtok SIGSEGV READ 0x68002000 CONTROLLED
+SIG strtok SIGSEGV READ 0x20
+SIG strtok SIGSEGV READ 0x20 CONTROLLED
+SIG strtok SIGSEGV READ 0x0
+SIG strtok SIGSEGV READ 0x7f
+SIG strtok SIGSEGV READ 0x20 CONTROLLED
+SIG strtok SIGSEGV READ 0x10000 CONTROLLED
+SIG strtok SIGSEGV READ 0x8000 CONTROLLED
+SIG strtok SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x0
+SIG strtok SIGSEGV READ 0x64
+SIG strtok SIGSEGV READ 0x0
+SIG strtok SIGSEGV READ 0x1000
+TAG /lib/sparcv9/libc.so.1 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x7f
+SIG strtok SIGSEGV READ 0x67002000 CONTROLLED
+SIG strtok SIGSEGV READ 0x20
+SIG strtok SIGSEGV READ 0x0
+SIG strtok SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x64
+SIG strtok SIGSEGV READ 0x0
+SIG strtok SIGSEGV READ 0x10000 CONTROLLED
+SIG strtok SIGSEGV READ 0x1000
+SIG strtok SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x40
+TAG /lib/sparcv9/libc.so.1 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x64
+SIG strtok SIGSEGV READ 0x0
+SIG strtok SIGSEGV READ 0x67002000 CONTROLLED
+SIG strtok SIGSEGV READ 0x10
+TAG /lib/sparcv9/libc.so.1 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242 CONTROLLED
+SIG strtok SIGSEGV READ 0x68002000 CONTROLLED
+SIG strtok SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242 CONTROLLED
+SIG strtok SIGSEGV READ 0xffff CONTROLLED
+SIG strtok SIGSEGV READ 0x64
+SIG strtok SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x200
+SIG strtok SIGSEGV READ 0x400
+SIG strtok SIGSEGV READ 0x0
+SIG strtok SIGSEGV READ 0x1
+TAG /lib/sparcv9/libc.so.1 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x62001c00 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtol SIGSEGV WRITE 0x200 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtol SIGSEGV WRITE 0x0
+SIG strtol SIGSEGV WRITE 0x0
+TAG /lib/sparcv9/libc.so.1 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtol SIGSEGV WRITE 0x0
+TAG /lib/sparcv9/libc.so.1 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x68000000 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtol SIGSEGV WRITE 0x0
+TAG /lib/sparcv9/libc.so.1 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x62001c00 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x62001c00 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtoul SIGSEGV WRITE 0x200 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtoul SIGSEGV WRITE 0x0
+SIG strtoul SIGSEGV WRITE 0x0
+TAG /lib/sparcv9/libc.so.1 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtoul SIGSEGV WRITE 0x0
+TAG /lib/sparcv9/libc.so.1 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x68000000 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x68000000 CONTROLLED
+SIG strtoul SIGSEGV WRITE 0x0
+TAG /lib/sparcv9/libc.so.1 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x62001c00 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x61001c00 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x7fff CONTROLLED
+SIG strxfrm SIGSEGV READ 0x200 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x1000
+SIG strxfrm SIGSEGV READ 0x0
+SIG strxfrm SIGSEGV READ 0x0
+SIG strxfrm SIGSEGV READ 0x0
+SIG strxfrm SIGSEGV READ 0x1
+SIG strxfrm SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x61001c00 CONTROLLED
+TAG /lib/sparcv9/libc.so.1 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x67000000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x0
+TAG /lib/sparcv9/libc.so.1 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242 CONTROLLED

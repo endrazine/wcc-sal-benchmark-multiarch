@@ -1,0 +1,50 @@
+Using frame pointer walking from 7fffbfffbc00
+Frame 0: 92f6d9 (/home/endrazine/wcc-env/wcc/bin/wsh)
+Frame 1: 931b24 (/home/endrazine/wcc-env/wcc/bin/wsh)
+Frame 2: 7fffbf268d56 (/lib/amd64/libc.so.1)
+Frame 3: 7fffbf259bdf (/lib/amd64/libc.so.1)
+Frame 4: 7fffbf25a018 (/lib/amd64/libc.so.1)
+Invalid return address: ffffffffffffffff
+Collected 5 valid frames
+	7fffbf259bdf    /lib/amd64/libc.so.1(call_user_handler+0x32f)
+	7fffbf25a018    /lib/amd64/libc.so.1(sigacthandler+0xd8)
+[1;34m
+[SIGALRM]	Timeout[0m
+[1;34m
+[SIGALRM]	Timeout[0m
+[1;34m
+[SIGALRM]	Timeout[0m
+[1;34m
+[SIGALRM]	Timeout[0m
+[1;34m
+[SIGALRM]	Timeout[0m
+[1;34m
+[SIGALRM]	Timeout[0m
+Using frame pointer walking from 7fffbfffbc00
+Frame 0: 92f6d9 (/home/endrazine/wcc-env/wcc/bin/wsh)
+Frame 1: 931b24 (/home/endrazine/wcc-env/wcc/bin/wsh)
+Frame 2: 7fffbf268d56 (/lib/amd64/libc.so.1)
+Frame 3: 7fffbf259bdf (/lib/amd64/libc.so.1)
+Frame 4: 7fffbf25a018 (/lib/amd64/libc.so.1)
+Invalid return address: ffffffffffffffff
+Collected 5 valid frames
+	7fffbf259bdf    /lib/amd64/libc.so.1(call_user_handler+0x32f)
+	7fffbf25a018    /lib/amd64/libc.so.1(sigacthandler+0xd8)
+Using frame pointer walking from 7fffbfffbd60
+Frame 0: 92f6d9 (/home/endrazine/wcc-env/wcc/bin/wsh)
+Frame 1: 931b24 (/home/endrazine/wcc-env/wcc/bin/wsh)
+Frame 2: 7fffbf268d56 (/lib/amd64/libc.so.1)
+Frame 3: 7fffbf259bdf (/lib/amd64/libc.so.1)
+Frame 4: 7fffbf25a018 (/lib/amd64/libc.so.1)
+Invalid return address: ffffffffffffffff
+Collected 5 valid frames
+	7fffbf259bdf    /lib/amd64/libc.so.1(call_user_handler+0x32f)
+	7fffbf25a018    /lib/amd64/libc.so.1(sigacthandler+0xd8)
+[1;34m
+[SIGALRM]	Timeout[0m
+[1;34m
+[SIGALRM]	Timeout[0m
+[1;34m
+[SIGALRM]	Timeout[0m
+[1;34m
+[SIGALRM]	Timeout[0m

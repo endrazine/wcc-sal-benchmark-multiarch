@@ -1,0 +1,2410 @@
+TAG /lib/i386-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x100 CONTROLLED
+SIG atof SIGSEGV READ 0x1000
+TAG /lib/i386-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0xffff7fff
+TAG /lib/i386-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0xfa0000fa
+TAG /lib/i386-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0xffff7fff
+TAG /lib/i386-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0xffff8000
+TAG /lib/i386-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0xffffff7f
+SIG atof SIGSEGV READ 0x7f
+SIG atof SIGSEGV READ 0x20
+TAG /lib/i386-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0xff
+SIG atof SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x10
+TAG /lib/i386-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x80000000
+SIG atof SIGSEGV READ 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x80000000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0xff
+SIG atof SIGSEGV READ 0x1
+SIG atof SIGSEGV READ 0x64
+SIG atof SIGSEGV READ 0x7fffffff CONTROLLED
+SIG atof SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x200
+TAG /lib/i386-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x7fff CONTROLLED
+SIG atof SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x100 CONTROLLED
+SIG atoi SIGSEGV READ 0x1000
+TAG /lib/i386-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0xffff7fff
+TAG /lib/i386-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0xfa0000fa
+TAG /lib/i386-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0xffff7fff
+TAG /lib/i386-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0xffff8000
+TAG /lib/i386-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0xffffff7f
+SIG atoi SIGSEGV READ 0x7f
+SIG atoi SIGSEGV READ 0x20
+TAG /lib/i386-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0xff
+SIG atoi SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x10
+TAG /lib/i386-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x80000000
+SIG atoi SIGSEGV READ 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x80000000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0xff
+SIG atoi SIGSEGV READ 0x1
+SIG atoi SIGSEGV READ 0x64
+SIG atoi SIGSEGV READ 0x7fffffff CONTROLLED
+SIG atoi SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x200
+TAG /lib/i386-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x7fff CONTROLLED
+SIG atoi SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x100 CONTROLLED
+SIG atol SIGSEGV READ 0x1000
+TAG /lib/i386-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0xffff7fff
+TAG /lib/i386-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0xfa0000fa
+TAG /lib/i386-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0xffff7fff
+TAG /lib/i386-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0xffff8000
+TAG /lib/i386-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0xffffff7f
+SIG atol SIGSEGV READ 0x7f
+SIG atol SIGSEGV READ 0x20
+TAG /lib/i386-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0xff
+SIG atol SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x10
+TAG /lib/i386-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x80000000
+SIG atol SIGSEGV READ 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x80000000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0xff
+SIG atol SIGSEGV READ 0x1
+SIG atol SIGSEGV READ 0x64
+SIG atol SIGSEGV READ 0x7fffffff CONTROLLED
+SIG atol SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x200
+TAG /lib/i386-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x7fff CONTROLLED
+SIG atol SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x100 CONTROLLED
+SIG memcmp SIGSEGV READ 0x1000
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0xffff7fff
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0xfa0000fa
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0xffff7fff
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x64
+SIG memcmp SIGSEGV READ 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0xffff8000
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0xffffff7f
+SIG memcmp SIGSEGV READ 0x7f
+SIG memcmp SIGSEGV READ 0x20
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0xff
+SIG memcmp SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x7fffffff CONTROLLED
+SIG memcmp SIGSEGV READ 0x100
+SIG memcmp SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x10
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0xffff7fff
+SIG memcmp SIGSEGV READ 0x200
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x80000000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0xff
+SIG memcmp SIGSEGV READ 0x1
+SIG memcmp SIGSEGV READ 0x64
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x7fffffff CONTROLLED
+SIG memcmp SIGSEGV READ 0x7fff CONTROLLED
+SIG memcmp SIGSEGV READ 0x424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x10
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x200
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x3e8
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0xffff8000
+SIG memcmp SIGSEGV READ 0x0
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x7fff CONTROLLED
+SIG memcmp SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strchr SIGSEGV READ 0x0
+TAG /lib/i386-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x100 CONTROLLED
+SIG strchr SIGSEGV READ 0x1000
+TAG /lib/i386-linux-gnu/libc.so.6 strchr argument1 _input_ptr -15
+SIG strchr SIGSEGV READ 0xffff7ff0
+TAG /lib/i386-linux-gnu/libc.so.6 strchr argument1 _input_ptr -10
+SIG strchr SIGSEGV READ 0xfa0000f0
+TAG /lib/i386-linux-gnu/libc.so.6 strchr argument1 _input_ptr -15
+SIG strchr SIGSEGV READ 0xffff7ff0
+TAG /lib/i386-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x100
+SIG strchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strchr SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0xffff8000
+TAG /lib/i386-linux-gnu/libc.so.6 strchr argument1 _input_ptr -15
+SIG strchr SIGSEGV READ 0xffffff70
+SIG strchr SIGSEGV READ 0x70
+SIG strchr SIGSEGV READ 0x20
+TAG /lib/i386-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strchr SIGSEGV READ 0xf0
+SIG strchr SIGSEGV READ 0x0
+TAG /lib/i386-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x10
+TAG /lib/i386-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x80000000
+SIG strchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strchr SIGSEGV READ 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x80000000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0xf0
+SIG strchr SIGSEGV READ 0x0
+SIG strchr SIGSEGV READ 0x60
+SIG strchr SIGSEGV READ 0x7ffffff0 CONTROLLED
+SIG strchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strchr SIGSEGV READ 0x7ff0 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strchr SIGSEGV READ 0x200
+TAG /lib/i386-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x7ff0 CONTROLLED
+SIG strchr SIGSEGV READ 0x7ffffff0 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x100 CONTROLLED
+SIG strrchr SIGSEGV READ 0x1000
+TAG /lib/i386-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -15
+SIG strrchr SIGSEGV READ 0xffff7ff0
+TAG /lib/i386-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -10
+SIG strrchr SIGSEGV READ 0xfa0000f0
+TAG /lib/i386-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -15
+SIG strrchr SIGSEGV READ 0xffff7ff0
+TAG /lib/i386-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x100
+SIG strrchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0xffff8000
+TAG /lib/i386-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -15
+SIG strrchr SIGSEGV READ 0xffffff70
+SIG strrchr SIGSEGV READ 0x70
+SIG strrchr SIGSEGV READ 0x20
+TAG /lib/i386-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strrchr SIGSEGV READ 0xf0
+SIG strrchr SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x10
+TAG /lib/i386-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x80000000
+SIG strrchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x80000000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0xf0
+SIG strrchr SIGSEGV READ 0x1
+SIG strrchr SIGSEGV READ 0x64
+SIG strrchr SIGSEGV READ 0x7ffffff0 CONTROLLED
+SIG strrchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x7ff0 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x200
+TAG /lib/i386-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x7ff0 CONTROLLED
+SIG strrchr SIGSEGV READ 0x7ffffff0 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 __memchr_sse2_bsf argument1 _input_ptr 0
+SIG __memchr_sse2_bsf SIGSEGV READ 0x41414141 CONTROLLED
+SIG __memchr_sse2_bsf SIGSEGV READ 0x6701000 CONTROLLED
+SIG __memchr_sse2_bsf SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 __memchr_sse2_bsf argument1 _input_ptr 0
+SIG __memchr_sse2_bsf SIGSEGV READ 0x41414141 CONTROLLED
+SIG __memchr_sse2_bsf SIGSEGV READ 0x6101000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x100 CONTROLLED
+SIG memcmp SIGSEGV READ 0x1000
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0xffff7fff
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0xfa0000fa
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0xffff7fff
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x64
+SIG memcmp SIGSEGV READ 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0xffff8000
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0xffffff7f
+SIG memcmp SIGSEGV READ 0x7f
+SIG memcmp SIGSEGV READ 0x20
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0xff
+SIG memcmp SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x7fffffff CONTROLLED
+SIG memcmp SIGSEGV READ 0x100
+SIG memcmp SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x10
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0xffff7fff
+SIG memcmp SIGSEGV READ 0x200
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x80000000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0xff
+SIG memcmp SIGSEGV READ 0x1
+SIG memcmp SIGSEGV READ 0x64
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x7fffffff CONTROLLED
+SIG memcmp SIGSEGV READ 0x7fff CONTROLLED
+SIG memcmp SIGSEGV READ 0x424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x10
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x200
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x3e8
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0xffff8000
+SIG memcmp SIGSEGV READ 0x0
+TAG /lib/i386-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x7fff CONTROLLED
+SIG memcmp SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcpy SIGSEGV READ 0xc5017c0
+SIG memcpy SIGSEGV READ 0x28f6180
+SIG memcpy SIGSEGV READ 0xd0fffc0
+SIG memcpy SIGSEGV READ 0x28f6180
+TAG /lib/i386-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x6100c00 CONTROLLED
+SIG memcpy SIGSEGV READ 0x448b1f33
+TAG /lib/i386-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcpy SIGSEGV READ 0x28f4010
+SIG memcpy SIGSEGV WRITE 0x10000 CONTROLLED
+SIG memcpy SIGSEGV READ 0x7d7dbf0
+SIG memcpy SIGSEGV READ 0x7d71ed0
+SIG memcpy SIGSEGV WRITE 0x100 CONTROLLED
+SIG memcpy SIGSEGV READ 0xd0fffc0
+TAG /lib/i386-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0xffff7fff
+SIG memcpy SIGSEGV READ 0x10000 CONTROLLED
+SIG memcpy SIGSEGV READ 0x64
+SIG memcpy SIGSEGV READ 0x448aa763
+TAG /lib/i386-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcpy SIGSEGV READ 0x64
+SIG memcpy SIGSEGV WRITE 0x100
+SIG memcpy SIGSEGV READ 0x6210bf0 CONTROLLED
+SIG memcpy SIGSEGV READ 0x448b1f33
+SIG memcpy SIGSEGV READ 0x7c78550
+SIG memcpy SIGSEGV READ 0xd0fffc0
+SIG memcpy SIGSEGV READ 0x0
+SIG memcpy SIGSEGV READ 0x7777020
+SIG memcpy SIGSEGV READ 0x7776d80
+SIG memcpy SIGSEGV READ 0xc5017c0
+TAG /lib/i386-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcpy SIGSEGV READ 0x448aa723
+SIG memcpy SIGSEGV READ 0x7d75ae0
+TAG /lib/i386-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0xffff7fff
+SIG memcpy SIGSEGV READ 0x44897cc3
+TAG /lib/i386-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcpy SIGSEGV READ 0x7c78550
+SIG memcpy SIGSEGV READ 0x7fffffff CONTROLLED
+SIG memcpy SIGSEGV READ 0x4a134f03
+SIG memcpy SIGSEGV READ 0x100
+SIG memcpy SIGSEGV READ 0x1
+SIG memcpy SIGSEGV READ 0xcb00bc0
+TAG /lib/i386-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memcpy SIGSEGV READ 0x7679150
+SIG memcpy SIGSEGV READ 0xd0fffc0
+TAG /lib/i386-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x80000000
+TAG /lib/i386-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0xffff7fff
+SIG memcpy SIGSEGV READ 0x28f6180
+SIG memcpy SIGSEGV READ 0x200
+TAG /lib/i386-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcpy SIGSEGV READ 0x28f3ff0
+SIG memcpy SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcpy SIGSEGV READ 0xcb00bc0
+SIG memcpy SIGSEGV READ 0x7679150
+SIG memcpy SIGSEGV READ 0x28f6180
+TAG /lib/i386-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcpy SIGSEGV WRITE 0x7fffffff CONTROLLED
+SIG memcpy SIGSEGV READ 0x7fff CONTROLLED
+SIG memcpy SIGSEGV READ 0x189c792
+SIG memcpy SIGSEGV READ 0x448b1f33
+SIG memcpy SIGSEGV READ 0x1 CONTROLLED
+SIG memcpy SIGSEGV READ 0x10
+TAG /lib/i386-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcpy SIGSEGV READ 0x7fffffff CONTROLLED
+SIG memcpy SIGSEGV READ 0x7676fe0
+SIG memcpy SIGSEGV READ 0x1
+SIG memcpy SIGSEGV READ 0x7f CONTROLLED
+SIG memcpy SIGSEGV READ 0x3e8
+SIG memcpy SIGSEGV READ 0x28ee9d0
+TAG /lib/i386-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0xffff8000
+SIG memcpy SIGSEGV READ 0x0
+SIG memcpy SIGSEGV READ 0x7c78550
+SIG memcpy SIGSEGV READ 0x7d76440
+TAG /lib/i386-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x6d00c00 CONTROLLED
+SIG memcpy SIGSEGV READ 0x10
+SIG memmove SIGSEGV READ 0x85858575
+SIG memmove SIGSEGV READ 0xc5017f0
+SIG memmove SIGSEGV READ 0x42cc9b0
+SIG memmove SIGSEGV READ 0xd0ffff0
+SIG memmove SIGSEGV READ 0x42cc9b0
+TAG /lib/i386-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x6100c00 CONTROLLED
+SIG memmove SIGSEGV READ 0x4559d363
+TAG /lib/i386-linux-gnu/libc.so.6 memmove argument2 _input_ptr 0
+SIG memmove SIGSEGV READ 0x42424242 CONTROLLED
+SIG memmove SIGSEGV READ 0x42ca810
+SIG memmove SIGSEGV WRITE 0x10000 CONTROLLED
+SIG memmove SIGSEGV READ 0x8a68ff0
+SIG memmove SIGSEGV READ 0x8a5d300
+SIG memmove SIGSEGV WRITE 0x100 CONTROLLED
+SIG memmove SIGSEGV READ 0xd0ffff0
+TAG /lib/i386-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0xffff7fff
+SIG memmove SIGSEGV READ 0x10000 CONTROLLED
+SIG memmove SIGSEGV READ 0x64
+SIG memmove SIGSEGV READ 0x45595b93
+TAG /lib/i386-linux-gnu/libc.so.6 memmove argument2 _input_ptr 0
+SIG memmove SIGSEGV READ 0x42424242 CONTROLLED
+SIG memmove SIGSEGV READ 0x64
+SIG memmove SIGSEGV WRITE 0x100
+SIG memmove SIGSEGV READ 0x6210bf0 CONTROLLED
+SIG memmove SIGSEGV READ 0x4559d363
+SIG memmove SIGSEGV READ 0x8963980
+SIG memmove SIGSEGV READ 0xd0ffff0
+SIG memmove SIGSEGV READ 0x0
+SIG memmove SIGSEGV READ 0x8462420
+SIG memmove SIGSEGV READ 0x84621b0
+SIG memmove SIGSEGV READ 0xc5017f0
+TAG /lib/i386-linux-gnu/libc.so.6 memmove argument2 _input_ptr 0
+SIG memmove SIGSEGV READ 0x42424242 CONTROLLED
+SIG memmove SIGSEGV READ 0x45595b53
+SIG memmove SIGSEGV READ 0x8a60f10
+TAG /lib/i386-linux-gnu/libc.so.6 memmove argument2 _input_ptr 0
+SIG memmove SIGSEGV READ 0xffff7fff
+SIG memmove SIGSEGV READ 0x45589e73
+SIG memmove SIGSEGV READ 0x48724e32
+SIG memmove SIGSEGV READ 0x8963950
+SIG memmove SIGSEGV READ 0x7fffffff CONTROLLED
+SIG memmove SIGSEGV READ 0x4a134f33
+SIG memmove SIGSEGV READ 0x100
+SIG memmove SIGSEGV READ 0x1
+SIG memmove SIGSEGV READ 0xcb00bf0
+TAG /lib/i386-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memmove SIGSEGV READ 0x8364550
+SIG memmove SIGSEGV READ 0xd0ffff0
+TAG /lib/i386-linux-gnu/libc.so.6 memmove argument2 _input_ptr 0
+SIG memmove SIGSEGV READ 0x80000000
+TAG /lib/i386-linux-gnu/libc.so.6 memmove argument2 _input_ptr 0
+SIG memmove SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 memmove argument2 _input_ptr 0
+SIG memmove SIGSEGV READ 0xffff7fff
+SIG memmove SIGSEGV READ 0x42cc980
+SIG memmove SIGSEGV READ 0x200
+TAG /lib/i386-linux-gnu/libc.so.6 memmove argument2 _input_ptr 0
+SIG memmove SIGSEGV READ 0x42424242 CONTROLLED
+SIG memmove SIGSEGV READ 0x42ca7f0
+SIG memmove SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 memmove argument2 _input_ptr 0
+SIG memmove SIGSEGV READ 0x42424242 CONTROLLED
+SIG memmove SIGSEGV READ 0xcb00bc0
+SIG memmove SIGSEGV READ 0x8364550
+SIG memmove SIGSEGV READ 0x42cc980
+TAG /lib/i386-linux-gnu/libc.so.6 memmove argument2 _input_ptr 0
+SIG memmove SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 memmove argument2 _input_ptr 0
+SIG memmove SIGSEGV READ 0x42424242 CONTROLLED
+SIG memmove SIGSEGV WRITE 0x8000000b CONTROLLED
+SIG memmove SIGSEGV READ 0x7fff CONTROLLED
+SIG memmove SIGSEGV READ 0x424242 CONTROLLED
+SIG memmove SIGSEGV READ 0x4559d363
+SIG memmove SIGSEGV READ 0x1 CONTROLLED
+SIG memmove SIGSEGV READ 0x10
+TAG /lib/i386-linux-gnu/libc.so.6 memmove argument2 _input_ptr 0
+SIG memmove SIGSEGV READ 0x42424242 CONTROLLED
+SIG memmove SIGSEGV READ 0x7fffffff CONTROLLED
+SIG memmove SIGSEGV READ 0x83623e0
+SIG memmove SIGSEGV READ 0x1
+SIG memmove SIGSEGV READ 0x7f CONTROLLED
+SIG memmove SIGSEGV READ 0x3e8
+SIG memmove SIGSEGV READ 0x42c51d0
+TAG /lib/i386-linux-gnu/libc.so.6 memmove argument2 _input_ptr 0
+SIG memmove SIGSEGV READ 0xffff8000
+SIG memmove SIGSEGV READ 0x0
+SIG memmove SIGSEGV READ 0x8963950
+SIG memmove SIGSEGV READ 0x8a61870
+TAG /lib/i386-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x6d00c00 CONTROLLED
+SIG memmove SIGSEGV READ 0x10
+TAG /lib/i386-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6100c00 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6100c00 CONTROLLED
+SIG memset SIGSEGV WRITE 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6100c00 CONTROLLED
+SIG memset SIGSEGV WRITE 0x10000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memset SIGSEGV WRITE 0x100 CONTROLLED
+SIG memset SIGSEGV WRITE 0x1000
+TAG /lib/i386-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0xffff7fff
+TAG /lib/i386-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0xfa0000fa
+TAG /lib/i386-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0xffff7fff
+TAG /lib/i386-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memset SIGSEGV WRITE 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6100c00 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6d00c00 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0xffff8000
+TAG /lib/i386-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0xffffff7f
+SIG memset SIGSEGV WRITE 0x7f
+SIG memset SIGSEGV WRITE 0x20
+TAG /lib/i386-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6700000 CONTROLLED
+SIG memset SIGSEGV WRITE 0xff
+SIG memset SIGSEGV WRITE 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memset SIGSEGV WRITE 0x10
+TAG /lib/i386-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6100c00 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6700000 CONTROLLED
+SIG memset SIGSEGV WRITE 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x80000000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memset SIGSEGV WRITE 0xff
+SIG memset SIGSEGV WRITE 0x1
+SIG memset SIGSEGV WRITE 0x64
+TAG /lib/i386-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6100c00 CONTROLLED
+SIG memset SIGSEGV WRITE 0x7fffffff CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6700000 CONTROLLED
+SIG memset SIGSEGV WRITE 0x7fff CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6700000 CONTROLLED
+SIG memset SIGSEGV WRITE 0x200
+TAG /lib/i386-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memset SIGSEGV WRITE 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6100c00 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memset SIGSEGV WRITE 0x7fff CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6d00c00 CONTROLLED
+SIG memset SIGSEGV WRITE 0x7fffffff CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcat argument2 _input_ptr 0
+SIG strcat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcat SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcat argument1 _output_ptr 0
+SIG strcat SIGSEGV WRITE 0x6100c00 CONTROLLED
+SIG strcat SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strcat argument2 _input_ptr 0
+SIG strcat SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcat argument1 _output_ptr 0
+SIG strcat SIGSEGV WRITE 0x6100c00 CONTROLLED
+SIG strcat SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcat SIGSEGV READ 0x100 CONTROLLED
+SIG strcat SIGSEGV READ 0x1000
+TAG /lib/i386-linux-gnu/libc.so.6 strcat argument1 _input_ptr -15
+SIG strcat SIGSEGV READ 0xffff7ff0
+SIG strcat SIGSEGV READ 0x10000 CONTROLLED
+SIG strcat SIGSEGV READ 0x64
+TAG /lib/i386-linux-gnu/libc.so.6 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcat argument2 _input_ptr 0
+SIG strcat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcat SIGSEGV READ 0x64
+SIG strcat SIGSEGV READ 0x100
+SIG strcat SIGSEGV READ 0x6701000 CONTROLLED
+SIG strcat SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcat argument1 _output_ptr 0
+SIG strcat SIGSEGV WRITE 0x6d00c00 CONTROLLED
+SIG strcat SIGSEGV READ 0x0
+TAG /lib/i386-linux-gnu/libc.so.6 strcat argument1 _input_ptr -15
+SIG strcat SIGSEGV READ 0xffffff70
+SIG strcat SIGSEGV READ 0x70
+TAG /lib/i386-linux-gnu/libc.so.6 strcat argument2 _input_ptr 0
+SIG strcat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcat SIGSEGV READ 0x6701000 CONTROLLED
+SIG strcat SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcat argument2 _input_ptr 0
+SIG strcat SIGSEGV READ 0xffff7fff
+SIG strcat SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strcat argument2 _input_ptr 0
+SIG strcat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcat SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strcat SIGSEGV READ 0x100
+SIG strcat SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcat SIGSEGV READ 0x6801000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcat argument2 _input_ptr 0
+SIG strcat SIGSEGV READ 0x80000000
+TAG /lib/i386-linux-gnu/libc.so.6 strcat argument2 _input_ptr 0
+SIG strcat SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x80000000
+TAG /lib/i386-linux-gnu/libc.so.6 strcat argument2 _input_ptr 0
+SIG strcat SIGSEGV READ 0xffff7fff
+SIG strcat SIGSEGV READ 0x6701000 CONTROLLED
+SIG strcat SIGSEGV READ 0x200
+TAG /lib/i386-linux-gnu/libc.so.6 strcat argument2 _input_ptr 0
+SIG strcat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcat SIGSEGV READ 0x100
+SIG strcat SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcat argument2 _input_ptr 0
+SIG strcat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcat SIGSEGV READ 0xf0
+SIG strcat SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strcat argument2 _input_ptr 0
+SIG strcat SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcat argument2 _input_ptr 0
+SIG strcat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcat SIGSEGV READ 0x7ffffff0 CONTROLLED
+SIG strcat SIGSEGV READ 0x7fff CONTROLLED
+SIG strcat SIGSEGV READ 0x424242 CONTROLLED
+SIG strcat SIGSEGV READ 0x7ff0 CONTROLLED
+SIG strcat SIGSEGV READ 0x1 CONTROLLED
+SIG strcat SIGSEGV READ 0x10
+TAG /lib/i386-linux-gnu/libc.so.6 strcat argument2 _input_ptr 0
+SIG strcat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcat SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strcat SIGSEGV READ 0x1
+SIG strcat SIGSEGV READ 0x7f CONTROLLED
+SIG strcat SIGSEGV READ 0x3e8
+TAG /lib/i386-linux-gnu/libc.so.6 strcat argument1 _output_ptr 0
+SIG strcat SIGSEGV WRITE 0x6100c00 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcat argument2 _input_ptr 0
+SIG strcat SIGSEGV READ 0xffff8000
+SIG strcat SIGSEGV READ 0x0
+TAG /lib/i386-linux-gnu/libc.so.6 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcat SIGSEGV READ 0x7ff0 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcat argument1 _output_ptr 0
+SIG strcat SIGSEGV WRITE 0x6d00c00 CONTROLLED
+SIG strcat SIGSEGV READ 0x10
+TAG /lib/i386-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strchr SIGSEGV READ 0x0
+TAG /lib/i386-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x100 CONTROLLED
+SIG strchr SIGSEGV READ 0x1000
+TAG /lib/i386-linux-gnu/libc.so.6 strchr argument1 _input_ptr -15
+SIG strchr SIGSEGV READ 0xffff7ff0
+TAG /lib/i386-linux-gnu/libc.so.6 strchr argument1 _input_ptr -10
+SIG strchr SIGSEGV READ 0xfa0000f0
+TAG /lib/i386-linux-gnu/libc.so.6 strchr argument1 _input_ptr -15
+SIG strchr SIGSEGV READ 0xffff7ff0
+TAG /lib/i386-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x100
+SIG strchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strchr SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0xffff8000
+TAG /lib/i386-linux-gnu/libc.so.6 strchr argument1 _input_ptr -15
+SIG strchr SIGSEGV READ 0xffffff70
+SIG strchr SIGSEGV READ 0x70
+SIG strchr SIGSEGV READ 0x20
+TAG /lib/i386-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strchr SIGSEGV READ 0xf0
+SIG strchr SIGSEGV READ 0x0
+TAG /lib/i386-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x10
+TAG /lib/i386-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x80000000
+SIG strchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strchr SIGSEGV READ 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x80000000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0xf0
+SIG strchr SIGSEGV READ 0x0
+SIG strchr SIGSEGV READ 0x60
+SIG strchr SIGSEGV READ 0x7ffffff0 CONTROLLED
+SIG strchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strchr SIGSEGV READ 0x7ff0 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strchr SIGSEGV READ 0x200
+TAG /lib/i386-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strchr argument1 _input_ptr -1
+SIG strchr SIGSEGV READ 0x41414140 CONTROLLED
+SIG strchr SIGSEGV READ 0x7ff0 CONTROLLED
+SIG strchr SIGSEGV READ 0x7ffffff0 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x100 CONTROLLED
+SIG strcmp SIGSEGV READ 0x1000
+TAG /lib/i386-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0xffff7fff
+TAG /lib/i386-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0xfa0000fa
+SIG strcmp SIGSEGV READ 0x64
+TAG /lib/i386-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcmp argument2 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcmp SIGSEGV READ 0x64
+SIG strcmp SIGSEGV READ 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0xffff8000
+TAG /lib/i386-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0xffffff7f
+SIG strcmp SIGSEGV READ 0x7f
+SIG strcmp SIGSEGV READ 0x20
+TAG /lib/i386-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0xff
+SIG strcmp SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strcmp SIGSEGV READ 0x100
+SIG strcmp SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x10
+TAG /lib/i386-linux-gnu/libc.so.6 strcmp argument2 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x80000000
+TAG /lib/i386-linux-gnu/libc.so.6 strcmp argument2 _input_ptr 0
+SIG strcmp SIGSEGV READ 0xffff7fff
+SIG strcmp SIGSEGV READ 0x200
+TAG /lib/i386-linux-gnu/libc.so.6 strcmp argument2 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcmp SIGSEGV READ 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x80000000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcmp argument2 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcmp SIGSEGV READ 0xff
+SIG strcmp SIGSEGV READ 0x1
+SIG strcmp SIGSEGV READ 0x64
+TAG /lib/i386-linux-gnu/libc.so.6 strcmp argument2 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcmp SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strcmp SIGSEGV READ 0x7fff CONTROLLED
+SIG strcmp SIGSEGV READ 0x424242 CONTROLLED
+SIG strcmp SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x10
+TAG /lib/i386-linux-gnu/libc.so.6 strcmp argument2 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcmp SIGSEGV READ 0x200
+TAG /lib/i386-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x3e8
+TAG /lib/i386-linux-gnu/libc.so.6 strcmp argument2 _input_ptr 0
+SIG strcmp SIGSEGV READ 0xffff8000
+SIG strcmp SIGSEGV READ 0x0
+TAG /lib/i386-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x7fff CONTROLLED
+SIG strcmp SIGSEGV READ 0x10
+TAG /lib/i386-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x100 CONTROLLED
+SIG strcoll SIGSEGV READ 0x1000
+TAG /lib/i386-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0xffff7fff
+TAG /lib/i386-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0xfa0000fa
+TAG /lib/i386-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0xffff7fff
+TAG /lib/i386-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcoll argument2 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcoll SIGSEGV READ 0x64
+SIG strcoll SIGSEGV READ 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0xffff8000
+TAG /lib/i386-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0xffffff7f
+SIG strcoll SIGSEGV READ 0x7f
+SIG strcoll SIGSEGV READ 0x20
+TAG /lib/i386-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0xff
+SIG strcoll SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strcoll SIGSEGV READ 0x100
+SIG strcoll SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x10
+TAG /lib/i386-linux-gnu/libc.so.6 strcoll argument2 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x80000000
+TAG /lib/i386-linux-gnu/libc.so.6 strcoll argument2 _input_ptr 0
+SIG strcoll SIGSEGV READ 0xffff7fff
+SIG strcoll SIGSEGV READ 0x200
+TAG /lib/i386-linux-gnu/libc.so.6 strcoll argument2 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcoll SIGSEGV READ 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x80000000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcoll argument2 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcoll SIGSEGV READ 0xff
+SIG strcoll SIGSEGV READ 0x1
+SIG strcoll SIGSEGV READ 0x64
+TAG /lib/i386-linux-gnu/libc.so.6 strcoll argument2 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcoll SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strcoll SIGSEGV READ 0x7fff CONTROLLED
+SIG strcoll SIGSEGV READ 0x424242 CONTROLLED
+SIG strcoll SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x10
+TAG /lib/i386-linux-gnu/libc.so.6 strcoll argument2 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcoll SIGSEGV READ 0x200
+TAG /lib/i386-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x3e8
+TAG /lib/i386-linux-gnu/libc.so.6 strcoll argument2 _input_ptr 0
+SIG strcoll SIGSEGV READ 0xffff8000
+SIG strcoll SIGSEGV READ 0x0
+TAG /lib/i386-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x7fff CONTROLLED
+SIG strcoll SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x6100c00 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x6100c00 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x6100c00 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x10000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x100 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x1000
+TAG /lib/i386-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0xffff7fff
+SIG strcpy SIGSEGV READ 0x10000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x64
+TAG /lib/i386-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcpy SIGSEGV READ 0x64
+SIG strcpy SIGSEGV WRITE 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x6100c00 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x6d00c00 CONTROLLED
+SIG strcpy SIGSEGV READ 0x0
+TAG /lib/i386-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0xffffff7f
+SIG strcpy SIGSEGV WRITE 0x7f
+SIG strcpy SIGSEGV WRITE 0x20
+TAG /lib/i386-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0xffff7fff
+SIG strcpy SIGSEGV WRITE 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcpy SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strcpy SIGSEGV READ 0x100
+SIG strcpy SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strcpy SIGSEGV READ 0x6801000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x80000000
+TAG /lib/i386-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x80000000
+TAG /lib/i386-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0xffff7fff
+TAG /lib/i386-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x6700000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x200
+TAG /lib/i386-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x100
+SIG strcpy SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0xff
+SIG strcpy SIGSEGV WRITE 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x7fffffff CONTROLLED
+SIG strcpy SIGSEGV READ 0x7fff CONTROLLED
+SIG strcpy SIGSEGV READ 0x424242 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x7fff CONTROLLED
+SIG strcpy SIGSEGV READ 0x1 CONTROLLED
+SIG strcpy SIGSEGV READ 0x10
+TAG /lib/i386-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcpy SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strcpy SIGSEGV READ 0x1
+SIG strcpy SIGSEGV READ 0x7f CONTROLLED
+SIG strcpy SIGSEGV READ 0x3e8
+TAG /lib/i386-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x6100c00 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0xffff8000
+SIG strcpy SIGSEGV READ 0x0
+TAG /lib/i386-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x7fff CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x6d00c00 CONTROLLED
+SIG strcpy SIGSEGV READ 0x10
+TAG /lib/i386-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x6801000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcspn SIGSEGV READ 0x100 CONTROLLED
+SIG strcspn SIGSEGV READ 0x6801000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0xffff7fff
+SIG strcspn SIGSEGV READ 0x10000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x64
+TAG /lib/i386-linux-gnu/libc.so.6 strcspn argument1 _input_ptr -1
+SIG strcspn SIGSEGV READ 0x41414140 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x64
+SIG strcspn SIGSEGV READ 0x100
+SIG strcspn SIGSEGV READ 0x6701000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x6801000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x6801000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x0
+TAG /lib/i386-linux-gnu/libc.so.6 strcspn argument1 _input_ptr -15
+SIG strcspn SIGSEGV READ 0xffffff70
+SIG strcspn SIGSEGV READ 0x7f
+SIG strcspn SIGSEGV READ 0x20
+TAG /lib/i386-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x6701000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0xffff7fff
+SIG strcspn SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x6801000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strcspn SIGSEGV READ 0x6801000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x100
+SIG strcspn SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strcspn argument1 _input_ptr -1
+SIG strcspn SIGSEGV READ 0x41414140 CONTROLLED
+SIG strcspn SIGSEGV READ 0x6801000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x80000000
+TAG /lib/i386-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x6801000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0xffff7fff
+SIG strcspn SIGSEGV READ 0x6701000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x200
+TAG /lib/i386-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x100
+SIG strcspn SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x6801000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x7ffffff0 CONTROLLED
+SIG strcspn SIGSEGV READ 0x7fff CONTROLLED
+SIG strcspn SIGSEGV READ 0x424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x7fff CONTROLLED
+SIG strcspn SIGSEGV READ 0x1 CONTROLLED
+SIG strcspn SIGSEGV READ 0x10
+TAG /lib/i386-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcspn SIGSEGV READ 0x1
+SIG strcspn SIGSEGV READ 0x7f CONTROLLED
+SIG strcspn SIGSEGV READ 0x3e8
+TAG /lib/i386-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0xffff8000
+SIG strcspn SIGSEGV READ 0x0
+SIG strcspn SIGSEGV READ 0x6801000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x7ff0 CONTROLLED
+SIG strcspn SIGSEGV READ 0x10
+TAG /lib/i386-linux-gnu/libc.so.6 __strdup argument1 _input_ptr 0
+SIG __strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG __strdup SIGSEGV READ 0x6701000 CONTROLLED
+SIG __strdup SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 __strdup argument1 _input_ptr 0
+SIG __strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG __strdup SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 __strdup argument1 _input_ptr 0
+SIG __strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG __strdup SIGSEGV READ 0x100 CONTROLLED
+SIG __strdup SIGSEGV READ 0x1000
+TAG /lib/i386-linux-gnu/libc.so.6 __strdup argument1 _input_ptr 0
+SIG __strdup SIGSEGV READ 0xffff7fff
+TAG /lib/i386-linux-gnu/libc.so.6 __strdup argument1 _input_ptr 0
+SIG __strdup SIGSEGV READ 0xfa0000fa
+TAG /lib/i386-linux-gnu/libc.so.6 __strdup argument1 _input_ptr 0
+SIG __strdup SIGSEGV READ 0xffff7fff
+TAG /lib/i386-linux-gnu/libc.so.6 __strdup argument1 _input_ptr 0
+SIG __strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG __strdup SIGSEGV READ 0x100
+SIG __strdup SIGSEGV READ 0x6701000 CONTROLLED
+SIG __strdup SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 __strdup argument1 _input_ptr 0
+SIG __strdup SIGSEGV READ 0xffff8000
+TAG /lib/i386-linux-gnu/libc.so.6 __strdup argument1 _input_ptr 0
+SIG __strdup SIGSEGV READ 0xffffff7f
+SIG __strdup SIGSEGV READ 0x7f
+SIG __strdup SIGSEGV READ 0x20
+TAG /lib/i386-linux-gnu/libc.so.6 __strdup argument1 _input_ptr 0
+SIG __strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG __strdup SIGSEGV READ 0x6701000 CONTROLLED
+SIG __strdup SIGSEGV READ 0x6701000 CONTROLLED
+SIG __strdup SIGSEGV READ 0xff
+SIG __strdup SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 __strdup argument1 _input_ptr 0
+SIG __strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG __strdup SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 __strdup argument1 _input_ptr 0
+SIG __strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG __strdup SIGSEGV READ 0x10
+TAG /lib/i386-linux-gnu/libc.so.6 __strdup argument1 _input_ptr 0
+SIG __strdup SIGSEGV READ 0x80000000
+SIG __strdup SIGSEGV READ 0x6701000 CONTROLLED
+SIG __strdup SIGSEGV READ 0x6701000 CONTROLLED
+SIG __strdup SIGSEGV READ 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 __strdup argument1 _input_ptr 0
+SIG __strdup SIGSEGV READ 0x80000000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 __strdup argument1 _input_ptr 0
+SIG __strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG __strdup SIGSEGV READ 0xff
+SIG __strdup SIGSEGV READ 0x1
+SIG __strdup SIGSEGV READ 0x64
+SIG __strdup SIGSEGV READ 0x7fffffff CONTROLLED
+SIG __strdup SIGSEGV READ 0x6701000 CONTROLLED
+SIG __strdup SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 __strdup argument1 _input_ptr 0
+SIG __strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG __strdup SIGSEGV READ 0x6701000 CONTROLLED
+SIG __strdup SIGSEGV READ 0x200
+TAG /lib/i386-linux-gnu/libc.so.6 __strdup argument1 _input_ptr 0
+SIG __strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG __strdup SIGSEGV READ 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 __strdup argument1 _input_ptr 0
+SIG __strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG __strdup SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 __strdup argument1 _input_ptr 0
+SIG __strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG __strdup SIGSEGV READ 0x7fff CONTROLLED
+SIG __strdup SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x6701000 CONTROLLED
+SIG strlen SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x100 CONTROLLED
+SIG strlen SIGSEGV READ 0x1000
+TAG /lib/i386-linux-gnu/libc.so.6 strlen argument1 _input_ptr -15
+SIG strlen SIGSEGV READ 0xffff7ff0
+TAG /lib/i386-linux-gnu/libc.so.6 strlen argument1 _input_ptr -10
+SIG strlen SIGSEGV READ 0xfa0000f0
+TAG /lib/i386-linux-gnu/libc.so.6 strlen argument1 _input_ptr -15
+SIG strlen SIGSEGV READ 0xffff7ff0
+TAG /lib/i386-linux-gnu/libc.so.6 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x100
+SIG strlen SIGSEGV READ 0x6701000 CONTROLLED
+SIG strlen SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0xffff8000
+TAG /lib/i386-linux-gnu/libc.so.6 strlen argument1 _input_ptr -15
+SIG strlen SIGSEGV READ 0xffffff70
+SIG strlen SIGSEGV READ 0x70
+SIG strlen SIGSEGV READ 0x20
+TAG /lib/i386-linux-gnu/libc.so.6 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x6701000 CONTROLLED
+SIG strlen SIGSEGV READ 0x6701000 CONTROLLED
+SIG strlen SIGSEGV READ 0xf0
+SIG strlen SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x10
+TAG /lib/i386-linux-gnu/libc.so.6 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x80000000
+SIG strlen SIGSEGV READ 0x6701000 CONTROLLED
+SIG strlen SIGSEGV READ 0x6701000 CONTROLLED
+SIG strlen SIGSEGV READ 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x80000000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0xf0
+SIG strlen SIGSEGV READ 0x1
+SIG strlen SIGSEGV READ 0x64
+SIG strlen SIGSEGV READ 0x7ffffff0 CONTROLLED
+SIG strlen SIGSEGV READ 0x6701000 CONTROLLED
+SIG strlen SIGSEGV READ 0x7ff0 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x6701000 CONTROLLED
+SIG strlen SIGSEGV READ 0x200
+TAG /lib/i386-linux-gnu/libc.so.6 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x7ff0 CONTROLLED
+SIG strlen SIGSEGV READ 0x7ffffff0 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strncat argument2 _input_ptr 0
+SIG strncat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncat SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strncat argument1 _output_ptr 0
+SIG strncat SIGSEGV WRITE 0x6100c00 CONTROLLED
+SIG strncat SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strncat argument2 _input_ptr 0
+SIG strncat SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strncat argument1 _output_ptr 0
+SIG strncat SIGSEGV WRITE 0x6100c00 CONTROLLED
+SIG strncat SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncat SIGSEGV READ 0x100 CONTROLLED
+SIG strncat SIGSEGV READ 0x1000
+TAG /lib/i386-linux-gnu/libc.so.6 strncat argument1 _input_ptr -15
+SIG strncat SIGSEGV READ 0xffff7ff0
+SIG strncat SIGSEGV READ 0x10000 CONTROLLED
+SIG strncat SIGSEGV READ 0x64
+TAG /lib/i386-linux-gnu/libc.so.6 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strncat argument2 _input_ptr 0
+SIG strncat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncat SIGSEGV READ 0x64
+SIG strncat SIGSEGV READ 0x100
+SIG strncat SIGSEGV READ 0x6701000 CONTROLLED
+SIG strncat SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strncat argument1 _output_ptr 0
+SIG strncat SIGSEGV WRITE 0x6d00c00 CONTROLLED
+SIG strncat SIGSEGV READ 0x0
+TAG /lib/i386-linux-gnu/libc.so.6 strncat argument1 _input_ptr -15
+SIG strncat SIGSEGV READ 0xffffff70
+SIG strncat SIGSEGV READ 0x70
+TAG /lib/i386-linux-gnu/libc.so.6 strncat argument2 _input_ptr 0
+SIG strncat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncat SIGSEGV READ 0x6701000 CONTROLLED
+SIG strncat SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strncat argument2 _input_ptr 0
+SIG strncat SIGSEGV READ 0xffff7fff
+SIG strncat SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strncat argument2 _input_ptr 0
+SIG strncat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncat SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strncat SIGSEGV READ 0x100
+SIG strncat SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncat SIGSEGV READ 0x6801000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strncat argument2 _input_ptr 0
+SIG strncat SIGSEGV READ 0x80000000
+TAG /lib/i386-linux-gnu/libc.so.6 strncat argument2 _input_ptr 0
+SIG strncat SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strncat argument2 _input_ptr 0
+SIG strncat SIGSEGV READ 0xffff7fff
+SIG strncat SIGSEGV READ 0x6701000 CONTROLLED
+SIG strncat SIGSEGV READ 0x200
+TAG /lib/i386-linux-gnu/libc.so.6 strncat argument2 _input_ptr 0
+SIG strncat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncat SIGSEGV READ 0x100
+SIG strncat SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strncat argument2 _input_ptr 0
+SIG strncat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncat SIGSEGV READ 0xf0
+SIG strncat SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strncat argument2 _input_ptr 0
+SIG strncat SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strncat argument2 _input_ptr 0
+SIG strncat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncat SIGSEGV READ 0x7ffffff0 CONTROLLED
+SIG strncat SIGSEGV READ 0x7fff CONTROLLED
+SIG strncat SIGSEGV READ 0x424242 CONTROLLED
+SIG strncat SIGSEGV READ 0x7ff0 CONTROLLED
+SIG strncat SIGSEGV READ 0x1 CONTROLLED
+SIG strncat SIGSEGV READ 0x10
+TAG /lib/i386-linux-gnu/libc.so.6 strncat argument2 _input_ptr 0
+SIG strncat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncat SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strncat SIGSEGV READ 0x1
+SIG strncat SIGSEGV READ 0x7f CONTROLLED
+SIG strncat SIGSEGV READ 0x3e8
+TAG /lib/i386-linux-gnu/libc.so.6 strncat argument1 _output_ptr 0
+SIG strncat SIGSEGV WRITE 0x6100c00 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strncat argument2 _input_ptr 0
+SIG strncat SIGSEGV READ 0xffff8000
+SIG strncat SIGSEGV READ 0x0
+TAG /lib/i386-linux-gnu/libc.so.6 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncat SIGSEGV READ 0x7ff0 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strncat argument1 _output_ptr 0
+SIG strncat SIGSEGV WRITE 0x6d00c00 CONTROLLED
+SIG strncat SIGSEGV READ 0x10
+TAG /lib/i386-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x100 CONTROLLED
+SIG strncmp SIGSEGV READ 0x1000
+TAG /lib/i386-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0xffff7fff
+TAG /lib/i386-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0xfa0000fa
+SIG strncmp SIGSEGV READ 0x64
+TAG /lib/i386-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strncmp argument2 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncmp SIGSEGV READ 0x64
+SIG strncmp SIGSEGV READ 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0xffff8000
+TAG /lib/i386-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0xffffff7f
+SIG strncmp SIGSEGV READ 0x7f
+SIG strncmp SIGSEGV READ 0x20
+TAG /lib/i386-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0xff
+SIG strncmp SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strncmp SIGSEGV READ 0x100
+SIG strncmp SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x10
+TAG /lib/i386-linux-gnu/libc.so.6 strncmp argument2 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strncmp argument2 _input_ptr 0
+SIG strncmp SIGSEGV READ 0xffff7fff
+SIG strncmp SIGSEGV READ 0x200
+TAG /lib/i386-linux-gnu/libc.so.6 strncmp argument2 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncmp SIGSEGV READ 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x80000000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strncmp argument2 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncmp SIGSEGV READ 0xff
+SIG strncmp SIGSEGV READ 0x1
+SIG strncmp SIGSEGV READ 0x64
+TAG /lib/i386-linux-gnu/libc.so.6 strncmp argument2 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncmp SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strncmp SIGSEGV READ 0x7fff CONTROLLED
+SIG strncmp SIGSEGV READ 0x424242 CONTROLLED
+SIG strncmp SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x10
+TAG /lib/i386-linux-gnu/libc.so.6 strncmp argument2 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncmp SIGSEGV READ 0x200
+TAG /lib/i386-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x3e8
+TAG /lib/i386-linux-gnu/libc.so.6 strncmp argument2 _input_ptr 0
+SIG strncmp SIGSEGV READ 0xffff8000
+SIG strncmp SIGSEGV READ 0x0
+TAG /lib/i386-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x7fff CONTROLLED
+SIG strncmp SIGSEGV READ 0x10
+TAG /lib/i386-linux-gnu/libc.so.6 strncpy argument2 _input_ptr -2
+SIG strncpy SIGSEGV READ 0x42424240 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x6100c00 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x6100c00 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strncpy argument2 _input_ptr -2
+SIG strncpy SIGSEGV READ 0x42424240 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x6100c00 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x10000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x100 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x1000
+TAG /lib/i386-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0xffff7fff
+SIG strncpy SIGSEGV READ 0x10000 CONTROLLED
+SIG strncpy SIGSEGV READ 0x60
+TAG /lib/i386-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strncpy argument2 _input_ptr -2
+SIG strncpy SIGSEGV READ 0x42424240 CONTROLLED
+SIG strncpy SIGSEGV READ 0x60
+SIG strncpy SIGSEGV WRITE 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x6100c00 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x6d00c00 CONTROLLED
+SIG strncpy SIGSEGV READ 0x0
+TAG /lib/i386-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0xffffff7f
+SIG strncpy SIGSEGV WRITE 0x7f
+SIG strncpy SIGSEGV WRITE 0x20
+TAG /lib/i386-linux-gnu/libc.so.6 strncpy argument2 _input_ptr -2
+SIG strncpy SIGSEGV READ 0x42424240 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strncpy argument2 _input_ptr -15
+SIG strncpy SIGSEGV READ 0xffff7ff0
+SIG strncpy SIGSEGV WRITE 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strncpy argument2 _input_ptr -2
+SIG strncpy SIGSEGV READ 0x42424240 CONTROLLED
+SIG strncpy SIGSEGV READ 0x7ffffff0 CONTROLLED
+SIG strncpy SIGSEGV READ 0x100
+SIG strncpy SIGSEGV READ 0x0
+TAG /lib/i386-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x80000000
+TAG /lib/i386-linux-gnu/libc.so.6 strncpy argument2 _input_ptr -2
+SIG strncpy SIGSEGV READ 0x42424240 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strncpy argument2 _input_ptr -15
+SIG strncpy SIGSEGV READ 0xffff7ff0
+TAG /lib/i386-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x6700000 CONTROLLED
+SIG strncpy SIGSEGV READ 0x200
+TAG /lib/i386-linux-gnu/libc.so.6 strncpy argument2 _input_ptr -2
+SIG strncpy SIGSEGV READ 0x42424240 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x100
+SIG strncpy SIGSEGV READ 0x7ffffff0 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strncpy argument2 _input_ptr -2
+SIG strncpy SIGSEGV READ 0x42424240 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0xff
+SIG strncpy SIGSEGV WRITE 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strncpy argument2 _input_ptr -2
+SIG strncpy SIGSEGV READ 0x42424240 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strncpy argument2 _input_ptr -2
+SIG strncpy SIGSEGV READ 0x42424240 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x7fffffff CONTROLLED
+SIG strncpy SIGSEGV READ 0x7ff0 CONTROLLED
+SIG strncpy SIGSEGV READ 0x424240 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x7fff CONTROLLED
+SIG strncpy SIGSEGV READ 0x0
+SIG strncpy SIGSEGV READ 0x10
+TAG /lib/i386-linux-gnu/libc.so.6 strncpy argument2 _input_ptr -2
+SIG strncpy SIGSEGV READ 0x42424240 CONTROLLED
+SIG strncpy SIGSEGV READ 0x7ffffff0 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strncpy SIGSEGV READ 0x0
+SIG strncpy SIGSEGV READ 0x70 CONTROLLED
+SIG strncpy SIGSEGV READ 0x3e0
+TAG /lib/i386-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x6100c00 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0xffff8000
+SIG strncpy SIGSEGV READ 0x0
+TAG /lib/i386-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x7fff CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x6d00c00 CONTROLLED
+SIG strncpy SIGSEGV READ 0x10
+TAG /lib/i386-linux-gnu/libc.so.6 __strnlen_sse2 argument1 _input_ptr 0
+SIG __strnlen_sse2 SIGSEGV READ 0x41414141 CONTROLLED
+SIG __strnlen_sse2 SIGSEGV READ 0x6701000 CONTROLLED
+SIG __strnlen_sse2 SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 __strnlen_sse2 argument1 _input_ptr 0
+SIG __strnlen_sse2 SIGSEGV READ 0x41414141 CONTROLLED
+SIG __strnlen_sse2 SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 __strnlen_sse2 argument1 _input_ptr 0
+SIG __strnlen_sse2 SIGSEGV READ 0x41414141 CONTROLLED
+SIG __strnlen_sse2 SIGSEGV READ 0x100 CONTROLLED
+SIG __strnlen_sse2 SIGSEGV READ 0x1000
+TAG /lib/i386-linux-gnu/libc.so.6 __strnlen_sse2 argument1 _input_ptr 0
+SIG __strnlen_sse2 SIGSEGV READ 0xffff7fff
+TAG /lib/i386-linux-gnu/libc.so.6 __strnlen_sse2 argument1 _input_ptr 0
+SIG __strnlen_sse2 SIGSEGV READ 0xfa0000fa
+TAG /lib/i386-linux-gnu/libc.so.6 __strnlen_sse2 argument1 _input_ptr 0
+SIG __strnlen_sse2 SIGSEGV READ 0xffff7fff
+TAG /lib/i386-linux-gnu/libc.so.6 __strnlen_sse2 argument1 _input_ptr 0
+SIG __strnlen_sse2 SIGSEGV READ 0x41414141 CONTROLLED
+SIG __strnlen_sse2 SIGSEGV READ 0x100
+SIG __strnlen_sse2 SIGSEGV READ 0x6701000 CONTROLLED
+SIG __strnlen_sse2 SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 __strnlen_sse2 argument1 _input_ptr 0
+SIG __strnlen_sse2 SIGSEGV READ 0xffffff7f
+SIG __strnlen_sse2 SIGSEGV READ 0x7f
+SIG __strnlen_sse2 SIGSEGV READ 0x20
+TAG /lib/i386-linux-gnu/libc.so.6 __strnlen_sse2 argument1 _input_ptr 0
+SIG __strnlen_sse2 SIGSEGV READ 0x41414141 CONTROLLED
+SIG __strnlen_sse2 SIGSEGV READ 0x6701000 CONTROLLED
+SIG __strnlen_sse2 SIGSEGV READ 0x6701000 CONTROLLED
+SIG __strnlen_sse2 SIGSEGV READ 0xff
+SIG __strnlen_sse2 SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 __strnlen_sse2 argument1 _input_ptr 0
+SIG __strnlen_sse2 SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 __strnlen_sse2 argument1 _input_ptr 0
+SIG __strnlen_sse2 SIGSEGV READ 0x41414141 CONTROLLED
+SIG __strnlen_sse2 SIGSEGV READ 0x10
+TAG /lib/i386-linux-gnu/libc.so.6 __strnlen_sse2 argument1 _input_ptr 0
+SIG __strnlen_sse2 SIGSEGV READ 0x80000000
+SIG __strnlen_sse2 SIGSEGV READ 0x6701000 CONTROLLED
+SIG __strnlen_sse2 SIGSEGV READ 0x6701000 CONTROLLED
+SIG __strnlen_sse2 SIGSEGV READ 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 __strnlen_sse2 argument1 _input_ptr 0
+SIG __strnlen_sse2 SIGSEGV READ 0x80000000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 __strnlen_sse2 argument1 _input_ptr 0
+SIG __strnlen_sse2 SIGSEGV READ 0x41414141 CONTROLLED
+SIG __strnlen_sse2 SIGSEGV READ 0xff
+SIG __strnlen_sse2 SIGSEGV READ 0x1
+SIG __strnlen_sse2 SIGSEGV READ 0x64
+SIG __strnlen_sse2 SIGSEGV READ 0x7fffffff CONTROLLED
+SIG __strnlen_sse2 SIGSEGV READ 0x6701000 CONTROLLED
+SIG __strnlen_sse2 SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 __strnlen_sse2 argument1 _input_ptr 0
+SIG __strnlen_sse2 SIGSEGV READ 0x41414141 CONTROLLED
+SIG __strnlen_sse2 SIGSEGV READ 0x6701000 CONTROLLED
+SIG __strnlen_sse2 SIGSEGV READ 0x200
+TAG /lib/i386-linux-gnu/libc.so.6 __strnlen_sse2 argument1 _input_ptr 0
+SIG __strnlen_sse2 SIGSEGV READ 0x41414141 CONTROLLED
+SIG __strnlen_sse2 SIGSEGV READ 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 __strnlen_sse2 argument1 _input_ptr 0
+SIG __strnlen_sse2 SIGSEGV READ 0x41414141 CONTROLLED
+SIG __strnlen_sse2 SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 __strnlen_sse2 argument1 _input_ptr 0
+SIG __strnlen_sse2 SIGSEGV READ 0x41414141 CONTROLLED
+SIG __strnlen_sse2 SIGSEGV READ 0x7fff CONTROLLED
+SIG __strnlen_sse2 SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x6801000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strpbrk argument1 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x41414141 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x100 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x6801000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strpbrk argument1 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0xffff7fff
+SIG strpbrk SIGSEGV READ 0x10000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x64
+TAG /lib/i386-linux-gnu/libc.so.6 strpbrk argument1 _input_ptr -1
+SIG strpbrk SIGSEGV READ 0x41414140 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x64
+SIG strpbrk SIGSEGV READ 0x100
+SIG strpbrk SIGSEGV READ 0x6701000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x6801000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x6801000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x0
+TAG /lib/i386-linux-gnu/libc.so.6 strpbrk argument1 _input_ptr -15
+SIG strpbrk SIGSEGV READ 0xffffff70
+SIG strpbrk SIGSEGV READ 0x7f
+TAG /lib/i386-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x6701000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0xffff7fff
+SIG strpbrk SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x6801000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strpbrk SIGSEGV READ 0x6801000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x100
+SIG strpbrk SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strpbrk argument1 _input_ptr -1
+SIG strpbrk SIGSEGV READ 0x41414140 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x6801000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x80000000
+TAG /lib/i386-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x6801000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0xffff7fff
+SIG strpbrk SIGSEGV READ 0x6701000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x200
+TAG /lib/i386-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x100
+SIG strpbrk SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x6801000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x7ffffff0 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x7fff CONTROLLED
+SIG strpbrk SIGSEGV READ 0x424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x7fff CONTROLLED
+SIG strpbrk SIGSEGV READ 0x1 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x10
+TAG /lib/i386-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strpbrk SIGSEGV READ 0x1
+SIG strpbrk SIGSEGV READ 0x7f CONTROLLED
+SIG strpbrk SIGSEGV READ 0x3e8
+TAG /lib/i386-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0xffff8000
+SIG strpbrk SIGSEGV READ 0x0
+SIG strpbrk SIGSEGV READ 0x6801000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x7ff0 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x10
+TAG /lib/i386-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x100 CONTROLLED
+SIG strrchr SIGSEGV READ 0x1000
+TAG /lib/i386-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -15
+SIG strrchr SIGSEGV READ 0xffff7ff0
+TAG /lib/i386-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -10
+SIG strrchr SIGSEGV READ 0xfa0000f0
+TAG /lib/i386-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -15
+SIG strrchr SIGSEGV READ 0xffff7ff0
+TAG /lib/i386-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x100
+SIG strrchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0xffff8000
+TAG /lib/i386-linux-gnu/libc.so.6 strrchr argument1 _input_ptr -15
+SIG strrchr SIGSEGV READ 0xffffff70
+SIG strrchr SIGSEGV READ 0x70
+SIG strrchr SIGSEGV READ 0x20
+TAG /lib/i386-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strrchr SIGSEGV READ 0xf0
+SIG strrchr SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x10
+TAG /lib/i386-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x80000000
+SIG strrchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x80000000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0xf0
+SIG strrchr SIGSEGV READ 0x1
+SIG strrchr SIGSEGV READ 0x64
+SIG strrchr SIGSEGV READ 0x7ffffff0 CONTROLLED
+SIG strrchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x7ff0 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x200
+TAG /lib/i386-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x7ff0 CONTROLLED
+SIG strrchr SIGSEGV READ 0x7ffffff0 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x6801000 CONTROLLED
+SIG strspn SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strspn SIGSEGV READ 0x100 CONTROLLED
+SIG strspn SIGSEGV READ 0x6801000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0xffff7fff
+SIG strspn SIGSEGV READ 0x10000 CONTROLLED
+SIG strspn SIGSEGV READ 0x64
+TAG /lib/i386-linux-gnu/libc.so.6 strspn argument1 _input_ptr -1
+SIG strspn SIGSEGV READ 0x41414140 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x64
+SIG strspn SIGSEGV READ 0x100
+SIG strspn SIGSEGV READ 0x6801000 CONTROLLED
+SIG strspn SIGSEGV READ 0x6801000 CONTROLLED
+SIG strspn SIGSEGV READ 0x0
+TAG /lib/i386-linux-gnu/libc.so.6 strspn argument1 _input_ptr -15
+SIG strspn SIGSEGV READ 0xffffff70
+SIG strspn SIGSEGV READ 0x7f
+TAG /lib/i386-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0xffff7fff
+SIG strspn SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x6801000 CONTROLLED
+SIG strspn SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strspn SIGSEGV READ 0x6801000 CONTROLLED
+SIG strspn SIGSEGV READ 0x100
+SIG strspn SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strspn argument1 _input_ptr -1
+SIG strspn SIGSEGV READ 0x41414140 CONTROLLED
+SIG strspn SIGSEGV READ 0x6801000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x80000000
+TAG /lib/i386-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x6801000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0xffff7fff
+SIG strspn SIGSEGV READ 0x200
+TAG /lib/i386-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x100
+SIG strspn SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x6801000 CONTROLLED
+SIG strspn SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x7ffffff0 CONTROLLED
+SIG strspn SIGSEGV READ 0x7fff CONTROLLED
+SIG strspn SIGSEGV READ 0x424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x7fff CONTROLLED
+SIG strspn SIGSEGV READ 0x1 CONTROLLED
+SIG strspn SIGSEGV READ 0x10
+TAG /lib/i386-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strspn SIGSEGV READ 0x1
+SIG strspn SIGSEGV READ 0x7f CONTROLLED
+SIG strspn SIGSEGV READ 0x3e8
+TAG /lib/i386-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0xffff8000
+SIG strspn SIGSEGV READ 0x0
+SIG strspn SIGSEGV READ 0x6801000 CONTROLLED
+SIG strspn SIGSEGV READ 0x7ff0 CONTROLLED
+SIG strspn SIGSEGV READ 0x10
+TAG /lib/i386-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strstr SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strstr argument1 _input_ptr 0
+SIG strstr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strstr SIGSEGV READ 0x100 CONTROLLED
+SIG strstr SIGSEGV READ 0x1000
+TAG /lib/i386-linux-gnu/libc.so.6 strstr argument1 _input_ptr 0
+SIG strstr SIGSEGV READ 0xffff7fff
+SIG strstr SIGSEGV READ 0x10000 CONTROLLED
+SIG strstr SIGSEGV READ 0x64
+TAG /lib/i386-linux-gnu/libc.so.6 strstr argument1 _input_ptr 0
+SIG strstr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x64
+SIG strstr SIGSEGV READ 0x100
+SIG strstr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strstr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strstr SIGSEGV READ 0x0
+TAG /lib/i386-linux-gnu/libc.so.6 strstr argument1 _input_ptr 0
+SIG strstr SIGSEGV READ 0xffffff7f
+SIG strstr SIGSEGV READ 0x7f
+TAG /lib/i386-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strstr SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0xffff7fff
+SIG strstr SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strstr SIGSEGV READ 0x100
+SIG strstr SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strstr argument1 _input_ptr 0
+SIG strstr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x80000000
+TAG /lib/i386-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strstr argument1 _input_ptr 0
+SIG strstr SIGSEGV READ 0x80000000
+TAG /lib/i386-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0xffff7fff
+SIG strstr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strstr SIGSEGV READ 0x200
+TAG /lib/i386-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x100
+SIG strstr SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0xff
+SIG strstr SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strstr SIGSEGV READ 0x7fff CONTROLLED
+SIG strstr SIGSEGV READ 0x424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x7fff CONTROLLED
+SIG strstr SIGSEGV READ 0x1 CONTROLLED
+SIG strstr SIGSEGV READ 0x10
+TAG /lib/i386-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strstr SIGSEGV READ 0x1
+SIG strstr SIGSEGV READ 0x7f CONTROLLED
+SIG strstr SIGSEGV READ 0x3e8
+TAG /lib/i386-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0xffff8000
+SIG strstr SIGSEGV READ 0x0
+TAG /lib/i386-linux-gnu/libc.so.6 strstr argument1 _input_ptr 0
+SIG strstr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strstr SIGSEGV READ 0x7fff CONTROLLED
+SIG strstr SIGSEGV READ 0x10
+TAG /lib/i386-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x6200c00 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x6800000 CONTROLLED
+SIG strtod SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV READ 0x100 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x6200c00 CONTROLLED
+SIG strtod SIGSEGV READ 0x1000
+TAG /lib/i386-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0xffff7fff
+TAG /lib/i386-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0xfa0000fa
+TAG /lib/i386-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0xffff7fff
+TAG /lib/i386-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x42424242 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x64
+TAG /lib/i386-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x6200c00 CONTROLLED
+SIG strtod SIGSEGV READ 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x6200c00 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x6800000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x6800000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0xffff8000
+TAG /lib/i386-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0xffffff7f
+SIG strtod SIGSEGV READ 0x7f
+SIG strtod SIGSEGV READ 0x20
+TAG /lib/i386-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV READ 0xff
+SIG strtod SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x6800000 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x7fffffff CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x6d00c00 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x6800000 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x100
+SIG strtod SIGSEGV WRITE 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x6200c00 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x6200c00 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x6800000 CONTROLLED
+SIG strtod SIGSEGV READ 0x10
+TAG /lib/i386-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x42424242 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x80000000
+TAG /lib/i386-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0xffff7fff
+SIG strtod SIGSEGV WRITE 0x200
+TAG /lib/i386-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x42424242 CONTROLLED
+SIG strtod SIGSEGV READ 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x80000000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x42424242 CONTROLLED
+SIG strtod SIGSEGV READ 0xff
+TAG /lib/i386-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x6200c00 CONTROLLED
+SIG strtod SIGSEGV READ 0x1
+SIG strtod SIGSEGV READ 0x64
+TAG /lib/i386-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x42424242 CONTROLLED
+SIG strtod SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strtod SIGSEGV WRITE 0x7fff CONTROLLED
+SIG strtod SIGSEGV WRITE 0x424242 CONTROLLED
+SIG strtod SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x10
+TAG /lib/i386-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x42424242 CONTROLLED
+SIG strtod SIGSEGV READ 0x200
+TAG /lib/i386-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV READ 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x3e8
+TAG /lib/i386-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0xffff8000
+TAG /lib/i386-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV READ 0x7fff CONTROLLED
+SIG strtod SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x6801000 CONTROLLED
+SIG strtok SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x100 CONTROLLED
+SIG strtok SIGSEGV READ 0x1000
+TAG /lib/i386-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0xffff7fff
+TAG /lib/i386-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0xfa0000fa
+TAG /lib/i386-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0xffff7fff
+TAG /lib/i386-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242 CONTROLLED
+SIG strtok SIGSEGV READ 0x64
+SIG strtok SIGSEGV READ 0x100
+SIG strtok SIGSEGV READ 0x6701000 CONTROLLED
+SIG strtok SIGSEGV READ 0x6801000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0xffff8000
+TAG /lib/i386-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0xffffff7f
+SIG strtok SIGSEGV READ 0x7f
+SIG strtok SIGSEGV READ 0x20
+TAG /lib/i386-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x6701000 CONTROLLED
+SIG strtok SIGSEGV READ 0x6701000 CONTROLLED
+SIG strtok SIGSEGV READ 0xff
+SIG strtok SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x6801000 CONTROLLED
+SIG strtok SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strtok SIGSEGV READ 0x6801000 CONTROLLED
+SIG strtok SIGSEGV READ 0x100
+SIG strtok SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x6801000 CONTROLLED
+SIG strtok SIGSEGV READ 0x10
+TAG /lib/i386-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x80000000
+TAG /lib/i386-linux-gnu/libc.so.6 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0xffff7fff
+SIG strtok SIGSEGV READ 0x6701000 CONTROLLED
+SIG strtok SIGSEGV READ 0x200
+TAG /lib/i386-linux-gnu/libc.so.6 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242 CONTROLLED
+SIG strtok SIGSEGV READ 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x80000000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242 CONTROLLED
+SIG strtok SIGSEGV READ 0xff
+SIG strtok SIGSEGV READ 0x1
+SIG strtok SIGSEGV READ 0x64
+SIG strtok SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strtok SIGSEGV READ 0x7fff CONTROLLED
+SIG strtok SIGSEGV READ 0x424242 CONTROLLED
+SIG strtok SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x10
+TAG /lib/i386-linux-gnu/libc.so.6 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242 CONTROLLED
+SIG strtok SIGSEGV READ 0x200
+TAG /lib/i386-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x3e8
+TAG /lib/i386-linux-gnu/libc.so.6 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0xffff8000
+SIG strtok SIGSEGV READ 0x0
+TAG /lib/i386-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x7fff CONTROLLED
+SIG strtok SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strtol argument2 _output_ptr 0
+SIG strtol SIGSEGV WRITE 0x42424242 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strtol argument1 _input_ptr 0
+SIG strtol SIGSEGV READ 0x80000000
+SIG strtol SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strtoul argument2 _output_ptr 0
+SIG strtoul SIGSEGV WRITE 0x42424242 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strtoul argument1 _input_ptr 0
+SIG strtoul SIGSEGV READ 0x80000000
+SIG strtoul SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x6100c00 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x6801000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x6100c00 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x6100c00 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x10000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x100 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x6801000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0xffff7fff
+SIG strxfrm SIGSEGV READ 0x10000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x64
+TAG /lib/i386-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x64
+SIG strxfrm SIGSEGV WRITE 0x100
+TAG /lib/i386-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x6100c00 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x6700000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x6801000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x6801000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x0
+TAG /lib/i386-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0xffffff7f
+SIG strxfrm SIGSEGV WRITE 0x7f
+SIG strxfrm SIGSEGV WRITE 0x20
+TAG /lib/i386-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0xffff7fff
+SIG strxfrm SIGSEGV WRITE 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x6801000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strxfrm SIGSEGV READ 0x6801000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x100
+SIG strxfrm SIGSEGV READ 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x6801000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x80000000
+TAG /lib/i386-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x6801000 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0xffff7fff
+TAG /lib/i386-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x6700000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x200
+TAG /lib/i386-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x100
+SIG strxfrm SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x6801000 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x1
+TAG /lib/i386-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x7fffffff CONTROLLED
+SIG strxfrm SIGSEGV READ 0x7fff CONTROLLED
+SIG strxfrm SIGSEGV READ 0x424242 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x7fff CONTROLLED
+SIG strxfrm SIGSEGV READ 0x1 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x10
+TAG /lib/i386-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x1
+SIG strxfrm SIGSEGV READ 0x7f CONTROLLED
+SIG strxfrm SIGSEGV READ 0x3e8
+TAG /lib/i386-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x6100c00 CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0xffff8000
+SIG strxfrm SIGSEGV READ 0x0
+SIG strxfrm SIGSEGV READ 0x6801000 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x7fff CONTROLLED
+TAG /lib/i386-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x6d00c00 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x10

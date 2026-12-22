@@ -1,0 +1,7 @@
+strtof32x(0x6100c00, 0x6200c00, 0x6300c00, 0x6400c00, 0x6500c00, 0x6600c00) -- SIGSEGV invalid WRITE at address 0x6200c00 [CONTROLLED]
+strtof32x(0x6700000, 0x6800000, 0x6900000, 0x6a00000, 0x6b00000, 0x6c00000) -- SIGSEGV invalid WRITE at address 0x6800000 [CONTROLLED]
+strtof32x("/tmp/out.txt", 0x6200c00, 0x200, 0xffffffff80000000, 0x1000, "/ffffffffffffffffffffffffffffffff") -- SIGSEGV invalid WRITE at address 0x6200c00 [CONTROLLED]
+strtof32x("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x42424242, 0x10, "/etc/passwd", 0x56a04980, 0x64) -- SIGSEGV invalid WRITE at address 0x42424242 [CONTROLLED]
+strtof32x("/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", 0x6200c00, 0x1, 0x8000, "/eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee", 0x100) -- SIGSEGV invalid WRITE at address 0x6200c00 [CONTROLLED]
+strtof32x(0x6100c00, 0x6200c00, 0x10000, 0xffffffffffffff80, 0x6500c00, 0x46464646) -- SIGSEGV invalid WRITE at address 0x6200c00 [CONTROLLED]
+strtof32x(0x6700000, 0x6800000, "/cccccccccccccccccccccccccccccccc", 0xff, 0x20, 0x6d00c00) -- SIGSEGV invalid WRITE at address 0x6800000 [CONTROLLED]

@@ -1,0 +1,16 @@
+{
+  "os": "OpenBSD",
+  "architecture": "amd64",
+  "board": "cfarm220",
+  "kernel": "8.0",
+  "cpu_isa": "Intel(R) Xeon(R) CPU E5-2640 0 @ 2.50GHz",
+  "libc_type": "bsd",
+  "libc_path": "/usr/lib/libc.so.104.0",
+  "libc_version": "OpenBSD libc (libc.so.104.0)",
+  "seed": 1234,
+  "iterations": 80,
+  "perfunc_cap_s": 112,
+  "wsh_timeout_s": 10,
+  "timestamp": "2026-12-19T11:55:36Z",
+  "page_size": "4096"
+}

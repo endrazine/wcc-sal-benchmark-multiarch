@@ -1,0 +1,45 @@
+== wsh: /home/endrazine/wcc-env/wsh
+== libc: /lib/ld-musl-i386.so.1
+== SAL benchmark: 32 functions, seed=1234, iter=80, per-call=10s, cap=112s/fn, budget=1h
+==  [+] atof
+==  [+] atoi
+==  [+] atol
+==  [+] bcmp
+==  [+] index
+==  [+] rindex
+==  [+] memchr
+==  [+] memcmp
+==  [+] memcpy
+==  [+] memmove
+==  [+] memset
+==  [+] strcat
+==  [+] strchr
+==  [+] strcmp
+==  [+] strcoll
+==  [+] strcpy
+==  [+] strcspn
+==  [+] strdup
+==  [+] strlen
+==  [+] strncat
+==  [+] strncmp
+==  [+] strncpy
+==  [+] strnlen
+==  [+] strpbrk
+==  [+] strrchr
+==  [+] strspn
+==  [+] strstr
+==  [+] strtod
+==  [+] strtok
+==  [+] strtol
+==  [+] strtoul
+==  [+] strxfrm
+== fortified PoCs collected: 289 lines in witchcraft-pocs.log
+tar: sal_bench/stdout_strcpy.log: file changed as we read it
+tar: sal_bench/stderr_strcpy.log: file changed as we read it
+tar: sal_bench/learnwitch.log: file changed as we read it
+tar: sal_bench/stdout_memchr.log: file changed as we read it
+tar: sal_bench/stderr_memchr.log: file changed as we read it
+
+== done in 1160s -- 86246 TAGs, 1820 SIGs, 33/32 functions annotated
+== summary:  /home/endrazine/wcc-sal-benchmark-multiarch/sal_bench/sal_bench_summary.log
+== tarball:  /home/endrazine/wcc-sal-benchmark-multiarch/sal_bench.tgz

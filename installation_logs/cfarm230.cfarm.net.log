@@ -1,0 +1,569 @@
+jonathan@blackbox:~$ ssh -p 22 endrazine@cfarm230.cfarm.net
+** WARNING: connection is not using a post-quantum key exchange algorithm.
+** This session may be vulnerable to "store now, decrypt later" attacks.
+** The server may need to be upgraded. See https://openssh.com/pq.html
+Linux cfarm230 4.9.79-UBNT_E300 #9 SMP Tue Jul 13 13:04:47 BST 2021 mips64
+
+Welcome to Linux!
+
+Last login: Fri Dec 11 19:42:02 2026 from 2a01:cb1d:2c5:7900:122f:14fc:7cd9:ec43
+endrazine@cfarm230:~$ ls
+endrazine@cfarm230:~$ WCC_NO_RUST=1 bash -c "$(curl -fsSL https://raw.githubusercontent.com/endrazine/wcc-installer/v1/install-wcc.sh)"
+== WCC_NO_RUST set: skipping Rust; wsh will link a stub rust_demangle()
+== clean /home/endrazine/wcc-env
+== resolve dependencies
+== libbfd-dev provided by binutils-dev
+-- libsframe-dev: no provider on this host, skipping
+== download: binutils-dev libcapstone-dev libcapstone3 libgsl-dev libgsl23 libgslcblas0 libiberty-dev libreadline-dev libzstd-dev uthash-dev
+Get:1 https://archive.debian.org/debian buster/main mips binutils-dev mips 2.31.1-16 [2166 kB]
+Fetched 2166 kB in 1s (3436 kB/s) 
+Get:1 https://archive.debian.org/debian buster/main mips libcapstone-dev mips 4.0.1+really+3.0.5-1 [502 kB]
+Fetched 502 kB in 0s (2113 kB/s)    
+Get:1 https://archive.debian.org/debian buster/main mips libcapstone3 mips 4.0.1+really+3.0.5-1 [361 kB]
+Fetched 361 kB in 0s (1674 kB/s) 
+Get:1 https://archive.debian.org/debian buster/main mips libgsl-dev mips 2.5+dfsg-6 [1181 kB]
+Fetched 1181 kB in 0s (3359 kB/s)
+Get:1 https://archive.debian.org/debian buster/main mips libgsl23 mips 2.5+dfsg-6 [827 kB]
+Fetched 827 kB in 0s (2932 kB/s)
+Get:1 https://archive.debian.org/debian buster/main mips libgslcblas0 mips 2.5+dfsg-6 [94.1 kB]
+Fetched 94.1 kB in 0s (550 kB/s)  
+Get:1 https://archive.debian.org/debian buster/main mips libiberty-dev mips 20190122-1 [140 kB]
+Fetched 140 kB in 0s (753 kB/s)   
+Get:1 https://archive.debian.org/debian buster/main mips libreadline-dev mips 7.0-5 [136 kB]
+Fetched 136 kB in 0s (764 kB/s)     
+Get:1 https://archive.debian.org/debian buster/main mips libzstd-dev mips 1.3.8+dfsg-3+deb10u2 [294 kB]
+Fetched 294 kB in 0s (1444 kB/s)
+Get:1 https://archive.debian.org/debian buster/main mips uthash-dev mips 2.0.2-1 [191 kB]
+Fetched 191 kB in 0s (1007 kB/s)
+== clone https://github.com/endrazine/wcc.git @ master
+Cloning into '/home/endrazine/wcc-env/wcc'...
+remote: Enumerating objects: 2359, done.
+remote: Counting objects: 100% (509/509), done.
+remote: Compressing objects: 100% (202/202), done.
+remote: Total 2359 (delta 336), reused 323 (delta 307), pack-reused 1850 (from 2)
+Receiving objects: 100% (2359/2359), 8.62 MiB | 3.74 MiB/s, done.
+Resolving deltas: 100% (1526/1526), done.
+HEAD is now at a2f348a wcc: link -lzstd only when available (mirror SFRAMELIB; buster bfd needs none)
+Your branch is up to date with 'origin/master'.
+Submodule 'doc/wikidocs' (https://github.com/endrazine/wcc.wiki.git) registered for path 'doc/wikidocs'
+Submodule 'src/wsh/linenoise' (https://github.com/endrazine/linenoise.git) registered for path 'src/wsh/linenoise'
+Submodule 'src/wsh/openlibm' (https://github.com/JuliaMath/openlibm.git) registered for path 'src/wsh/openlibm'
+Cloning into '/home/endrazine/wcc-env/wcc/doc/wikidocs'...
+Cloning into '/home/endrazine/wcc-env/wcc/src/wsh/linenoise'...
+Cloning into '/home/endrazine/wcc-env/wcc/src/wsh/openlibm'...
+Submodule path 'doc/wikidocs': checked out '30eb6ebac918dacf5598a6f1598c52727751dc06'
+Submodule path 'src/wsh/linenoise': checked out 'dda892b64d181bb8dd30937427b453b71633cf1f'
+Submodule path 'src/wsh/openlibm': checked out '3cfad148058a1dda6346821c9ca6b4c10d726543'
+== build (-j4)
+mkdir -p bin
+cd src && make CFLAGS=" -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2  "
+make[1]: warning: jobserver unavailable: using -j1.  Add '+' to parent make rule.
+make[1]: Entering directory '/home/endrazine/wcc-env/wcc/src'
+cd wcc && make CFLAGS=" -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2  "
+make[2]: Entering directory '/home/endrazine/wcc-env/wcc/src/wcc'
+cc -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   wcc.c -o wcc -l:libbfd.a  -lz -ldl -liberty -l:libzstd.a -lelf  -lcapstone
+wcc.c: In function ‘adjust_baseaddress’:
+wcc.c:1496:72: warning: format ‘%lu’ expects argument of type ‘long unsigned int’, but argument 2 has type ‘Elf32_Addr’ {aka ‘unsigned int’} [-Wformat=]
+     printf(" -- patching base load address of first PT_LOAD Segment: %lu   -->>   %u\n", ms->p_vaddr, ctx->base_address);
+                                                                      ~~^                 ~~~~~~~~~~~
+                                                                      %u
+wcc.c: In function ‘parse_reloc’:
+wcc.c:2040:51: warning: format ‘%lu’ expects argument of type ‘long unsigned int’, but argument 2 has type ‘Elf32_Word’ {aka ‘unsigned int’} [-Wformat=]
+   printf(" !! WARNING: strange relocation size: %lu != %u in %s\n", shdr->sh_entsize, entszfromname(".rela.dyn"), s->name);
+                                                 ~~^                 ~~~~~~~~~~~~~~~~
+                                                 %u
+wcc.c:2046:51: warning: format ‘%lu’ expects argument of type ‘long unsigned int’, but argument 2 has type ‘Elf32_Word’ {aka ‘unsigned int’} [-Wformat=]
+   printf(" !! WARNING: strange relocation size: %lu != %u in %s\n", shdr->sh_entsize, entszfromname(".rel.dyn"), s->name);
+                                                 ~~^                 ~~~~~~~~~~~~~~~~
+                                                 %u
+wcc.c:2052:59: warning: format ‘%lu’ expects argument of type ‘long unsigned int’, but argument 2 has type ‘Elf32_Word’ {aka ‘unsigned int’} [-Wformat=]
+   printf(" !! WARNING: strange relocation section size: %lu not a multiple of %u in %s\n", shdr->sh_size, entszfromname(".rela.dyn"), s->name);
+                                                         ~~^                                ~~~~~~~~~~~~~
+                                                         %u
+wcc.c:2057:59: warning: format ‘%lu’ expects argument of type ‘long unsigned int’, but argument 2 has type ‘Elf32_Word’ {aka ‘unsigned int’} [-Wformat=]
+   printf(" !! WARNING: strange relocation section size: %lu not a multiple of %u in %s\n", shdr->sh_size, entszfromname(".rel.dyn"), s->name);
+                                                         ~~^                                ~~~~~~~~~~~~~
+                                                         %u
+wcc.c:2062:28: warning: format ‘%lu’ expects argument of type ‘long unsigned int’, but argument 4 has type ‘unsigned int’ [-Wformat=]
+   printf("\t%s\tsize:%u\t%lu relocations\n", s->name, sz, sz / shdr->sh_entsize);
+                          ~~^                              ~~~~~~~~~~~~~~~~~~~~~
+                          %u
+wcc.c:2072:28: warning: format ‘%lx’ expects argument of type ‘long unsigned int’, but argument 3 has type ‘Elf32_Addr’ {aka ‘unsigned int’} [-Wformat=]
+     printf("reloc[%u] %016lx\t%lu\t%s\t%u\taddend:%lx\t\n", i, r->r_offset, r->r_info, htype, sindex, r->r_addend);
+                       ~~~~~^                                   ~~~~~~~~~~~
+                       %016x
+wcc.c:2072:33: warning: format ‘%lu’ expects argument of type ‘long unsigned int’, but argument 4 has type ‘Elf32_Word’ {aka ‘unsigned int’} [-Wformat=]
+     printf("reloc[%u] %016lx\t%lu\t%s\t%u\taddend:%lx\t\n", i, r->r_offset, r->r_info, htype, sindex, r->r_addend);
+                               ~~^                                           ~~~~~~~~~
+                               %u
+wcc.c:2072:53: warning: format ‘%lx’ expects argument of type ‘long unsigned int’, but argument 7 has type ‘Elf32_Sword’ {aka ‘int’} [-Wformat=]
+     printf("reloc[%u] %016lx\t%lu\t%s\t%u\taddend:%lx\t\n", i, r->r_offset, r->r_info, htype, sindex, r->r_addend);
+                                                   ~~^                                                 ~~~~~~~~~~~
+                                                   %x
+wcc.c:2087:27: warning: format ‘%lx’ expects argument of type ‘long unsigned int’, but argument 3 has type ‘Elf32_Addr’ {aka ‘unsigned int’} [-Wformat=]
+    printf("reloc[%u] %016lx\t%lu\t%s\t%u\taddend:%lu\t\n", i, r->r_offset, r->r_info, htype, sindex, r->r_addend);
+                      ~~~~~^                                   ~~~~~~~~~~~
+                      %016x
+wcc.c:2087:32: warning: format ‘%lu’ expects argument of type ‘long unsigned int’, but argument 4 has type ‘Elf32_Word’ {aka ‘unsigned int’} [-Wformat=]
+    printf("reloc[%u] %016lx\t%lu\t%s\t%u\taddend:%lu\t\n", i, r->r_offset, r->r_info, htype, sindex, r->r_addend);
+                              ~~^                                           ~~~~~~~~~
+                              %u
+wcc.c:2087:52: warning: format ‘%lu’ expects argument of type ‘long unsigned int’, but argument 7 has type ‘Elf32_Sword’ {aka ‘int’} [-Wformat=]
+    printf("reloc[%u] %016lx\t%lu\t%s\t%u\taddend:%lu\t\n", i, r->r_offset, r->r_info, htype, sindex, r->r_addend);
+                                                  ~~^                                                 ~~~~~~~~~~~
+                                                  %u
+wcc.c: In function ‘fixup_text’:
+wcc.c:2190:62: warning: format ‘%lx’ expects argument of type ‘long unsigned int’, but argument 2 has type ‘Elf32_Word’ {aka ‘unsigned int’} [-Wformat=]
+     printf(" * .text section found, increasing size from 0x%lx to 0x%x (0x%lx)\n", s->s_elf->sh_size, newsz, s->len);
+                                                            ~~^                     ~~~~~~~~~~~~~~~~~
+                                                            %x
+wcc.c: In function ‘process_data_rel_ro’:
+wcc.c:2448:37: warning: format ‘%lx’ expects argument of type ‘long unsigned int’, but argument 2 has type ‘Elf32_Off’ {aka ‘unsigned int’} [-Wformat=]
+   printf("-- .rodata boundaries: [%lx;%lx]\n", rodata->s_elf->sh_offset, rodata->s_elf->sh_offset + rodata->s_elf->sh_size);
+                                   ~~^          ~~~~~~~~~~~~~~~~~~~~~~~~
+                                   %x
+wcc.c:2448:41: warning: format ‘%lx’ expects argument of type ‘long unsigned int’, but argument 3 has type ‘Elf32_Off’ {aka ‘unsigned int’} [-Wformat=]
+   printf("-- .rodata boundaries: [%lx;%lx]\n", rodata->s_elf->sh_offset, rodata->s_elf->sh_offset + rodata->s_elf->sh_size);
+                                       ~~^                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                                       %x
+wcc.c:2457:30: warning: format ‘%lx’ expects argument of type ‘long unsigned int’, but argument 4 has type ‘Elf32_Off’ {aka ‘unsigned int’} [-Wformat=]
+     printf("[%04u] %lx in [%lx ; %lx] (rodata)\n",i, val, rodata->s_elf->sh_offset, rodata->s_elf->sh_offset + rodata->s_elf->sh_size);
+                            ~~^                            ~~~~~~~~~~~~~~~~~~~~~~~~
+                            %x
+wcc.c:2457:36: warning: format ‘%lx’ expects argument of type ‘long unsigned int’, but argument 5 has type ‘Elf32_Off’ {aka ‘unsigned int’} [-Wformat=]
+     printf("[%04u] %lx in [%lx ; %lx] (rodata)\n",i, val, rodata->s_elf->sh_offset, rodata->s_elf->sh_offset + rodata->s_elf->sh_size);
+                                  ~~^                                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                                  %x
+wcc.c: In function ‘rd_extended_text’:
+wcc.c:2886:34: warning: format ‘%lx’ expects argument of type ‘long unsigned int’, but argument 4 has type ‘bfd_vma’ {aka ‘long long unsigned int’} [-Wformat=]
+     printf(" [%2u] \t%-20s\t%012lx-%012lx %lu\t%s\t%lu\n", i + 1, s->name, s->vma, s->vma + s->size, s->size, "RX", s->filepos);
+                             ~~~~~^                                         ~~~~~~
+                             %012llx
+wcc.c:2886:41: warning: format ‘%lx’ expects argument of type ‘long unsigned int’, but argument 5 has type ‘long long unsigned int’ [-Wformat=]
+     printf(" [%2u] \t%-20s\t%012lx-%012lx %lu\t%s\t%lu\n", i + 1, s->name, s->vma, s->vma + s->size, s->size, "RX", s->filepos);
+                                    ~~~~~^                                          ~~~~~~~~~~~~~~~~
+                                    %012llx
+wcc.c:2886:45: warning: format ‘%lu’ expects argument of type ‘long unsigned int’, but argument 6 has type ‘bfd_size_type’ {aka ‘long long unsigned int’} [-Wformat=]
+     printf(" [%2u] \t%-20s\t%012lx-%012lx %lu\t%s\t%lu\n", i + 1, s->name, s->vma, s->vma + s->size, s->size, "RX", s->filepos);
+                                           ~~^                                                        ~~~~~~~
+                                           %llu
+wcc.c:2886:54: warning: format ‘%lu’ expects argument of type ‘long unsigned int’, but argument 8 has type ‘file_ptr’ {aka ‘long long int’} [-Wformat=]
+     printf(" [%2u] \t%-20s\t%012lx-%012lx %lu\t%s\t%lu\n", i + 1, s->name, s->vma, s->vma + s->size, s->size, "RX", s->filepos);
+                                                    ~~^                                                              ~~~~~~~~~~
+                                                    %llu
+wcc.c: In function ‘rd_extended_data’:
+wcc.c:2926:34: warning: format ‘%lx’ expects argument of type ‘long unsigned int’, but argument 4 has type ‘bfd_vma’ {aka ‘long long unsigned int’} [-Wformat=]
+     printf(" [%2u] \t%-20s\t%012lx-%012lx %lu\t%s\t%lu\n", i + 1, s->name, s->vma, s->vma + s->size, s->size, "RW", s->filepos);
+                             ~~~~~^                                         ~~~~~~
+                             %012llx
+wcc.c:2926:41: warning: format ‘%lx’ expects argument of type ‘long unsigned int’, but argument 5 has type ‘long long unsigned int’ [-Wformat=]
+     printf(" [%2u] \t%-20s\t%012lx-%012lx %lu\t%s\t%lu\n", i + 1, s->name, s->vma, s->vma + s->size, s->size, "RW", s->filepos);
+                                    ~~~~~^                                          ~~~~~~~~~~~~~~~~
+                                    %012llx
+wcc.c:2926:45: warning: format ‘%lu’ expects argument of type ‘long unsigned int’, but argument 6 has type ‘bfd_size_type’ {aka ‘long long unsigned int’} [-Wformat=]
+     printf(" [%2u] \t%-20s\t%012lx-%012lx %lu\t%s\t%lu\n", i + 1, s->name, s->vma, s->vma + s->size, s->size, "RW", s->filepos);
+                                           ~~^                                                        ~~~~~~~
+                                           %llu
+wcc.c:2926:54: warning: format ‘%lu’ expects argument of type ‘long unsigned int’, but argument 8 has type ‘file_ptr’ {aka ‘long long int’} [-Wformat=]
+     printf(" [%2u] \t%-20s\t%012lx-%012lx %lu\t%s\t%lu\n", i + 1, s->name, s->vma, s->vma + s->size, s->size, "RW", s->filepos);
+                                                    ~~^                                                              ~~~~~~~~~~
+                                                    %llu
+wcc.c: In function ‘extend_text’:
+wcc.c:2979:54: warning: format ‘%lu’ expects argument of type ‘long unsigned int’, but argument 3 has type ‘bfd_size_type’ {aka ‘long long unsigned int’} [-Wformat=]
+     printf(" * new .text boundaries: offset:%lu sz:%lu vma:%lx\n\n", mintext, s->size, textvma);
+                                                    ~~^                        ~~~~~~~
+                                                    %llu
+wcc.c: In function ‘print_bfd_sections’:
+wcc.c:3025:31: warning: format ‘%lx’ expects argument of type ‘long unsigned int’, but argument 4 has type ‘bfd_vma’ {aka ‘long long unsigned int’} [-Wformat=]
+    printf(" [%2u] %-20s\t%012lx-%012lx %lu\t%s\t%lu\n", i + 1, s->name, s->vma, s->vma + s->size, s->size, hperms, s->filepos);
+                          ~~~~~^                                         ~~~~~~
+                          %012llx
+wcc.c:3025:38: warning: format ‘%lx’ expects argument of type ‘long unsigned int’, but argument 5 has type ‘long long unsigned int’ [-Wformat=]
+    printf(" [%2u] %-20s\t%012lx-%012lx %lu\t%s\t%lu\n", i + 1, s->name, s->vma, s->vma + s->size, s->size, hperms, s->filepos);
+                                 ~~~~~^                                          ~~~~~~~~~~~~~~~~
+                                 %012llx
+wcc.c:3025:42: warning: format ‘%lu’ expects argument of type ‘long unsigned int’, but argument 6 has type ‘bfd_size_type’ {aka ‘long long unsigned int’} [-Wformat=]
+    printf(" [%2u] %-20s\t%012lx-%012lx %lu\t%s\t%lu\n", i + 1, s->name, s->vma, s->vma + s->size, s->size, hperms, s->filepos);
+                                        ~~^                                                        ~~~~~~~
+                                        %llu
+wcc.c:3025:51: warning: format ‘%lu’ expects argument of type ‘long unsigned int’, but argument 8 has type ‘file_ptr’ {aka ‘long long int’} [-Wformat=]
+    printf(" [%2u] %-20s\t%012lx-%012lx %lu\t%s\t%lu\n", i + 1, s->name, s->vma, s->vma + s->size, s->size, hperms, s->filepos);
+                                                 ~~^                                                                ~~~~~~~~~~
+                                                 %llu
+wcc.c: In function ‘append_reloc’:
+wcc.c:3510:62: warning: format ‘%lu’ expects argument of type ‘long unsigned int’, but argument 2 has type ‘Elf32_Addr’ {aka ‘unsigned int’} [-Wformat=]
+    printf(" !! WARNING: already have a .text relocation at %lu\n", r->r_offset);
+                                                            ~~^     ~~~~~~~~~~~
+                                                            %u
+wcc.c: In function ‘append_data_reloc’:
+wcc.c:3542:62: warning: format ‘%lu’ expects argument of type ‘long unsigned int’, but argument 2 has type ‘Elf32_Addr’ {aka ‘unsigned int’} [-Wformat=]
+    printf(" !! WARNING: already have a .data relocation at %lu\n", r->r_offset);
+                                                            ~~^     ~~~~~~~~~~~
+                                                            %u
+wcc.c: In function ‘save_global_import’:
+wcc.c:3573:72: warning: format ‘%lu’ expects argument of type ‘long unsigned int’, but argument 5 has type ‘Elf32_Addr’ {aka ‘unsigned int’} [-Wformat=]
+   printf("recording blobal import variable %s in section: %s\t%s\tat:%lu\toff:%lu\n", sname, sec->name, reloc_htype(rtype), r->r_offset, r->r_offset - textvma);
+                                                                      ~~^                                                    ~~~~~~~~~~~
+                                                                      %u
+wcc.c: In function ‘save_reloc’:
+wcc.c:3692:92: warning: format ‘%lu’ expects argument of type ‘long unsigned int’, but argument 5 has type ‘Elf32_Addr’ {aka ‘unsigned int’} [-Wformat=]
+         (" !! WARNING: skipping unknown relocation for symbol: %s in section: %s\t%s\tat:%lu\toff:%lu\n",
+                                                                                          ~~^
+                                                                                          %u
+          sname, sec->name, reloc_htype(rtype), rout->r_offset, rout->r_offset - textvma);
+                                                ~~~~~~~~~~~~~~                               
+wcc.c:3702:48: warning: format ‘%lu’ expects argument of type ‘long unsigned int’, but argument 2 has type ‘Elf32_Addr’ {aka ‘unsigned int’} [-Wformat=]
+    printf(" * Not saving Relative relocation %lu %lu\n", rout->r_offset, rout->r_addend);
+                                              ~~^         ~~~~~~~~~~~~~~
+                                              %u
+wcc.c:3702:52: warning: format ‘%lu’ expects argument of type ‘long unsigned int’, but argument 3 has type ‘Elf32_Sword’ {aka ‘int’} [-Wformat=]
+    printf(" * Not saving Relative relocation %lu %lu\n", rout->r_offset, rout->r_addend);
+                                                  ~~^                     ~~~~~~~~~~~~~~
+                                                  %u
+wcc.c:3722:25: warning: format ‘%lx’ expects argument of type ‘long unsigned int’, but argument 2 has type ‘Elf32_Addr’ {aka ‘unsigned int’} [-Wformat=]
+   printf("-->>     %016lx\t%lu\t%s\t%u\taddend:%lu\t\n\n", rout->r_offset, rout->r_info, htype, sindex, rout->r_addend);
+                    ~~~~~^                                  ~~~~~~~~~~~~~~
+                    %016x
+wcc.c:3722:30: warning: format ‘%lu’ expects argument of type ‘long unsigned int’, but argument 3 has type ‘Elf32_Word’ {aka ‘unsigned int’} [-Wformat=]
+   printf("-->>     %016lx\t%lu\t%s\t%u\taddend:%lu\t\n\n", rout->r_offset, rout->r_info, htype, sindex, rout->r_addend);
+                            ~~^                                             ~~~~~~~~~~~~
+                            %u
+wcc.c:3722:50: warning: format ‘%lu’ expects argument of type ‘long unsigned int’, but argument 6 has type ‘Elf32_Sword’ {aka ‘int’} [-Wformat=]
+   printf("-->>     %016lx\t%lu\t%s\t%u\taddend:%lu\t\n\n", rout->r_offset, rout->r_info, htype, sindex, rout->r_addend);
+                                                ~~^                                                      ~~~~~~~~~~~~~~
+                                                %u
+wcc.c: In function ‘save_data_reloc’:
+wcc.c:3795:25: warning: format ‘%lx’ expects argument of type ‘long unsigned int’, but argument 2 has type ‘Elf32_Addr’ {aka ‘unsigned int’} [-Wformat=]
+   printf("-->>     %016lx\t%lu\t%s\t%u\taddend:%lu\t\n\n", rout->r_offset, rout->r_info, htype, sindex, rout->r_addend);
+                    ~~~~~^                                  ~~~~~~~~~~~~~~
+                    %016x
+wcc.c:3795:30: warning: format ‘%lu’ expects argument of type ‘long unsigned int’, but argument 3 has type ‘Elf32_Word’ {aka ‘unsigned int’} [-Wformat=]
+   printf("-->>     %016lx\t%lu\t%s\t%u\taddend:%lu\t\n\n", rout->r_offset, rout->r_info, htype, sindex, rout->r_addend);
+                            ~~^                                             ~~~~~~~~~~~~
+                            %u
+wcc.c:3795:50: warning: format ‘%lu’ expects argument of type ‘long unsigned int’, but argument 6 has type ‘Elf32_Sword’ {aka ‘int’} [-Wformat=]
+   printf("-->>     %016lx\t%lu\t%s\t%u\taddend:%lu\t\n\n", rout->r_offset, rout->r_info, htype, sindex, rout->r_addend);
+                                                ~~^                                                      ~~~~~~~~~~~~~~
+                                                %u
+wcc.c: In function ‘print_insn_detail’:
+wcc.c:3830:23: warning: format ‘%lu’ expects argument of type ‘long unsigned int’, but argument 2 has type ‘uint64_t’ {aka ‘long long unsigned int’} [-Wformat=]
+  printf("\tAddress: %lu\n", ins->address);
+                     ~~^     ~~~~~~~~~~~~
+                     %llu
+wcc.c: In function ‘create_text_data_reloc’:
+wcc.c:3985:17: warning: format ‘%lx’ expects argument of type ‘long unsigned int’, but argument 2 has type ‘Elf32_Addr’ {aka ‘unsigned int’} [-Wformat=]
+    printf("%012lx\t%012lx\t%s\t%012x\t%s+%u\n", r->r_offset, r->r_info, "R_X86_64_32", 0, m->name, soff);
+            ~~~~~^                               ~~~~~~~~~~~
+            %012x
+wcc.c:3985:25: warning: format ‘%lx’ expects argument of type ‘long unsigned int’, but argument 3 has type ‘Elf32_Word’ {aka ‘unsigned int’} [-Wformat=]
+    printf("%012lx\t%012lx\t%s\t%012x\t%s+%u\n", r->r_offset, r->r_info, "R_X86_64_32", 0, m->name, soff);
+                    ~~~~~^                                    ~~~~~~~~~
+                    %012x
+wcc.c:4021:17: warning: format ‘%lx’ expects argument of type ‘long unsigned int’, but argument 2 has type ‘Elf32_Addr’ {aka ‘unsigned int’} [-Wformat=]
+    printf("%012lx\t%012lx\t%s\t%012x\t%s+%ld\n", r->r_offset, r->r_info, "R_X86_64_32", 0, gimports[gimport]->sname, r->r_addend);
+            ~~~~~^                                ~~~~~~~~~~~
+            %012x
+wcc.c:4021:25: warning: format ‘%lx’ expects argument of type ‘long unsigned int’, but argument 3 has type ‘Elf32_Word’ {aka ‘unsigned int’} [-Wformat=]
+    printf("%012lx\t%012lx\t%s\t%012x\t%s+%ld\n", r->r_offset, r->r_info, "R_X86_64_32", 0, gimports[gimport]->sname, r->r_addend);
+                    ~~~~~^                                     ~~~~~~~~~
+                    %012x
+wcc.c:4021:44: warning: format ‘%ld’ expects argument of type ‘long int’, but argument 7 has type ‘Elf32_Sword’ {aka ‘int’} [-Wformat=]
+    printf("%012lx\t%012lx\t%s\t%012x\t%s+%ld\n", r->r_offset, r->r_info, "R_X86_64_32", 0, gimports[gimport]->sname, r->r_addend);
+                                          ~~^                                                                         ~~~~~~~~~~~
+                                          %d
+wcc.c:4037:48: warning: format ‘%lx’ expects argument of type ‘long unsigned int’, but argument 5 has type ‘uint64_t’ {aka ‘long long unsigned int’} [-Wformat=]
+    printf("new %s sindex:%u addent:%u, off:0x%lx\thasrel:%u\n",
+                                              ~~^
+                                              %llx
+           rip_relative ? "rip relative local" : "local", sindex, soff, ins->address - textvma + wheretowrite, ctx->has_relativerelocations);
+                                                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+wcc.c: In function ‘analyze_data’:
+wcc.c:4251:29: warning: format ‘%lx’ expects argument of type ‘long unsigned int’, but argument 3 has type ‘bfd_vma’ {aka ‘long long unsigned int’} [-Wformat=]
+      printf("  --> %s (%016lx-%016lx)", sec->name, sec->s_bfd->vma, sec->s_bfd->vma + sec->s_elf->sh_size);
+                        ~~~~~^                      ~~~~~~~~~~~~~~~
+                        %016llx
+wcc.c:4251:36: warning: format ‘%lx’ expects argument of type ‘long unsigned int’, but argument 4 has type ‘bfd_vma’ {aka ‘long long unsigned int’} [-Wformat=]
+      printf("  --> %s (%016lx-%016lx)", sec->name, sec->s_bfd->vma, sec->s_bfd->vma + sec->s_elf->sh_size);
+                               ~~~~~^                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                               %016llx
+wcc.c: In function ‘analyze_text’:
+wcc.c:4348:25: warning: format ‘%lu’ expects argument of type ‘long unsigned int’, but argument 2 has type ‘size_t’ {aka ‘unsigned int’} [-Wformat=]
+   printf(" -- parsing %lu instructions from %lx (.text) for relocations\n\n", count, addr);
+                       ~~^                                                     ~~~~~
+                       %u
+wcc.c: In function ‘rd_symtab’:
+wcc.c:4417:41: warning: format ‘%lu’ expects argument of type ‘long unsigned int’, but argument 2 has type ‘Elf64_Off’ {aka ‘long long unsigned int’} [-Wformat=]
+     printf(" * symbol table at offset:%lu, sz:%lu\n", shdr.sh_offset, shdr.sh_size);
+                                       ~~^             ~~~~~~~~~~~~~~
+                                       %llu
+wcc.c:4417:49: warning: format ‘%lu’ expects argument of type ‘long unsigned int’, but argument 3 has type ‘Elf64_Xword’ {aka ‘long long unsigned int’} [-Wformat=]
+     printf(" * symbol table at offset:%lu, sz:%lu\n", shdr.sh_offset, shdr.sh_size);
+                                               ~~^                     ~~~~~~~~~~~~
+                                               %llu
+wcc.c:4424:50: warning: format ‘%lu’ expects argument of type ‘long unsigned int’, but argument 2 has type ‘Elf64_Off’ {aka ‘long long unsigned int’} [-Wformat=]
+      printf(" * dynamic string table at offset:%lu, sz:%lu\n", shdr.sh_offset, shdr.sh_size);
+                                                ~~^             ~~~~~~~~~~~~~~
+                                                %llu
+wcc.c:4424:58: warning: format ‘%lu’ expects argument of type ‘long unsigned int’, but argument 3 has type ‘Elf64_Xword’ {aka ‘long long unsigned int’} [-Wformat=]
+      printf(" * dynamic string table at offset:%lu, sz:%lu\n", shdr.sh_offset, shdr.sh_size);
+                                                        ~~^                     ~~~~~~~~~~~~
+                                                        %llu
+wcc.c:4429:42: warning: format ‘%lu’ expects argument of type ‘long unsigned int’, but argument 2 has type ‘Elf64_Off’ {aka ‘long long unsigned int’} [-Wformat=]
+      printf(" * string table at offset:%lu, sz:%lu\n", shdr.sh_offset, shdr.sh_size);
+                                        ~~^             ~~~~~~~~~~~~~~
+                                        %llu
+wcc.c:4429:50: warning: format ‘%lu’ expects argument of type ‘long unsigned int’, but argument 3 has type ‘Elf64_Xword’ {aka ‘long long unsigned int’} [-Wformat=]
+      printf(" * string table at offset:%lu, sz:%lu\n", shdr.sh_offset, shdr.sh_size);
+                                                ~~^                     ~~~~~~~~~~~~
+                                                %llu
+wcc.c:4436:49: warning: format ‘%lu’ expects argument of type ‘long unsigned int’, but argument 2 has type ‘Elf64_Off’ {aka ‘long long unsigned int’} [-Wformat=]
+     printf(" * dynamic symbol table at offset:%lu, sz:%lu\n", shdr.sh_offset, shdr.sh_size);
+                                               ~~^             ~~~~~~~~~~~~~~
+                                               %llu
+wcc.c:4436:57: warning: format ‘%lu’ expects argument of type ‘long unsigned int’, but argument 3 has type ‘Elf64_Xword’ {aka ‘long long unsigned int’} [-Wformat=]
+     printf(" * dynamic symbol table at offset:%lu, sz:%lu\n", shdr.sh_offset, shdr.sh_size);
+                                                       ~~^                     ~~~~~~~~~~~~
+                                                       %llu
+cp wcc ../../bin/  || :
+make[2]: Leaving directory '/home/endrazine/wcc-env/wcc/src/wcc'
+cd wld && make CFLAGS=" -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2  "
+make[2]: Entering directory '/home/endrazine/wcc-env/wcc/src/wld'
+cc  -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   -L/home/endrazine/wcc-env/sysroot/usr/lib/mips-linux-gnu -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/lib/mips-linux-gnu wld.c -o wld.o -c
+wld.c: In function ‘fix_relocations_sections64’:
+wld.c:360:11: warning: comparison of integer expressions of different signedness: ‘unsigned int’ and ‘long int’ [-Wsign-compare]
+     if (j == sym_to_patch[k]) {
+           ^~
+cc  -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   -L/home/endrazine/wcc-env/sysroot/usr/lib/mips-linux-gnu -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/lib/mips-linux-gnu main.c wld.o -o wld -l:libbfd.a -lz -ldl -liberty 
+cp wld ../../bin/
+make[2]: Leaving directory '/home/endrazine/wcc-env/wcc/src/wld'
+cd wsh && make CFLAGS=" -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2  "
+make[2]: Entering directory '/home/endrazine/wcc-env/wcc/src/wsh'
+printf '__attribute__((weak)) char *rust_demangle(const char *s){ extern char *strdup(const char*); return s ? strdup(s) : (char*)0; }\n' > rust_demangle_stub.c && cc -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   -c rust_demangle_stub.c -o rust_demangle_stub.o
+== system libm (-lm): skipping openlibm build
+cd lua && make linux CFLAGS="-fpie -fPIC"
+make[3]: Entering directory '/home/endrazine/wcc-env/wcc/src/wsh/lua'
+cd src && make linux
+make[4]: Entering directory '/home/endrazine/wcc-env/wcc/src/wsh/lua/src'
+make all SYSCFLAGS="-DLUA_USE_LINUX" SYSLIBS="-Wl,-E -ldl -lreadline"
+make[5]: Entering directory '/home/endrazine/wcc-env/wcc/src/wsh/lua/src'
+gcc -std=gnu99 -fpie -fPIC   -c -o lapi.o lapi.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lcode.o lcode.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lctype.o lctype.c
+gcc -std=gnu99 -fpie -fPIC   -c -o ldebug.o ldebug.c
+gcc -std=gnu99 -fpie -fPIC   -c -o ldo.o ldo.c
+gcc -std=gnu99 -fpie -fPIC   -c -o ldump.o ldump.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lfunc.o lfunc.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lgc.o lgc.c
+gcc -std=gnu99 -fpie -fPIC   -c -o llex.o llex.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lmem.o lmem.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lobject.o lobject.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lopcodes.o lopcodes.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lparser.o lparser.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lstate.o lstate.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lstring.o lstring.c
+gcc -std=gnu99 -fpie -fPIC   -c -o ltable.o ltable.c
+gcc -std=gnu99 -fpie -fPIC   -c -o ltm.o ltm.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lundump.o lundump.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lvm.o lvm.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lzio.o lzio.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lauxlib.o lauxlib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lbaselib.o lbaselib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lbitlib.o lbitlib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lcorolib.o lcorolib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o ldblib.o ldblib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o liolib.o liolib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lmathlib.o lmathlib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o loslib.o loslib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lstrlib.o lstrlib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o ltablib.o ltablib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o lutf8lib.o lutf8lib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o loadlib.o loadlib.c
+gcc -std=gnu99 -fpie -fPIC   -c -o linit.o linit.c
+ar rcu liblua.a lapi.o lcode.o lctype.o ldebug.o ldo.o ldump.o lfunc.o lgc.o llex.o lmem.o lobject.o lopcodes.o lparser.o lstate.o lstring.o ltable.o ltm.o lundump.o lvm.o lzio.o lauxlib.o lbaselib.o lbitlib.o lcorolib.o ldblib.o liolib.o lmathlib.o loslib.o lstrlib.o ltablib.o lutf8lib.o loadlib.o linit.o 
+ar: `u' modifier ignored since `D' is the default (see `U')
+ranlib liblua.a
+gcc -std=gnu99 -fpie -fPIC   -c -o lua.o lua.c
+gcc -std=gnu99 -o lua   lua.o liblua.a -lm -Wl,-E -ldl -lreadline 
+/usr/bin/ld: liblua.a(loslib.o): in function `os_tmpname':
+loslib.c:(.text+0x334): warning: the use of `tmpnam' is dangerous, better use `mkstemp'
+gcc -std=gnu99 -fpie -fPIC   -c -o luac.o luac.c
+gcc -std=gnu99 -o luac   luac.o liblua.a -lm -Wl,-E -ldl -lreadline 
+make[5]: Leaving directory '/home/endrazine/wcc-env/wcc/src/wsh/lua/src'
+make[4]: Leaving directory '/home/endrazine/wcc-env/wcc/src/wsh/lua/src'
+make[3]: Leaving directory '/home/endrazine/wcc-env/wcc/src/wsh/lua'
+cc  -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   -L/home/endrazine/wcc-env/sysroot/usr/lib/mips-linux-gnu -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/lib/mips-linux-gnu wsh.c -o wsh.o -c -fpie -fPIC -ldl -lreadline
+wsh.c: In function ‘bfmap’:
+wsh.c:1084:14: warning: cast to pointer from integer of different size [-Wint-to-pointer-cast]
+    if (msync((void *) i, page_size, MS_ASYNC)) {
+              ^
+wsh.c:1090:15: warning: cast to pointer from integer of different size [-Wint-to-pointer-cast]
+     if (msync((void *) i + j, page_size, 0)) {
+               ^
+wsh.c: In function ‘phdr_callback’:
+wsh.c:1644:37: warning: comparison is always false due to limited range of data type [-Wtype-limits]
+     if(info->dlpi_addr + p->p_vaddr >= 0x7fd000000000){
+                                     ^~
+wsh.c: In function ‘print_indirect_functions’:
+wsh.c:2343:25: warning: format ‘%lx’ expects argument of type ‘long unsigned int’, but argument 6 has type ‘int’ [-Wformat=]
+   printf("%p %s %s %p %lx\n", addr, *function_name,info.dli_fname, info.dli_fbase, addr - info.dli_fbase);
+                       ~~^                                                          ~~~~~~~~~~~~~~~~~~~~~
+                       %x
+wsh.c:2348:28: warning: format ‘%lx’ expects argument of type ‘long unsigned int’, but argument 6 has type ‘int’ [-Wformat=]
+    printf("  %p %s %s %p %lx\n", addr, entries[i].name,info.dli_fname, info.dli_fbase, addr - info.dli_fbase);
+                          ~~^                                                           ~~~~~~~~~~~~~~~~~~~~~
+                          %x
+wsh.c: In function ‘info’:
+wsh.c:2938:43: warning: format ‘%lu’ expects argument of type ‘long unsigned int’, but argument 8 has type ‘Elf32_Word’ {aka ‘unsigned int’} [-Wformat=]
+    printf(" * %s %s %s at %p %s:%s size:%lu\n", htype, hbind, dli.dli_sname, dli.dli_saddr, dli.dli_fname, secname, s->st_size);
+                                         ~~^                                                                         ~~~~~~~~~~
+                                         %u
+wsh.c:2964:8: warning: cast from pointer to integer of different size [-Wpointer-to-int-cast]
+    n = (unsigned long long int) cfunc;
+        ^
+wsh.c:3047:7: warning: cast from pointer to integer of different size [-Wpointer-to-int-cast]
+   n = (unsigned long long int) ptr;
+       ^
+wsh.c:3066:13: warning: cast to pointer from integer of different size [-Wint-to-pointer-cast]
+   if (msync((void *) (n & ~0xfff), 4096, 0) == 0) {
+             ^
+wsh.c: In function ‘learn_proto’:
+wsh.c:3427:15: warning: comparison is always false due to limited range of data type [-Wtype-limits]
+  if(faultaddr > 0xf000000000000000) { return 0; } // Address out of userland
+               ^
+wsh.c: In function ‘libcall’:
+wsh.c:4319:29: warning: unused variable ‘notascii’ [-Wunused-variable]
+  unsigned int n = 0, j = 0, notascii = 0;
+                             ^~~~~~~~
+wsh.c:4319:15: warning: unused variable ‘n’ [-Wunused-variable]
+  unsigned int n = 0, j = 0, notascii = 0;
+               ^
+wsh.c: In function ‘scan_syms’:
+wsh.c:4852:61: warning: format ‘%lx’ expects argument of type ‘long unsigned int’, but argument 5 has type ‘Elf32_Addr’ {aka ‘unsigned int’} [-Wformat=]
+             printf("    * Symbol[%u]: %s (type: %u, addr: %lx)\n",
+                                                           ~~^
+                                                           %x
+                    cnt, symname, ELF_ST_TYPE(sym->st_info), sym->st_value);
+                                                             ~~~~~~~~~~~~~
+wsh.c: In function ‘bushandler’:
+wsh.c:5835:14: warning: unused variable ‘u’ [-Wunused-variable]
+  ucontext_t *u = (ucontext_t *) ptr;
+              ^
+wsh.c: In function ‘traphandler’:
+wsh.c:5989:8: warning: unused variable ‘signame’ [-Wunused-variable]
+  char *signame = 0;
+        ^~~~~~~
+wsh.c:5988:8: warning: unused variable ‘hfault’ [-Wunused-variable]
+  char *hfault = 0;
+        ^~~~~~
+wsh.c:5987:14: warning: variable ‘u’ set but not used [-Wunused-but-set-variable]
+  ucontext_t *u = 0;
+              ^
+wsh.c:5986:8: warning: unused variable ‘ptrd’ [-Wunused-variable]
+  char *ptrd = 0x00;
+        ^~~~
+wsh.c:5985:15: warning: unused variable ‘i’ [-Wunused-variable]
+  unsigned int i = 0;
+               ^
+wsh.c: In function ‘sighandler’:
+wsh.c:6536:54: warning: cast from pointer to integer of different size [-Wpointer-to-int-cast]
+     wsh->globals_hash = (wsh->globals_hash >> 2) ^ (~(unsigned long long int)s->si_addr);
+                                                      ^
+wsh.c: At top level:
+wsh.c:7725:1: warning: ‘disable_sanitizer_instrumentation’ attribute directive ignored [-Wattributes]
+ {
+ ^
+wsh.c: In function ‘grepptr’:
+wsh.c:7938:13: warning: format ‘%lu’ expects argument of type ‘long unsigned int’, but argument 4 has type ‘int’ [-Wformat=]
+      printf("    match[" GREEN "%d" NORMAL "] at " GREEN "%p" NORMAL " %lu bytes within:%lx-%lx:" GREEN "%s:%s" NORMAL ":%s\n\n", count, match,
+             ^~~~~~~~~~~~
+             match - (char *) s->addr, s->addr, s->addr + s->size, s->libname, s->name, s->perms);
+             ~~~~~~~~~~~~~~~~~~~~~~~~
+wsh.c:7938:74: note: format string is defined here
+      printf("    match[" GREEN "%d" NORMAL "] at " GREEN "%p" NORMAL " %lu bytes within:%lx-%lx:" GREEN "%s:%s" NORMAL ":%s\n\n", count, match,
+                                                                        ~~^
+                                                                        %u
+wsh.c:7941:36: warning: format ‘%lu’ expects argument of type ‘long unsigned int’, but argument 4 has type ‘int’ [-Wformat=]
+      printf("    match[%d] at %p %lu bytes within:%lx-%lx:%s:%s\n\n", count, match, match - (char *) s->addr, s->addr, s->addr + s->size, s->name, s->perms);
+                                  ~~^                                                ~~~~~~~~~~~~~~~~~~~~~~~~
+                                  %u
+wsh.c: In function ‘grep’:
+wsh.c:8024:13: warning: format ‘%lu’ expects argument of type ‘long unsigned int’, but argument 4 has type ‘int’ [-Wformat=]
+      printf("    match[" GREEN "%d" NORMAL "] at " GREEN "%p" NORMAL " %lu bytes within:%lx-%lx:" GREEN "%s:%s" NORMAL ":%s\n\n", count + 1, match,
+             ^~~~~~~~~~~~
+             match - (char *) s->addr, s->addr, s->addr + s->size, s->libname, s->name, s->perms);
+             ~~~~~~~~~~~~~~~~~~~~~~~~
+wsh.c:8024:74: note: format string is defined here
+      printf("    match[" GREEN "%d" NORMAL "] at " GREEN "%p" NORMAL " %lu bytes within:%lx-%lx:" GREEN "%s:%s" NORMAL ":%s\n\n", count + 1, match,
+                                                                        ~~^
+                                                                        %u
+wsh.c:8027:36: warning: format ‘%lu’ expects argument of type ‘long unsigned int’, but argument 4 has type ‘int’ [-Wformat=]
+      printf("    match[%d] at %p %lu bytes within:%lx-%lx:%s:%s\n\n", count + 1, match, match - (char *) s->addr, s->addr, s->addr + s->size, s->name, s->perms);
+                                  ~~^                                                    ~~~~~~~~~~~~~~~~~~~~~~~~
+                                  %u
+wsh.c: In function ‘wsh_run’:
+wsh.c:8643:21: warning: cast to pointer from integer of different size [-Wint-to-pointer-cast]
+  parse_link_map_dyn((struct link_map *)wsh->mainhandle);
+                     ^
+wsh.c: In function ‘attempt_to_patch’:
+wsh.c:8861:12: warning: comparison of integer expressions of different signedness: ‘unsigned int’ and ‘__off_t’ {aka ‘long int’} [-Wsign-compare]
+  if(copied != sb.st_size){
+            ^~
+wsh.c: In function ‘scan_syms’:
+wsh.c:4915:91: warning: ‘%s’ directive output may be truncated writing up to 1023 bytes into a region of size 974 [-Wformat-truncation=]
+                 snprintf(luacmd,1023, "function %s (a, b, c, d, e, f, g, h) j,k = libcall(%s, a, b, c, d, e, f, g, h); return j, k; end\n", demangled, newname);
+                                                                                           ^~                                                           ~~~~~~~
+In file included from /usr/include/stdio.h:873,
+                 from ./include/libwitch/wsh.h:36,
+                 from wsh.c:32:
+/usr/include/mips-linux-gnu/bits/stdio2.h:67:10: note: ‘__builtin___snprintf_chk’ output 94 or more bytes (assuming 1117) into a destination of size 1023
+   return __builtin___snprintf_chk (__s, __n, __USE_FORTIFY_LEVEL - 1,
+          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+        __bos (__s), __fmt, __va_arg_pack ());
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+cc  -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   -L/home/endrazine/wcc-env/sysroot/usr/lib/mips-linux-gnu -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/lib/mips-linux-gnu wshmain.c -o wshmain.o -c -fpie -fPIC -ldl -lreadline
+cc  -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   -L/home/endrazine/wcc-env/sysroot/usr/lib/mips-linux-gnu -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/lib/mips-linux-gnu helper.c -o helper.o -c -fpie -fPIC
+cc  -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   -L/home/endrazine/wcc-env/sysroot/usr/lib/mips-linux-gnu -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/lib/mips-linux-gnu linenoise/linenoise.c -o linenoise.o -c -fpie -fPIC
+cc -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   wsh.o helper.o linenoise.o -shared -fPIC -o libwitch.so
+ar cr libwitch.a wsh.o helper.o linenoise.o
+cc -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   elfloader64.c -o elfloader64.o -c
+cc -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   disasm.c -o disasm.o -c
+cc  -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   -L/home/endrazine/wcc-env/sysroot/usr/lib/mips-linux-gnu -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/lib/mips-linux-gnu ../wld/wld.o disasm.o elfloader64.o wsh.o helper.o linenoise.o wshmain.o -o wsh  -liberty ./lua/src/liblua.a -lm rust_demangle_stub.o -ldl -lcapstone
+/usr/bin/ld: ./lua/src/liblua.a(loslib.o): in function `os_tmpname':
+loslib.c:(.text+0x334): warning: the use of `tmpnam' is dangerous, better use `mkstemp'
+cc  -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   -L/home/endrazine/wcc-env/sysroot/usr/lib/mips-linux-gnu -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/lib/mips-linux-gnu ../wld/wld.o disasm.o elfloader64.o wsh.o helper.o linenoise.o wshmain.o -o wsh-`uname -m`  -liberty -lcapstone ./lua/src/liblua.a -lm rust_demangle_stub.o -ldl -Wl,-rpath=/tmp/wsh/`uname -m`/,-rpath=/tmp/wsh/,-rpath=.
+/usr/bin/ld: ./lua/src/liblua.a(loslib.o): in function `os_tmpname':
+loslib.c:(.text+0x334): warning: the use of `tmpnam' is dangerous, better use `mkstemp'
+cp wsh libwsh.so
+../wld/wld -l libwsh.so
+cp wsh ../../bin/
+make[2]: Leaving directory '/home/endrazine/wcc-env/wcc/src/wsh'
+cd wldd && make CFLAGS=" -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2  "
+make[2]: Entering directory '/home/endrazine/wcc-env/wcc/src/wldd'
+cc  -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2   -L/home/endrazine/wcc-env/sysroot/usr/lib/mips-linux-gnu -Wl,-rpath,/home/endrazine/wcc-env/sysroot/usr/lib/mips-linux-gnu wldd.c -o wldd -lelf
+cp wldd ../../bin/
+make[2]: Leaving directory '/home/endrazine/wcc-env/wcc/src/wldd'
+cd tools && make CFLAGS=" -W -Wall -Wno-discarded-qualifiers -Wno-int-conversion -Wno-unused-parameter -Wno-unused-function -Wno-unused-result -fpie -pie -fPIC -g3 -ggdb -I../../include  -I./include/sflib/ -I./include -I../../include/  -Wno-incompatible-pointer-types  -fstack-protector-all -Wl,-z,relro,-z,now -DPACKAGE -DPACKAGE_VERSION -rdynamic -D_FORTIFY_SOURCE=2 -O2  "
+make[2]: Entering directory '/home/endrazine/wcc-env/wcc/src/tools'
+cp wcch ../../bin/
+make[2]: Leaving directory '/home/endrazine/wcc-env/wcc/src/tools'
+make[1]: Leaving directory '/home/endrazine/wcc-env/wcc/src'
+host:      cfarm230
+arch:      mips64
+endian:    Big Endian
+kernel:    4.9.79-UBNT_E300
+pagesize:  4096
+multiarch: mips-linux-gnu
+gcc:       8.3.0
+libc:      ldd (Debian GLIBC 2.28-10+deb10u1) 2.28
+wcc_ref:   master
+commit:    a2f348a22740dd46fb7a15cea81f2232f24a9ac5
+built:     2026-12-11T19:44:30Z
+wsh:       Witchcraft Compiler Collection (WCC) version:0.0.14
+wsh:       scripts: /home/endrazine/wcc-env/share/wcc/scripts
+== done
+   run:      /home/endrazine/wcc-env/wsh /lib/mips-linux-gnu/libc.so.6
+   manifest: /home/endrazine/wcc-env/manifest.txt
+endrazine@cfarm230:~$ exit
+logout
+Connection to cfarm230.cfarm.net closed.
+jonathan@blackbox:~$ 

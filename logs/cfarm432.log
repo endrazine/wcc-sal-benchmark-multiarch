@@ -1,0 +1,13 @@
+== wsh: /home/endrazine/wcc-env/wsh
+== libc: /lib/i386-gnu/libc.so.0.3
+== SAL benchmark: 32 functions, seed=1234, iter=80, per-call=10s, cap=112s/fn, budget=1h
+==  [+] atof
+==  [+] atoi
+==  [+] atol
+==  [+] bcmp
+==  [+] index
+==  [+] rindex
+==  [+] memchr
+==  [+] memcmp
+==  [+] memcpy
+Timeout, server cfarm432.cfarm.net not responding.
